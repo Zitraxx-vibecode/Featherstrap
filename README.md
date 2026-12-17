@@ -10,7 +10,7 @@
 
 ## Установка
 
-1. Перейдите в раздел [Releases](https://github.com) и скачайте последнюю версию `Featherstrap.exe`.
+1. Перейдите в раздел [Releases](https://github.com/Zitraxx-vibecode/Featherstrap/releases) и скачайте последнюю версию `Featherstrap.exe`.
 2. Убедитесь, что установлен [.NET 10 Desktop Runtime (x64)](https://microsoft.com).
 3. Запустите `Featherstrap.exe` и завершите установку.
 
@@ -19,7 +19,7 @@
 Требуется [.NET 10 SDK](https://microsoft.com) (версии `10.0.403` или новее).
 
 ```powershell
-git clone --recurse-submodules -b featherstrap https://github.com
+git clone --recurse-submodules -b featherstrap https://github.com/Zitraxx-vibecode/Featherstrap.git
 cd Featherstrap
 dotnet build Featherstrap.slnx -c Release
 ```
