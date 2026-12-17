@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.CodeDom.Compiler;
 using System.ComponentModel;
 using System.Diagnostics;
@@ -36,7 +36,7 @@ public partial class ExceptionDialog : WpfUiWindow
         {
             LocateLogFileButton.Content = Strings.Dialog_Exception_CopyLogContents;
         }
-        string text = "https://github.com/KloBraticc/Voidstrap";
+        string text = "https://github.com/Zitraxx-vibecode/Featherstrap";
         string wikiUrl = App.ProjectHelpLink;
         string text2 = HttpUtility.UrlEncode($"[BUG] {exception.GetType()}: {exception.Message}");
         string details = exception.ToString();

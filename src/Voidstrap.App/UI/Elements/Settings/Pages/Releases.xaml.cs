@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Collections.ObjectModel;
 using System.ComponentModel;
@@ -27,8 +27,8 @@ namespace Voidstrap.UI.Elements.Settings.Pages
         private static readonly JsonSerializerOptions ReleaseJsonOptions = new JsonSerializerOptions { PropertyNameCaseInsensitive = true };
 
         private const int MaxReleaseJsonBytes = 4 * 1024 * 1024;
-        private const string ReleasesApiUrl = "https://api.github.com/repos/KloBraticc/Voidstrap/releases";
-        private const string FallbackReleasesApiUrl = "https://api.github.com/repos/KloBraticc/Voidstrap/releases";
+        private const string ReleasesApiUrl = "https://api.github.com/repos/Zitraxx-vibecode/Featherstrap/releases";
+        private const string FallbackReleasesApiUrl = "https://api.github.com/repos/Zitraxx-vibecode/Featherstrap/releases";
 
         private static readonly HttpClient HttpClient = CreateHttpClient();
         private static readonly string CacheFile = Path.Combine(Paths.Cache, "Releases.json");
@@ -43,7 +43,7 @@ namespace Voidstrap.UI.Elements.Settings.Pages
         private static HttpClient CreateHttpClient()
         {
             var client = Voidstrap.Utility.VpnHttpClient.Create(TimeSpan.FromSeconds(15));
-            client.DefaultRequestHeaders.UserAgent.ParseAdd("VoidstrapApp/1.0 (+https://github.com/KloBraticc/Voidstrap)");
+            client.DefaultRequestHeaders.UserAgent.ParseAdd("VoidstrapApp/1.0 (+https://github.com/Zitraxx-vibecode/Featherstrap)");
             client.DefaultRequestHeaders.Accept.Add(new MediaTypeWithQualityHeaderValue("application/json"));
             return client;
         }

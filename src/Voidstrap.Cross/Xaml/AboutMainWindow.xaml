@@ -1,4 +1,4 @@
-<base:WpfUiWindow x:Class="Voidstrap.UI.Elements.About.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:base="clr-namespace:Voidstrap.UI.Elements.Base" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:pages="clr-namespace:Voidstrap.UI.Elements.About.Pages" xmlns:resources="clr-namespace:Voidstrap.Resources" xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml" xmlns:vscontrols="clr-namespace:Voidstrap.UI.Elements.Controls" Title="{x:Static resources:Strings.About_Title}" Width="760" Height="560" MinWidth="720" MinHeight="460" Background="{ui:ThemeResource ApplicationBackgroundBrush}" ExtendsContentIntoTitleBar="True" WindowBackdropType="Mica" WindowStartupLocation="CenterScreen" mc:Ignorable="d">
+﻿<base:WpfUiWindow x:Class="Voidstrap.UI.Elements.About.MainWindow" xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" xmlns:base="clr-namespace:Voidstrap.UI.Elements.Base" xmlns:d="http://schemas.microsoft.com/expression/blend/2008" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:pages="clr-namespace:Voidstrap.UI.Elements.About.Pages" xmlns:resources="clr-namespace:Voidstrap.Resources" xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml" xmlns:vscontrols="clr-namespace:Voidstrap.UI.Elements.Controls" Title="{x:Static resources:Strings.About_Title}" Width="760" Height="560" MinWidth="720" MinHeight="460" Background="{ui:ThemeResource ApplicationBackgroundBrush}" ExtendsContentIntoTitleBar="True" WindowBackdropType="Mica" WindowStartupLocation="CenterScreen" mc:Ignorable="d">
   <base:WpfUiWindow.Resources>
     <SolidColorBrush x:Key="AboutLinksMenuBrush" Color="{DynamicResource SolidBackgroundFillColorQuarternary}" />
     <SolidColorBrush x:Key="AboutLinksMenuBorderBrush" Color="{DynamicResource ControlStrokeColorDefault}" />
@@ -70,7 +70,7 @@
       <vscontrols:AnimatedPopup x:Name="AboutLinksPopup" PlacementTarget="{Binding ElementName=AboutLinksNavItem}" Placement="Right" LightDismiss="True" AllowsTransparency="True" HorizontalOffset="8" VerticalOffset="0">
         <Border Margin="12" MinWidth="240" Background="{StaticResource AboutLinksMenuBrush}" BorderBrush="{StaticResource AboutLinksMenuBorderBrush}" BorderThickness="1" CornerRadius="10" Padding="6" TextElement.FontSize="13.5" TextElement.Foreground="{DynamicResource TextFillColorPrimaryBrush}">
           <StackPanel>
-            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/KloBraticc/Voidstrap">
+            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/Zitraxx-vibecode/Featherstrap">
               <Grid>
                 <Grid.ColumnDefinitions>
                   <ColumnDefinition Width="Auto" />
@@ -80,7 +80,7 @@
                 <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{x:Static resources:Strings.Menu_About_GithubRepository}" />
               </Grid>
             </Button>
-            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/KloBraticc/Voidstrap#readme">
+            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/Zitraxx-vibecode/Featherstrap#readme">
               <Grid>
                 <Grid.ColumnDefinitions>
                   <ColumnDefinition Width="Auto" />
@@ -90,7 +90,7 @@
                 <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{x:Static resources:Strings.Menu_About_HelpInformation}" />
               </Grid>
             </Button>
-            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/KloBraticc/Voidstrap/issues">
+            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/Zitraxx-vibecode/Featherstrap/issues">
               <Grid>
                 <Grid.ColumnDefinitions>
                   <ColumnDefinition Width="Auto" />

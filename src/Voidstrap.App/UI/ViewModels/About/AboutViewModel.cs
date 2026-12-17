@@ -1,4 +1,4 @@
-using System.Windows;
+﻿using System.Windows;
 using Voidstrap.Extensions;
 using Voidstrap.Models.Attributes;
 using Voidstrap.Resources;
@@ -15,7 +15,7 @@ public class AboutViewModel : NotifyPropertyChangedViewModel
 
     public string CommitHash => BuildMetadata.CommitHash;
 
-    public string BuildCommitHashUrl => "https://github.com/KloBraticc/Voidstrap/commit/" + BuildMetadata.CommitHash;
+    public string BuildCommitHashUrl => "https://github.com/Zitraxx-vibecode/Featherstrap/commit/" + BuildMetadata.CommitHash;
 
     public Visibility BuildInformationVisibility
     {

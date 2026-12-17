@@ -53,10 +53,10 @@ public partial class App : Application
 
     public const string ProjectOwner = "Featherstrap Contributors";
 
-    public const string ProjectRepository = "/KloBraticc/Voidstrap/";
+    public const string ProjectRepository = "/Zitraxx-vibecode/Featherstrap/";
 
-    public const string ProjectDownloadLink = "https://github.com/KloBraticc/Voidstrap/releases";
-    public const string ProjectFallbackRepository = "https://github.com/KloBraticc/Voidstrap";
+    public const string ProjectDownloadLink = "https://github.com/Zitraxx-vibecode/Featherstrap/releases";
+    public const string ProjectFallbackRepository = "https://github.com/Zitraxx-vibecode/Featherstrap";
     public const string ProjectFallbackDownloadLink = ProjectFallbackRepository + "/releases";
 
     private static string ReleaseFeed(string path)
@@ -66,7 +66,7 @@ public partial class App : Application
             string.IsNullOrWhiteSpace(repository)
             || !System.Text.RegularExpressions.Regex.IsMatch(repository, "^KloBraticc/[A-Za-z0-9._-]+$")
         )
-            repository = "KloBraticc/Voidstrap";
+            repository = "Zitraxx-vibecode/Featherstrap";
         return "https://api.github.com/repos/" + repository + "/" + path;
     }
 
@@ -77,7 +77,7 @@ public partial class App : Application
 
     public static readonly string ProjectFallbackReleaseListApi = ReleaseFeed("releases?per_page=20");
 
-    public const string ProjectHelpLink = "https://github.com/KloBraticc/Voidstrap";
+    public const string ProjectHelpLink = "https://github.com/Zitraxx-vibecode/Featherstrap";
 
     public const string ProjectWebsite = "https://voidstrapp.pages.dev";
 
@@ -91,9 +91,9 @@ public partial class App : Application
     public const string RpcVoidstrapImageUrl =
         "https://raw.githubusercontent.com/KloBraticc/Voidstrap/main/src/Voidstrap.App/Voidstrap.png";
 
-    public const string ProjectSupportLink = "https://github.com/KloBraticc/Voidstrap/issues/new";
+    public const string ProjectSupportLink = "https://github.com/Zitraxx-vibecode/Featherstrap/issues/new";
     public const string ProjectFallbackSupportLink = ProjectFallbackRepository + "/issues/new";
-    public const string ProjectIssuesLink = "https://github.com/KloBraticc/Voidstrap/issues";
+    public const string ProjectIssuesLink = "https://github.com/Zitraxx-vibecode/Featherstrap/issues";
     public const string ProjectFallbackIssuesLink = ProjectFallbackRepository + "/issues";
 
     public const string RobloxPlayerAppName = "RobloxPlayerBeta";

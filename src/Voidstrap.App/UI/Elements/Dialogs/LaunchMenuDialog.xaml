@@ -170,7 +170,7 @@
             </Grid>
           </ui:Button>
         </Grid>
-        <ui:CardAction Margin="0,12,0,0" Command="models:GlobalViewModel.OpenWebpageCommand" CommandParameter="https://github.com/KloBraticc/Voidstrap" Icon="Code24" IconFilled="False" TabIndex="4">
+        <ui:CardAction Margin="0,12,0,0" Command="models:GlobalViewModel.OpenWebpageCommand" CommandParameter="https://github.com/Zitraxx-vibecode/Featherstrap" Icon="Code24" IconFilled="False" TabIndex="4">
           <StackPanel>
             <TextBlock FontSize="14" Text="GitHub" />
             <TextBlock Margin="0,2,0,0" Padding="0,0,16,0" FontSize="12" TextWrapping="Wrap" Foreground="{DynamicResource TextFillColorTertiaryBrush}" Text="{resources:Loc Ui_Misc2_ReleasesSourceAndIssues}" />

@@ -62,7 +62,7 @@
       <vscontrols:AnimatedPopup x:Name="AboutLinksPopup" PlacementTarget="{Binding ElementName=AboutLinksNavItem}" Placement="Right" LightDismiss="True" AllowsTransparency="True" HorizontalOffset="8" VerticalOffset="0">
         <Border Margin="12" MinWidth="240" Background="{StaticResource AboutLinksMenuBrush}" BorderBrush="{StaticResource AboutLinksMenuBorderBrush}" BorderThickness="1" CornerRadius="10" Padding="6" TextElement.FontSize="13.5" TextElement.Foreground="{DynamicResource TextFillColorPrimaryBrush}">
           <StackPanel>
-            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/KloBraticc/Voidstrap">
+            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/Zitraxx-vibecode/Featherstrap">
               <Grid>
                 <Grid.ColumnDefinitions>
                   <ColumnDefinition Width="Auto" />
@@ -72,7 +72,7 @@
                 <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{resources:Loc Menu_About_GithubRepository}" />
               </Grid>
             </Button>
-            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/KloBraticc/Voidstrap#readme">
+            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/Zitraxx-vibecode/Featherstrap#readme">
               <Grid>
                 <Grid.ColumnDefinitions>
                   <ColumnDefinition Width="Auto" />
@@ -82,7 +82,7 @@
                 <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="{resources:Loc Menu_About_HelpInformation}" />
               </Grid>
             </Button>
-            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/KloBraticc/Voidstrap/issues">
+            <Button Style="{StaticResource AboutLinksRow}" Click="AboutLink_Click" Tag="https://github.com/Zitraxx-vibecode/Featherstrap/issues">
               <Grid>
                 <Grid.ColumnDefinitions>
                   <ColumnDefinition Width="Auto" />

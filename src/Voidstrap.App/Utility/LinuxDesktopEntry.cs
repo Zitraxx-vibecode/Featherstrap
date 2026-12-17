@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
@@ -729,7 +729,7 @@ internal static class LinuxDesktopEntry
 			ln -sf "$found" "$launcher"
 			exec "$found" "$@"
 		fi
-		exec xdg-open "https://github.com/KloBraticc/Voidstrap/releases/latest"
+		exec xdg-open "https://github.com/Zitraxx-vibecode/Featherstrap/releases/latest"
 
 		""";
 
