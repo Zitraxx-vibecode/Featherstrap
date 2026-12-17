@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap haikuweza kuondoa uelekezaji uliobaki wa AssetWarp kutoka kwa faili ya wapangishi wa Windows. Roblox haitaweza kupakia maandishi au vipengee vingine hadi itakapoondolewa. Endesha Voidstrap kama msimamizi ili kuifuta.</value>
+    <value>Featherstrap haikuweza kuondoa uelekezaji uliobaki wa AssetWarp kutoka kwa faili ya wapangishi wa Windows. Roblox haitaweza kupakia maandishi au vipengee vingine hadi itakapoondolewa. Endesha Featherstrap kama msimamizi ili kuifuta.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox imeweka viraka Fleasion na AssetWarp, kwa hivyo hazifanyi kazi tena. Voidstrap sasa inaondoa kila kitu cha AssetWarp kilichosalia kwenye mfumo wako, ikijumuisha usanidi wake, akiba na cheti cha usalama.
+    <value>Roblox imeweka viraka Fleasion na AssetWarp, kwa hivyo hazifanyi kazi tena. Featherstrap sasa inaondoa kila kitu cha AssetWarp kilichosalia kwenye mfumo wako, ikijumuisha usanidi wake, akiba na cheti cha usalama.
 
 Windows itakuuliza uthibitishe kufuta cheti hapo baadaye. Bofya Ndiyo ili kumaliza kusafisha ili Roblox iendelee kufanya kazi kama kawaida.</value>
   </data>
@@ -129,13 +129,13 @@ Windows itakuuliza uthibitishe kufuta cheti hapo baadaye. Bofya Ndiyo ili kumali
     <value>Roblox inaendesha kwa sasa, na kuzindua mfano mwingine kutaifunga. Je, una uhakika ungependa kuendelea kuzindua?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Lazima kwanza usakinishe Voidstrap kabla ya kusanidua.</value>
+    <value>Lazima kwanza usakinishe Featherstrap kabla ya kusanidua.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap haina nafasi ya kutosha ya diski kupakua na kusakinisha Roblox. Tafadhali futa baadhi ya nafasi kwenye diski na ujaribu tena.</value>
+    <value>Featherstrap haina nafasi ya kutosha ya diski kupakua na kusakinisha Roblox. Tafadhali futa baadhi ya nafasi kwenye diski na ujaribu tena.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Inaweka marekebisho ya Voidstrap...</value>
+    <value>Inaweka marekebisho ya Featherstrap...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Inasanidi {product}...</value>
@@ -328,10 +328,10 @@ Windows itakuuliza uthibitishe kufuta cheti hapo baadaye. Bofya Ndiyo ili kumali
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap imesanidua</value>
+    <value>Featherstrap imesanidua</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox inafanya kazi kwa sasa, lakini lazima ifungwe kabla ya kusanidua Voidstrap. Je, ungependa kufunga Roblox sasa?</value>
+    <value>Roblox inafanya kazi kwa sasa, lakini lazima ifungwe kabla ya kusanidua Featherstrap. Je, ungependa kufunga Roblox sasa?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox inahitaji matumizi ya vipengele vya Windows Media Foundation. Unaonekana kuzikosa, labda kwa sababu unatumia toleo la N la Windows. Tafadhali zisakinishe kwanza, na kisha uzindue Roblox.</value>
@@ -479,7 +479,7 @@ Windows itakuuliza uthibitishe kufuta cheti hapo baadaye. Bofya Ndiyo ili kumali
     <value>Haikuweza kujiunga na seva hiyo</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Ingia kupitia Mipangilio &gt; Kilinganishi cha Seva ili Voidstrap iweze kupata kila seva ilipo</value>
+    <value>Ingia kupitia Mipangilio &gt; Kilinganishi cha Seva ili Featherstrap iweze kupata kila seva ilipo</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Eneo lako halikuweza kupatikana, kwa hivyo seva haziwezi kuorodheshwa kwa ping</value>
@@ -548,22 +548,22 @@ Windows itakuuliza uthibitishe kufuta cheti hapo baadaye. Bofya Ndiyo ili kumali
     <value>Hitilafu ya muunganisho</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap haiwezi kuunganishwa kwa {0}</value>
+    <value>Featherstrap haiwezi kuunganishwa kwa {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Nakili yaliyomo kwenye kumbukumbu</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Hali ya kipekee ilitokea wakati wa kuendesha Corestrap/Voidstrap</value>
+    <value>Hali ya kipekee ilitokea wakati wa kuendesha Corestrap/Featherstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Angalia [Voidstrap Wiki]({0}) kwanza ili kuona kama tatizo hili tayari limeshughulikiwa na kurekebishwa.
+    <value>Angalia [Featherstrap Wiki]({0}) kwanza ili kuona kama tatizo hili tayari limeshughulikiwa na kurekebishwa.
 
 Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kupitia [ toleo laGitHub ]({1}) pamoja na nakala ya faili ya kumbukumbu ambayo iliundwa.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Hitilafu ya Voidstrap</value>
+    <value>Hitilafu ya Featherstrap</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Desturi</value>
@@ -578,10 +578,10 @@ Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kupitia [ toleo laGitHub ]({1}) p
     <value>Byfron Bandia (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (ya Kikale)</value>
+    <value>Featherstrap (ya Kikale)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Kioo)</value>
+    <value>Featherstrap (Kioo)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Urithi (2008 - 2011)</value>
@@ -700,14 +700,14 @@ Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kupitia [ toleo laGitHub ]({1}) p
   <data name="Enums.Theme.Blue" xml:space="preserve">
     <value>Bluu</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
     <value>Mkanda wa utupu</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap imeboreshwa hadi toleo jipya</value>
+    <value>Featherstrap imeboreshwa hadi toleo jipya</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Toleo la Voidstrap ambalo umezindua ni tofauti na toleo ambalo umesakinisha kwa sasa.
+    <value>Toleo la Featherstrap ambalo umezindua ni tofauti na toleo ambalo umesakinisha kwa sasa.
 Je, ungependa kuboresha toleo lako lililosakinishwa kwa sasa?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -763,7 +763,7 @@ Je, ungependa kuboresha toleo lako lililosakinishwa kwa sasa?</value>
     <value>Tafadhali kumbuka kuwa sio mabadiliko yako yote yatatumika mara moja hadi ufunge matukio yote ya sasa ya Roblox yaliyofunguliwa.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap tayari inafanya kazi</value>
+    <value>Featherstrap tayari inafanya kazi</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -784,7 +784,7 @@ Je, ungependa kuboresha toleo lako lililosakinishwa kwa sasa?</value>
     <value>Kichwa</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Sanidi jinsi Voidstrap inapaswa kuonekana.</value>
+    <value>Sanidi jinsi Featherstrap inapaswa kuonekana.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Mandhari ya Ulimwengu</value>
@@ -802,10 +802,10 @@ Je, ungependa kuboresha toleo lako lililosakinishwa kwa sasa?</value>
     <value>Muonekano</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap itakagua na kujisasisha kiotomatiki inapozindua Roblox.</value>
+    <value>Featherstrap itakagua na kujisasisha kiotomatiki inapozindua Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Sasisha Voidstrap kiotomatiki</value>
+    <value>Sasisha Featherstrap kiotomatiki</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Zuia dhidi ya kufungwa kwa mchezo wako uliopo dhidi ya kuzindua mwingine kimakosa.</value>
@@ -814,7 +814,7 @@ Je, ungependa kuboresha toleo lako lililosakinishwa kwa sasa?</value>
     <value>Uliza kuthibitisha wakati wa kuzindua mfano mwingine wa Roblox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Sanidi kile Voidstrap inapaswa kufanya wakati wa kuzindua Roblox.</value>
+    <value>Sanidi kile Featherstrap inapaswa kufanya wakati wa kuzindua Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox itasakinishwa mpya kwenye uzinduzi ujao.</value>
@@ -893,10 +893,10 @@ USITUMIE hii kuagiza "orodha kubwa za bendera" zilizoundwa na watu wengine ambao
     <value>Faili za ikoni</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap haiwezi kusakinishwa hapa. Tafadhali chagua eneo tofauti, au amua kutumia eneo chaguomsingi kwa kubofya kitufe cha kuweka upya.</value>
+    <value>Featherstrap haiwezi kusakinishwa hapa. Tafadhali chagua eneo tofauti, au amua kutumia eneo chaguomsingi kwa kubofya kitufe cha kuweka upya.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Folda ambayo umechagua kusakinisha Voidstrap tayari ipo na SIYO tupu. Inapendekezwa sana kwa Voidstrap kusakinishwa kwenye folda yake inayojitegemea.
+    <value>Folda ambayo umechagua kusakinisha Featherstrap tayari ipo na SIYO tupu. Inapendekezwa sana kwa Featherstrap kusakinishwa kwenye folda yake inayojitegemea.
 
 Kubadilisha hadi eneo lifuatalo kunapendekezwa:
 {0}
@@ -909,7 +909,7 @@ Kuchagua 'Hapana' kutapuuza onyo hili na kuendelea na usakinishaji.</value>
     <value>Lazima uweke mahali pa kusakinisha</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap haina ufikiaji wa kuandika kwa eneo la kusakinisha ambalo umechagua. Tafadhali chagua eneo lingine.</value>
+    <value>Featherstrap haina ufikiaji wa kuandika kwa eneo la kusakinisha ambalo umechagua. Tafadhali chagua eneo lingine.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Ufuatiliaji wa shughuli</value>
@@ -960,7 +960,7 @@ Kuchagua 'Hapana' kutapuuza onyo hili na kuendelea na usakinishaji.</value>
     <value>Usiondoke kwenye programu ya eneo-kazi</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Huruhusu Voidstrap kutambua ni mchezo gani wa Roblox unaocheza. Huenda vipengele vingine vikahitaji hili.</value>
+    <value>Huruhusu Featherstrap kutambua ni mchezo gani wa Roblox unaocheza. Huenda vipengele vingine vikahitaji hili.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Washa ufuatiliaji wa shughuli</value>
@@ -1039,10 +1039,10 @@ Kuchagua 'Hapana' kutapuuza onyo hili na kuendelea na usakinishaji.</value>
     <value>Mabadiliko yataanza kutumika wakati mwingine utakapozindua Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Mipangilio ya Voidstrap Imehifadhiwa!</value>
+    <value>Mipangilio ya Featherstrap Imehifadhiwa!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Mipangilio ya Voidstrap</value>
+    <value>Mipangilio ya Featherstrap</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Chagua lugha unayopendelea</value>
@@ -1067,7 +1067,7 @@ Baadhi ya maandishi yanaweza yasitafsiriwe kwa lugha inayopendekezwa.</value>
     <value>Tafsiri Lugha Kiotomatiki</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Tafsiri kiolesura chote cha Voidstrap katika lugha yoyote. Tafsiri za asili hutumiwa kwanza, na maandishi yaliyobaki yanatafsiriwa moja kwa moja.</value>
+    <value>Tafsiri kiolesura chote cha Featherstrap katika lugha yoyote. Tafsiri za asili hutumiwa kwanza, na maandishi yaliyobaki yanatafsiriwa moja kwa moja.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI Mpya)</value>
@@ -1076,7 +1076,7 @@ Baadhi ya maandishi yanaweza yasitafsiriwe kwa lugha inayopendekezwa.</value>
     <value>Utoaji na Graphics</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Ruhusu Voidstrap kudhibiti Fast Flags</value>
+    <value>Ruhusu Featherstrap kudhibiti Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Kuzima hii kutazuia chochote kilichosanidiwa hapa kutumika kwa Roblox.</value>
@@ -1107,7 +1107,7 @@ Baadhi ya maandishi yanaweza yasitafsiriwe kwa lugha inayopendekezwa.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Hakuna faili ya kumbukumbu itakayoandikwa kwa uzinduzi huu kwa sababu Voidstrap haiwezi kuandikia folda kwenye '{0}'.</value>
+    <value>Hakuna faili ya kumbukumbu itakayoandikwa kwa uzinduzi huu kwa sababu Featherstrap haiwezi kuandikia folda kwenye '{0}'.</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Chaguomsingi</value>
@@ -1119,7 +1119,7 @@ Baadhi ya maandishi yanaweza yasitafsiriwe kwa lugha inayopendekezwa.</value>
     <value>Chaguomsingi ya Mfumo</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Kisakinishi cha Voidstrap</value>
+    <value>Kisakinishi cha Featherstrap</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Karibu</value>
@@ -1138,9 +1138,9 @@ Baadhi ya maandishi yanaweza yasitafsiriwe kwa lugha inayopendekezwa.</value>
     <value>Inayofuata</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Asante kwa kupakua Voidstrap.
+    <value>Asante kwa kupakua Featherstrap.
 
-Mchakato huu wa usakinishaji utakuwa wa haraka na rahisi, na utaweza kusanidi mipangilio yoyote ya Voidstrap baada ya usakinishaji.</value>
+Mchakato huu wa usakinishaji utakuwa wa haraka na rahisi, na utaweza kusanidi mipangilio yoyote ya Featherstrap baada ya usakinishaji.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1162,16 +1162,16 @@ Mchakato huu wa usakinishaji utakuwa wa haraka na rahisi, na utaweza kusanidi mi
     <value>Anzisha ikoni ya Menyu</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Voidstrap imesakinishwa!
+    <value>Featherstrap imesakinishwa!
 
-Roblox itasakinisha utakapoizindua ukitumia Voidstrap kwa mara ya kwanza. Kabla ya hapo, unaweza kutaka kurekebisha mipangilio ya Voidstrap.
+Roblox itasakinisha utakapoizindua ukitumia Featherstrap kwa mara ya kwanza. Kabla ya hapo, unaweza kutaka kurekebisha mipangilio ya Featherstrap.
 
-Usitumie njia ya mkato ya "Roblox Player"Voidstrap haitafanya kazi nayo. Ikiwa Voidstrap haionekani wakati wa kuzindua kutoka kwa tovuti, fungua Roblox ukitumia Voidstrap mara moja kutoka kwenye eneo-kazi ili kuirekebisha.
+Usitumie njia ya mkato ya "Roblox Player"Featherstrap haitafanya kazi nayo. Ikiwa Featherstrap haionekani wakati wa kuzindua kutoka kwa tovuti, fungua Roblox ukitumia Featherstrap mara moja kutoka kwenye eneo-kazi ili kuirekebisha.
 
 Je, ungependa kufanya nini?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Sanidi mipangilio ya Voidstrap</value>
+    <value>Sanidi mipangilio ya Featherstrap</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Tweak na vipengele vyote ina kutoa</value>
@@ -1183,10 +1183,10 @@ Je, ungependa kufanya nini?</value>
     <value>Nitakuacha kwenye programu ya eneo-kazi mara tu kila kitu kitakapokamilika</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Ondoa Voidstrap</value>
+    <value>Ondoa Featherstrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Kuondoa Voidstrap kutaiondoa kwenye mfumo wako na kurejesha kizindua chaguomsingi cha Roblox ikiwa bado kimesakinishwa.
+    <value>Kuondoa Featherstrap kutaiondoa kwenye mfumo wako na kurejesha kizindua chaguomsingi cha Roblox ikiwa bado kimesakinishwa.
 
 Chochote ambacho kimefungwa au kinatumika kitasafishwa kiotomatiki mara tu kitakapotolewa.</value>
   </data>
@@ -1194,7 +1194,7 @@ Chochote ambacho kimefungwa au kinatumika kitasafishwa kiotomatiki mara tu kitak
     <value>Weka mipangilio yangu na mods</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Zitawekwa mahali Voidstrap ilisakinishwa, na zitarejeshwa kiotomatiki baada ya kusakinisha tena.</value>
+    <value>Zitawekwa mahali Featherstrap ilisakinishwa, na zitarejeshwa kiotomatiki baada ya kusakinisha tena.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Sanidua</value>
@@ -1203,16 +1203,16 @@ Chochote ambacho kimefungwa au kinatumika kitasafishwa kiotomatiki mara tu kitak
     <value>Zindua Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap haikuweza kuunda njia za mkato za Menyu ya Kompyuta ya Mezani na Anza. Jaribu kuziunda baadaye kupitia mipangilio.</value>
+    <value>Featherstrap haikuweza kuunda njia za mkato za Menyu ya Kompyuta ya Mezani na Anza. Jaribu kuziunda baadaye kupitia mipangilio.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Angalia [Voidstrap Wiki]({0}) kwanza ili kuona kama tatizo hili tayari limeshughulikiwa na kurekebishwa.
+    <value>Angalia [Featherstrap Wiki]({0}) kwanza ili kuona kama tatizo hili tayari limeshughulikiwa na kurekebishwa.
 
-Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kwa watunzaji wa uma huu. USIripoti hii kwa maswala ya Voidstrap ya GitHub, kwani hii ni muundo usio rasmi.</value>
+Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kwa watunzaji wa uma huu. USIripoti hii kwa maswala ya Featherstrap ya GitHub, kwani hii ni muundo usio rasmi.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Sanidi jinsi Voidstrap inaweza kuzinduliwa kwa urahisi.</value>
+    <value>Sanidi jinsi Featherstrap inaweza kuzinduliwa kwa urahisi.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Mkuu</value>
@@ -1252,7 +1252,7 @@ Ikiwa sivyo, basi tafadhali ripoti ubaguzi huu kwa watunzaji wa uma huu. USIripo
     <value>Wafasiri</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Toleo la Voidstrap ambalo umezindua ni la zamani kuliko toleo ambalo umesakinisha kwa sasa. Matatizo ya
+    <value>Toleo la Featherstrap ambalo umezindua ni la zamani kuliko toleo ambalo umesakinisha kwa sasa. Matatizo ya
 yanaweza kutokea na mipangilio yako inaweza kubadilishwa. Kusakinisha upya kunapendekezwa.
 Je, una uhakika unataka kuendelea?</value>
   </data>
@@ -1281,9 +1281,9 @@ Je, una uhakika unataka kuendelea?</value>
     <value>Tafadhali jaribu tena baadaye.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap imesakinishwa kwenye eneo hili hapo awali na bado iko, hata hivyo kisakinishi hakiwezi kubatilisha kitekelezo cha zamani.
+    <value>Featherstrap imesakinishwa kwenye eneo hili hapo awali na bado iko, hata hivyo kisakinishi hakiwezi kubatilisha kitekelezo cha zamani.
 
-Tafadhali futa mwenyewe Voidstrap.exe kutoka eneo la kusakinisha au jaribu kuwasha upya mfumo wako, kisha ujaribu tena kusakinisha baadaye.</value>
+Tafadhali futa mwenyewe Featherstrap.exe kutoka eneo la kusakinisha au jaribu kuwasha upya mfumo wako, kisha ujaribu tena kusakinisha baadaye.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Haipatikani</value>
@@ -1298,7 +1298,7 @@ Tafadhali futa mwenyewe Voidstrap.exe kutoka eneo la kusakinisha au jaribu kuwas
     <value>Sanidi vigezo vya programu kama vile tabia ya kuongeza alama ya DPI na [uboreshaji wa skrini nzima]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox bado haijasakinishwa. Tafadhali zindua Roblox ukitumia Voidstrap angalau mara moja kabla ya kujaribu kutumia chaguo hili.</value>
+    <value>Roblox bado haijasakinishwa. Tafadhali zindua Roblox ukitumia Featherstrap angalau mara moja kabla ya kujaribu kutumia chaguo hili.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Je, una uhakika unataka kughairi usakinishaji?</value>
@@ -1316,10 +1316,10 @@ Tafadhali futa mwenyewe Voidstrap.exe kutoka eneo la kusakinisha au jaribu kuwas
     <value>Toa ikoni za Roblox kwenye folda</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Inakuruhusu kutumia anuwai ya aikoni za Voidstrap za Roblox kwa njia zako za mkato. [Angalia jinsi gani.]({0})</value>
+    <value>Inakuruhusu kutumia anuwai ya aikoni za Featherstrap za Roblox kwa njia zako za mkato. [Angalia jinsi gani.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap haiwezi kuandikia Usajili wa Windows. Antivirus inaweza kuingilia kati na kusababisha shida. Tafadhali angalia ili kuhakikisha kuwa hakuna kitu chochote ambacho kinaweza kuzuia uendeshaji wa Voidstrap.</value>
+    <value>Featherstrap haiwezi kuandikia Usajili wa Windows. Antivirus inaweza kuingilia kati na kusababisha shida. Tafadhali angalia ili kuhakikisha kuwa hakuna kitu chochote ambacho kinaweza kuzuia uendeshaji wa Featherstrap.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Weka upya kila kitu kwa chaguo-msingi</value>
@@ -1379,10 +1379,10 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Hamisha</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Badilisha mipangilio ya uwekaji na usakinishaji ya Roblox &amp; Voidstrap.</value>
+    <value>Badilisha mipangilio ya uwekaji na usakinishaji ya Roblox &amp; Featherstrap.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Toleo</value>
@@ -1433,7 +1433,7 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
     <value>Ujumbe</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Asante kwa kutumia Bloxshade na Voidstrap</value>
+    <value>Asante kwa kutumia Bloxshade na Featherstrap</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Usaidizi wa Bloxshade umewashwa</value>
@@ -1451,10 +1451,10 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
     <value>Nakili maandishi</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Uongezaji kasi wa maunzi utazimwa Voidstrap itakapoanza tena.</value>
+    <value>Uongezaji kasi wa maunzi utazimwa Featherstrap itakapoanza tena.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Uongezaji kasi wa maunzi utawashwa tena Voidstrap itakapoanza tena.</value>
+    <value>Uongezaji kasi wa maunzi utawashwa tena Featherstrap itakapoanza tena.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Taarifa za hivi punde na matangazo</value>
@@ -1463,7 +1463,7 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
     <value>Kiasi</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Sanidi nyakati za utekelezaji za Linux Voidstrap itazindua Roblox na. Sober inaendesha kicheza, Vinegar inaendesha Studio. Voidstrap hubadilisha chaguo pekee unazobatilisha kwa uwazi.</value>
+    <value>Sanidi nyakati za utekelezaji za Linux Featherstrap itazindua Roblox na. Sober inaendesha kicheza, Vinegar inaendesha Studio. Featherstrap hubadilisha chaguo pekee unazobatilisha kwa uwazi.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Tumia chaguo-msingi la Sober</value>
@@ -1589,7 +1589,7 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
     <value>Futa fonti</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Hutumia uonyeshaji wa maandishi makali zaidi baada ya Voidstrap kuwasha tena.</value>
+    <value>Hutumia uonyeshaji wa maandishi makali zaidi baada ya Featherstrap kuwasha tena.</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Mandharinyuma maalum</value>
@@ -1616,7 +1616,7 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
     <value>Mandhari ya dirisha</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Chagua nyenzo iliyoonyeshwa nyuma ya madirisha ya Voidstrap.</value>
+    <value>Chagua nyenzo iliyoonyeshwa nyuma ya madirisha ya Featherstrap.</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Kuza ukurasa</value>
@@ -1632,7 +1632,7 @@ Je, ungependa kuwezesha hali ya jaribio?</value>
 
 Kuingia kwenye Roblox VNG kwa mara ya kwanza huhamisha akaunti yako hadi VNG. Roblox inasema kuwa hutaweza tena kutumia akaunti hiyo katika programu ya kimataifa ya Roblox.
 
-Tumia uhamishaji huu wa akaunti kuwa wa kudumu. Voidstrap haiwezi kuibadilisha. Kuondoa VNG au kuzima chaguo hili hakurejeshi ufikiaji wa akaunti ya kimataifa. Akaunti ya VNG na vikwazo vya kikanda vitatumika.
+Tumia uhamishaji huu wa akaunti kuwa wa kudumu. Featherstrap haiwezi kuibadilisha. Kuondoa VNG au kuzima chaguo hili hakurejeshi ufikiaji wa akaunti ya kimataifa. Akaunti ya VNG na vikwazo vya kikanda vitatumika.
 
 Kupakua faili pekee hakuhamishi akaunti yako. Kuingia au kuzindua kwa kutumia akaunti iliyopo kunaweza kuanika akaunti hiyo kuhama.
 
@@ -1642,7 +1642,7 @@ Endelea tu ikiwa unakubali kupoteza ufikiaji wa programu ya kimataifa kwa akaunt
     <value>Je, una uhakika?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Onyo la mwisho: kuingia katika Roblox VNG kunaweza kuhamisha akaunti yako kabisa na kuondoa ufikiaji wa programu ya kimataifa ya Roblox. Voidstrap haiwezi kutendua hii.
+    <value>Onyo la mwisho: kuingia katika Roblox VNG kunaweza kuhamisha akaunti yako kabisa na kuondoa ufikiaji wa programu ya kimataifa ya Roblox. Featherstrap haiwezi kutendua hii.
 
 Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo hivi na uendelee.</value>
   </data>
@@ -1830,7 +1830,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Crosshair imesanidiwa, lakini hakuna dirisha linalovuka nywele wala sehemu ya nywele inayotumika ya mtunzi iliyopatikana katika mchakato huu.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Takwimu zimesanidiwa, lakini hakuna dirisha la takwimu lililopatikana katika mchakato huu. Hii haiashirii kutofaulu kwa uundaji au kuondoa mchakato mwingine wa Voidstrap.</value>
+    <value>Takwimu zimesanidiwa, lakini hakuna dirisha la takwimu lililopatikana katika mchakato huu. Hii haiashirii kutofaulu kwa uundaji au kuondoa mchakato mwingine wa Featherstrap.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Mteja asiye na mipaka hufunika mfuatiliaji wake</value>
@@ -1875,7 +1875,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Sampuli ya {0:HH:mm:ss.fff zzz}, iliyoonyeshwa upya kila sekunde na mabadiliko ya dirisha</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Usomaji huu unaelezea mchakato huu wa Voidstrap. Windows inayomilikiwa na mchakato mwingine inaweza isiorodheshwe.</value>
+    <value>Usomaji huu unaelezea mchakato huu wa Featherstrap. Windows inayomilikiwa na mchakato mwingine inaweza isiorodheshwe.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Uwekeleaji wa takwimu</value>
@@ -2117,7 +2117,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
     <value>Seva hii ya faragha haiko katika orodha ya seva ambayo akaunti yako inaweza kuona, kwa hivyo hesabu ya wachezaji wake haiwezi kusomeka.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox inashiriki tu hesabu za wachezaji wa seva ya kibinafsi na akaunti iliyoingia. Ingia katika Roblox katika Voidstrap ili kuiona.</value>
+    <value>Roblox inashiriki tu hesabu za wachezaji wa seva ya kibinafsi na akaunti iliyoingia. Ingia katika Roblox katika Featherstrap ili kuiona.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox haijaorodhesha seva zilizohifadhiwa, zinazotumiwa kwa vituo vya simu na vyama, kwa hivyo hesabu ya wachezaji wao haiwezi kusomeka.</value>
@@ -2150,7 +2150,7 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Seva za Kibinafsi</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Mipangilio profaili</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Jina la wasifu</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Mfano: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Mfano: FeatherstrapProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Hifadhi wasifu</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Wasifu uliohifadhiwa</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Tumia wasifu</value></data>
@@ -2162,8 +2162,8 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Wasifu haukuweza kutumika na mipangilio ya awali haikuweza kurejeshwa.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Je, ungependa kubadilisha wasifu uliohifadhiwa "{0}" na mipangilio yako ya sasa?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Imehifadhiwa "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Je, ungependa kutumia "{0}"? Hii inachukua nafasi ya mipangilio yako ya sasa ya Voidstrap na FastFlags, kisha itafungua tena mipangilio ya Voidstrap.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Wasifu ulitumika. Anzisha tena Voidstrap ili kuonyesha upya kurasa zote za mipangilio.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Je, ungependa kutumia "{0}"? Hii inachukua nafasi ya mipangilio yako ya sasa ya Featherstrap na FastFlags, kisha itafungua tena mipangilio ya Featherstrap.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Wasifu ulitumika. Anzisha tena Featherstrap ili kuonyesha upya kurasa zote za mipangilio.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Anzisha upya sasa</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Ungependa kufuta wasifu uliohifadhiwa "{0}"? Mipangilio yako ya sasa itasalia kama ilivyo.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Imefutwa "{0}".</value></data>
@@ -2195,15 +2195,15 @@ Andika kifungu halisi cha maneno kilichoonyeshwa hapa chini ili ukubali vikwazo 
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel imesajiliwa lakini faili za programu yake hazipo. Sanidua na usakinishe tena ili kuirekebisha</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Toleo la hivi punde la SwiftTunnel halina kisakinishi cha Windows kilichothibitishwa cha kompyuta hii</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Chagua mahali pa kuhifadhi data ya Voidstrap</value>
+    <value>Chagua mahali pa kuhifadhi data ya Featherstrap</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap huweka mipangilio na mods zake hapa. Programu inakaa katika eneo lake la sasa. Roblox imesakinishwa tofauti katika Programu.</value>
+    <value>Featherstrap huweka mipangilio na mods zake hapa. Programu inakaa katika eneo lake la sasa. Roblox imesakinishwa tofauti katika Programu.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap iko tayari.
+    <value>Featherstrap iko tayari.
 
-Roblox itapakuliwa utakapoizindua kupitia Voidstrap kwa mara ya kwanza. Unaweza kurekebisha mipangilio yako kabla ya kuzindua.
+Roblox itapakuliwa utakapoizindua kupitia Featherstrap kwa mara ya kwanza. Unaweza kurekebisha mipangilio yako kabla ya kuzindua.
 
 Je, ungependa kufanya nini?</value>
   </data>
@@ -2211,7 +2211,7 @@ Je, ungependa kufanya nini?</value>
     <value>Roblox ya macOS</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>Voidstrap inapakua programu rasmi ya Roblox kwenye Programu mara ya kwanza unapobofya Uzinduzi, na kuisasisha baada ya hapo. Hakuna ufungaji tofauti unahitajika.</value>
+    <value>Featherstrap inapakua programu rasmi ya Roblox kwenye Programu mara ya kwanza unapobofya Uzinduzi, na kuisasisha baada ya hapo. Hakuna ufungaji tofauti unahitajika.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>Faili ya midia iliyochaguliwa haikupatikana.</value>
@@ -2259,10 +2259,10 @@ Je, ungependa kufanya nini?</value>
     <value>Ondoa</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Anzisha tena Voidstrap ili kutumia mabadiliko haya.</value>
+    <value>Anzisha tena Featherstrap ili kutumia mabadiliko haya.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap Imehifadhiwa na Kuzinduliwa Roblox!</value>
+    <value>Featherstrap Imehifadhiwa na Kuzinduliwa Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Mabadiliko yamehifadhiwa.</value>
@@ -2283,7 +2283,7 @@ Je, ungependa kufanya nini?</value>
     <value>Wote mmeshikwa</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Kuacha kufanya kazi, hitilafu na masasisho muhimu kutoka kwa Voidstrap yanaonekana hapa.</value>
+    <value>Kuacha kufanya kazi, hitilafu na masasisho muhimu kutoka kwa Featherstrap yanaonekana hapa.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Mbele</value>
@@ -2297,8 +2297,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Fungua Folda ya Kumbukumbu</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Magogo ya Voidstrap</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Magogo ya Featherstrap</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Magogo ya Roblox</value>
@@ -2309,11 +2309,11 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Msaada</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Msaada wa Voidstrap</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Msaada wa Featherstrap</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Anzisha tena Voidstrap</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Anzisha tena Featherstrap</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Mafunzo ya msingi</value>
@@ -2325,7 +2325,7 @@ Je, ungependa kufanya nini?</value>
     <value>Vipindi vya nyumbani vilivyoangaziwa na vilivyopendekezwa vya michezo ya Roblox. Chagua Cheza kwenye mchezo ili kuuzindua.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Tumia utepe kubadili kati ya kurasa kuu za mipangilio. Usambazaji hudhibiti jinsi Roblox inazinduliwa, na Mwonekano hubadilisha jinsi Voidstrap inavyoonekana.</value>
+    <value>Tumia utepe kubadili kati ya kurasa kuu za mipangilio. Usambazaji hudhibiti jinsi Roblox inazinduliwa, na Mwonekano hubadilisha jinsi Featherstrap inavyoonekana.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Tumia kitufe hiki kukunja utepe kwa aikoni au uipanue ili kuonyesha majina ya kurasa.</value>
@@ -2334,7 +2334,7 @@ Je, ungependa kufanya nini?</value>
     <value>Maktaba hupanga michezo uliyohifadhi na iliyocheza hivi majuzi ya Roblox. Ifungue kutoka kwa menyu ya Kurasa kwenye upau wa juu.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Mods za Voidstrap hukuruhusu kuvinjari mods za jamii. Tumia menyu ya Kurasa katika upau wa juu ili kurudi hapa.</value>
+    <value>Mods za Featherstrap hukuruhusu kuvinjari mods za jamii. Tumia menyu ya Kurasa katika upau wa juu ili kurudi hapa.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Katika «Mods», chagua «Geuza kukufaa», kisha fungua «Viwekeleo» ili kubinafsisha vipengele hivi. Gati la kipindi, usuli wa ukurasa wa nyumbani, rangi ya skrini na zana za mchezo.</value>
@@ -2439,7 +2439,7 @@ Je, ungependa kufanya nini?</value>
     <value>Picha ya usuli</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Ingiza picha, video au GIF kama usuli wa Voidstrap.</value>
+    <value>Ingiza picha, video au GIF kama usuli wa Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Weka kutoka kwa taa ya picha kwenye uingizaji. Unaweza kuibadilisha baadaye.</value>
@@ -2451,7 +2451,7 @@ Je, ungependa kufanya nini?</value>
     <value>Onyesha usuli kila mahali</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Hutumia usuli nyuma ya kila dirisha la Voidstrap, sio kuu pekee.</value>
+    <value>Hutumia usuli nyuma ya kila dirisha la Featherstrap, sio kuu pekee.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Theluji</value>
@@ -2469,7 +2469,7 @@ Je, ungependa kufanya nini?</value>
     <value>Pembe za dirisha</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Jinsi pande zote za pembe za kila dirisha la Voidstrap zilivyo.</value>
+    <value>Jinsi pande zote za pembe za kila dirisha la Featherstrap zilivyo.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Mviringo wa kona</value>
@@ -2493,13 +2493,13 @@ Je, ungependa kufanya nini?</value>
     <value>Mandhari ya Dirisha</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Chagua nyenzo nyuma ya madirisha ya Voidstrap.</value>
+    <value>Chagua nyenzo nyuma ya madirisha ya Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Fonti ya Maombi</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Badilisha fonti inayotumika kote Voidstrap.</value>
+    <value>Badilisha fonti inayotumika kote Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Chagua Fonti...</value>
@@ -2741,8 +2741,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Meneja wa Skybox</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Chagua skybox mara moja. Voidstrap inapakua na kuitumia kwa usalama wakati Roblox inapoanza.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Chagua skybox mara moja. Featherstrap inapakua na kuitumia kwa usalama wakati Roblox inapoanza.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>skybox maalum</value>
@@ -3264,7 +3264,7 @@ Je, ungependa kufanya nini?</value>
     <value>NVIDIA FFlags ni za watumiaji wa hali ya juu pekee</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Mipangilio hii inabadilisha wasifu wa dereva wa NVIDIA Roblox inayoendeshwa nayo. Thamani isiyo sahihi inaweza kupunguza FPSyako, kuongeza ucheleweshaji wa ingizo, kusababisha kukwama, hitilafu za kuona au kuacha kufanya kazi, na inaweza hata kusimamisha Roblox kuanza. Mabadiliko yanahifadhiwa katika kiendeshi chako cha NVIDIA, kwa hivyo yatabaki baada ya wewe kufunga au kusanidua Voidstrap.</value>
+    <value>Mipangilio hii inabadilisha wasifu wa dereva wa NVIDIA Roblox inayoendeshwa nayo. Thamani isiyo sahihi inaweza kupunguza FPSyako, kuongeza ucheleweshaji wa ingizo, kusababisha kukwama, hitilafu za kuona au kuacha kufanya kazi, na inaweza hata kusimamisha Roblox kuanza. Mabadiliko yanahifadhiwa katika kiendeshi chako cha NVIDIA, kwa hivyo yatabaki baada ya wewe kufunga au kusanidua Featherstrap.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Ili kutendua, fungua Kihariri cha Juu na utumie Weka Upya NIP, ambayo inaweka kila mpangilio wa NVIDIA wa Roblox kurudi kwenye chaguo-msingi la kiendeshi. Ikiwa tu huwezi kuziweka upya hapa, sasisha au usakinishe upya viendeshaji vyako vya NVIDIA ili kurejesha chaguomsingi.</value>
@@ -3296,8 +3296,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Kisafishaji</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap itaondoa data ya zamani ili kuokoa kwenye nafasi</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>Featherstrap itaondoa data ya zamani ili kuokoa kwenye nafasi</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Faili zinapaswa kufutwa lini</value>
@@ -3317,11 +3317,11 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>Faili za kumbukumbu za zamani zitafutwa.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap kumbukumbu</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap kumbukumbu</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Kumbukumbu za Voidstrap zitafutwa.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Kumbukumbu za Featherstrap zitafutwa.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Safisha akiba ya Roblox</value>
@@ -3347,8 +3347,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Punguza rasilimali wakati Roblox haijalenga</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Mchezaji wa Voidstrap</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Mchezaji wa Featherstrap</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Wezesha</value>
@@ -3359,8 +3359,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Nini cha kujiunga</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Jinsi Voidstrap inavyochagua kati ya seva inazopata</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Jinsi Featherstrap inavyochagua kati ya seva inazopata</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Uliza kabla ya kuhamisha seva</value>
@@ -3377,8 +3377,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Kituo cha data kinachopendekezwa</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap itajaribu hii kila mara kwanza na kurudi tu wakati haina nafasi</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap itajaribu hii kila mara kwanza na kurudi tu wakati haina nafasi</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Datacenters</value>
@@ -3399,7 +3399,7 @@ Je, ungependa kufanya nini?</value>
     <value>Unapojiunga na rafiki, baki kwenye seva yake badala ya kuhamishwa kwenda iliyo karibu zaidi</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Zima moja ili usiwahi kuwekwa hapo. Ikiwa Roblox itakuweka kwenye kituo cha data kilichozuiwa, Voidstrap itakutoa nje.</value>
+    <value>Zima moja ili usiwahi kuwekwa hapo. Ikiwa Roblox itakuweka kwenye kituo cha data kilichozuiwa, Featherstrap itakutoa nje.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Tafuta kulingana na jiji, eneo au nchi</value>
@@ -3416,8 +3416,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Michezo iliyoruka</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Ongeza hizo hapa na Voidstrap ijiunge kama kawaida na haitakusogeza kamwe.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Ongeza hizo hapa na Featherstrap ijiunge kama kawaida na haitakusogeza kamwe.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Tafuta mchezo kwa jina, au ubandike kitambulisho cha mahali</value>
@@ -3425,14 +3425,14 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Ruka</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Usiruhusu kamwe Voidstrap ichague seva ya mchezo huu</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Usiruhusu kamwe Featherstrap ichague seva ya mchezo huu</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Kitambulisho cha mahali</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Acha Voidstrap ichague seva za mchezo huu tena</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Acha Featherstrap ichague seva za mchezo huu tena</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Advanced</value>
@@ -3449,14 +3449,14 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Unganisha tena kikomo</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap huacha kujaribu baada ya kuunganishwa tena kwa wengi ili isiweze kuzunguka.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>Featherstrap huacha kujaribu baada ya kuunganishwa tena kwa wengi ili isiweze kuzunguka.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Jiunge na API</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Ambayo Roblox inajiunga na mwisho wa Voidstrap inauliza maeneo ya seva. Badilisha tu ikiwa viungo vitaacha kufanya kazi.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Ambayo Roblox inajiunga na mwisho wa Featherstrap inauliza maeneo ya seva. Badilisha tu ikiwa viungo vitaacha kufanya kazi.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Hali ya skrini nzima</value>
@@ -3600,10 +3600,10 @@ Je, ungependa kufanya nini?</value>
     <value>Tenganisha vikundi kwa koma na funguo zenye nafasi.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Kwenye Linux, Snap Tap inachukua kibodi pekee huku Sober ikiwa imeangaziwa na kuirejesha unapoondoka. Sober huanza kwenye X11 huku Snap Tap ikiwa imewashwa ili Voidstrap iweze kujua inapoangaziwa.</value>
+    <value>Kwenye Linux, Snap Tap inachukua kibodi pekee huku Sober ikiwa imeangaziwa na kuirejesha unapoondoka. Sober huanza kwenye X11 huku Snap Tap ikiwa imewashwa ili Featherstrap iweze kujua inapoangaziwa.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Kwenye macOS, ruhusu ufikiaji wa Ufikivu kwa Voidstrap. Snap Tap hufuata mpangilio wa kibodi yako, hubadilisha vitufe vilivyooanishwa tu wakati Roblox imeangaziwa, na kurejesha uingizaji wa kawaida unapoizima au kuizima.</value>
+    <value>Kwenye macOS, ruhusu ufikiaji wa Ufikivu kwa Featherstrap. Snap Tap hufuata mpangilio wa kibodi yako, hubadilisha vitufe vilivyooanishwa tu wakati Roblox imeangaziwa, na kurejesha uingizaji wa kawaida unapoizima au kuizima.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Kuanzisha na tray</value>
@@ -3662,8 +3662,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Sakinisha Mahali</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Sogeza mahali Voidstrap imesakinishwa. Programu huanza upya kiotomatiki inapokamilika.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Sogeza mahali Featherstrap imesakinishwa. Programu huanza upya kiotomatiki inapokamilika.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Vinjari...</value>
@@ -3674,11 +3674,11 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Masasisho ya majaribio yanaundwa mara tu yanapochapishwa. Hizi hazijajaribiwa kidogo kuliko matoleo ya kawaida na zinaweza kuvunjika, kwa hivyo acha hii isipokuwa ungependa miundo ya mapema.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Zindua Roblox bila Voidstrap</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Zindua Roblox bila Featherstrap</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Kujiunga na mchezo kutoka kwa kivinjari chako hufungua Roblox moja kwa moja, na kuzindua kutoka Voidstrap huifunga mara tu Roblox inapoanza. Uwekeleaji na kila kipengele kingine katika mchezo wa Voidstrap huacha kufanya kazi.</value>
+    <value>Kujiunga na mchezo kutoka kwa kivinjari chako hufungua Roblox moja kwa moja, na kuzindua kutoka Featherstrap huifunga mara tu Roblox inapoanza. Uwekeleaji na kila kipengele kingine katika mchezo wa Featherstrap huacha kufanya kazi.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Tambua</value>
@@ -3704,14 +3704,14 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Kuongeza kasi ya vifaa</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Inatumia GPU kutoa Voidstrap. Zima hii kwa uoanifu au utumiaji mdogo wa kumbukumbu ya video.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Inatumia GPU kutoa Featherstrap. Zima hii kwa uoanifu au utumiaji mdogo wa kumbukumbu ya video.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Huonyesha Voidstraps discord RPC.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Huonyesha Featherstraps discord RPC.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Weka upya kiwandani</value>
@@ -3794,8 +3794,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Mazingira ya nyuma ya kionyeshi</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Huchagua mandharinyuma ya michoro ya Voidstrap inayojichora nayo. Kiotomatiki huchagua ya haraka zaidi ambayo mfumo wako unaweza kutumia. Kubadilisha hii kutaanza kutumika wakati Voidstrap itakapoanza.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Huchagua mandharinyuma ya michoro ya Featherstrap inayojichora nayo. Kiotomatiki huchagua ya haraka zaidi ambayo mfumo wako unaweza kutumia. Kubadilisha hii kutaanza kutumika wakati Featherstrap itakapoanza.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Uwekeleaji</value>
@@ -3818,8 +3818,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Arifa ya jaribio</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Hivi ndivyo arifa za Voidstrap zinavyoonekana.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Hivi ndivyo arifa za Featherstrap zinavyoonekana.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Tuma arifa ya jaribio</value>
@@ -3887,8 +3887,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Kasi ya kutoka</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Kichwa cha Voidstrap</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Kichwa cha Featherstrap</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Beji na kikumbusho cha njia ya mkato hufuata Seva</value>
@@ -4322,8 +4322,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Vichupo vya utafutaji</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Kipindi cha Voidstrap</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Kipindi cha Featherstrap</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Marafiki katika seva hii</value>
@@ -4532,8 +4532,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Fungua katika kihariri kingine</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Kuhifadhi hapo kunasasisha Voidstrap mara moja.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Kuhifadhi hapo kunasasisha Featherstrap mara moja.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Chaguzi za utafutaji</value>
@@ -4616,8 +4616,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Kipindi cha studio</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Tumia Voidstrap FastFlags</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Tumia Featherstrap FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Huandika FastFlags kutoka kwa kihariri hadi kwenye usanidi wa Studio ya Vinegar.</value>
@@ -4701,7 +4701,7 @@ Je, ungependa kufanya nini?</value>
     <value>Ongeza mchezo huu kwenye maktaba yako</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Maktaba yako ni tupu. Cheza mchezo kupitia Voidstrap au ongeza mmoja kwa PlaceId kutoka utepe.</value>
+    <value>Maktaba yako ni tupu. Cheza mchezo kupitia Featherstrap au ongeza mmoja kwa PlaceId kutoka utepe.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Matukio</value>
@@ -4910,14 +4910,14 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Hudhibiti kiwango cha kulainisha fremu ya NVIDIA SILK.</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Vinjari na udhibiti viendelezi vya Voidstrap na jumuiya yake.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Vinjari na udhibiti viendelezi vya Featherstrap na jumuiya yake.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Tafuta viendelezi</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Mali ya Voidstrap</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Mali ya Featherstrap</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Rudi kwa viendelezi</value>
@@ -5063,8 +5063,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, fungua katika Viendelezi</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Programu-jalizi ya Studio ya Voidstrap, fungua katika Viendelezi</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Programu-jalizi ya Studio ya Featherstrap, fungua katika Viendelezi</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Badilisha eneo la kusakinisha</value>
@@ -5078,8 +5078,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Wachangiaji wakuu</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Watu waliofanikisha Voidstrap.</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Watu waliofanikisha Featherstrap.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Mpende Kila Mtu kwa Kusudi.</value>
@@ -5106,7 +5106,7 @@ Je, ungependa kufanya nini?</value>
     <value>Programu hii ina msimbo wa chanzo uliotolewa na NVIDIA Corporation. Uzalishaji wa fremu hutumia maktaba ya NVIDIA Optical Flow SDK FRUC kwenye GPU zinazotumika za NVIDIA.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Chaguo la upau wa juu huunda upya mods mbili za jumuiya. Upau wa juu wa 2014 hadi 2015 na mchoro wa menyu ya mchezo na tabia hutoka kwa "Topbar na Menyu ya 2014 2015 (GUI Iliyoboreshwa)" na HockuTM. Kuficha upau wa juu wa kisasa hutumia "NoGuiRBX, Ficha TopBar!" by Einshine. Zote mbili zinatumiwa kwa shukrani chini ya masharti yao ya Creative Commons BY NC ND 4.0, faili zao hupakuliwa moja kwa moja kutoka kwa GameBanana badala ya kuunganishwa, na hakuna mwandishi anayehusishwa na Voidstrap.</value>
+    <value>Chaguo la upau wa juu huunda upya mods mbili za jumuiya. Upau wa juu wa 2014 hadi 2015 na mchoro wa menyu ya mchezo na tabia hutoka kwa "Topbar na Menyu ya 2014 2015 (GUI Iliyoboreshwa)" na HockuTM. Kuficha upau wa juu wa kisasa hutumia "NoGuiRBX, Ficha TopBar!" by Einshine. Zote mbili zinatumiwa kwa shukrani chini ya masharti yao ya Creative Commons BY NC ND 4.0, faili zao hupakuliwa moja kwa moja kutoka kwa GameBanana badala ya kuunganishwa, na hakuna mwandishi anayehusishwa na Featherstrap.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar na Menyu na HockuTM</value>
@@ -5115,7 +5115,7 @@ Je, ungependa kufanya nini?</value>
     <value>Mods za Jumuiya</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Mods za Jumuiya huorodhesha mawasilisho ya Roblox kutoka kwa GameBanana na Mods za Kliko, zinazodumishwa na TheKliko kwa kiboreshaji cha Kliko. Voidstrap haihusiani na au kuidhinishwa na aidha. Mods, picha na maelezo yote ni ya waandishi wao, ambao wamepewa sifa kwenye kila tangazo. Voidstrap husoma data yao ya umma pekee na haipakii chochote kwa niaba yako.</value>
+    <value>Mods za Jumuiya huorodhesha mawasilisho ya Roblox kutoka kwa GameBanana na Mods za Kliko, zinazodumishwa na TheKliko kwa kiboreshaji cha Kliko. Featherstrap haihusiani na au kuidhinishwa na aidha. Mods, picha na maelezo yote ni ya waandishi wao, ambao wamepewa sifa kwenye kila tangazo. Featherstrap husoma data yao ya umma pekee na haipakii chochote kwa niaba yako.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5124,7 +5124,7 @@ Je, ungependa kufanya nini?</value>
     <value>Jenereta ya Mod</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Jenereta ya Mod ya Voidstrap iliyoundwa na Meddsam na SquireDot.</value>
+    <value>Jenereta ya Mod ya Featherstrap iliyoundwa na Meddsam na SquireDot.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Je, Huwezi Kuona Viwekeleo?</value>
@@ -5306,8 +5306,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Hakuna habari bado</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Masasisho na matangazo mapya ya Voidstrap yataonekana hapa</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Masasisho na matangazo mapya ya Featherstrap yataonekana hapa</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Mapema</value>
@@ -5496,7 +5496,7 @@ Je, ungependa kufanya nini?</value>
     <value>Inapakia arifa</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Asante kwa kila mtu anayesaidia kuendeleza Voidstrap.</value>
+    <value>Asante kwa kila mtu anayesaidia kuendeleza Featherstrap.</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Watu Maalum</value>
@@ -5546,8 +5546,8 @@ Je, ungependa kufanya nini?</value>
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Ujumuishaji wa desktop yaLinux</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap itaongezwa kwenye menyu ya programu na kusajiliwa kwa viungo vya Roblox. Unaweza pia kuunda kizindua kwenye eneo-kazi.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap itaongezwa kwenye menyu ya programu na kusajiliwa kwa viungo vya Roblox. Unaweza pia kuunda kizindua kwenye eneo-kazi.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Unda kizindua cha eneo-kazi</value>
@@ -5738,7 +5738,7 @@ Ungependa kujaribu kuondoa tena?</value>
     <value>Inasubiri mod ambayo tayari inatolewa kumaliza</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Mandharinyuma ya ukurasa wa nyumbani yanahitaji ufikiaji wa Kurekodi Skrini kwenye macOS ili kuona skrini ya kwanza ya Roblox. Ruhusu Voidstrap katika Mipangilio ya Mfumo, Faragha na Usalama, Rekodi ya Skrini, kisha uwashe tena Voidstrap. Inasoma tu dirisha la Roblox na hairekodi au kuhifadhi chochote.</value>
+    <value>Mandharinyuma ya ukurasa wa nyumbani yanahitaji ufikiaji wa Kurekodi Skrini kwenye macOS ili kuona skrini ya kwanza ya Roblox. Ruhusu Featherstrap katika Mipangilio ya Mfumo, Faragha na Usalama, Rekodi ya Skrini, kisha uwashe tena Featherstrap. Inasoma tu dirisha la Roblox na hairekodi au kuhifadhi chochote.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Kurasa za Mod</value>
@@ -5791,7 +5791,7 @@ Ungependa kujaribu kuondoa tena?</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Imeshindwa kuunda njia ya mkato.
 
-Voidstrap haikuweza kuandika kwa folda ya eneo-kazi.</value>
+Featherstrap haikuweza kuandika kwa folda ya eneo-kazi.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Njia ya mkato imeundwa:
@@ -6524,7 +6524,7 @@ Voidstrap haikuweza kuandika kwa folda ya eneo-kazi.</value>
     <value>Rosemary {0} imesakinishwa</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Bado haijasakinishwa, Voidstrap husakinisha Rosemary unapozindua</value>
+    <value>Bado haijasakinishwa, Featherstrap husakinisha Rosemary unapozindua</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} iko tayari</value>
@@ -6614,7 +6614,7 @@ Voidstrap haikuweza kuandika kwa folda ya eneo-kazi.</value>
     <value>Onyesha vipendwa vya Roblox kwenye Maktaba</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Huongeza michezo uliyoipenda kwenye Roblox kwenye Maktaba yako ya Voidstrap.</value>
+    <value>Huongeza michezo uliyoipenda kwenye Roblox kwenye Maktaba yako ya Featherstrap.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Arifa za sasisho za mchezo unaoupenda</value>
@@ -6652,7 +6652,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Inapakia seva zako za kibinafsi</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Ingia katika Roblox katika Voidstrap ili kuona seva zako za faragha.</value>
+    <value>Ingia katika Roblox katika Featherstrap ili kuona seva zako za faragha.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox haikutuma seva zako za kibinafsi. Jaribu tena baada ya muda mfupi.</value>
@@ -6898,7 +6898,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Ingia kwa Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Ingia au unda akaunti. Voidstrap huihifadhi mara tu unapoingia.</value>
+    <value>Ingia au unda akaunti. Featherstrap huihifadhi mara tu unapoingia.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Ingia</value>
@@ -7045,7 +7045,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Roblox haikuweza kufungwa. Ifunge mwenyewe na ujaribu tena.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Ondoa {0} kutoka Voidstrap? Akaunti yako ya Roblox haijaathirika.</value>
+    <value>Ondoa {0} kutoka Featherstrap? Akaunti yako ya Roblox haijaathirika.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Umeondoka kwenye Roblox</value>
@@ -7063,7 +7063,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Hakuna</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Ingia au jisajili kwenye dirisha la Roblox. Voidstrap huhifadhi akaunti mara tu unapoingia.</value>
+    <value>Ingia au jisajili kwenye dirisha la Roblox. Featherstrap huhifadhi akaunti mara tu unapoingia.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Bonyeza kitufe, Esc inaghairi</value>
@@ -7108,7 +7108,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Maoni hayakuweza kupakiwa sasa hivi.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Ingia katika Roblox katika Voidstrap ili kupenda, kukagua na kuchapisha programu-jalizi.</value>
+    <value>Ingia katika Roblox katika Featherstrap ili kupenda, kukagua na kuchapisha programu-jalizi.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Maoni yako yalichapishwa.</value>
@@ -7237,7 +7237,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Ruhusu programu yoyote ya AI inayoauni MCP isome na kuhariri hii kwa wakati halisi</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Chagua ni programu gani ya AI ya kuunganisha kwenye Voidstrap</value>
+    <value>Chagua ni programu gani ya AI ya kuunganisha kwenye Featherstrap</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Imeunganishwa</value>
@@ -7258,10 +7258,10 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Inaunganisha...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Imeunganishwa kwa {0}. Anzisha tena {0} ili ipakie Voidstrap.</value>
+    <value>Imeunganishwa kwa {0}. Anzisha tena {0} ili ipakie Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Haikuweza kuunganisha kwa {0}. Faili yake ya usanidi inaweza kuharibiwa, angalia logi ya Voidstrap.</value>
+    <value>Haikuweza kuunganisha kwa {0}. Faili yake ya usanidi inaweza kuharibiwa, angalia logi ya Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Imenakili usanidi. Ibandike kwenye mipangilio ya MCP ya programu yako ya AI.</value>
@@ -7270,7 +7270,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Haikuweza kunakili kwenye ubao wa kunakili, jaribu tena.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} inatumia Voidstrap</value>
+    <value>{0} inatumia Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Kusoma {0}</value>
@@ -7300,7 +7300,7 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Inatengua mabadiliko yake ya mwisho</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Hali ya sasa ya Voidstrap</value>
+    <value>Hali ya sasa ya Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>mipangilio</value>
@@ -7321,10 +7321,10 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>akaunti zilizohifadhiwa</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Matatizo ya Voidstrap</value>
+    <value>Matatizo ya Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>muonekano wa Voidstrap</value>
+    <value>muonekano wa Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>magogo</value>
@@ -7426,345 +7426,345 @@ Tuma faili hiyo kwa yeyote anayekusaidia. Maelezo ya kibinafsi kama jina la mtum
     <value>Haikuweza kuleta ikoni: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Washa muundo wa Voidstrap "{0}"?
+    <value>Washa muundo wa Featherstrap "{0}"?
 
 {1}
 
- Voidstrap mods zinaweza kubadilisha jinsi Voidstrap inavyofanya kazi na kubadilisha mipangilio yake. Washa mods unazoamini pekee.</value>
+ Featherstrap mods zinaweza kubadilisha jinsi Featherstrap inavyofanya kazi na kubadilisha mipangilio yake. Washa mods unazoamini pekee.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Mtoaji wa Voidstrap</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Mtoaji wa Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Bado hakuna mod ya Voidstrap iliyofungua kidirisha. Weka mods kwenye folda ya mods na hupakia moja kwa moja.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Bado hakuna mod ya Featherstrap iliyofungua kidirisha. Weka mods kwenye folda ya mods na hupakia moja kwa moja.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Fungua folda ya mods</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Pakia upya mods</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Mods zilizowekwa</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Matatizo ya hivi karibuni</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Mod mpya</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Unda muundo wa Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Unda muundo wa Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Chagua kiolezo, weka jina na uanze kubinafsisha Voidstrap mara moja.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Chagua kiolezo, weka jina na uanze kubinafsisha Featherstrap mara moja.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>template Starter</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Paneli inayoingiliana ya dashibodi</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Ukurasa maalum wa utepe</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Mandhari kamili ya programu na kiboreshaji cha UI</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Mpangilio wa upau wa kando na meneja wa ikoni</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>FastFlag na kidhibiti cha mipangilio</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Kipindi cha mchezo na ndoano ya uzinduzi</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Mod tupu</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Jina la folda ya Mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>herufi ndogo na tarakimu</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Unda na uhariri</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Hariri</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Endesha majaribio</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Ungependa kufuta mod ya Voidstrap "{0}" na faili zake zote?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Ungependa kufuta mod ya Featherstrap "{0}" na faili zake zote?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Mhariri wa Mod: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Hifadhi na upakie upya</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Faili mpya</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>kulabu/helper.ts au pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Futa faili</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>Imehifadhiwa {0}/{1} na mods zilizopakiwa upya.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Paneli za mod amilifu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Imepakiwa</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Imezimwa</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Weka jina la muundo kwa kutumia herufi ndogo na tarakimu.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>Muundo unaoitwa "{0}" tayari upo.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Ingiza</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Sakinisha mod kutoka kwa faili ya.vsmod au.zip. Unaweza pia kudondosha faili kwenye ukurasa huu.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Hamisha mod hii kama faili ya.vsmod ili kuishiriki</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Badilisha ikoni</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Aikoni</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>Chagua.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Faili za ikoni (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Featherstrap mods (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Faili hiyo si aikoni halali ya.ico.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>{0} haikuweza kuletwa:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>Mod inayoitwa "{0}" tayari imesakinishwa. Ibadilishe na ile iliyoagizwa?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>Mod haikuweza kusafirishwa:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Kidirisha kimoja tupu cha kuanza kutoka mwanzo.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Kidirisha kilicho na kaunta na vitufe vya kusogeza kwa haraka.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Inaongeza ukurasa wake kwenye upau wa kando wa Voidstrap.</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Inaongeza ukurasa wake kwenye upau wa kando wa Featherstrap.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Hupaka rangi upya programu nzima na kubadilisha zoom na mabango moja kwa moja.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Hubadilisha majina, huficha na hubadilisha aikoni za vipengee vya utepe.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Huhariri mipangilio ya FastFlags na Voidstrap kutoka kwa kidirisha.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Huhariri mipangilio ya FastFlags na Featherstrap kutoka kwa kidirisha.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Humenyuka kwa kujiunga na mchezo wa Roblox na kuzindua maeneo.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Unda</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Maktaba</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Onyesha upya</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Fungua kwenye GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Inapakia maktaba</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>Maktaba haikuweza kupakiwa: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Hakuna mods zinazolingana na utafutaji wako.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Sakinisha</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Sasisha</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Imesakinishwa</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Jina linatumika</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Anwani: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Inafanya kazi nje ya mtandao</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Sakinisha "{0}" {1} na @{2}?
 
 {3}
 
-Voidstrap hukagua kila faili dhidi ya maktaba kabla ya kuisakinisha, na kuuliza kabla ya kuwasha mod.</value>
+Featherstrap hukagua kila faili dhidi ya maktaba kabla ya kuisakinisha, na kuuliza kabla ya kuwasha mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" haikuweza kusakinishwa:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Ingia ukitumia GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Ondoka</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Unakaribia kuondoka kwenye Voidstrap (@{0}). Je, una uhakika ungependa kuendelea?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Unakaribia kuondoka kwenye Featherstrap (@{0}). Je, una uhakika ungependa kuendelea?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Ingia ukitumia GitHub ili kuchapisha mods zako mwenyewe. Kusakinisha mods hakuhitaji akaunti.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>Uchapishaji bado haujawekwa katika muundo huu. Bado unaweza kusakinisha mods kutoka maktaba.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Ingia ukitumia GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Fungua GitHub, weka msimbo huu na uidhinishe Voidstrap. Voidstrap inauliza tu ufikiaji wa hazina zako za umma, ili iweze kukufungulia maombi ya kuvuta.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Fungua GitHub, weka msimbo huu na uidhinishe Featherstrap. Featherstrap inauliza tu ufikiaji wa hazina zako za umma, ili iweze kukufungulia maombi ya kuvuta.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Nakili msimbo</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>Fungua GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Inakusubiri uidhinishe kwenye GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>Kuingia hakukufanya kazi: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Chapisha mod hii kwenye maktaba ya mods za Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Chapisha mod hii kwenye maktaba ya mods za Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>Chapisha {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap inapakia mod hii kutoka kwa akaunti yako ya GitHub @{0} na kufungua ombi la kuvuta. Msimamizi huikagua kabla ya mtu yeyote kuisakinisha, na ni akaunti yako pekee inayoweza kuisasisha baadaye.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap inapakia mod hii kutoka kwa akaunti yako ya GitHub @{0} na kufungua ombi la kuvuta. Msimamizi huikagua kabla ya mtu yeyote kuisakinisha, na ni akaunti yako pekee inayoweza kuisasisha baadaye.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Kuangalia mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Kuchapisha</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Njia mpya, toleo la {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Sasisha kutoka {0} hadi {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Faili za kupakia ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Rekebisha hizi kabla ya kuzichapisha</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>Mhakiki ataangalia kwa karibu</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Nini kilibadilika (si lazima)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Chapisha kwa ukaguzi</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>Mod yako ilitumwa kukaguliwa. Unaweza kuifuata kwa ombi la kuvuta.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Fungua ombi la kuvuta</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>Uchapishaji haukufanya kazi: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Iliyoangaziwa</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Tafuta, au jaribu tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Imeangaziwa kwanza</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Mechi bora</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>Mpya zaidi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Imesasishwa hivi majuzi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Jina</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Aina hizi za Voidstrap ziliondolewa kwenye maktaba na zimezimwa:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Aina hizi za Featherstrap ziliondolewa kwenye maktaba na zimezimwa:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Imethibitishwa</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>Mtunzaji alikagua toleo hili haswa</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Mwandishi anayeaminika</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Imetengenezwa na mwandishi ambaye msimamizi anaamini</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Haijathibitishwa</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Ukaguzi wa kiotomatiki pekee ndio uliangalia mod hii. Isakinishe tu ikiwa unamwamini mwandishi.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>"{0}" {1} by @{2} haijathibitishwa.
 
 USIISAKIKISHE isipokuwa kama unaamini @{2}. Ni ukaguzi wa kiotomatiki pekee ulioangalia mod hii, hakuna mtu binafsi amethibitisha kuwa ni salama.
@@ -7773,25 +7773,25 @@ USIISAKIKISHE isipokuwa kama unaamini @{2}. Ni ukaguzi wa kiotomatiki pekee ulio
 
 Sakinisha hata hivyo?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Rudi kwenye maktaba</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Tovuti inazowasiliana nazo</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Washa</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Zima</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Sanidua</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Mod hii inauliza kutumia akaunti yako ya Roblox. Voidstrap hutuma maombi yake kwa Roblox kwa hiyo, kwa hivyo mod huwa haioni kidakuzi chako cha kuingia na haiwezi kuituma popote. Inaweza tu kusoma habari, si kununua, kufanya biashara au kubadilisha mipangilio. Ruhusu hii tu ikiwa unaamini mod.</value>
+    <value>Mod hii inauliza kutumia akaunti yako ya Roblox. Featherstrap hutuma maombi yake kwa Roblox kwa hiyo, kwa hivyo mod huwa haioni kidakuzi chako cha kuingia na haiwezi kuituma popote. Inaweza tu kusoma habari, si kununua, kufanya biashara au kubadilisha mipangilio. Ruhusu hii tu ikiwa unaamini mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Inatumia akaunti yako ya Roblox (soma tu, haioni kuingia kwako)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -7802,25 +7802,25 @@ Sakinisha hata hivyo?</value>
 
 {0}
 
-Mods zinazoingiliana zinaweza kufanya Roblox ionekane au itende kwa njia isiyo ya kawaida, lakini hii haiwezi kuvuruga Voidstrap. Zima moja wapo ikiwa kuna kitu kibaya.</value>
+Mods zinazoingiliana zinaweza kufanya Roblox ionekane au itende kwa njia isiyo ya kawaida, lakini hii haiwezi kuvuruga Featherstrap. Zima moja wapo ikiwa kuna kitu kibaya.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Mipangilio ya Mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Inahitaji kurekebisha</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Wazi matatizo</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Nambari ya Mod ya Voidstrap</value>
+    <value>Nambari ya Mod ya Featherstrap</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Kanuni ya Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Vinjari na uhariri msimbo wa mods zako za Voidstrap</value>
+    <value>Vinjari na uhariri msimbo wa mods zako za Featherstrap</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Faili</value>
@@ -7910,13 +7910,13 @@ Mods zinazoingiliana zinaweza kufanya Roblox ionekane au itende kwa njia isiyo y
     <value>Picha|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Mod hii inauliza nguvu ya ziada. Inaweza kuendesha msimbo wake ndani ya Voidstrap, kuweka faili kwenye folda yake au kufungua madirisha ya wavuti.
+    <value>Mod hii inauliza nguvu ya ziada. Inaweza kuendesha msimbo wake ndani ya Featherstrap, kuweka faili kwenye folda yake au kufungua madirisha ya wavuti.
 
- Voidstrap huzuia programu, folda zingine na kuingia kwako kwa Roblox, lakini hakuna ulinzi kamili. Endelea tu ikiwa unamwamini kikamilifu aliyeunda muundo huu. Utaulizwa tena wakati mod inabadilika.
+ Featherstrap huzuia programu, folda zingine na kuingia kwako kwa Roblox, lakini hakuna ulinzi kamili. Endelea tu ikiwa unamwamini kikamilifu aliyeunda muundo huu. Utaulizwa tena wakati mod inabadilika.
 
 Je, unairuhusu?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Mod yenye nguvu</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8100,7 +8100,7 @@ Je, unairuhusu?</value>
     <value>Foleni</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit ni kiendelezi cha alfa cha Voidstrap na bado kinaendelea kufanyiwa kazi.</value>
+    <value>Void Edit ni kiendelezi cha alfa cha Featherstrap na bado kinaendelea kufanyiwa kazi.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Fungua rekodi katika Void Edit</value>
@@ -8322,7 +8322,7 @@ Je, unairuhusu?</value>
     <value>Cheza mchezo huu kabla ya kuukadiria</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Ingia kwenye akaunti yako ya Roblox katika Voidstrap ili kupiga kura</value>
+    <value>Ingia kwenye akaunti yako ya Roblox katika Featherstrap ili kupiga kura</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Hamisha chini kabisa</value>
@@ -8460,10 +8460,10 @@ Je, unairuhusu?</value>
     <value>Chagua mipangilio ya {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Mipangilio {0} na FastFlags {1} imeingizwa kutoka {2}. Mipangilio {3} haikuwa na mpangilio unaolingana katika Voidstrap.</value>
+    <value>Mipangilio {0} na FastFlags {1} imeingizwa kutoka {2}. Mipangilio {3} haikuwa na mpangilio unaolingana katika Featherstrap.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Mipangilio hii itatumika unaposakinisha Voidstrap.</value>
+    <value>Mipangilio hii itatumika unaposakinisha Featherstrap.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Mipangilio haikuweza kuingizwa: {0}</value>
@@ -8492,7 +8492,7 @@ Wachezaji: {2}</value>
     <value>Pata maelezo zaidi</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Fuata Voidstrap, pata usaidizi na uunge mkono mradi.</value>
+    <value>Fuata Featherstrap, pata usaidizi na uunge mkono mradi.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Marafiki</value>
@@ -8570,7 +8570,7 @@ Wachezaji: {2}</value>
     <value>Hakuna marafiki wa kuonyesha</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Ingia kwa Roblox katika Voidstrap ili kuona marafiki zako</value>
+    <value>Ingia kwa Roblox katika Featherstrap ili kuona marafiki zako</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox haikujibu, jaribu tena baada ya muda mfupi</value>
@@ -8713,22 +8713,22 @@ Wachezaji: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Imeshindwa kupakia hifadhi ya marudio</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Kura yako haikuweza kuthibitishwa. Kura kutoka mitandao ya VPN, proksi au upangishaji hazikubaliwi.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Kuna kura nyingi sana sasa hivi, jaribu tena baada ya dakika chache.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Kumbukumbu ya mabadiliko</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Maelezo ya mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Uaminifu</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>na {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -8738,7 +8738,7 @@ Wachezaji: {2}</value>
     <value>Tumia aikoni ya mchezo unapojiunga</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Onyesha aikoni ya mchezo unaojiunga nao kwenye dirisha la kuanzisha badala ya aikoni ya Voidstrap.</value>
+    <value>Onyesha aikoni ya mchezo unaojiunga nao kwenye dirisha la kuanzisha badala ya aikoni ya Featherstrap.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Ficha upau wa kichwa wa skrini nzima</value>
@@ -8762,14 +8762,14 @@ Wachezaji: {2}</value>
     <value>FastFlags yako hufanya Roblox ipende zaidi Vulkan, lakini Roblox VR inafanya kazi na DirectX 11 pekee. Ungependa kuzindua katika Uhalisia Pepe?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap husakinisha SteamVR kupitia Steam na kuzindua Roblox kwenye vifaa vyako vya sauti, lakini baadhi ya vipengele vya Voidstrap haviwezi kufikia SteamVR:
+    <value>Featherstrap husakinisha SteamVR kupitia Steam na kuzindua Roblox kwenye vifaa vyako vya sauti, lakini baadhi ya vipengele vya Featherstrap haviwezi kufikia SteamVR:
 
 • Viwekeleo kama vile kihesabu cha FPS, nywele zilizovuka, mibofyo ya vitufe na maelezo ya seva hayaonyeshi ndani ya kifaa cha sauti.
 • RiShade na vivuli vingine havitumiki katika Uhalisia Pepe
 • Kusonga mara mbili, Snap Tap na kidhibiti pepe havifanyi kazi na vidhibiti vya Uhalisia Pepe
 • Kilinda upau wa kichwa, marekebisho ya dirisha na chaguo za skrini nzima huathiri tu kioo cha eneo-kazi
 • Ufunguaji wa FPS hautumiki, vifaa vyako vya sauti huweka kasi ya fremu
-• Mipangilio ya SteamVR, masasisho na viwekeleo vyake yenyewe vinadhibitiwa na Steam, si Voidstrap
+• Mipangilio ya SteamVR, masasisho na viwekeleo vyake yenyewe vinadhibitiwa na Steam, si Featherstrap
 
 Sakinisha SteamVR sasa?</value>
   </data>
@@ -9017,13 +9017,13 @@ Sakinisha SteamVR sasa?</value>
     <value>Kulazimisha kiwango cha ubora cha FRM kunaweza kusababisha matatizo ya kuona katika baadhi ya michezo. Kitumie kwa tahadhari.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Tabia ya dirisha la Voidstrap</value>
+    <value>Tabia ya dirisha la Featherstrap</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Weka Voidstrap wazi baada ya kuanzisha Roblox</value>
+    <value>Weka Featherstrap wazi baada ya kuanzisha Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Fungua Voidstrap tena baada ya Roblox kufungwa</value>
+    <value>Fungua Featherstrap tena baada ya Roblox kufungwa</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Leseni ya GNU GPL 3.0</value>
@@ -9161,7 +9161,7 @@ Sakinisha SteamVR sasa?</value>
     <value>Washa maoni haptic ya Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox na Voidstrap zinaweza kubatilisha maoni ya kidhibiti cha kila mmoja wakati zote zimewashwa.</value>
+    <value>Roblox na Featherstrap zinaweza kubatilisha maoni ya kidhibiti cha kila mmoja wakati zote zimewashwa.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Sanidi mtetemo wa kidhibiti na vichochezi vinavyobadilika.</value>
@@ -9179,7 +9179,7 @@ Sakinisha SteamVR sasa?</value>
     <value>Huenda ikachukua muda mrefu kupakia</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Weka Voidstrap wazi wakati Roblox inapozinduliwa, ifungue tena kwenye ukurasa wa Nyumbani Roblox inapofunga, au fanya zote mbili.</value>
+    <value>Weka Featherstrap wazi wakati Roblox inapozinduliwa, ifungue tena kwenye ukurasa wa Nyumbani Roblox inapofunga, au fanya zote mbili.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Mkuu</value>
@@ -9398,7 +9398,7 @@ Sakinisha SteamVR sasa?</value>
     <value>Bila kikomo</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Injini ya Utendaji wa Juu Voidstrap (Kupoteza Ubora Sifuri)</value>
+    <value>Injini ya Utendaji wa Juu Featherstrap (Kupoteza Ubora Sifuri)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Washa Injini ya Utendaji wa Juu</value>
@@ -9425,7 +9425,7 @@ Sakinisha SteamVR sasa?</value>
     <value>Hutumia uakibishaji mara tatu wa kisanduku cha barua bila VSync na huwekea mipaka ya NVIDIA iliyotolewa kabla ya fremu kupanga foleni kwa fremu 1.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Kipindi cha Voidstrap Linux na Onyesho</value>
+    <value>Kipindi cha Featherstrap Linux na Onyesho</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Kiambishi awali cha amri kama vile mangohud au gamemoderun kilichowekwa mbele ya Mocktail wakati wa kuzindua.</value>
@@ -9455,7 +9455,7 @@ Sakinisha SteamVR sasa?</value>
     <value>Mara moja</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap haikumaliza kusakinisha mahali hapa.
+    <value>Featherstrap haikumaliza kusakinisha mahali hapa.
 
 {0}
 
@@ -9546,16 +9546,16 @@ Chagua folda tofauti na ujaribu tena.</value>
     <value>Sober haikuweza kuondolewa</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Badili hadi Hali ya Eneo-kazi ili kuongeza Roblox na Voidstrap kwenye maktaba yako ya Steam, Steam inapaswa kufungwa kwa muda maktaba yake inaposasishwa.</value>
+    <value>Badili hadi Hali ya Eneo-kazi ili kuongeza Roblox na Featherstrap kwenye maktaba yako ya Steam, Steam inapaswa kufungwa kwa muda maktaba yake inaposasishwa.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Huongeza Roblox na Voidstrap kwenye maktaba yako ya Steam kwa kazi ya sanaa, ili zifunguke kutoka kwa Modi ya Mchezo kwenye SteamOS na Steam Deck.</value>
+    <value>Huongeza Roblox na Featherstrap kwenye maktaba yako ya Steam kwa kazi ya sanaa, ili zifunguke kutoka kwa Modi ya Mchezo kwenye SteamOS na Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Ufikiaji wa ufikiaji uko tayari. Snap Tap hubadilisha vitufe vilivyooanishwa pekee huku Roblox ikiwa imelenga.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Washa Voidstrap katika Mipangilio ya Mfumo, Faragha na Usalama, Ufikivu. Rudi hapa na uwashe Snap Tap baada ya kutoa ufikiaji.</value>
+    <value>Washa Featherstrap katika Mipangilio ya Mfumo, Faragha na Usalama, Ufikivu. Rudi hapa na uwashe Snap Tap baada ya kutoa ufikiaji.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Toa idhini ya kufikia mara moja ili Snap Tap iweze kuchukua kibodi huku Roblox akiwa amelenga.</value>
@@ -10000,7 +10000,7 @@ Washa RiShade?</value>
     <value>Chagua picha ya mandharinyuma</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Chagua mahali pengine pa kusakinisha Voidstrap</value>
+    <value>Chagua mahali pengine pa kusakinisha Featherstrap</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Inapakia modi kutoka {0}</value>
@@ -10054,7 +10054,7 @@ Washa RiShade?</value>
     <value>Inahamisha</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Tafuta folda yako ya VoidstrapClient</value>
+    <value>Tafuta folda yako ya FeatherstrapClient</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Chagua folda ya mradi wa Rojo</value>
@@ -10062,8 +10062,8 @@ Washa RiShade?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Chagua picha za uhuishaji wa maji</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Inaanzisha Voidstrap</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Inaanzisha Featherstrap</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Chagua sauti maalum ya kufa</value>
@@ -10234,7 +10234,7 @@ Washa RiShade?</value>
     <value>ReShade hujiunga na hatua za uchoraji za Vulkan za Roblox na huchukua bafa ya kina pamoja na picha za swapchain, hivyo athari za kina hufanya kazi bila kugusa shader za Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap hupakua kifurushi rasmi cha shader za ReShade mara ya kwanza unapokiwasha. Chagua athari hapa chini, zitatumika Roblox itakapoanza tena. Ndani ya mchezo, bonyeza Home kufungua menyu ya ReShade na Scroll Lock kuwasha au kuzima athari.</value>
+    <value>Featherstrap hupakua kifurushi rasmi cha shader za ReShade mara ya kwanza unapokiwasha. Chagua athari hapa chini, zitatumika Roblox itakapoanza tena. Ndani ya mchezo, bonyeza Home kufungua menyu ya ReShade na Scroll Lock kuwasha au kuzima athari.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Kunasa kina</value>
@@ -10360,7 +10360,7 @@ Washa RiShade?</value>
     <value>Mkanda wa Utupu Uliofungwa {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap Iliyofungwa {0}</value>
+    <value>Featherstrap Iliyofungwa {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Ingia kwa Roblox au ingiza jina la mtumiaji ili kutengeneza {0} Wrapped yako.</value>
@@ -10399,10 +10399,10 @@ Washa RiShade?</value>
     <value>Cheza tena</value>
   </data>
   <data name="Ui.Wrapped.Brand" xml:space="preserve">
-    <value>VOIDSTRAP IMEFUNGWA</value>
+    <value>Featherstrap IMEFUNGWA</value>
   </data>
   <data name="Ui.Wrapped.BrandWithYear" xml:space="preserve">
-    <value>VOIDSTRAP ILIYOFUNGWA {0}</value>
+    <value>Featherstrap ILIYOFUNGWA {0}</value>
   </data>
   <data name="Ui.Wrapped.ConnectTitle" xml:space="preserve">
     <value>Unganisha akaunti ya Roblox</value>
@@ -10705,7 +10705,7 @@ Washa RiShade?</value>
     <value>{0} YAKO</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>Picha yako ya {0} Voidstrap na Roblox.</value>
+    <value>Picha yako ya {0} Featherstrap na Roblox.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>IMEFUNGWA</value>
@@ -10729,10 +10729,10 @@ Washa RiShade?</value>
     <value>Vitendo vya akaunti</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Ondoa kutoka kwa Voidstrap</value>
+    <value>Ondoa kutoka kwa Featherstrap</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Hii inafuta kuingia kuhifadhiwa kutoka kwa Voidstrap. Akaunti yako ya Roblox haijabadilishwa.</value>
+    <value>Hii inafuta kuingia kuhifadhiwa kutoka kwa Featherstrap. Akaunti yako ya Roblox haijabadilishwa.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Shughuli</value>

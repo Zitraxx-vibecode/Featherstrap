@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap tidak dapat menghapus sisa perutean AssetWarp dari file hosts Windows. Roblox tidak akan bisa memuat tekstur atau aset lain sampai perutean itu dihapus. Jalankan Voidstrap sebagai administrator untuk membersihkannya.</value>
+    <value>Featherstrap tidak dapat menghapus sisa perutean AssetWarp dari file hosts Windows. Roblox tidak akan bisa memuat tekstur atau aset lain sampai perutean itu dihapus. Jalankan Featherstrap sebagai administrator untuk membersihkannya.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox telah menambal Fleasion dan AssetWarp, sehingga keduanya tidak lagi berfungsi. Voidstrap sekarang menghapus semua yang ditinggalkan AssetWarp di sistem Anda, termasuk konfigurasi, cache, dan sertifikat keamanannya.
+    <value>Roblox telah menambal Fleasion dan AssetWarp, sehingga keduanya tidak lagi berfungsi. Featherstrap sekarang menghapus semua yang ditinggalkan AssetWarp di sistem Anda, termasuk konfigurasi, cache, dan sertifikat keamanannya.
 
 Selanjutnya Windows akan meminta Anda mengonfirmasi penghapusan sertifikat. Klik Yes untuk menyelesaikan pembersihan agar Roblox tetap berjalan normal.</value>
   </data>
@@ -129,10 +129,10 @@ Selanjutnya Windows akan meminta Anda mengonfirmasi penghapusan sertifikat. Klik
     <value>Roblox sedang berjalan saat ini, dan menjalankan instansi Roblox baru akan menutup instansi Roblox yang sedang berjalan, apakah Anda yakin ingin tetap menjalankannya?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Anda harus menginstal Voidstrap terlebih dahulu sebelum menghapus.</value>
+    <value>Anda harus menginstal Featherstrap terlebih dahulu sebelum menghapus.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap tidak memiliki ruang penyimpanan yang cukup untuk mengunduh dan menginstal Roblox. Tolong kosongkan beberapa ruang penyimpanan dan coba kembali.</value>
+    <value>Featherstrap tidak memiliki ruang penyimpanan yang cukup untuk mengunduh dan menginstal Roblox. Tolong kosongkan beberapa ruang penyimpanan dan coba kembali.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
     <value>Menerapkan modifikasi Roblox...</value>
@@ -316,10 +316,10 @@ Selanjutnya Windows akan meminta Anda mengonfirmasi penghapusan sertifikat. Klik
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap berhasil dihapus</value>
+    <value>Featherstrap berhasil dihapus</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox sedang berjalan saat ini, namun harus ditutup sebelum menghapus Voidstrap. Apakah Anda yakin untuk menutup Roblox sekarang?</value>
+    <value>Roblox sedang berjalan saat ini, namun harus ditutup sebelum menghapus Featherstrap. Apakah Anda yakin untuk menutup Roblox sekarang?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox membutuhkan penggunaan komponen Windows Media Foundation. Anda sepertinya tidak memilikinya, kemungkinan karena anda menggunakan edisi Windows N. Tolong install komponen tersebut, dan mulai Roblox kembali.</value>
@@ -458,7 +458,7 @@ Selanjutnya Windows akan meminta Anda mengonfirmasi penghapusan sertifikat. Klik
     <value>Tidak dapat bergabung ke server itu</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Masuk melalui Pengaturan &gt; Server Matchmaker agar Voidstrap dapat menemukan lokasi setiap server</value>
+    <value>Masuk melalui Pengaturan &gt; Server Matchmaker agar Featherstrap dapat menemukan lokasi setiap server</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Lokasi Anda tidak dapat ditemukan, jadi server tidak bisa diurutkan berdasarkan ping</value>
@@ -527,22 +527,22 @@ Selanjutnya Windows akan meminta Anda mengonfirmasi penghapusan sertifikat. Klik
     <value>Kesalahan koneksi</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap gagal menghubungkan ke {0}</value>
+    <value>Featherstrap gagal menghubungkan ke {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Salin isi log</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Sebuah eror telah terjadi ketika menjalankan Voidstrap</value>
+    <value>Sebuah eror telah terjadi ketika menjalankan Featherstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Periksa [Voidstrap Wiki]({0}) terlebih dahulu jika masalah ini sudah diperbaiki
+    <value>Periksa [Featherstrap Wiki]({0}) terlebih dahulu jika masalah ini sudah diperbaiki
 
 Jika belym, Mohon laporkan masalah ini melalui [GitHub issue]({1}) bersama file log yang dibuat.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Error Voidstrap</value>
+    <value>Error Featherstrap</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Kustom</value>
@@ -557,10 +557,10 @@ Jika belym, Mohon laporkan masalah ini melalui [GitHub issue]({1}) bersama file 
     <value>Byfron Palsu (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klasik)</value>
+    <value>Featherstrap (Klasik)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Kaca)</value>
+    <value>Featherstrap (Kaca)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Jadul (2008 - 2011)</value>
@@ -635,10 +635,10 @@ Jika belym, Mohon laporkan masalah ini melalui [GitHub issue]({1}) bersama file 
     <value>Terang</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap telah ditingkatkan ke versi baru</value>
+    <value>Featherstrap telah ditingkatkan ke versi baru</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Versi Voidstrap yang Anda luncurkan sepertinya berbeda dengan versi yang Anda pasang sekarang.
+    <value>Versi Featherstrap yang Anda luncurkan sepertinya berbeda dengan versi yang Anda pasang sekarang.
 Apakah Anda ingin memperbarui versi yang sudah Anda install?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -694,7 +694,7 @@ Apakah Anda ingin memperbarui versi yang sudah Anda install?</value>
     <value>Harap dicatat bahwa perubahan akan segera di terapkan sampai Anda menutup semua instansi Roblox yang terbuka.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap sudah berjalan</value>
+    <value>Featherstrap sudah berjalan</value>
   </data>
   <data name="Menu.Appearance.Customisation.Description" xml:space="preserve">
     <value>Konfigurasikan opsi lain yang dapat disesuaikan.</value>
@@ -712,7 +712,7 @@ Apakah Anda ingin memperbarui versi yang sudah Anda install?</value>
     <value>Judul</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Konfigurasikan bagaimana tampilan Voidstrap.</value>
+    <value>Konfigurasikan bagaimana tampilan Featherstrap.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Tema Global</value>
@@ -730,10 +730,10 @@ Apakah Anda ingin memperbarui versi yang sudah Anda install?</value>
     <value>Penampilan</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap akan otomatis mengecek dan memperbarui saat memulai Roblox.</value>
+    <value>Featherstrap akan otomatis mengecek dan memperbarui saat memulai Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Perbarui Voidstrap secara otomatis</value>
+    <value>Perbarui Featherstrap secara otomatis</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Mencegah menutup sebuah game yang telah dibuka dari membuka game lagi secara tidak sengaja.</value>
@@ -742,7 +742,7 @@ Apakah Anda ingin memperbarui versi yang sudah Anda install?</value>
     <value>Berikan pesan untuk mengkonfirmasi ketika membuka instansi Roblox yang lain</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Atur apa yang Voidstrap lakukan saat menjalankan Roblox.</value>
+    <value>Atur apa yang Featherstrap lakukan saat menjalankan Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox akan di instal ulang di peluncuran berikutnya.</value>
@@ -821,10 +821,10 @@ JANGAN gunakan ini untuk mengimpor kumpulan "flag lists" yang dibuat orang lain 
     <value>File ikon</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap tidak bisa di instal di sini. Mohon untuk memilih lokasi pemasangan yang berbeda, atau gunakan lokasi instal bawaan dengan memilih tombol Reset.</value>
+    <value>Featherstrap tidak bisa di instal di sini. Mohon untuk memilih lokasi pemasangan yang berbeda, atau gunakan lokasi instal bawaan dengan memilih tombol Reset.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Folder yang Anda pilih untuk menginstal Voidstrap sudah ada dan TIDAK kosong. Sangat disarankan agar Voidstrap diinstal ke folder independennya sendiri.
+    <value>Folder yang Anda pilih untuk menginstal Featherstrap sudah ada dan TIDAK kosong. Sangat disarankan agar Featherstrap diinstal ke folder independennya sendiri.
 
 Disarankan untuk pindah ke lokasi ini:
 {0}
@@ -837,7 +837,7 @@ Memilih 'Tidak' akan mengabaikan peringatan ini dan melanjutkan instalasi.</valu
     <value>Kamu harus memilih lokasi instalasi</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap tidak mempunyai akses write ke lokasi instalasi yang anda pilih. Mohon pilih lokasi yang lain.</value>
+    <value>Featherstrap tidak mempunyai akses write ke lokasi instalasi yang anda pilih. Mohon pilih lokasi yang lain.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Pelacak aktifitas</value>
@@ -888,7 +888,7 @@ Memilih 'Tidak' akan mengabaikan peringatan ini dan melanjutkan instalasi.</valu
     <value>Jangan keluar ke aplikasi desktop</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Izinkan Voidstrap untuk mendeteksi permainan Roblox apa yang Anda mainkan. Beberapa fitur mungkin membutuhkan ini.</value>
+    <value>Izinkan Featherstrap untuk mendeteksi permainan Roblox apa yang Anda mainkan. Beberapa fitur mungkin membutuhkan ini.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Nyalakan pelacak aktifitas</value>
@@ -970,7 +970,7 @@ Memilih 'Tidak' akan mengabaikan peringatan ini dan melanjutkan instalasi.</valu
     <value>Setelan tersimpan!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Setelan Voidstrap</value>
+    <value>Setelan Featherstrap</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Pilih bahasa yang di inginkan</value>
@@ -995,7 +995,7 @@ Beberapa teks mungkin belum diterjemahkan ke bahasa pilihan Anda.</value>
     <value>Bahasa terjemahan otomatis</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Terjemahkan seluruh antarmuka Voidstrap ke bahasa apa pun. Terjemahan bawaan digunakan lebih dulu, dan teks yang tersisa diterjemahkan secara langsung.</value>
+    <value>Terjemahkan seluruh antarmuka Featherstrap ke bahasa apa pun. Terjemahan bawaan digunakan lebih dulu, dan teks yang tersisa diterjemahkan secara langsung.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI Baru)</value>
@@ -1004,7 +1004,7 @@ Beberapa teks mungkin belum diterjemahkan ke bahasa pilihan Anda.</value>
     <value>Rendering dan Grafik</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Biarkan Voidstrap untuk mengelola Fast Flags</value>
+    <value>Biarkan Featherstrap untuk mengelola Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Menonaktifkan ini akan mencegah apapun yang dikonfigurasikan disini agar diterapkan ke Roblox.</value>
@@ -1029,7 +1029,7 @@ Beberapa teks mungkin belum diterjemahkan ke bahasa pilihan Anda.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Tidak ada file log yang akan dibuat untuk peluncuran ini karena Voidstrap tidak bisa menulis file pada folder '{0}'</value>
+    <value>Tidak ada file log yang akan dibuat untuk peluncuran ini karena Featherstrap tidak bisa menulis file pada folder '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Bawaan</value>
@@ -1041,7 +1041,7 @@ Beberapa teks mungkin belum diterjemahkan ke bahasa pilihan Anda.</value>
     <value>Bawaan sistem</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Pemasang Voidstrap</value>
+    <value>Pemasang Featherstrap</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Selamat datang</value>
@@ -1060,9 +1060,9 @@ Beberapa teks mungkin belum diterjemahkan ke bahasa pilihan Anda.</value>
     <value>Lanjut</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Terima kasih telah mengunduh Voidstrap.
+    <value>Terima kasih telah mengunduh Featherstrap.
 
-Proses instalasi akan cepat dan sederhana, dan Anda dapat mengatur pengaturan Voidstrap apa pun setelahnya.</value>
+Proses instalasi akan cepat dan sederhana, dan Anda dapat mengatur pengaturan Featherstrap apa pun setelahnya.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1084,16 +1084,16 @@ Proses instalasi akan cepat dan sederhana, dan Anda dapat mengatur pengaturan Vo
     <value>Ikon Start Menu</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Voidstrap berhasil dipasang.
+    <value>Featherstrap berhasil dipasang.
 
-Roblox belum terpasang, itu akan terjadi saat Anda menjalankannya dengan Voidstrap untuk pertama kalinya. Namun, sebelum Anda melakukannya, munkin Anda mau mengkonfigurasikan pengaturan Voidstrap terlebih dahulu.
+Roblox belum terpasang, itu akan terjadi saat Anda menjalankannya dengan Featherstrap untuk pertama kalinya. Namun, sebelum Anda melakukannya, munkin Anda mau mengkonfigurasikan pengaturan Featherstrap terlebih dahulu.
 
-Juga, hindari menggunakan pintasan "Roblox Player" untuk menjalankan Roblox, karena Voidstrap tidak akan berjalan dengan roblox. Jika Anda tidak melihat Voidstrap saat menjalankannya menggunakan situs web, jalankan Roblox dengan Voidstrap sekali untuk memperbaikinya
+Juga, hindari menggunakan pintasan "Roblox Player" untuk menjalankan Roblox, karena Featherstrap tidak akan berjalan dengan roblox. Jika Anda tidak melihat Featherstrap saat menjalankannya menggunakan situs web, jalankan Roblox dengan Featherstrap sekali untuk memperbaikinya
 
 Apa yang ingin Anda lakukan?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Atur setelan Voidstrap</value>
+    <value>Atur setelan Featherstrap</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Sesuaikan dengan semua fitur yang dimilikinya</value>
@@ -1105,10 +1105,10 @@ Apa yang ingin Anda lakukan?</value>
     <value>Akan membawa Anda ke aplikasi desktop setelah semuanya selesai</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Hapus Voidstrap</value>
+    <value>Hapus Featherstrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Menghapus instalasi Voidstrap akan menghapusnya dari sistem Anda dan memulihkan peluncur Roblox bawaan jika masih terinstal.
+    <value>Menghapus instalasi Featherstrap akan menghapusnya dari sistem Anda dan memulihkan peluncur Roblox bawaan jika masih terinstal.
 
 Apa pun yang terkunci atau sedang digunakan akan dibersihkan otomatis setelah dilepaskan.</value>
   </data>
@@ -1116,7 +1116,7 @@ Apa pun yang terkunci atau sedang digunakan akan dibersihkan otomatis setelah di
     <value>Simpan pengaturan dan mods saya</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>File-file tersebut akan disimpan di lokasi tempat Voidstrap diinstal, dan akan secara otomatis dipulihkan saat diinstal ulang.</value>
+    <value>File-file tersebut akan disimpan di lokasi tempat Featherstrap diinstal, dan akan secara otomatis dipulihkan saat diinstal ulang.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Hapus Instalasi</value>
@@ -1125,16 +1125,16 @@ Apa pun yang terkunci atau sedang digunakan akan dibersihkan otomatis setelah di
     <value>Buka Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap tidak dapat membuat pintasan untuk Desktop dan Start menu. Coba membuatnya nanti melalui pengaturan.</value>
+    <value>Featherstrap tidak dapat membuat pintasan untuk Desktop dan Start menu. Coba membuatnya nanti melalui pengaturan.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Periksa [Voidstrap Wiki]({0}) terlebih dahulu untuk melihat apakah masalah ini telah ditangani dengan solusi.
+    <value>Periksa [Featherstrap Wiki]({0}) terlebih dahulu untuk melihat apakah masalah ini telah ditangani dengan solusi.
 
-Jika tidak, harap laporkan pengecualian ini kepada pengelola fork ini. JANGAN laporkan ini ke masalah GitHub Voidstrap, karena ini adalah versi yang tidak resmi.</value>
+Jika tidak, harap laporkan pengecualian ini kepada pengelola fork ini. JANGAN laporkan ini ke masalah GitHub Featherstrap, karena ini adalah versi yang tidak resmi.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Atur bagaimana Voidstrap telah siap untuk diluncurkan.</value>
+    <value>Atur bagaimana Featherstrap telah siap untuk diluncurkan.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Umum</value>
@@ -1174,7 +1174,7 @@ Jika tidak, harap laporkan pengecualian ini kepada pengelola fork ini. JANGAN la
     <value>Penerjemah</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Versi Voidstrap yang kamu jalankan adalah versi lama dari versi yang Anda sudah pasang.
+    <value>Versi Featherstrap yang kamu jalankan adalah versi lama dari versi yang Anda sudah pasang.
 Masalah mungkin terjadi dan pengaturan Anda mungkin dapat berubah. Melakukan pemasangan ulang direkomendasikan.
 Apakah Anda yakin untuk melanjutkan?</value>
   </data>
@@ -1203,9 +1203,9 @@ Apakah Anda yakin untuk melanjutkan?</value>
     <value>Silahkan coba lagi nanti.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap sudah pernah dipasang di lokasi ini sebelumnya dan masih ada, tetapi instalasi tidak dapat menulis ulang aplikasi yang lama.
+    <value>Featherstrap sudah pernah dipasang di lokasi ini sebelumnya dan masih ada, tetapi instalasi tidak dapat menulis ulang aplikasi yang lama.
 
-Tolong hapus Voidstrap.exe secara manual dari lokasi pemasangan atau coba untuk menyalakan ulang sistem anda, dan coba untuk menjalankan instalasi lagi.</value>
+Tolong hapus Featherstrap.exe secara manual dari lokasi pemasangan atau coba untuk menyalakan ulang sistem anda, dan coba untuk menjalankan instalasi lagi.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Tidak tersedia</value>
@@ -1220,7 +1220,7 @@ Tolong hapus Voidstrap.exe secara manual dari lokasi pemasangan atau coba untuk 
     <value>Atur parameter aplikasi seperti sifat penskalaan DPI dan [optimasi layar penuh]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox belum dipasang. Tolong jalankan Roblox menggunakan Voidstrap setidaknya sekali sebelum mencoba menggunakan opsi ini.</value>
+    <value>Roblox belum dipasang. Tolong jalankan Roblox menggunakan Featherstrap setidaknya sekali sebelum mencoba menggunakan opsi ini.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Apakah Anda yakin ingin membatalkan pemasangan?</value>
@@ -1238,10 +1238,10 @@ Tolong hapus Voidstrap.exe secara manual dari lokasi pemasangan atau coba untuk 
     <value>Keluarkan simbol Roblox ke direktori</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Memungkinkan Anda untuk menggunakan jangkauan Voidstrap dari simbol Roblox untuk pintasan Anda. [Lihat caranya.]({0})</value>
+    <value>Memungkinkan Anda untuk menggunakan jangkauan Featherstrap dari simbol Roblox untuk pintasan Anda. [Lihat caranya.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap gagal menulis ke Registry Windows. Kemungkinan ada antivirus yang menghalangi dan menyebabkan masalah. Mohon dilihat jika ada yang mengganggu operasi Voidstrap.</value>
+    <value>Featherstrap gagal menulis ke Registry Windows. Kemungkinan ada antivirus yang menghalangi dan menyebabkan masalah. Mohon dilihat jika ada yang mengganggu operasi Featherstrap.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Ubah semuanya ke bawaan</value>
@@ -1295,10 +1295,10 @@ Apakah Anda ingin mengaktifkan mode uji coba?</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Ekspor</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Ubah pengaturan deployment dan instalasi untuk Roblox dan Voidstrap.</value>
+    <value>Ubah pengaturan deployment dan instalasi untuk Roblox dan Featherstrap.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Versi</value>
@@ -1340,7 +1340,7 @@ Apakah Anda ingin mengaktifkan mode uji coba?</value>
     <value>Pesan</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Terima kasih telah menggunakan Bloxshade dengan Voidstrap</value>
+    <value>Terima kasih telah menggunakan Bloxshade dengan Featherstrap</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Dukungan Bloxshade telah diaktifkan</value>
@@ -1358,16 +1358,16 @@ Apakah Anda ingin mengaktifkan mode uji coba?</value>
     <value>Salin teks</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Akselerasi perangkat keras akan dinonaktifkan saat Voidstrap berikutnya dimulai.</value>
+    <value>Akselerasi perangkat keras akan dinonaktifkan saat Featherstrap berikutnya dimulai.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Akselerasi perangkat keras akan diaktifkan kembali saat Voidstrap berikutnya dimulai.</value>
+    <value>Akselerasi perangkat keras akan diaktifkan kembali saat Featherstrap berikutnya dimulai.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Pembaruan dan pengumuman terbaru</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Konfigurasikan runtime Linux yang digunakan Voidstrap untuk meluncurkan Roblox. Sober menjalankan pemutar, Vinegar menjalankan Studio. Voidstrap hanya mengubah opsi yang Anda timpa secara eksplisit.</value>
+    <value>Konfigurasikan runtime Linux yang digunakan Featherstrap untuk meluncurkan Roblox. Sober menjalankan pemutar, Vinegar menjalankan Studio. Featherstrap hanya mengubah opsi yang Anda timpa secara eksplisit.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Gunakan default Sober</value>
@@ -1493,7 +1493,7 @@ Apakah Anda ingin mengaktifkan mode uji coba?</value>
     <value>Font jernih</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Menggunakan render teks yang lebih tajam setelah Voidstrap dimulai ulang.</value>
+    <value>Menggunakan render teks yang lebih tajam setelah Featherstrap dimulai ulang.</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Latar belakang kustom</value>
@@ -1520,7 +1520,7 @@ Apakah Anda ingin mengaktifkan mode uji coba?</value>
     <value>Latar jendela</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Pilih material yang ditampilkan di belakang jendela Voidstrap.</value>
+    <value>Pilih material yang ditampilkan di belakang jendela Featherstrap.</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Zoom halaman</value>
@@ -1536,7 +1536,7 @@ Apakah Anda ingin mengaktifkan mode uji coba?</value>
 
 Masuk ke Roblox VNG untuk pertama kalinya akan memigrasikan akun Anda ke VNG. Roblox menyatakan bahwa Anda tidak akan bisa lagi menggunakan akun itu di aplikasi Roblox global.
 
-Anggap migrasi akun ini permanen. Voidstrap tidak dapat membatalkannya. Mencopot VNG atau menonaktifkan opsi ini tidak mengembalikan akses akun global. Pembatasan akun dan wilayah VNG akan berlaku.
+Anggap migrasi akun ini permanen. Featherstrap tidak dapat membatalkannya. Mencopot VNG atau menonaktifkan opsi ini tidak mengembalikan akses akun global. Pembatasan akun dan wilayah VNG akan berlaku.
 
 Hanya mengunduh file tidak memigrasikan akun Anda. Masuk atau meluncurkan dengan akun yang ada dapat membuat akun itu termigrasi.
 
@@ -1546,7 +1546,7 @@ Lanjutkan hanya jika Anda menerima kehilangan akses aplikasi global untuk setiap
     <value>Anda yakin?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Peringatan terakhir: masuk ke Roblox VNG dapat memigrasikan akun Anda secara permanen dan menghapus akses ke aplikasi Roblox global. Voidstrap tidak dapat membatalkannya.
+    <value>Peringatan terakhir: masuk ke Roblox VNG dapat memigrasikan akun Anda secara permanen dan menghapus akses ke aplikasi Roblox global. Featherstrap tidak dapat membatalkannya.
 
 Ketik persis frasa yang ditampilkan di bawah untuk menerima pembatasan ini dan melanjutkan.</value>
   </data>
@@ -1725,7 +1725,7 @@ Ketik persis frasa yang ditampilkan di bawah untuk menerima pembatasan ini dan m
     <value>Crosshair dikonfigurasi, tetapi tidak ada jendela crosshair maupun crosshair kompositor aktif di proses ini.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Statistik dikonfigurasi, tetapi tidak ada jendela statistik di proses ini. Ini tidak membuktikan kegagalan pembuatan dan tidak menyingkirkan proses Voidstrap lain.</value>
+    <value>Statistik dikonfigurasi, tetapi tidak ada jendela statistik di proses ini. Ini tidak membuktikan kegagalan pembuatan dan tidak menyingkirkan proses Featherstrap lain.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Klien tanpa bingkai menutupi monitornya</value>
@@ -1770,7 +1770,7 @@ Ketik persis frasa yang ditampilkan di bawah untuk menerima pembatasan ini dan m
     <value>Sampel {0:HH:mm:ss.fff zzz}, diperbarui setiap detik dan saat jendela berubah</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Pembacaan ini menjelaskan proses Voidstrap ini. Jendela milik proses lain mungkin tidak tercantum.</value>
+    <value>Pembacaan ini menjelaskan proses Featherstrap ini. Jendela milik proses lain mungkin tidak tercantum.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Overlay statistik</value>
@@ -2180,7 +2180,7 @@ Ketik persis frasa yang ditampilkan di bawah untuk menerima pembatasan ini dan m
     <value>Server pribadi ini tidak ada di daftar server yang dapat dilihat akun Anda, jadi jumlah pemainnya tidak dapat dibaca.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox hanya membagikan jumlah pemain server pribadi kepada akun yang sudah masuk. Masuk ke Roblox di Voidstrap untuk melihatnya.</value>
+    <value>Roblox hanya membagikan jumlah pemain server pribadi kepada akun yang sudah masuk. Masuk ke Roblox di Featherstrap untuk melihatnya.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox tidak mencantumkan server yang dicadangkan, yang digunakan untuk teleportasi dan party, jadi jumlah pemainnya tidak dapat dibaca.</value>
@@ -2249,7 +2249,7 @@ Ketik persis frasa yang ditampilkan di bawah untuk menerima pembatasan ini dan m
     <value>Nama profil</value>
   </data>
   <data name="SettingsProfiles.NameHint" xml:space="preserve">
-    <value>Contoh: VoidstrapProfile</value>
+    <value>Contoh: FeatherstrapProfile</value>
   </data>
   <data name="SettingsProfiles.Save" xml:space="preserve">
     <value>Simpan profil</value>
@@ -2285,10 +2285,10 @@ Ketik persis frasa yang ditampilkan di bawah untuk menerima pembatasan ini dan m
     <value>"{0}" disimpan</value>
   </data>
   <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve">
-    <value>Terapkan "{0}"? Ini menggantikan pengaturan Voidstrap dan FastFlags Anda saat ini, lalu membuka kembali pengaturan Voidstrap.</value>
+    <value>Terapkan "{0}"? Ini menggantikan pengaturan Featherstrap dan FastFlags Anda saat ini, lalu membuka kembali pengaturan Featherstrap.</value>
   </data>
   <data name="SettingsProfiles.RestartFailed" xml:space="preserve">
-    <value>Profil sudah diterapkan. Mulai ulang Voidstrap untuk memperbarui semua halaman pengaturan.</value>
+    <value>Profil sudah diterapkan. Mulai ulang Featherstrap untuk memperbarui semua halaman pengaturan.</value>
   </data>
   <data name="SettingsProfiles.Restart" xml:space="preserve">
     <value>Mulai ulang sekarang</value>
@@ -2381,15 +2381,15 @@ Ketik persis frasa yang ditampilkan di bawah untuk menerima pembatasan ini dan m
     <value>Rilis SwiftTunnel terbaru tidak memiliki penginstal Windows terverifikasi untuk komputer ini</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Pilih tempat menyimpan data Voidstrap</value>
+    <value>Pilih tempat menyimpan data Featherstrap</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap menyimpan pengaturan dan mod di sini. Aplikasinya tetap di lokasi saat ini. Roblox diinstal terpisah di Aplikasi.</value>
+    <value>Featherstrap menyimpan pengaturan dan mod di sini. Aplikasinya tetap di lokasi saat ini. Roblox diinstal terpisah di Aplikasi.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap sudah siap.
+    <value>Featherstrap sudah siap.
 
-Roblox akan diunduh saat Anda meluncurkannya pertama kali melalui Voidstrap. Anda dapat mengatur pengaturan sebelum meluncurkan.
+Roblox akan diunduh saat Anda meluncurkannya pertama kali melalui Featherstrap. Anda dapat mengatur pengaturan sebelum meluncurkan.
 
 Apa yang ingin Anda lakukan?</value>
   </data>
@@ -2397,7 +2397,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Roblox untuk macOS</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>Voidstrap mengunduh aplikasi Roblox resmi ke Aplikasi saat Anda pertama kali mengklik Luncurkan, dan selalu memperbaruinya setelah itu. Tidak perlu instalasi terpisah.</value>
+    <value>Featherstrap mengunduh aplikasi Roblox resmi ke Aplikasi saat Anda pertama kali mengklik Luncurkan, dan selalu memperbaruinya setelah itu. Tidak perlu instalasi terpisah.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>File media yang dipilih tidak dapat ditemukan.</value>
@@ -2442,10 +2442,10 @@ Apa yang ingin Anda lakukan?</value>
     <value>Tutup</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Mulai ulang Voidstrap untuk menerapkan perubahan ini.</value>
+    <value>Mulai ulang Featherstrap untuk menerapkan perubahan ini.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap telah menyimpan dan membuka Roblox!</value>
+    <value>Featherstrap telah menyimpan dan membuka Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Perubahan telah disimpan.</value>
@@ -2466,7 +2466,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Tidak ada notifikasi baru</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Crash, error, dan pembaruan penting dari Voidstrap muncul di sini.</value>
+    <value>Crash, error, dan pembaruan penting dari Featherstrap muncul di sini.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Maju</value>
@@ -2480,8 +2480,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Buka folder log</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Log Voidstrap</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Log Featherstrap</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Log Roblox</value>
@@ -2492,11 +2492,11 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Dukungan</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Dukung Voidstrap</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Dukung Featherstrap</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Mulai ulang Voidstrap</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Mulai ulang Featherstrap</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Tutorial dasar</value>
@@ -2508,7 +2508,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Pertunjukan rumah menampilkan dan merekomendasikan game Roblox. Pilih Mainkan game untuk meluncurkannya.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Gunakan sidebar untuk beralih di antara halaman pengaturan utama. Penerapan mengontrol cara Roblox diluncurkan, dan Penampilan mengubah tampilan Voidstrap.</value>
+    <value>Gunakan sidebar untuk beralih di antara halaman pengaturan utama. Penerapan mengontrol cara Roblox diluncurkan, dan Penampilan mengubah tampilan Featherstrap.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Gunakan tombol ini untuk menutup sidebar menjadi ikon atau memperluasnya untuk menampilkan nama halaman.</value>
@@ -2517,7 +2517,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Perpustakaan mengelompokkan game Roblox yang Anda simpan dan baru-baru ini mainkan. Buka dari menu Halaman di bilah atas.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods memungkinkan Anda menelusuri mod komunitas. Gunakan menu Halaman di bilah atas untuk kembali ke sini.</value>
+    <value>Featherstrap Mods memungkinkan Anda menelusuri mod komunitas. Gunakan menu Halaman di bilah atas untuk kembali ke sini.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Di «Mod», pilih «Sesuaikan», lalu buka «Overlay» untuk menyesuaikan elemen berikut. Dok sesi, latar beranda, warna layar, dan alat dalam game.</value>
@@ -2622,7 +2622,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Gambar latar belakang</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Impor gambar, video, atau GIF sebagai latar belakang Voidstrap.</value>
+    <value>Impor gambar, video, atau GIF sebagai latar belakang Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Diatur dari pencahayaan gambar saat diimpor. Anda dapat mengubahnya nanti.</value>
@@ -2634,7 +2634,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Tampilkan latar belakang di mana saja</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Menggunakan latar belakang di balik setiap jendela Voidstrap, bukan hanya jendela utama.</value>
+    <value>Menggunakan latar belakang di balik setiap jendela Featherstrap, bukan hanya jendela utama.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Salju</value>
@@ -2652,7 +2652,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Sudut jendela</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Seberapa bulat sudut setiap jendela Voidstrap.</value>
+    <value>Seberapa bulat sudut setiap jendela Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Kebulatan sudut</value>
@@ -2676,13 +2676,13 @@ Apa yang ingin Anda lakukan?</value>
     <value>Latar jendela</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Pilih material di balik jendela Voidstrap.</value>
+    <value>Pilih material di balik jendela Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Font aplikasi</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Ubah font yang digunakan di seluruh Voidstrap.</value>
+    <value>Ubah font yang digunakan di seluruh Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Pilih font...</value>
@@ -2924,8 +2924,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Pengelola skybox</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Pilih skybox sekali. Voidstrap mengunduh dan menerapkannya dengan aman saat Roblox dimulai.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Pilih skybox sekali. Featherstrap mengunduh dan menerapkannya dengan aman saat Roblox dimulai.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Skybox kustom</value>
@@ -3447,7 +3447,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>NVIDIA FFlags hanya untuk pengguna tingkat lanjut</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Pengaturan ini mengubah profil driver NVIDIA yang digunakan Roblox. Nilai yang salah dapat menurunkan FPS, menambah jeda input, patah patah, galat grafis, atau crash, bahkan mencegah Roblox terbuka. Perubahan disimpan di driver NVIDIA Anda, jadi tetap ada setelah Voidstrap ditutup atau dihapus.</value>
+    <value>Pengaturan ini mengubah profil driver NVIDIA yang digunakan Roblox. Nilai yang salah dapat menurunkan FPS, menambah jeda input, patah patah, galat grafis, atau crash, bahkan mencegah Roblox terbuka. Perubahan disimpan di driver NVIDIA Anda, jadi tetap ada setelah Featherstrap ditutup atau dihapus.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Untuk membatalkannya, buka editor lanjutan dan gunakan Reset NIP, yang mengembalikan setiap pengaturan NVIDIA untuk Roblox ke nilai bawaan driver. Hanya jika Anda tidak bisa meresetnya di sini, perbarui atau instal ulang driver NVIDIA untuk memulihkan nilai bawaan.</value>
@@ -3479,8 +3479,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Pembersih</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap akan menghapus data lama untuk menghemat ruang</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>Featherstrap akan menghapus data lama untuk menghemat ruang</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Kapan file harus dihapus</value>
@@ -3500,11 +3500,11 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>File log lama akan dihapus.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Log Voidstrap</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Log Featherstrap</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Log Voidstrap akan dihapus.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Log Featherstrap akan dihapus.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Bersihkan cache Roblox</value>
@@ -3530,8 +3530,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Kurangi sumber daya saat Roblox tidak aktif</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Penjodoh Voidstrap</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Penjodoh Featherstrap</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Aktifkan</value>
@@ -3542,8 +3542,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Apa yang dimasuki</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Cara Voidstrap memilih di antara server yang ditemukan</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Cara Featherstrap memilih di antara server yang ditemukan</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Tanya sebelum pindah server</value>
@@ -3560,8 +3560,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Pusat data pilihan</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap selalu mencoba yang ini lebih dulu dan hanya beralih saat tidak ada tempat</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap selalu mencoba yang ini lebih dulu dan hanya beralih saat tidak ada tempat</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Pusat data</value>
@@ -3582,7 +3582,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Saat Anda bergabung dengan teman, tetap di servernya alih alih dipindahkan ke server yang lebih dekat</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Matikan salah satunya agar tidak pernah ditempatkan di sana. Jika Roblox menempatkan Anda di pusat data yang diblokir, Voidstrap memindahkan Anda.</value>
+    <value>Matikan salah satunya agar tidak pernah ditempatkan di sana. Jika Roblox menempatkan Anda di pusat data yang diblokir, Featherstrap memindahkan Anda.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Cari berdasarkan kota, wilayah, atau negara</value>
@@ -3599,8 +3599,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Game yang dilewati</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Tambahkan di sini dan Voidstrap bergabung seperti biasa tanpa pernah memindahkan Anda.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Tambahkan di sini dan Featherstrap bergabung seperti biasa tanpa pernah memindahkan Anda.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Cari game berdasarkan nama, atau tempel place id</value>
@@ -3608,14 +3608,14 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Lewati</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Jangan pernah biarkan Voidstrap memilih server untuk game ini</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Jangan pernah biarkan Featherstrap memilih server untuk game ini</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Tempatkan identitas</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Biarkan Voidstrap memilih server untuk game ini lagi</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Biarkan Featherstrap memilih server untuk game ini lagi</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Lanjutan</value>
@@ -3632,14 +3632,14 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Batas sambung ulang</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap berhenti mencoba setelah sekian kali sambung ulang agar tidak pernah berulang terus.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>Featherstrap berhenti mencoba setelah sekian kali sambung ulang agar tidak pernah berulang terus.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Bergabunglah dengan API</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Endpoint bergabung Roblox mana yang ditanyai Voidstrap untuk lokasi server. Ubah hanya jika bergabung berhenti berfungsi.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Endpoint bergabung Roblox mana yang ditanyai Featherstrap untuk lokasi server. Ubah hanya jika bergabung berhenti berfungsi.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Mode layar penuh</value>
@@ -3783,10 +3783,10 @@ Apa yang ingin Anda lakukan?</value>
     <value>Pisahkan grup dengan koma dan tombol dengan spasi.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Di Linux, Snap Tap mengambil alih keyboard hanya saat Sober aktif dan mengembalikannya saat Anda beralih. Sober dimulai di X11 selama Snap Tap aktif agar Voidstrap tahu kapan Sober aktif.</value>
+    <value>Di Linux, Snap Tap mengambil alih keyboard hanya saat Sober aktif dan mengembalikannya saat Anda beralih. Sober dimulai di X11 selama Snap Tap aktif agar Featherstrap tahu kapan Sober aktif.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Di macOS, izinkan akses Aksesibilitas untuk Voidstrap. Snap Tap mengikuti tata letak keyboard Anda, mengubah tombol berpasangan hanya saat Roblox aktif, dan memulihkan input normal saat Anda beralih atau mematikannya.</value>
+    <value>Di macOS, izinkan akses Aksesibilitas untuk Featherstrap. Snap Tap mengikuti tata letak keyboard Anda, mengubah tombol berpasangan hanya saat Roblox aktif, dan memulihkan input normal saat Anda beralih atau mematikannya.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Startup dan baki</value>
@@ -3845,8 +3845,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Lokasi instalasi</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Memindahkan lokasi instalasi Voidstrap. Aplikasi otomatis dimulai ulang setelah selesai.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Memindahkan lokasi instalasi Featherstrap. Aplikasi otomatis dimulai ulang setelah selesai.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Telusuri...</value>
@@ -3857,11 +3857,11 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Memperbarui ke build uji segera setelah dirilis. Build ini kurang teruji dibanding rilis normal dan bisa rusak, jadi biarkan mati kecuali Anda ingin build awal.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Luncurkan Roblox tanpa Voidstrap</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Luncurkan Roblox tanpa Featherstrap</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Bergabung ke game dari browser langsung membuka Roblox, dan meluncurkan dari Voidstrap akan menutupnya setelah Roblox berjalan. Overlay dan semua fitur Voidstrap lain di dalam game berhenti berfungsi.</value>
+    <value>Bergabung ke game dari browser langsung membuka Roblox, dan meluncurkan dari Featherstrap akan menutupnya setelah Roblox berjalan. Overlay dan semua fitur Featherstrap lain di dalam game berhenti berfungsi.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Identifikasi</value>
@@ -3887,13 +3887,13 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Akselerasi perangkat keras</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Memakai GPU untuk merender Voidstrap. Matikan untuk kompatibilitas atau pemakaian memori video yang lebih rendah.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Memakai GPU untuk merender Featherstrap. Matikan untuk kompatibilitas atau pemakaian memori video yang lebih rendah.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Menampilkan Discord RPC Voidstrap.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Menampilkan Discord RPC Featherstrap.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
     <value>RPC tali kekosongan</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
@@ -3977,8 +3977,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Backend perender</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Memilih backend grafis yang dipakai Voidstrap untuk menggambar dirinya. Otomatis memilih yang tercepat yang didukung sistem Anda. Perubahan berlaku saat Voidstrap dimulai berikutnya.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Memilih backend grafis yang dipakai Featherstrap untuk menggambar dirinya. Otomatis memilih yang tercepat yang didukung sistem Anda. Perubahan berlaku saat Featherstrap dimulai berikutnya.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Hamparan</value>
@@ -4001,8 +4001,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Notifikasi uji</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Seperti inilah tampilan notifikasi Voidstrap.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Seperti inilah tampilan notifikasi Featherstrap.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Kirim notifikasi uji</value>
@@ -4070,8 +4070,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Kecepatan keluar</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Header Voidstrap</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Header Featherstrap</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Lencana dan pengingat pintasan mengikuti Server</value>
@@ -4505,8 +4505,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Cari tab</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Sesi Voidstrap</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Sesi Featherstrap</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Teman di server ini</value>
@@ -4667,8 +4667,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Buka di editor lain</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Menyimpan di sana langsung memperbarui Voidstrap.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Menyimpan di sana langsung memperbarui Featherstrap.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Opsi pencarian</value>
@@ -4751,8 +4751,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Sesi Studio</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Terapkan FastFlags Voidstrap</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Terapkan FastFlags Featherstrap</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Menulis FastFlags dari editor ke konfigurasi Studio Vinegar.</value>
@@ -4836,7 +4836,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Tambahkan game ini ke pustaka Anda</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Pustaka Anda kosong. Mainkan game melalui Voidstrap atau tambahkan dengan PlaceId dari bilah samping.</value>
+    <value>Pustaka Anda kosong. Mainkan game melalui Featherstrap atau tambahkan dengan PlaceId dari bilah samping.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Acara</value>
@@ -5045,14 +5045,14 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Mengatur intensitas penghalusan frame NVIDIA SILK.</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Jelajahi dan kelola ekstensi untuk Voidstrap dan komunitasnya.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Jelajahi dan kelola ekstensi untuk Featherstrap dan komunitasnya.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Cari ekstensi</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Aset Voidstrap</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Aset Featherstrap</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Kembali ke ekstensi</value>
@@ -5198,8 +5198,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, buka di Ekstensi</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Plugin Studio Voidstrap, buka di Ekstensi</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Plugin Studio Featherstrap, buka di Ekstensi</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Ubah lokasi instalasi</value>
@@ -5213,8 +5213,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Kontributor utama</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Orang orang yang membuat Voidstrap mungkin.</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Orang orang yang membuat Featherstrap mungkin.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Sayangi semua orang dengan tujuan.</value>
@@ -5241,7 +5241,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Perangkat lunak ini berisi kode sumber dari NVIDIA Corporation. Pembuatan frame memakai pustaka FRUC dari NVIDIA Optical Flow SDK pada GPU NVIDIA yang didukung.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Opsi topbar klasik membangun ulang dua mod komunitas. Tampilan dan perilaku topbar serta menu game tahun 2014 hingga 2015 berasal dari "2014 2015 Topbar and Menu (Improvised GUI)" oleh HockuTM. Menyembunyikan topbar modern memakai "NoGuiRBX, Hide TopBar!" oleh Einshine. Keduanya dipakai dengan terima kasih di bawah ketentuan Creative Commons BY NC ND 4.0, filenya diunduh langsung dari GameBanana alih alih disertakan, dan tidak ada pembuat yang berafiliasi dengan Voidstrap.</value>
+    <value>Opsi topbar klasik membangun ulang dua mod komunitas. Tampilan dan perilaku topbar serta menu game tahun 2014 hingga 2015 berasal dari "2014 2015 Topbar and Menu (Improvised GUI)" oleh HockuTM. Menyembunyikan topbar modern memakai "NoGuiRBX, Hide TopBar!" oleh Einshine. Keduanya dipakai dengan terima kasih di bawah ketentuan Creative Commons BY NC ND 4.0, filenya diunduh langsung dari GameBanana alih alih disertakan, dan tidak ada pembuat yang berafiliasi dengan Featherstrap.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>Bilah atas dan menu 2014 2015 oleh HockuTM</value>
@@ -5250,7 +5250,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Mod komunitas</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Mod komunitas menampilkan kiriman Roblox dari GameBanana dan Kliko's Mods, yang dikelola TheKliko untuk modloader Kliko. Voidstrap tidak berafiliasi atau didukung oleh keduanya. Semua mod, gambar, dan deskripsi milik pembuatnya, yang dicantumkan di setiap daftar. Voidstrap hanya membaca data publik mereka dan tidak pernah mengunggah apa pun atas nama Anda.</value>
+    <value>Mod komunitas menampilkan kiriman Roblox dari GameBanana dan Kliko's Mods, yang dikelola TheKliko untuk modloader Kliko. Featherstrap tidak berafiliasi atau didukung oleh keduanya. Semua mod, gambar, dan deskripsi milik pembuatnya, yang dicantumkan di setiap daftar. Featherstrap hanya membaca data publik mereka dan tidak pernah mengunggah apa pun atas nama Anda.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5259,7 +5259,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Generator Mod</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Generator Mod untuk Voidstrap, dibuat oleh Meddsam dan SquireDot.</value>
+    <value>Generator Mod untuk Featherstrap, dibuat oleh Meddsam dan SquireDot.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Tidak melihat overlay?</value>
@@ -5441,8 +5441,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Belum ada berita</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Pembaruan dan pengumuman baru Voidstrap akan muncul di sini</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Pembaruan dan pengumuman baru Featherstrap akan muncul di sini</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Sebelumnya</value>
@@ -5631,7 +5631,7 @@ Apa yang ingin Anda lakukan?</value>
     <value>Memuat pemberitahuan</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Terima kasih kepada semua yang membantu Voidstrap tetap berjalan.</value>
+    <value>Terima kasih kepada semua yang membantu Featherstrap tetap berjalan.</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Orang orang istimewa</value>
@@ -5681,8 +5681,8 @@ Apa yang ingin Anda lakukan?</value>
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Integrasi desktop Linux</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap akan ditambahkan ke menu aplikasi dan didaftarkan untuk tautan Roblox. Anda juga bisa membuat peluncur di desktop.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap akan ditambahkan ke menu aplikasi dan didaftarkan untuk tautan Roblox. Anda juga bisa membuat peluncur di desktop.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Buat peluncur desktop</value>
@@ -5873,7 +5873,7 @@ Coba hapus lagi?</value>
     <value>Menunggu mod yang sedang dibuat selesai</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Latar beranda memerlukan akses Perekaman Layar di macOS untuk melihat layar beranda Roblox. Izinkan Voidstrap di Pengaturan Sistem, Privasi dan Keamanan, Perekaman Layar, lalu mulai ulang Voidstrap. Ini hanya membaca jendela Roblox dan tidak pernah merekam atau menyimpan apa pun.</value>
+    <value>Latar beranda memerlukan akses Perekaman Layar di macOS untuk melihat layar beranda Roblox. Izinkan Featherstrap di Pengaturan Sistem, Privasi dan Keamanan, Perekaman Layar, lalu mulai ulang Featherstrap. Ini hanya membaca jendela Roblox dan tidak pernah merekam atau menyimpan apa pun.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Halaman mod</value>
@@ -5930,7 +5930,7 @@ Kesalahan: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Pintasan gagal dibuat.
 
-Voidstrap tidak dapat menulis ke folder desktop.</value>
+Featherstrap tidak dapat menulis ke folder desktop.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Pintasan dibuat:
@@ -6550,7 +6550,7 @@ Kesalahan: {0}</value>
   <data name="Enums.Theme.UltraGray" xml:space="preserve">
     <value>UltraAbu-abu</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
     <value>tali kekosongan</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
@@ -6836,7 +6836,7 @@ Kesalahan: {0}</value>
     <value>Rosemary {0} terpasang</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Belum terpasang, Voidstrap memasang Rosemary saat Anda meluncurkan</value>
+    <value>Belum terpasang, Featherstrap memasang Rosemary saat Anda meluncurkan</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>Roblox macOS {0} siap</value>
@@ -6926,7 +6926,7 @@ Kesalahan: {0}</value>
     <value>Tampilkan favorit Roblox di Pustaka</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Menambahkan game yang Anda favoritkan di Roblox ke Pustaka Voidstrap Anda.</value>
+    <value>Menambahkan game yang Anda favoritkan di Roblox ke Pustaka Featherstrap Anda.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Peringatan pembaruan game favorit</value>
@@ -6964,7 +6964,7 @@ Kirim file tersebut kepada orang yang membantu Anda. Data pribadi seperti nama p
     <value>Memuat server pribadi Anda</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Masuk ke Roblox di Voidstrap untuk melihat server pribadi Anda.</value>
+    <value>Masuk ke Roblox di Featherstrap untuk melihat server pribadi Anda.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox tidak mengirim server pribadi Anda. Coba lagi sebentar lagi.</value>
@@ -7210,7 +7210,7 @@ Kirim file tersebut kepada orang yang membantu Anda. Data pribadi seperti nama p
     <value>Masuk ke Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Masuk atau buat akun. Voidstrap menyimpannya begitu Anda masuk.</value>
+    <value>Masuk atau buat akun. Featherstrap menyimpannya begitu Anda masuk.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Masuk</value>
@@ -7357,7 +7357,7 @@ Kirim file tersebut kepada orang yang membantu Anda. Data pribadi seperti nama p
     <value>Roblox tidak dapat ditutup. Tutup sendiri lalu coba lagi.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Hapus {0} dari Voidstrap? Akun Roblox Anda tidak terpengaruh.</value>
+    <value>Hapus {0} dari Featherstrap? Akun Roblox Anda tidak terpengaruh.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Keluar dari Roblox</value>
@@ -7375,7 +7375,7 @@ Kirim file tersebut kepada orang yang membantu Anda. Data pribadi seperti nama p
     <value>Tidak ada</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Masuk atau daftar di jendela Roblox. Voidstrap menyimpan akun begitu Anda masuk.</value>
+    <value>Masuk atau daftar di jendela Roblox. Featherstrap menyimpan akun begitu Anda masuk.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Tekan sebuah tombol, Esc membatalkan</value>
@@ -7420,7 +7420,7 @@ Kirim file tersebut kepada orang yang membantu Anda. Data pribadi seperti nama p
     <value>Ulasan tidak dapat dimuat saat ini.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Masuk ke Roblox di Voidstrap untuk menyukai, mengulas, dan menerbitkan plugin.</value>
+    <value>Masuk ke Roblox di Featherstrap untuk menyukai, mengulas, dan menerbitkan plugin.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Ulasan Anda telah dikirim.</value>
@@ -7549,7 +7549,7 @@ Kirim file tersebut kepada orang yang membantu Anda. Data pribadi seperti nama p
     <value>Izinkan aplikasi AI apa pun yang mendukung MCP untuk membaca dan mengedit ini secara waktu nyata</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Pilih aplikasi AI yang ingin dihubungkan ke Voidstrap</value>
+    <value>Pilih aplikasi AI yang ingin dihubungkan ke Featherstrap</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Terhubung</value>
@@ -7570,10 +7570,10 @@ Kirim file tersebut kepada orang yang membantu Anda. Data pribadi seperti nama p
     <value>Menghubungkan...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Terhubung ke {0}. Mulai ulang {0} agar memuat Voidstrap.</value>
+    <value>Terhubung ke {0}. Mulai ulang {0} agar memuat Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Tidak dapat terhubung ke {0}. File konfigurasinya mungkin rusak, lihat log Voidstrap.</value>
+    <value>Tidak dapat terhubung ke {0}. File konfigurasinya mungkin rusak, lihat log Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Pengaturan disalin. Tempelkan ke pengaturan MCP aplikasi AI Anda.</value>
@@ -7582,7 +7582,7 @@ Kirim file tersebut kepada orang yang membantu Anda. Data pribadi seperti nama p
     <value>Tidak dapat menyalin ke papan klip, coba lagi.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} sedang menggunakan Voidstrap</value>
+    <value>{0} sedang menggunakan Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Membaca {0}</value>
@@ -7612,7 +7612,7 @@ Kirim file tersebut kepada orang yang membantu Anda. Data pribadi seperti nama p
     <value>Membatalkan perubahan terakhirnya</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>status Voidstrap saat ini</value>
+    <value>status Featherstrap saat ini</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>pengaturan</value>
@@ -7633,10 +7633,10 @@ Kirim file tersebut kepada orang yang membantu Anda. Data pribadi seperti nama p
     <value>akun tersimpan</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>masalah Voidstrap</value>
+    <value>masalah Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>tampilan Voidstrap</value>
+    <value>tampilan Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>log</value>
@@ -7738,345 +7738,345 @@ Kirim file tersebut kepada orang yang membantu Anda. Data pribadi seperti nama p
     <value>Tidak dapat mengimpor ikon: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Aktifkan mod Voidstrap "{0}"?
+    <value>Aktifkan mod Featherstrap "{0}"?
 
 {1}
 
-Mod Voidstrap dapat mengubah cara kerja Voidstrap dan mengubah pengaturannya. Aktifkan hanya mod yang Anda percayai.</value>
+Mod Featherstrap dapat mengubah cara kerja Featherstrap dan mengubah pengaturannya. Aktifkan hanya mod yang Anda percayai.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Mod Voidstrap</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Mod Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Belum ada mod Voidstrap yang membuka panel. Letakkan mod di folder mod dan mod akan dimuat secara otomatis.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Belum ada mod Featherstrap yang membuka panel. Letakkan mod di folder mod dan mod akan dimuat secara otomatis.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Buka folder mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Muat ulang mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Mod terpasang</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Masalah terbaru</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Mod baru</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Buat mod Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Buat mod Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Pilih templat, masukkan nama, dan mulai sesuaikan Voidstrap sekarang juga.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Pilih templat, masukkan nama, dan mulai sesuaikan Featherstrap sekarang juga.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Templat awal</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Panel dasbor interaktif</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Halaman bilah sisi kustom</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Penyesuai tema dan UI aplikasi penuh</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Pengelola tata letak dan ikon bilah sisi</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>Pengontrol FastFlag dan pengaturan</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Hook sesi dan peluncuran game</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Mod kosong</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Nama folder mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>huruf kecil dan angka</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Buat dan edit</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Sunting</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Jalankan pengujian</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Hapus mod Voidstrap &quot;{0}&quot; beserta semua filenya?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Hapus mod Featherstrap &quot;{0}&quot; beserta semua filenya?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Editor mod: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Simpan dan muat ulang</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>File baru</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>hooks/helper.ts atau panel.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Hapus file</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>Menyimpan {0}/{1} dan memuat ulang mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Panel mod aktif</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Dimuat</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Mati</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Masukkan nama mod menggunakan huruf kecil dan angka.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>Mod bernama &quot;{0}&quot; sudah ada.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Impor</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Instal mod dari file.vsmod atau.zip. Anda juga dapat melepas file ke halaman ini.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Ekspor mod ini sebagai file.vsmod untuk dibagikan</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Ubah ikon</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Ikon</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>Pilih .ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>File ikon (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Mod Voidstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Mod Featherstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>File tersebut bukan ikon .ico yang valid.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>{0} tidak dapat diimpor:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>Mod bernama &quot;{0}&quot; sudah terpasang. Ganti dengan yang diimpor?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>Mod tidak dapat diekspor:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Satu panel kosong untuk memulai dari awal.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Panel dengan penghitung dan tombol navigasi cepat.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Menambahkan halamannya sendiri ke sidebar Voidstrap.</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Menambahkan halamannya sendiri ke sidebar Featherstrap.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Mengubah warna seluruh aplikasi serta zoom dan banner secara langsung.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Mengganti nama, menyembunyikan, dan mengubah ikon item sidebar.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Mengedit FastFlags dan pengaturan Voidstrap dari panel.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Mengedit FastFlags dan pengaturan Featherstrap dari panel.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Merespons saat bergabung ke game Roblox dan meluncurkan place.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Buat</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Pustaka</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Muat ulang</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Buka di GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Memuat pustaka</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>Pustaka tidak dapat dimuat: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Tidak ada mod yang cocok dengan pencarian Anda.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Instal</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Perbarui</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Terpasang</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Nama sudah dipakai</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Menghubungi: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Berfungsi offline</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Instal &quot;{0}&quot; {1} oleh @{2}?
 
 {3}
 
-Voidstrap memeriksa setiap file terhadap pustaka sebelum memasangnya, dan bertanya sebelum mengaktifkan mod.</value>
+Featherstrap memeriksa setiap file terhadap pustaka sebelum memasangnya, dan bertanya sebelum mengaktifkan mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>&quot;{0}&quot; tidak dapat diinstal:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Masuk dengan GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Keluar</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Anda akan keluar dari Voidstrap (@{0}). Apakah Anda yakin ingin melanjutkan?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Anda akan keluar dari Featherstrap (@{0}). Apakah Anda yakin ingin melanjutkan?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Masuk dengan GitHub untuk memublikasikan mod Anda sendiri. Menginstal mod tidak memerlukan akun.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>Publikasi belum disiapkan di build ini. Anda tetap dapat menginstal mod dari pustaka.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Masuk dengan GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Buka GitHub, masukkan kode ini, dan setujui Voidstrap. Voidstrap hanya meminta akses ke repositori publik Anda agar dapat membuka pull request untuk Anda.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Buka GitHub, masukkan kode ini, dan setujui Featherstrap. Featherstrap hanya meminta akses ke repositori publik Anda agar dapat membuka pull request untuk Anda.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Salin kode</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>Buka GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Menunggu persetujuan Anda di GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>Gagal masuk: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publikasikan mod ini ke pustaka mod Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Publikasikan mod ini ke pustaka mod Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>Publikasikan {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap mengunggah mod ini dari akun GitHub Anda @{0} dan membuka pull request. Pengelola meninjaunya sebelum siapa pun dapat menginstalnya, dan hanya akun Anda yang dapat memperbaruinya nanti.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap mengunggah mod ini dari akun GitHub Anda @{0} dan membuka pull request. Pengelola meninjaunya sebelum siapa pun dapat menginstalnya, dan hanya akun Anda yang dapat memperbaruinya nanti.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Memeriksa mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Memublikasikan</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Mod baru, versi {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Pembaruan dari {0} ke {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>File yang diunggah ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Perbaiki ini sebelum publikasi</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>Peninjau akan memeriksa dengan teliti</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Apa yang berubah (opsional)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Kirim untuk ditinjau</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>Mod Anda telah dikirim untuk ditinjau. Anda dapat mengikutinya di pull request.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Buka pull request</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>Publikasi gagal: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Unggulan</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Cari, atau coba tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Unggulan dulu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Paling cocok</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>Terbaru</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Baru diperbarui</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Nama</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Mod Voidstrap ini telah ditarik dari pustaka dan sudah dinonaktifkan:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Mod Featherstrap ini telah ditarik dari pustaka dan sudah dinonaktifkan:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Terverifikasi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>Pengelola memeriksa sendiri versi ini secara persis</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Pembuat tepercaya</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Dibuat oleh pembuat yang dipercaya pengelola</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Belum terverifikasi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Hanya pemeriksaan otomatis yang memeriksa mod ini. Instal hanya jika Anda memercayai pembuatnya.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>&quot;{0}&quot; {1} oleh @{2} belum terverifikasi.
 
 JANGAN instal kecuali Anda memercayai @{2}. Hanya pemeriksaan otomatis yang memeriksa mod ini, dan belum ada yang memastikan sendiri bahwa mod ini aman.
@@ -8085,25 +8085,25 @@ JANGAN instal kecuali Anda memercayai @{2}. Hanya pemeriksaan otomatis yang meme
 
 Tetap instal?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Kembali ke pustaka</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Situs web yang dihubungi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Aktifkan</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Nonaktifkan</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Copot pemasangan</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Mod ini meminta izin memakai akun Roblox Anda. Voidstrap mengirim permintaannya ke Roblox untuknya, jadi mod tidak pernah melihat cookie login Anda dan tidak bisa mengirimnya ke mana pun. Mod hanya dapat membaca informasi, bukan membeli, berdagang, atau mengubah pengaturan. Izinkan hanya jika Anda memercayai mod ini.</value>
+    <value>Mod ini meminta izin memakai akun Roblox Anda. Featherstrap mengirim permintaannya ke Roblox untuknya, jadi mod tidak pernah melihat cookie login Anda dan tidak bisa mengirimnya ke mana pun. Mod hanya dapat membaca informasi, bukan membeli, berdagang, atau mengubah pengaturan. Izinkan hanya jika Anda memercayai mod ini.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Memakai akun Roblox Anda (hanya baca, tidak pernah melihat login Anda)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -8114,25 +8114,25 @@ Tetap instal?</value>
 
 {0}
 
-Mod yang saling tumpang tindih dapat membuat Roblox terlihat atau berperilaku aneh, tetapi ini tidak akan membuat Voidstrap mogok. Nonaktifkan salah satunya jika ada yang terlihat salah.</value>
+Mod yang saling tumpang tindih dapat membuat Roblox terlihat atau berperilaku aneh, tetapi ini tidak akan membuat Featherstrap mogok. Nonaktifkan salah satunya jika ada yang terlihat salah.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Pengaturan mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Perlu diperbaiki</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Hapus masalah</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Kode Mod Voidstrap</value>
+    <value>Kode Mod Featherstrap</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Kode Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Jelajahi dan edit kode mod Voidstrap Anda</value>
+    <value>Jelajahi dan edit kode mod Featherstrap Anda</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Mengajukan</value>
@@ -8222,13 +8222,13 @@ Mod yang saling tumpang tindih dapat membuat Roblox terlihat atau berperilaku an
     <value>Gambar|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Mod ini meminta izin tambahan. Mod dapat menjalankan kodenya sendiri di dalam Voidstrap, menyimpan file di foldernya sendiri, atau membuka jendela web.
+    <value>Mod ini meminta izin tambahan. Mod dapat menjalankan kodenya sendiri di dalam Featherstrap, menyimpan file di foldernya sendiri, atau membuka jendela web.
 
-Voidstrap memblokir program, folder lain, dan login Roblox Anda, tetapi tidak ada perlindungan yang sempurna. Lanjutkan hanya jika Anda benar-benar memercayai pembuat mod ini. Anda akan ditanya lagi setiap kali mod berubah.
+Featherstrap memblokir program, folder lain, dan login Roblox Anda, tetapi tidak ada perlindungan yang sempurna. Lanjutkan hanya jika Anda benar-benar memercayai pembuat mod ini. Anda akan ditanya lagi setiap kali mod berubah.
 
 Izinkan?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Mod kuat</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8413,7 +8413,7 @@ Izinkan?</value>
     <value>Antrean</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit adalah ekstensi alfa untuk Voidstrap dan masih terus dikembangkan.</value>
+    <value>Void Edit adalah ekstensi alfa untuk Featherstrap dan masih terus dikembangkan.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Buka rekaman di Void Edit</value>
@@ -8665,7 +8665,7 @@ Izinkan?</value>
     <value>Tidak suka</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Masuk ke akun Roblox Anda di Voidstrap untuk memberi suara</value>
+    <value>Masuk ke akun Roblox Anda di Featherstrap untuk memberi suara</value>
   </data>
   <data name="Library.Vote.PlayFirst" xml:space="preserve">
     <value>Mainkan game ini sebelum menilainya</value>
@@ -8773,10 +8773,10 @@ Izinkan?</value>
     <value>Pilih pengaturan {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Berhasil mengimpor {0} pengaturan dan {1} FastFlags dari {2}. {3} pengaturan tidak memiliki padanan di Voidstrap.</value>
+    <value>Berhasil mengimpor {0} pengaturan dan {1} FastFlags dari {2}. {3} pengaturan tidak memiliki padanan di Featherstrap.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Pengaturan ini akan diterapkan saat Anda menginstal Voidstrap.</value>
+    <value>Pengaturan ini akan diterapkan saat Anda menginstal Featherstrap.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Pengaturan tidak dapat diimpor: {0}</value>
@@ -8805,7 +8805,7 @@ Pemain: {2}</value>
     <value>Pelajari lebih lanjut</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Ikuti Voidstrap, dapatkan bantuan, dan dukung proyek ini.</value>
+    <value>Ikuti Featherstrap, dapatkan bantuan, dan dukung proyek ini.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Teman-teman</value>
@@ -8883,7 +8883,7 @@ Pemain: {2}</value>
     <value>Tidak ada teman untuk ditunjukkan</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Masuk ke Roblox di Voidstrap untuk melihat teman Anda</value>
+    <value>Masuk ke Roblox di Featherstrap untuk melihat teman Anda</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox tidak merespons, coba lagi sebentar lagi</value>
@@ -9026,22 +9026,22 @@ Pemain: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Tidak dapat memuat buffer tayangan ulang</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Suara Anda tidak dapat diverifikasi. Suara dari jaringan VPN, proksi, atau hosting tidak diterima.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Terlalu banyak suara saat ini, coba lagi dalam beberapa menit.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Log perubahan</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Informasi mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Kepercayaan</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>oleh {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -9051,7 +9051,7 @@ Pemain: {2}</value>
     <value>Gunakan ikon game saat bergabung</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Tampilkan ikon game yang Anda ikuti di jendela peluncuran, bukan ikon Voidstrap.</value>
+    <value>Tampilkan ikon game yang Anda ikuti di jendela peluncuran, bukan ikon Featherstrap.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Sembunyikan bilah judul layar penuh</value>
@@ -9075,14 +9075,14 @@ Pemain: {2}</value>
     <value>FastFlags Anda menjadikan Roblox lebih memilih Vulkan, tetapi Roblox VR hanya berfungsi dengan DirectX 11. Tetap luncurkan di VR?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap menginstal SteamVR melalui Steam dan meluncurkan Roblox di headset Anda, namun beberapa fitur Voidstrap tidak dapat menjangkau SteamVR:
+    <value>Featherstrap menginstal SteamVR melalui Steam dan meluncurkan Roblox di headset Anda, namun beberapa fitur Featherstrap tidak dapat menjangkau SteamVR:
 
 • Hamparan seperti penghitung FPS, crosshair, penekanan tombol, dan info server tidak ditampilkan di dalam headset
 • RiShade dan shader lainnya tidak berlaku di VR
 • Gerakan ganda, Snap Tap dan pengontrol virtual tidak berfungsi dengan pengontrol VR
 • Penjaga bilah judul, penyesuaian jendela, dan opsi layar penuh hanya memengaruhi cermin desktop
 • Buka kunci FPS tidak berlaku, headset Anda mengatur kecepatan bingkai
-• Pengaturan SteamVR, pembaruan, dan overlaynya sendiri dikelola oleh Steam, bukan Voidstrap
+• Pengaturan SteamVR, pembaruan, dan overlaynya sendiri dikelola oleh Steam, bukan Featherstrap
 
 Instal SteamVR sekarang?</value>
   </data>
@@ -9330,13 +9330,13 @@ Instal SteamVR sekarang?</value>
     <value>Memaksakan tingkat kualitas FRM dapat menyebabkan masalah visual di beberapa game. Gunakan dengan hati hati.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Perilaku jendela Voidstrap</value>
+    <value>Perilaku jendela Featherstrap</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Biarkan Voidstrap terbuka setelah menjalankan Roblox</value>
+    <value>Biarkan Featherstrap terbuka setelah menjalankan Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Buka kembali Voidstrap setelah Roblox ditutup</value>
+    <value>Buka kembali Featherstrap setelah Roblox ditutup</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Lisensi GNU GPL 3.0</value>
@@ -9474,7 +9474,7 @@ Instal SteamVR sekarang?</value>
     <value>Aktifkan umpan balik haptik Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox dan Voidstrap dapat menimpa masukan pengontrol satu sama lain saat keduanya diaktifkan.</value>
+    <value>Roblox dan Featherstrap dapat menimpa masukan pengontrol satu sama lain saat keduanya diaktifkan.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Konfigurasikan getaran pengontrol dan pemicu adaptif.</value>
@@ -9492,7 +9492,7 @@ Instal SteamVR sekarang?</value>
     <value>Pemuatan mungkin memerlukan waktu lama</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Biarkan Voidstrap tetap terbuka saat Roblox diluncurkan, buka kembali di halaman Beranda saat Roblox ditutup, atau lakukan keduanya.</value>
+    <value>Biarkan Featherstrap tetap terbuka saat Roblox diluncurkan, buka kembali di halaman Beranda saat Roblox ditutup, atau lakukan keduanya.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Umum</value>
@@ -9711,7 +9711,7 @@ Instal SteamVR sekarang?</value>
     <value>Tak terbatas</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Mesin Performa Tinggi Voidstrap (Tidak Ada Kehilangan Kualitas)</value>
+    <value>Mesin Performa Tinggi Featherstrap (Tidak Ada Kehilangan Kualitas)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Aktifkan Mesin Kinerja Tinggi</value>
@@ -9738,7 +9738,7 @@ Instal SteamVR sekarang?</value>
     <value>Menggunakan buffering rangkap tiga di Kotak Surat tanpa terhentinya VSync dan membatasi antrian frame pra-render NVIDIA menjadi 1 frame.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Sesi dan Tampilan Voidstrap Linux</value>
+    <value>Sesi dan Tampilan Featherstrap Linux</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Awalan perintah opsional seperti mangohud atau gamemoderun ditempatkan di depan Mocktail saat diluncurkan.</value>
@@ -9768,7 +9768,7 @@ Instal SteamVR sekarang?</value>
     <value>Segera</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap tidak dapat menyelesaikan instalasi ke lokasi ini.{0}
+    <value>Featherstrap tidak dapat menyelesaikan instalasi ke lokasi ini.{0}
 
 Pilih folder lain dan coba lagi.</value>
   </data>
@@ -9857,16 +9857,16 @@ Pilih folder lain dan coba lagi.</value>
     <value>Sober tidak dapat dihapus</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Beralih ke Mode Desktop untuk menambahkan Roblox dan Voidstrap ke perpustakaan Steam Anda, Steam harus ditutup sejenak sementara perpustakaannya diperbarui.</value>
+    <value>Beralih ke Mode Desktop untuk menambahkan Roblox dan Featherstrap ke perpustakaan Steam Anda, Steam harus ditutup sejenak sementara perpustakaannya diperbarui.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Menambahkan Roblox dan Voidstrap ke perpustakaan Steam Anda dengan karya seni, sehingga dibuka dari Mode Game di SteamOS dan Steam Deck.</value>
+    <value>Menambahkan Roblox dan Featherstrap ke perpustakaan Steam Anda dengan karya seni, sehingga dibuka dari Mode Game di SteamOS dan Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Akses aksesibilitas sudah siap. Snap Tap hanya mengubah kunci yang dipasangkan saat Roblox fokus.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Aktifkan Voidstrap di Pengaturan Sistem, Privasi &amp; Keamanan, Aksesibilitas. Kembali ke sini dan aktifkan Snap Tap setelah memberikan akses.</value>
+    <value>Aktifkan Featherstrap di Pengaturan Sistem, Privasi &amp; Keamanan, Aksesibilitas. Kembali ke sini dan aktifkan Snap Tap setelah memberikan akses.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Berikan akses satu kali agar Snap Tap dapat mengambil alih keyboard saat Roblox fokus.</value>
@@ -10311,7 +10311,7 @@ Aktifkan RiShade?</value>
     <value>Pilih gambar latar belakang</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Pilih lokasi pemasangan Voidstrap yang baru</value>
+    <value>Pilih lokasi pemasangan Featherstrap yang baru</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Memuat mod dari {0}</value>
@@ -10365,7 +10365,7 @@ Aktifkan RiShade?</value>
     <value>Memindahkan</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Temukan folder VoidstrapClient Anda</value>
+    <value>Temukan folder FeatherstrapClient Anda</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Pilih folder proyek Rojo</value>
@@ -10373,8 +10373,8 @@ Aktifkan RiShade?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Pilih gambar animasi air</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Memulai Voidstrap</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Memulai Featherstrap</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Pilih suara kematian khusus</value>
@@ -10545,7 +10545,7 @@ Aktifkan RiShade?</value>
     <value>ReShade terhubung ke render pass Vulkan Roblox dan mengambil depth buffer bersama gambar swapchain, jadi efek kedalaman berjalan tanpa menyentuh shader Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap mengunduh paket shader resmi ReShade saat pertama kali diaktifkan. Pilih efek di bawah, berlaku saat Roblox dimulai berikutnya. Di dalam game, tekan Home untuk membuka menu ReShade dan Scroll Lock untuk menyalakan atau mematikan efek.</value>
+    <value>Featherstrap mengunduh paket shader resmi ReShade saat pertama kali diaktifkan. Pilih efek di bawah, berlaku saat Roblox dimulai berikutnya. Di dalam game, tekan Home untuk membuka menu ReShade dan Scroll Lock untuk menyalakan atau mematikan efek.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Tangkapan kedalaman</value>
@@ -10668,10 +10668,10 @@ Aktifkan RiShade?</value>
     <value>Layar penuh</value>
   </data>
   <data name="Ui.Home.Wrapped2026" xml:space="preserve">
-    <value>Voidstrap Dibungkus {0}</value>
+    <value>Featherstrap Dibungkus {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap Wrapped {0}</value>
+    <value>Featherstrap Wrapped {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Masuk ke Roblox atau masukkan nama pengguna untuk membuat {0} Wrapped Anda.</value>
@@ -10710,10 +10710,10 @@ Aktifkan RiShade?</value>
     <value>Memutar ulang</value>
   </data>
   <data name="Ui.Wrapped.Brand" xml:space="preserve">
-    <value>VOIDSTRAP DIBUNGKUS</value>
+    <value>Featherstrap DIBUNGKUS</value>
   </data>
   <data name="Ui.Wrapped.BrandWithYear" xml:space="preserve">
-    <value>VOIDSTRAP TERBUNGKUS {0}</value>
+    <value>Featherstrap TERBUNGKUS {0}</value>
   </data>
   <data name="Ui.Wrapped.ConnectTitle" xml:space="preserve">
     <value>Hubungkan akun Roblox</value>
@@ -11016,7 +11016,7 @@ Aktifkan RiShade?</value>
     <value>{0} ANDA</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>Cuplikan {0} Voidstrap dan Roblox Anda.</value>
+    <value>Cuplikan {0} Featherstrap dan Roblox Anda.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>DIBUNGKUS</value>
@@ -11040,10 +11040,10 @@ Aktifkan RiShade?</value>
     <value>Tindakan akun</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Hapus dari Voidstrap</value>
+    <value>Hapus dari Featherstrap</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Ini menghapus login yang disimpan dari Voidstrap. Akun Roblox Anda tidak diubah.</value>
+    <value>Ini menghapus login yang disimpan dari Featherstrap. Akun Roblox Anda tidak diubah.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Transaksi</value>

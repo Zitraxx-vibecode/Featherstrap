@@ -2274,6 +2274,8 @@ public class AppearanceViewModel : NotifyPropertyChangedViewModel, Voidstrap.UI.
     private void PopulateCustomThemes()
     {
         string? selectedCustomTheme = App.Settings.Prop.SelectedCustomTheme;
+        if (string.IsNullOrWhiteSpace(Paths.CustomThemes))
+            return;
         Directory.CreateDirectory(Paths.CustomThemes);
         CustomThemes.Clear();
         string[] directories = Directory.GetDirectories(Paths.CustomThemes);

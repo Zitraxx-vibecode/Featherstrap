@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap-ը չկարողացավ հեռացնել AssetWarp երթուղիների մնացորդները Windows hosts ֆայլից: Roblox-ը չի կարողանա բեռնել հյուսվածքներ կամ այլ ակտիվներ, մինչև այն չհեռացվի: ԳործարկեքVoidstrap -ը որպես ադմինիստրատոր՝ այն մաքրելու համար:</value>
+    <value>Featherstrap-ը չկարողացավ հեռացնել AssetWarp երթուղիների մնացորդները Windows hosts ֆայլից: Roblox-ը չի կարողանա բեռնել հյուսվածքներ կամ այլ ակտիվներ, մինչև այն չհեռացվի: ԳործարկեքFeatherstrap -ը որպես ադմինիստրատոր՝ այն մաքրելու համար:</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox-ը կարկատել է Fleasion-ը և AssetWarp-ը, ուստի դրանք այլևս չեն աշխատում: Voidstrap-ն այժմ հեռացնում է այն ամենը, ինչ AssetWarp-ը թողել է ձեր համակարգում, ներառյալ դրա կազմաձևերը, քեշը և անվտանգության վկայականը:
+    <value>Roblox-ը կարկատել է Fleasion-ը և AssetWarp-ը, ուստի դրանք այլևս չեն աշխատում: Featherstrap-ն այժմ հեռացնում է այն ամենը, ինչ AssetWarp-ը թողել է ձեր համակարգում, ներառյալ դրա կազմաձևերը, քեշը և անվտանգության վկայականը:
 
 Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագրի ջնջումը: Սեղմեք Այո՝ մաքրումն ավարտելու համար, որպեսզիRoblox -ը նորմալ աշխատի:</value>
   </data>
@@ -129,13 +129,13 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Roblox-ն այժմ աշխատում է, և մեկ այլ օրինակ գործարկելով այն կփակվի: Իսկապե՞ս ուզում եք շարունակել գործարկումը:</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Նախքան տեղահանելը նախ պետք է տեղադրել Voidstrap-ը:</value>
+    <value>Նախքան տեղահանելը նախ պետք է տեղադրել Featherstrap-ը:</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap-ը չունի բավարար սկավառակի տարածություն Roblox-ը ներբեռնելու և տեղադրելու համար: Խնդրում ենք ազատեք սկավառակի տարածքը և նորից փորձեք:</value>
+    <value>Featherstrap-ը չունի բավարար սկավառակի տարածություն Roblox-ը ներբեռնելու և տեղադրելու համար: Խնդրում ենք ազատեք սկավառակի տարածքը և նորից փորձեք:</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Voidstrap փոփոխությունների կիրառում...</value>
+    <value>Featherstrap փոփոխությունների կիրառում...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>{product}-ի կարգավորում...</value>
@@ -328,10 +328,10 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap-ը հաջողությամբ հեռացվեց</value>
+    <value>Featherstrap-ը հաջողությամբ հեռացվեց</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox-ն այժմ աշխատում է, բայց պետք է փակվի մինչև Voidstrap-ը հեռացնելը: Ցանկանու՞մ եք փակելRoblox -ը հիմա:</value>
+    <value>Roblox-ն այժմ աշխատում է, բայց պետք է փակվի մինչև Featherstrap-ը հեռացնելը: Ցանկանու՞մ եք փակելRoblox -ը հիմա:</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox-ը պահանջում է Windows Media Foundation-ի բաղադրիչների օգտագործումը: Կարծես թե դրանք բացակայում եք, հավանաբար այն պատճառով, որ օգտագործում եք Windows-ի N հրատարակությունը: Խնդրում ենք նախ տեղադրել դրանք, ապա գործարկելRoblox -ը:</value>
@@ -479,7 +479,7 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Չհաջողվեց միանալ այդ սերվերին</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Մուտք գործեք Կարգավորումներ &gt; Սերվերի Matchmaker միջոցով, որպեսզի Voidstrap-ը կարողանա գտնել, թե որտեղ է գտնվում յուրաքանչյուր սերվեր</value>
+    <value>Մուտք գործեք Կարգավորումներ &gt; Սերվերի Matchmaker միջոցով, որպեսզի Featherstrap-ը կարողանա գտնել, թե որտեղ է գտնվում յուրաքանչյուր սերվեր</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Ձեր գտնվելու վայրը չհաջողվեց գտնել, ուստի սերվերները չեն կարող դասակարգվել պինգով</value>
@@ -548,22 +548,22 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Միացման սխալ</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap-ը չի կարողանում միանալ {0}-ին</value>
+    <value>Featherstrap-ը չի կարողանում միանալ {0}-ին</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Պատճենել գրանցամատյանի բովանդակությունը</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Բացառություն է տեղի ունեցել Corestrap/Voidstrap-ն աշխատելիս</value>
+    <value>Բացառություն է տեղի ունեցել Corestrap/Featherstrap-ն աշխատելիս</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Նախ ստուգեք [Voidstrap Wiki] ({0})՝ տեսնելու համար, թե արդյոք այս խնդիրն արդեն լուծվել է շտկմամբ:
+    <value>Նախ ստուգեք [Featherstrap Wiki] ({0})՝ տեսնելու համար, թե արդյոք այս խնդիրն արդեն լուծվել է շտկմամբ:
 
 Եթե ոչ, ապա խնդրում ենք զեկուցել այս բացառության մասին [GitHub թողարկում] ({1}) միջոցով՝ ստեղծած գրանցամատյանի ֆայլի պատճենի հետ միասին:</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap բացառություն</value>
+    <value>Featherstrap բացառություն</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Պատվերով</value>
@@ -578,10 +578,10 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Կեղծ Բայֆրոն (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (դասական)</value>
+    <value>Featherstrap (դասական)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (ապակյա)</value>
+    <value>Featherstrap (ապակյա)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Ժառանգություն (2008 - 2011)</value>
@@ -700,14 +700,14 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
   <data name="Enums.Theme.Blue" xml:space="preserve">
     <value>Կապույտ</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
+    <value>Featherstrap</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap-ը թարմացվել է նոր տարբերակով</value>
+    <value>Featherstrap-ը թարմացվել է նոր տարբերակով</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Ձեր գործարկած Voidstrap-ի տարբերակը տարբերվում է ձեր ներկայումս տեղադրված տարբերակից:
+    <value>Ձեր գործարկած Featherstrap-ի տարբերակը տարբերվում է ձեր ներկայումս տեղադրված տարբերակից:
 Ցանկանու՞մ եք թարմացնել ձեր ներկայումս տեղադրված տարբերակը:</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -763,7 +763,7 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Խնդրում ենք նկատի ունենալ, որ ձեր ոչ բոլոր փոփոխություններն անմիջապես կկիրառվեն, քանի դեռ չեք փակել ներկայումս բացված Roblox օրինակները:</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap-ն արդեն աշխատում է</value>
+    <value>Featherstrap-ն արդեն աշխատում է</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -784,7 +784,7 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Վերնագիր</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Կարգավորեք, թե ինչպես պետք է լինի Voidstrap-ը:</value>
+    <value>Կարգավորեք, թե ինչպես պետք է լինի Featherstrap-ը:</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Գլոբալ թեմա</value>
@@ -802,10 +802,10 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Արտաքին տեսք</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap-ն ինքնաբերաբար կստուգի և կթարմացվի Roblox-ը գործարկելու ժամանակ:</value>
+    <value>Featherstrap-ն ինքնաբերաբար կստուգի և կթարմացվի Roblox-ը գործարկելու ժամանակ:</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Ավտոմատ թարմացնել Voidstrap-ը</value>
+    <value>Ավտոմատ թարմացնել Featherstrap-ը</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Կանխեք ձեր գոյություն ունեցող խաղի փակումը մեկ այլ խաղի պատահական գործարկումից:</value>
@@ -814,7 +814,7 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Հուշեք հաստատել Roblox մեկ այլ օրինակ գործարկելիս</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Կարգավորեք, թե ինչ պետք է անի Voidstrap-ը Roblox-ը գործարկելու ժամանակ:</value>
+    <value>Կարգավորեք, թե ինչ պետք է անի Featherstrap-ը Roblox-ը գործարկելու ժամանակ:</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox-ը կտեղադրվի թարմ հաջորդ գործարկման ժամանակ:</value>
@@ -893,10 +893,10 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Սրբապատկերների ֆայլեր</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap-ն այստեղ չի կարող տեղադրվել: Խնդրում ենք ընտրել մեկ այլ վայր կամ օգտագործել լռելյայն տեղադրությունը՝ սեղմելով վերակայման կոճակը:</value>
+    <value>Featherstrap-ն այստեղ չի կարող տեղադրվել: Խնդրում ենք ընտրել մեկ այլ վայր կամ օգտագործել լռելյայն տեղադրությունը՝ սեղմելով վերակայման կոճակը:</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Թղթապանակը, որտեղ դուք ընտրել եք Voidstrap-ը տեղադրելու համար, արդեն գոյություն ունի և դատարկ ՉԷ: Խստորեն խորհուրդ է տրվում Voidstrap-ին տեղադրել իր անկախ թղթապանակում:
+    <value>Թղթապանակը, որտեղ դուք ընտրել եք Featherstrap-ը տեղադրելու համար, արդեն գոյություն ունի և դատարկ ՉԷ: Խստորեն խորհուրդ է տրվում Featherstrap-ին տեղադրել իր անկախ թղթապանակում:
 
 Առաջարկվում է փոխել հետևյալ դիրքը.
 {0}
@@ -909,7 +909,7 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Դուք պետք է տեղադրեք տեղադրման վայրը</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap-ը չունի մուտքագրելու մուտք ձեր ընտրած տեղադրման վայրին: Խնդրում ենք ընտրել այլ վայր:</value>
+    <value>Featherstrap-ը չունի մուտքագրելու մուտք ձեր ընտրած տեղադրման վայրին: Խնդրում ենք ընտրել այլ վայր:</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Գործունեության հետևում</value>
@@ -960,7 +960,7 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Մի դուրս եկեք աշխատասեղանի հավելվածից</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Թույլ է տալիս Voidstrap-ին հայտնաբերել, թե ինչ Roblox խաղ եք խաղում: Որոշ առանձնահատկություններ կարող են դա պահանջել:</value>
+    <value>Թույլ է տալիս Featherstrap-ին հայտնաբերել, թե ինչ Roblox խաղ եք խաղում: Որոշ առանձնահատկություններ կարող են դա պահանջել:</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Միացնել գործունեության հետագծումը</value>
@@ -1039,10 +1039,10 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Փոփոխություններն ուժի մեջ կմտնեն հաջորդ անգամ Roblox-ի գործարկումից հետո:</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Voidstrap-ի կարգավորումները պահված են:</value>
+    <value>Featherstrap-ի կարգավորումները պահված են:</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrap Կարգավորումներ</value>
+    <value>Featherstrap Կարգավորումներ</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Ընտրեք նախընտրած լեզուն</value>
@@ -1067,7 +1067,7 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Ավտոմատ թարգմանության լեզու</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Թարգմանեք ամբողջ Voidstrap ինտերֆեյսը ցանկացած լեզվով: Սկզբում օգտագործվում են մայրենի թարգմանությունները, իսկ մնացած տեքստը թարգմանվում է ուղիղ եթերում:</value>
+    <value>Թարգմանեք ամբողջ Featherstrap ինտերֆեյսը ցանկացած լեզվով: Սկզբում օգտագործվում են մայրենի թարգմանությունները, իսկ մնացած տեքստը թարգմանվում է ուղիղ եթերում:</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + Նոր միջերես)</value>
@@ -1076,7 +1076,7 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Ռենդեր և գրաֆիկա</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Թույլ տվեք Voidstrap-ին կառավարել Fast Flags-ը</value>
+    <value>Թույլ տվեք Featherstrap-ին կառավարել Fast Flags-ը</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Սա անջատելը թույլ չի տա, որ այստեղ կազմաձևված ցանկացած բան չկիրառվի Roblox-ի վրա:</value>
@@ -1107,7 +1107,7 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Այս գործարկման համար ոչ մի մատյան ֆայլ չի գրվի, քանի որ Voidstrap-ը չի կարողանում գրել «{0}» թղթապանակում</value>
+    <value>Այս գործարկման համար ոչ մի մատյան ֆայլ չի գրվի, քանի որ Featherstrap-ը չի կարողանում գրել «{0}» թղթապանակում</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Կանխադրված</value>
@@ -1119,7 +1119,7 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Համակարգի լռելյայն</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap տեղադրող</value>
+    <value>Featherstrap տեղադրող</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Բարի գալուստ</value>
@@ -1138,9 +1138,9 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Հաջորդը</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Շնորհակալություն Voidstrap-ը ներբեռնելու համար:
+    <value>Շնորհակալություն Featherstrap-ը ներբեռնելու համար:
 
-Այս տեղադրման գործընթացը կլինի արագ և պարզ, և դուք կկարողանաք կարգավորել Voidstrap-ի ցանկացած կարգավորում տեղադրումից հետո:</value>
+Այս տեղադրման գործընթացը կլինի արագ և պարզ, և դուք կկարողանաք կարգավորել Featherstrap-ի ցանկացած կարգավորում տեղադրումից հետո:</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1162,16 +1162,16 @@ Windows-ը ձեզ կխնդրի հաջորդիվ հաստատել վկայագր�
     <value>Սկսել ցանկի պատկերակը</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Voidstrap-ը տեղադրվել է: 
+    <value>Featherstrap-ը տեղադրվել է: 
  
-Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործարկեքVoidstrap -ով: Մինչ այդ, դուք կարող եք կարգավորելVoidstrap -ի կարգավորումները: 
+Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործարկեքFeatherstrap -ով: Մինչ այդ, դուք կարող եք կարգավորելFeatherstrap -ի կարգավորումները: 
  
-Մի օգտագործեք «Roblox Player» դյուրանցումըVoidstrap -ը չի աշխատի դրա հետ: Եթե Voidstrap-ը չի երևում վեբկայքից գործարկվելիս, աշխատասեղանից մեկ անգամ բացեքRoblox -ըVoidstrap -ով՝ այն շտկելու համար: 
+Մի օգտագործեք «Roblox Player» դյուրանցումըFeatherstrap -ը չի աշխատի դրա հետ: Եթե Featherstrap-ը չի երևում վեբկայքից գործարկվելիս, աշխատասեղանից մեկ անգամ բացեքRoblox -ըFeatherstrap -ով՝ այն շտկելու համար: 
  
 Ի՞նչ կցանկանայիք անել:</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Կարգավորեք Voidstrap-ի կարգավորումները</value>
+    <value>Կարգավորեք Featherstrap-ի կարգավորումները</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Կսմթել բոլոր այն հատկանիշներով, որոնք այն ունի</value>
@@ -1183,10 +1183,10 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Ամեն ինչ ավարտվելուն պես ձեզ կուղարկվի աշխատասեղանի հավելված</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Տեղահանեք Voidstrap-ը</value>
+    <value>Տեղահանեք Featherstrap-ը</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value> Voidstrap-ի տեղահանումը կհեռացնի այն ձեր համակարգից և կվերականգնի լռելյայն Roblox գործարկիչը, եթե այն դեռ տեղադրված է: 
+    <value> Featherstrap-ի տեղահանումը կհեռացնի այն ձեր համակարգից և կվերականգնի լռելյայն Roblox գործարկիչը, եթե այն դեռ տեղադրված է: 
  
 Ցանկացած բան, որը կողպված է կամ օգտագործվում է, ինքնաբերաբար կմաքրվի այն թողարկվելուց հետո:</value>
   </data>
@@ -1194,7 +1194,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Պահպանեք իմ կարգավորումներն ու ռեժիմները</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Դրանք կպահվեն այնտեղ, որտեղ տեղադրվել է Voidstrap-ը և ավտոմատ կերպով կվերականգնվեն նորից տեղադրելու դեպքում:</value>
+    <value>Դրանք կպահվեն այնտեղ, որտեղ տեղադրվել է Featherstrap-ը և ավտոմատ կերպով կվերականգնվեն նորից տեղադրելու դեպքում:</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Տեղահանել</value>
@@ -1203,16 +1203,16 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Գործարկեք Roblox-ը</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap-ը չկարողացավ դյուրանցումներ ստեղծել Desktop և Start ընտրացանկի համար: Փորձեք դրանք ավելի ուշ ստեղծել կարգավորումների միջոցով:</value>
+    <value>Featherstrap-ը չկարողացավ դյուրանցումներ ստեղծել Desktop և Start ընտրացանկի համար: Փորձեք դրանք ավելի ուշ ստեղծել կարգավորումների միջոցով:</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Նախ ստուգեք [Voidstrap Wiki] ({0})՝ տեսնելու համար, թե արդյոք այս խնդիրն արդեն լուծվել է շտկմամբ:
+    <value>Նախ ստուգեք [Featherstrap Wiki] ({0})՝ տեսնելու համար, թե արդյոք այս խնդիրն արդեն լուծվել է շտկմամբ:
 
-Եթե ոչ, ապա խնդրում ենք հայտնել այս բացառության մասին այս պատառաքաղի սպասարկողներին: Մի զեկուցեք այս մասինVoidstrap -ի GitHub խնդիրներին, քանի որ սա ոչ պաշտոնական կառուցում է:</value>
+Եթե ոչ, ապա խնդրում ենք հայտնել այս բացառության մասին այս պատառաքաղի սպասարկողներին: Մի զեկուցեք այս մասինFeatherstrap -ի GitHub խնդիրներին, քանի որ սա ոչ պաշտոնական կառուցում է:</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Կարգավորեք, թե ինչպես Voidstrap-ը կարող է հեշտությամբ գործարկվել:</value>
+    <value>Կարգավորեք, թե ինչպես Featherstrap-ը կարող է հեշտությամբ գործարկվել:</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Գեներալ</value>
@@ -1252,7 +1252,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Թարգմանիչներ</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Ձեր գործարկած Voidstrap-ի տարբերակը ավելի հին է, քան ներկայումս տեղադրված տարբերակը:
+    <value>Ձեր գործարկած Featherstrap-ի տարբերակը ավելի հին է, քան ներկայումս տեղադրված տարբերակը:
 -ի հետ կապված խնդիրներ կարող են առաջանալ, և ձեր կարգավորումները կարող են փոփոխվել: Խորհուրդ է տրվում նորից տեղադրել:
 Վստա՞հ եք, որ ցանկանում եք շարունակել:</value>
   </data>
@@ -1281,9 +1281,9 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Խնդրում ենք փորձել ավելի ուշ:</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap-ը նախկինում տեղադրվել է այս վայրում և դեռ առկա է, սակայն տեղադրողը չի կարող վերագրանցել հին գործադիրը: 
+    <value>Featherstrap-ը նախկինում տեղադրվել է այս վայրում և դեռ առկա է, սակայն տեղադրողը չի կարող վերագրանցել հին գործադիրը: 
  
-Խնդրում ենք ձեռքով ջնջել Voidstrap.exe -ը տեղադրման վայրից կամ փորձեք վերագործարկել ձեր համակարգը, այնուհետև նորից փորձեք տեղադրումը:</value>
+Խնդրում ենք ձեռքով ջնջել Featherstrap.exe -ը տեղադրման վայրից կամ փորձեք վերագործարկել ձեր համակարգը, այնուհետև նորից փորձեք տեղադրումը:</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Հասանելի չէ</value>
@@ -1298,7 +1298,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Կազմաձևեք հավելվածի պարամետրերը, ինչպիսիք են DPI մասշտաբային վարքը և [ամբողջ էկրանով օպտիմալացումները] ({0}):</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox-ը դեռ տեղադրված չէ: Խնդրում ենք գործարկելRoblox -ը Voidstrap-ի միջոցով առնվազն մեկ անգամ՝ նախքան այս տարբերակն օգտագործելը:</value>
+    <value>Roblox-ը դեռ տեղադրված չէ: Խնդրում ենք գործարկելRoblox -ը Featherstrap-ի միջոցով առնվազն մեկ անգամ՝ նախքան այս տարբերակն օգտագործելը:</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Իսկապե՞ս ուզում եք չեղարկել տեղադրումը:</value>
@@ -1316,10 +1316,10 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Արտահանեք Roblox պատկերակները թղթապանակում</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Թույլ է տալիս օգտագործել Voidstrap-ի Roblox պատկերակների շարքը ձեր դյուրանցումների համար: [Տեսեք, թե ինչպես:] ({0})</value>
+    <value>Թույլ է տալիս օգտագործել Featherstrap-ի Roblox պատկերակների շարքը ձեր դյուրանցումների համար: [Տեսեք, թե ինչպես:] ({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap-ը չի կարողանում գրել Windows ռեեստրում: Հակավիրուսը, ամենայն հավանականությամբ, խանգարում և խնդիրներ է առաջացնում: Խնդրում ենք ստուգել՝ համոզվելու համար, որ չկա որևէ բան, որը կսահմանափակիVoidstrap -ի աշխատանքը:</value>
+    <value>Featherstrap-ը չի կարողանում գրել Windows ռեեստրում: Հակավիրուսը, ամենայն հավանականությամբ, խանգարում և խնդիրներ է առաջացնում: Խնդրում ենք ստուգել՝ համոզվելու համար, որ չկա որևէ բան, որը կսահմանափակիFeatherstrap -ի աշխատանքը:</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Վերականգնել ամեն ինչ լռելյայն</value>
@@ -1379,10 +1379,10 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Արտահանում</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Փոխեք տեղակայման և տեղադրման կարգավորումները Roblox և Voidstrap-ի համար:</value>
+    <value>Փոխեք տեղակայման և տեղադրման կարգավորումները Roblox և Featherstrap-ի համար:</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Տարբերակ</value>
@@ -1433,7 +1433,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Հաղորդագրություն</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Շնորհակալություն Bloxshade-ն Voidstrap-ով օգտագործելու համար</value>
+    <value>Շնորհակալություն Bloxshade-ն Featherstrap-ով օգտագործելու համար</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Bloxshade-ի աջակցությունը միացված է</value>
@@ -1451,10 +1451,10 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Պատճենել տեքստը</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Սարքավորման արագացումը կանջատվի հաջորդ անգամ Voidstrap-ի մեկնարկին:</value>
+    <value>Սարքավորման արագացումը կանջատվի հաջորդ անգամ Featherstrap-ի մեկնարկին:</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Սարքավորումների արագացումը կվերագործարկվի հաջորդ անգամ Voidstrap-ի մեկնարկին:</value>
+    <value>Սարքավորումների արագացումը կվերագործարկվի հաջորդ անգամ Featherstrap-ի մեկնարկին:</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Վերջին թարմացումները և հայտարարությունները</value>
@@ -1463,7 +1463,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Սթափ</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Կարգավորեք Linux-ի գործարկման ժամանակները Voidstrap-ով գործարկում է Roblox-ը: Sober-ն աշխատեցնում է նվագարկիչը, Vinegar-ը՝ Studio-ն: Voidstrap-ը փոխում է միայն այն տարբերակները, որոնք դուք բացահայտորեն անտեսում եք:</value>
+    <value>Կարգավորեք Linux-ի գործարկման ժամանակները Featherstrap-ով գործարկում է Roblox-ը: Sober-ն աշխատեցնում է նվագարկիչը, Vinegar-ը՝ Studio-ն: Featherstrap-ը փոխում է միայն այն տարբերակները, որոնք դուք բացահայտորեն անտեսում եք:</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Օգտագործեք Sober լռելյայն</value>
@@ -1589,7 +1589,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Մաքրել տառատեսակը</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Օգտագործում է տեքստի ավելի հստակ արտապատկերում Voidstrap-ի վերագործարկումից հետո:</value>
+    <value>Օգտագործում է տեքստի ավելի հստակ արտապատկերում Featherstrap-ի վերագործարկումից հետո:</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Պատվերով ֆոն</value>
@@ -1616,7 +1616,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Պատուհանի ֆոն</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Ընտրեք Voidstrap պատուհանների հետևում ցուցադրված նյութը:</value>
+    <value>Ընտրեք Featherstrap պատուհանների հետևում ցուցադրված նյութը:</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Էջի խոշորացում</value>
@@ -1632,7 +1632,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
 
 Առաջին անգամ մուտք գործելը Roblox VNG տեղափոխում է ձեր հաշիվը VNG: Roblox-ը նշում է, որ դուք այլևս չեք կարողանա օգտագործել այդ հաշիվը համաշխարհային Roblox հավելվածում:
 
-Հաշվի այս տեղափոխումը դիտարկեք որպես մշտական: Voidstrap-ը չի կարող հակադարձել այն: VNG -ի հեռացումը կամ այս ընտրանքն անջատելը չի վերականգնում գլոբալ հաշվի հասանելիությունը: VNG հաշիվը և տարածաշրջանային սահմանափակումները կկիրառվեն:
+Հաշվի այս տեղափոխումը դիտարկեք որպես մշտական: Featherstrap-ը չի կարող հակադարձել այն: VNG -ի հեռացումը կամ այս ընտրանքն անջատելը չի վերականգնում գլոբալ հաշվի հասանելիությունը: VNG հաշիվը և տարածաշրջանային սահմանափակումները կկիրառվեն:
 
 Միայն ֆայլերը ներբեռնելը չի տեղափոխում ձեր հաշիվը: Գոյություն ունեցող հաշիվ մուտք գործելը կամ գործարկելը կարող է այդ հաշիվը ենթարկել միգրացիայի:
 
@@ -1642,7 +1642,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Համոզվա՞ծ ես։</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Վերջնական նախազգուշացում. Roblox VNG մուտք գործելը կարող է ընդմիշտ տեղափոխել ձեր հաշիվը և հեռացնել մուտքը համաշխարհային Roblox հավելված: Voidstrap-ը չի կարող հակադարձել սա:
+    <value>Վերջնական նախազգուշացում. Roblox VNG մուտք գործելը կարող է ընդմիշտ տեղափոխել ձեր հաշիվը և հեռացնել մուտքը համաշխարհային Roblox հավելված: Featherstrap-ը չի կարող հակադարձել սա:
 
 Մուտքագրեք ստորև ներկայացված ճշգրիտ արտահայտությունը՝ ընդունելու այս սահմանափակումները և շարունակելու համար:</value>
   </data>
@@ -1830,7 +1830,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Crosshair-ը կազմաձևված է, բայց այս գործընթացում ոչ խաչաձև պատուհան, ոչ էլ ակտիվ կոմպոզիտորական խաչմերուկ չի հայտնաբերվել:</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Վիճակագրությունը կազմաձևված է, բայց այս գործընթացում վիճակագրության պատուհան չի գտնվել: Սա չի հաստատում ստեղծման ձախողումը կամ բացառում է մեկ այլ Voidstrap գործընթաց:</value>
+    <value>Վիճակագրությունը կազմաձևված է, բայց այս գործընթացում վիճակագրության պատուհան չի գտնվել: Սա չի հաստատում ստեղծման ձախողումը կամ բացառում է մեկ այլ Featherstrap գործընթաց:</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Անսահման հաճախորդը ծածկում է իր մոնիտորը</value>
@@ -1875,7 +1875,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Նմուշառվել է {0:HH:mm:ss.fff zzz}-ը, թարմացվում է ամեն վայրկյան և պատուհանի փոփոխության դեպքում</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Այս ընթերցումները նկարագրում են այս Voidstrap գործընթացը: Windows-ը, որը պատկանում է մեկ այլ գործընթացին, կարող է ցուցակագրված չլինել:</value>
+    <value>Այս ընթերցումները նկարագրում են այս Featherstrap գործընթացը: Windows-ը, որը պատկանում է մեկ այլ գործընթացին, կարող է ցուցակագրված չլինել:</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Վիճակագրության ծածկույթ</value>
@@ -2117,7 +2117,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
     <value>Այս մասնավոր սերվերը սերվերների ցանկում չէ, որը կարող է տեսնել ձեր հաշիվը, ուստի նրա խաղացողների թիվը չի կարող կարդալ:</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox-ը կիսում է միայն անձնական սերվերի նվագարկչի հաշվերը մուտք գործած հաշվի հետ: Մուտք գործեքRoblox Voidstrap-ում՝ այն տեսնելու համար:</value>
+    <value>Roblox-ը կիսում է միայն անձնական սերվերի նվագարկչի հաշվերը մուտք գործած հաշվի հետ: Մուտք գործեքRoblox Featherstrap-ում՝ այն տեսնելու համար:</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox-ը չի նշում վերապահված սերվերները, որոնք օգտագործվում են հեռահաղորդակցության և երեկույթների համար, ուստի նրանց խաղացողների թիվը չի կարող կարդալ:</value>
@@ -2150,7 +2150,7 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Մասնավոր սերվերներ</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Կարգավորումների պրոֆիլներ</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Պրոֆիլի անունը</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Օրինակ՝ VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Օրինակ՝ FeatherstrapProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Պահպանել պրոֆիլը</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Պահված պրոֆիլներ</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Կիրառել պրոֆիլը</value></data>
@@ -2162,8 +2162,8 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Պրոֆիլը չհաջողվեց կիրառել, և նախկին կարգավորումները չհաջողվեց վերականգնել:</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Փոխարինե՞լ պահպանված «{0}» պրոֆիլը ձեր ընթացիկ կարգավորումներով:</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Պահված «{0}»</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Կիրառե՞լ «{0}»-ը: Սա փոխարինում է ձեր ընթացիկ Voidstrap կարգավորումները և FastFlags-ը, այնուհետև նորից բացում է Voidstrap կարգավորումները:</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Պրոֆիլը կիրառվել է: Վերագործարկեք Voidstrap-ը՝ կարգավորումների բոլոր էջերը թարմացնելու համար:</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Կիրառե՞լ «{0}»-ը: Սա փոխարինում է ձեր ընթացիկ Featherstrap կարգավորումները և FastFlags-ը, այնուհետև նորից բացում է Featherstrap կարգավորումները:</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Պրոֆիլը կիրառվել է: Վերագործարկեք Featherstrap-ը՝ կարգավորումների բոլոր էջերը թարմացնելու համար:</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Վերագործարկեք հիմա</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Ջնջե՞լ «{0}» պահպանված պրոֆիլը: Ձեր ընթացիկ կարգավորումները կմնան այնպես, ինչպես կան:</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Ջնջված է «{0}»-ը:</value></data>
@@ -2195,15 +2195,15 @@ Roblox-ը կտեղադրվի, երբ այն առաջին անգամ գործար
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel -ը գրանցված է, բայց դրա հավելվածի ֆայլերը բացակայում են: Տեղահանեք և նորից տեղադրեք այն վերանորոգելու համար</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>SwiftTunnel -ի վերջին թողարկումն այս համակարգչի համար հաստատված Windows տեղադրող չունի</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Ընտրեք, թե որտեղ պետք է պահվեն Voidstrap տվյալները</value>
+    <value>Ընտրեք, թե որտեղ պետք է պահվեն Featherstrap տվյալները</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap-ն այստեղ պահում է իր կարգավորումներն ու ռեժիմները: Հավելվածը մնում է իր ընթացիկ վայրում: Roblox-ը տեղադրված է առանձին հավելվածներում:</value>
+    <value>Featherstrap-ն այստեղ պահում է իր կարգավորումներն ու ռեժիմները: Հավելվածը մնում է իր ընթացիկ վայրում: Roblox-ը տեղադրված է առանձին հավելվածներում:</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap-ը պատրաստ է։
+    <value>Featherstrap-ը պատրաստ է։
 
-Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործարկեքVoidstrap -ի միջոցով: Դուք կարող եք կարգավորել ձեր կարգավորումները նախքան գործարկումը:
+Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործարկեքFeatherstrap -ի միջոցով: Դուք կարող եք կարգավորել ձեր կարգավորումները նախքան գործարկումը:
 
 Ի՞նչ կցանկանայիք անել:</value>
   </data>
@@ -2211,7 +2211,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Roblox macOS-ի համար</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>Voidstrap-ը ներբեռնում է պաշտոնական Roblox հավելվածը Applications-ում, երբ առաջին անգամ սեղմում եք Գործարկել, և դրանից հետո այն թարմացնում է: Առանձին տեղադրում չի պահանջվում:</value>
+    <value>Featherstrap-ը ներբեռնում է պաշտոնական Roblox հավելվածը Applications-ում, երբ առաջին անգամ սեղմում եք Գործարկել, և դրանից հետո այն թարմացնում է: Առանձին տեղադրում չի պահանջվում:</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>Ընտրված մեդիա ֆայլը չհաջողվեց գտնել:</value>
@@ -2259,10 +2259,10 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Հեռացնել</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Վերագործարկեք Voidstrap-ը՝ այս փոփոխությունը կիրառելու համար:</value>
+    <value>Վերագործարկեք Featherstrap-ը՝ այս փոփոխությունը կիրառելու համար:</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap-ը պահպանվեց և գործարկվեց Roblox-ը:</value>
+    <value>Featherstrap-ը պահպանվեց և գործարկվեց Roblox-ը:</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Փոփոխությունները պահպանվել են:</value>
@@ -2283,7 +2283,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Դուք բոլորդ բռնված եք</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Խափանումները, սխալները և Voidstrap-ի կարևոր թարմացումները ցուցադրվում են այստեղ:</value>
+    <value>Խափանումները, սխալները և Featherstrap-ի կարևոր թարմացումները ցուցադրվում են այստեղ:</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Առաջ</value>
@@ -2297,8 +2297,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Բացեք տեղեկամատյանների թղթապանակը</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap տեղեկամատյաններ</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap տեղեկամատյաններ</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox տեղեկամատյաններ</value>
@@ -2309,11 +2309,11 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Աջակցություն</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Աջակցեք Voidstrap-ին</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Աջակցեք Featherstrap-ին</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Վերագործարկեք Voidstrap-ը</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Վերագործարկեք Featherstrap-ը</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Հիմնական ձեռնարկ</value>
@@ -2325,7 +2325,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Գլխավոր էջը ցուցադրում է Roblox-ի ներկայացված և առաջարկվող խաղերը: Ընտրեք Խաղալ խաղի վրա՝ այն գործարկելու համար:</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Օգտագործեք կողագոտին՝ հիմնական կարգավորումների էջերի միջև անցնելու համար: Տեղակայումը վերահսկում է, թե ինչպես է գործարկվում Roblox-ը, և արտաքին տեսքը փոխում է Voidstrap-ի տեսքը:</value>
+    <value>Օգտագործեք կողագոտին՝ հիմնական կարգավորումների էջերի միջև անցնելու համար: Տեղակայումը վերահսկում է, թե ինչպես է գործարկվում Roblox-ը, և արտաքին տեսքը փոխում է Featherstrap-ի տեսքը:</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Օգտագործեք այս կոճակը՝ կողագոտին սրբապատկերների վերածելու կամ ընդլայնելու՝ էջի անունները ցուցադրելու համար:</value>
@@ -2334,7 +2334,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Գրադարանը խմբավորում է ձեր պահված և վերջերս խաղացած Roblox խաղերը: Բացեք այն վերևի տողում գտնվող Էջերի ցանկից:</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods-ը թույլ է տալիս զննել համայնքի ռեժիմները: Օգտագործեք Էջերի ընտրացանկը վերևի տողում՝ այստեղ վերադառնալու համար:</value>
+    <value>Featherstrap Mods-ը թույլ է տալիս զննել համայնքի ռեժիմները: Օգտագործեք Էջերի ընտրացանկը վերևի տողում՝ այստեղ վերադառնալու համար:</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>«Mods» բաժնում ընտրեք «Անհատականացնել», ապա բացեք «Ծածկույթներ»՝ այս տարրերը հարմարեցնելու համար։ Նստաշրջանի նավահանգիստ, գլխավոր էջի ֆոն, էկրանի գույն և խաղային գործիքներ:</value>
@@ -2439,7 +2439,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Ֆոնային պատկեր</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Ներմուծեք պատկեր, տեսանյութ կամ GIF որպես Voidstrap ֆոն:</value>
+    <value>Ներմուծեք պատկեր, տեսանյութ կամ GIF որպես Featherstrap ֆոն:</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Ներմուծման դեպքում դրված է պատկերի լուսավորությունից: Դուք կարող եք փոխել այն հետո:</value>
@@ -2451,7 +2451,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Ցույց տալ ֆոն ամենուր</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Օգտագործում է ֆոնը յուրաքանչյուր Voidstrap պատուհանի հետևում, ոչ միայն հիմնական:</value>
+    <value>Օգտագործում է ֆոնը յուրաքանչյուր Featherstrap պատուհանի հետևում, ոչ միայն հիմնական:</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Ձյուն</value>
@@ -2469,7 +2469,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Պատուհանների անկյուններ</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Որքան կլոր են յուրաքանչյուր Voidstrap պատուհանի անկյունները:</value>
+    <value>Որքան կլոր են յուրաքանչյուր Featherstrap պատուհանի անկյունները:</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Անկյունային կլորություն</value>
@@ -2493,13 +2493,13 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Պատուհանի ֆոն</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Ընտրեք նյութը Voidstrap պատուհանների հետևում:</value>
+    <value>Ընտրեք նյութը Featherstrap պատուհանների հետևում:</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Հավելվածի տառատեսակ</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Փոխեք ամբողջ Voidstrap-ում օգտագործվող տառատեսակը:</value>
+    <value>Փոխեք ամբողջ Featherstrap-ում օգտագործվող տառատեսակը:</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Ընտրեք տառատեսակը...</value>
@@ -2741,8 +2741,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Skybox մենեջեր</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Մեկ անգամ ընտրեք skybox: Voidstrap-ը ներբեռնում և ապահով կերպով կիրառում է այն, երբ Roblox-ը սկսվում է:</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Մեկ անգամ ընտրեք skybox: Featherstrap-ը ներբեռնում և ապահով կերպով կիրառում է այն, երբ Roblox-ը սկսվում է:</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Պատվերով skybox</value>
@@ -3264,7 +3264,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>NVIDIA FFlags-ը նախատեսված է միայն առաջադեմ օգտվողների համար</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Այս կարգավորումները փոխում են NVIDIA վարորդի պրոֆիլը, որով աշխատում է Roblox-ը: Սխալ արժեքը կարող է իջեցնել ձեր FPS-ը, ավելացնել մուտքային ուշացում, առաջացնել կակազություն, տեսողական խափանումներ կամ վթարներ և նույնիսկ կարող է դադարեցնել Roblox-ի գործարկումը: Փոփոխությունները պահվում են ձեր NVIDIA դրայվերում, ուստի դրանք մնում են Voidstrap-ը փակելուց կամ հեռացնելուց հետո:</value>
+    <value>Այս կարգավորումները փոխում են NVIDIA վարորդի պրոֆիլը, որով աշխատում է Roblox-ը: Սխալ արժեքը կարող է իջեցնել ձեր FPS-ը, ավելացնել մուտքային ուշացում, առաջացնել կակազություն, տեսողական խափանումներ կամ վթարներ և նույնիսկ կարող է դադարեցնել Roblox-ի գործարկումը: Փոփոխությունները պահվում են ձեր NVIDIA դրայվերում, ուստի դրանք մնում են Featherstrap-ը փակելուց կամ հեռացնելուց հետո:</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Դրանք չեղարկելու համար բացեք Ընդլայնված խմբագրիչը և օգտագործեք «Վերականգնել NIP»-ը, որը Roblox-ի յուրաքանչյուր NVIDIA կարգավորումը վերադարձնում է վարորդի լռելյայն: Միայն եթե դուք չեք կարող դրանք վերակայել այստեղ, թարմացրեք կամ նորից տեղադրեք ձեր NVIDIA դրայվերները՝ կանխադրվածները վերականգնելու համար:</value>
@@ -3296,8 +3296,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Մաքրող</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap-ը կհեռացնի հին տվյալները՝ տարածք խնայելու համար</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>Featherstrap-ը կհեռացնի հին տվյալները՝ տարածք խնայելու համար</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Ե՞րբ պետք է ջնջվեն ֆայլերը</value>
@@ -3317,11 +3317,11 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>Հին մատյան ֆայլերը կջնջվեն:</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap տեղեկամատյաններ</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap տեղեկամատյաններ</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Voidstrap մատյանները կջնջվեն:</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Featherstrap մատյանները կջնջվեն:</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Մաքրել Roblox քեշը</value>
@@ -3347,8 +3347,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Կրճատեք ռեսուրսները, երբ Roblox-ը կենտրոնացված չէ</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Featherstrap Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Միացնել</value>
@@ -3359,8 +3359,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Ինչին միանալ</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Ինչպես է Voidstrap-ն ընտրում իր գտած սերվերների միջև</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Ինչպես է Featherstrap-ն ընտրում իր գտած սերվերների միջև</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Հարցրեք նախքան սերվերները տեղափոխելը</value>
@@ -3377,8 +3377,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Նախընտրելի տվյալների կենտրոն</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap-ը միշտ առաջինը կփորձի սա և կվերադառնա միայն այն ժամանակ, երբ տեղ չունենա</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap-ը միշտ առաջինը կփորձի սա և կվերադառնա միայն այն ժամանակ, երբ տեղ չունենա</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Տվյալների կենտրոններ</value>
@@ -3399,7 +3399,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Ընկերոջը միանալիս պահել նրա սերվերը՝ ձեզ ավելի մոտ սերվեր տեղափոխելու փոխարեն</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Անջատեք մեկը, որպեսզի երբեք չտեղավորվեք այնտեղ: Եթե  Roblox-ը ձեզ դնում է արգելափակված տվյալների կենտրոնի մեջ, Voidstrap-ը ձեզ դուրս է հանում:</value>
+    <value>Անջատեք մեկը, որպեսզի երբեք չտեղավորվեք այնտեղ: Եթե  Roblox-ը ձեզ դնում է արգելափակված տվյալների կենտրոնի մեջ, Featherstrap-ը ձեզ դուրս է հանում:</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Որոնեք ըստ քաղաքի, տարածաշրջանի կամ երկրի</value>
@@ -3416,8 +3416,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Բաց թողնված խաղեր</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Ավելացրե՛ք դրանք այստեղ, և Voidstrap-ը սովորաբար միանում է և երբեք ձեզ չի տեղափոխում:</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Ավելացրե՛ք դրանք այստեղ, և Featherstrap-ը սովորաբար միանում է և երբեք ձեզ չի տեղափոխում:</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Որոնեք խաղ անունով կամ տեղադրեք վայրի ID</value>
@@ -3425,14 +3425,14 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Բաց թողնել</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Երբեք թույլ մի տվեք Voidstrap-ին ընտրել սերվեր այս խաղի համար</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Երբեք թույլ մի տվեք Featherstrap-ին ընտրել սերվեր այս խաղի համար</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Տեղի ID</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Թույլ տվեք Voidstrap-ին կրկին ընտրել սերվերներ այս խաղի համար</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Թույլ տվեք Featherstrap-ին կրկին ընտրել սերվերներ այս խաղի համար</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Ընդլայնված</value>
@@ -3449,14 +3449,14 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Վերամիացման սահմանաչափը</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap-ը դադարում է փորձել այս բազմաթիվ վերամիացումներից հետո, այնպես որ այն երբեք չի կարող պտտվել:</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>Featherstrap-ը դադարում է փորձել այս բազմաթիվ վերամիացումներից հետո, այնպես որ այն երբեք չի կարող պտտվել:</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Միացեք API-ին</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Որ Roblox-ը միանում է Voidstrap-ի վերջնակետին, խնդրում է սերվերի գտնվելու վայրը: Փոխեք միայն այն դեպքում, եթե միացումները դադարեն գործել:</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Որ Roblox-ը միանում է Featherstrap-ի վերջնակետին, խնդրում է սերվերի գտնվելու վայրը: Փոխեք միայն այն դեպքում, եթե միացումները դադարեն գործել:</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Ամբողջ էկրանով ռեժիմ</value>
@@ -3600,10 +3600,10 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Առանձնացրեք խմբերը ստորակետերով և ստեղները բացատներով:</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Linux-ում Snap Tap-ը տիրում է ստեղնաշարին միայն այն ժամանակ, երբ Sober-ը կենտրոնացած է և հետ է տալիս այն, երբ հեռանում եք: Sober-ը սկսվում է X11-ից, մինչդեռ Snap Tap-ը միացված է, որպեսզի Voidstrap-ը կարողանա իմանալ, թե երբ է կենտրոնացված:</value>
+    <value>Linux-ում Snap Tap-ը տիրում է ստեղնաշարին միայն այն ժամանակ, երբ Sober-ը կենտրոնացած է և հետ է տալիս այն, երբ հեռանում եք: Sober-ը սկսվում է X11-ից, մինչդեռ Snap Tap-ը միացված է, որպեսզի Featherstrap-ը կարողանա իմանալ, թե երբ է կենտրոնացված:</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>macOS-ում թույլատրեք Մատչելիության հասանելիությունը Voidstrap-ի համար: Snap Tap-ը հետևում է ձեր ստեղնաշարի դասավորությանը, փոխում է զուգակցված ստեղները միայն այն ժամանակ, երբ Roblox-ը կենտրոնացած է, և վերականգնում է նորմալ մուտքագրումը, երբ անջատում եք կամ անջատում այն:</value>
+    <value>macOS-ում թույլատրեք Մատչելիության հասանելիությունը Featherstrap-ի համար: Snap Tap-ը հետևում է ձեր ստեղնաշարի դասավորությանը, փոխում է զուգակցված ստեղները միայն այն ժամանակ, երբ Roblox-ը կենտրոնացած է, և վերականգնում է նորմալ մուտքագրումը, երբ անջատում եք կամ անջատում այն:</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Գործարկում և սկուտեղ</value>
@@ -3662,8 +3662,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Տեղադրեք Տեղադրությունը</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Տեղափոխեք այնտեղ, որտեղ տեղադրված է Voidstrap: Ավարտվելուց հետո հավելվածն ինքնաբերաբար վերագործարկվում է:</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Տեղափոխեք այնտեղ, որտեղ տեղադրված է Featherstrap: Ավարտվելուց հետո հավելվածն ինքնաբերաբար վերագործարկվում է:</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Թերթիր...</value>
@@ -3674,11 +3674,11 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Թարմացումներ փորձարկման համար, հենց որ դրանք հրապարակվեն: Սրանք ավելի քիչ փորձարկված են, քան սովորական թողարկումները և կարող են կոտրվել, այնպես որ թողեք սա, քանի դեռ չեք ցանկանում վաղ կառուցումներ:</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Գործարկեք Roblox առանց Voidstrap-ի</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Գործարկեք Roblox առանց Featherstrap-ի</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Ձեր դիտարկիչից խաղի միանալը ուղղակիորեն բացում է Roblox-ը, իսկ Voidstrap-ից մեկնարկը փակում է այն Roblox-ի մեկնարկից հետո: Overlays-ը և Voidstrap խաղի բոլոր գործառույթները դադարում են աշխատել:</value>
+    <value>Ձեր դիտարկիչից խաղի միանալը ուղղակիորեն բացում է Roblox-ը, իսկ Featherstrap-ից մեկնարկը փակում է այն Roblox-ի մեկնարկից հետո: Overlays-ը և Featherstrap խաղի բոլոր գործառույթները դադարում են աշխատել:</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Նույնականացնել</value>
@@ -3704,14 +3704,14 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Սարքավորումների արագացում</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Օգտագործում է GPU -ը՝ Voidstrap-ը ցուցադրելու համար: Անջատեք սա համատեղելիության կամ տեսահիշողության ավելի ցածր օգտագործման համար:</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Օգտագործում է GPU -ը՝ Featherstrap-ը ցուցադրելու համար: Անջատեք սա համատեղելիության կամ տեսահիշողության ավելի ցածր օգտագործման համար:</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Ցուցադրում է Voidstraps discord RPC-ն:</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Ցուցադրում է Featherstraps discord RPC-ն:</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Գործարանային վերականգնում</value>
@@ -3794,8 +3794,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Renderer backend</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Ընտրում է գրաֆիկական հետնամասը, որով նկարում է իրեն Voidstrap-ը: Ավտոմատ ընտրում է ամենաարագը, որն աջակցում է ձեր համակարգին: Սա փոխելն ուժի մեջ է մտնում հաջորդ անգամ Voidstrap-ի մեկնարկից:</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Ընտրում է գրաֆիկական հետնամասը, որով նկարում է իրեն Featherstrap-ը: Ավտոմատ ընտրում է ամենաարագը, որն աջակցում է ձեր համակարգին: Սա փոխելն ուժի մեջ է մտնում հաջորդ անգամ Featherstrap-ի մեկնարկից:</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Ծածկույթ</value>
@@ -3818,8 +3818,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Փորձարկման ծանուցում</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Ահա այսպիսի տեսք ունեն Voidstrap ծանուցումները։</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Ահա այսպիսի տեսք ունեն Featherstrap ծանուցումները։</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Ուղարկեք թեստի ծանուցում</value>
@@ -3887,8 +3887,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Ելքի արագություն</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap վերնագիր</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Featherstrap վերնագիր</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Նշանակները և դյուրանցումների հիշեցումը հետևում են Սերվերին</value>
@@ -4322,8 +4322,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Որոնման ներդիրներ</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap նիստ</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Featherstrap նիստ</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Ընկերներ այս սերվերում</value>
@@ -4532,8 +4532,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Բացեք մեկ այլ խմբագրում</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Այնտեղ պահելը անմիջապես թարմացնում է Voidstrap-ը:</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Այնտեղ պահելը անմիջապես թարմացնում է Featherstrap-ը:</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Որոնման ընտրանքներ</value>
@@ -4616,8 +4616,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Ստուդիական նիստ</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Կիրառեք Voidstrap FastFlags</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Կիրառեք Featherstrap FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Գրում է FastFlags -ը խմբագրիչից Vinegar Studio-ի կազմաձևում:</value>
@@ -4701,7 +4701,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Ավելացրեք այս խաղը ձեր գրադարանում</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Ձեր գրադարանը դատարկ է: Խաղացեք Voidstrap-ի միջոցով կամ ավելացրեք մեկը PlaceId-ով կողագոտուց:</value>
+    <value>Ձեր գրադարանը դատարկ է: Խաղացեք Featherstrap-ի միջոցով կամ ավելացրեք մեկը PlaceId-ով կողագոտուց:</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Իրադարձություններ</value>
@@ -4910,14 +4910,14 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Վերահսկում է NVIDIA SILK շրջանակի հարթեցման ինտենսիվությունը:</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Զննեք և կառավարեք Voidstrap-ի և նրա համայնքի ընդլայնումները:</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Զննեք և կառավարեք Featherstrap-ի և նրա համայնքի ընդլայնումները:</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Որոնման ընդարձակումներ</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap ակտիվներ</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Featherstrap ակտիվներ</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Վերադարձ դեպի ընդարձակումներ</value>
@@ -5063,8 +5063,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, բաց է Extensions-ում</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio փլագին, բացվում է Extensions-ում</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Featherstrap Studio փլագին, բացվում է Extensions-ում</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Փոխել տեղադրման վայրը</value>
@@ -5078,8 +5078,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Հիմնական ներդրողներ</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Մարդիկ, ովքեր հնարավոր դարձրեցին Voidstrap-ին:</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Մարդիկ, ովքեր հնարավոր դարձրեցին Featherstrap-ին:</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Սիրեք բոլորին մի նպատակով:</value>
@@ -5106,7 +5106,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Այս ծրագրաշարը պարունակում է NVIDIA կորպորացիայի կողմից տրամադրված աղբյուրի կոդը: Շրջանակների ստեղծումն օգտագործում է NVIDIA Optical Flow SDK FRUC գրադարանը աջակցվող NVIDIA GPU-ների վրա:</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Դասական վերին բարի տարբերակը վերակառուցում է համայնքի երկու ռեժիմ: 2014-ից մինչև 2015 թվականների վերին տողերի և խաղերի մենյուի նկարները և վարքագիծը գալիս են HockuTM-ի «2014 2015 Topbar and Menu (Improvised GUI)»-ից: Ժամանակակից վերին բարը թաքցնելու համար օգտագործվում է «NoGuiRBX, Hide TopBar!»: Էյնշինի կողմից։ Երկուսն էլ օգտագործվում են շնորհակալություն հայտնելով իրենց Creative Commons BY NC ND 4.0 տերմիններով, նրանց ֆայլերը ներբեռնվում են անմիջապես GameBanana-ից, այլ ոչ թե փաթեթավորված, և հեղինակներից ոչ մեկը կապված չէ Voidstrap-ի հետ:</value>
+    <value>Դասական վերին բարի տարբերակը վերակառուցում է համայնքի երկու ռեժիմ: 2014-ից մինչև 2015 թվականների վերին տողերի և խաղերի մենյուի նկարները և վարքագիծը գալիս են HockuTM-ի «2014 2015 Topbar and Menu (Improvised GUI)»-ից: Ժամանակակից վերին բարը թաքցնելու համար օգտագործվում է «NoGuiRBX, Hide TopBar!»: Էյնշինի կողմից։ Երկուսն էլ օգտագործվում են շնորհակալություն հայտնելով իրենց Creative Commons BY NC ND 4.0 տերմիններով, նրանց ֆայլերը ներբեռնվում են անմիջապես GameBanana-ից, այլ ոչ թե փաթեթավորված, և հեղինակներից ոչ մեկը կապված չէ Featherstrap-ի հետ:</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 վերին վահանակ և մենյու, հեղինակ՝ HockuTM</value>
@@ -5115,7 +5115,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Համայնքի ռեժիմներ</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Համայնքի Mods-ը թվարկում է Roblox ներկայացումները GameBanana-ից և Կլիկո-ի Mods-ից, որոնք պահպանվում են TheKliko-ի կողմից Կլիկո's modloader-ի համար: Voidstrap-ը որևէ մեկի հետ փոխկապակցված կամ հաստատված չէ: Բոլոր մոդերները, պատկերները և նկարագրությունները պատկանում են դրանց հեղինակներին, որոնք վերագրվում են յուրաքանչյուր ցուցակում: Voidstrap-ը միայն կարդում է իրենց հանրային տվյալները և երբեք որևէ բան չի վերբեռնում ձեր անունից:</value>
+    <value>Համայնքի Mods-ը թվարկում է Roblox ներկայացումները GameBanana-ից և Կլիկո-ի Mods-ից, որոնք պահպանվում են TheKliko-ի կողմից Կլիկո's modloader-ի համար: Featherstrap-ը որևէ մեկի հետ փոխկապակցված կամ հաստատված չէ: Բոլոր մոդերները, պատկերները և նկարագրությունները պատկանում են դրանց հեղինակներին, որոնք վերագրվում են յուրաքանչյուր ցուցակում: Featherstrap-ը միայն կարդում է իրենց հանրային տվյալները և երբեք որևէ բան չի վերբեռնում ձեր անունից:</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5124,7 +5124,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Մոդերի գեներատոր</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Mod գեներատոր Voidstrap-ի համար, որը ստեղծվել է Meddsam-ի և SquireDot-ի կողմից:</value>
+    <value>Mod գեներատոր Featherstrap-ի համար, որը ստեղծվել է Meddsam-ի և SquireDot-ի կողմից:</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Չե՞ք տեսնում ծածկույթները:</value>
@@ -5306,8 +5306,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Դեռ ոչ մի նորություն</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Voidstrap-ի նոր թարմացումներն ու հայտարարությունները կհայտնվեն այստեղ</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Featherstrap-ի նոր թարմացումներն ու հայտարարությունները կհայտնվեն այստեղ</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Ավելի վաղ</value>
@@ -5496,7 +5496,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Ծանուցումների բեռնում</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Շնորհակալություն բոլորին, ովքեր օգնում են պահպանել Voidstrap-ը:</value>
+    <value>Շնորհակալություն բոլորին, ովքեր օգնում են պահպանել Featherstrap-ը:</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Հատուկ մարդիկ</value>
@@ -5546,8 +5546,8 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Linux աշխատասեղանի ինտեգրում</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap-ը կավելացվի հավելվածի ցանկում և կգրանցվի Roblox հղումների համար: Կարող եք նաև գործարկիչ ստեղծել աշխատասեղանի վրա:</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap-ը կավելացվի հավելվածի ցանկում և կգրանցվի Roblox հղումների համար: Կարող եք նաև գործարկիչ ստեղծել աշխատասեղանի վրա:</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Ստեղծեք աշխատասեղանի գործարկիչ</value>
@@ -5738,7 +5738,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
     <value>Սպասում ենք արդեն ստեղծվող ռեժիմի ավարտին</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Գլխավոր էջի ֆոնին macOS-ում էկրանի ձայնագրման հասանելիություն է պետք՝ Roblox հիմնական էկրանը տեսնելու համար: Թույլատրեք Voidstrap-ին Համակարգի կարգավորումներում, Գաղտնիություն և անվտանգություն, Էկրանի ձայնագրում, այնուհետև վերագործարկեք Voidstrap-ը: Այն կարդում է միայն Roblox պատուհանը և երբեք ոչինչ չի գրանցում կամ պահպանում:</value>
+    <value>Գլխավոր էջի ֆոնին macOS-ում էկրանի ձայնագրման հասանելիություն է պետք՝ Roblox հիմնական էկրանը տեսնելու համար: Թույլատրեք Featherstrap-ին Համակարգի կարգավորումներում, Գաղտնիություն և անվտանգություն, Էկրանի ձայնագրում, այնուհետև վերագործարկեք Featherstrap-ը: Այն կարդում է միայն Roblox պատուհանը և երբեք ոչինչ չի գրանցում կամ պահպանում:</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Mod էջեր</value>
@@ -5795,7 +5795,7 @@ Roblox-ը կներբեռնվի, երբ այն առաջին անգամ գործա
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Չհաջողվեց ստեղծել դյուրանցում:
 
-Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապանակում:</value>
+Featherstrap-ը չկարողացավ գրել աշխատասեղանի թղթապանակում:</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Ստեղծված դյուրանցում՝
@@ -6530,7 +6530,7 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Տեղադրված էRosemary {0}</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Դեռ տեղադրված չէ, Voidstrap-ը տեղադրում է Rosemary, երբ գործարկում եք</value>
+    <value>Դեռ տեղադրված չէ, Featherstrap-ը տեղադրում է Rosemary, երբ գործարկում եք</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} պատրաստ է</value>
@@ -6620,7 +6620,7 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Ցույց տալ Roblox ֆավորիտները գրադարանում</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Roblox-ում ձեր նախընտրած խաղերն ավելացնում է ձեր Voidstrap գրադարանին:</value>
+    <value>Roblox-ում ձեր նախընտրած խաղերն ավելացնում է ձեր Featherstrap գրադարանին:</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Սիրված խաղի թարմացման ազդանշաններ</value>
@@ -6658,7 +6658,7 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Ձեր անձնական սերվերների բեռնում</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Մուտք գործեք Roblox Voidstrap-ում՝ ձեր անձնական սերվերները տեսնելու համար:</value>
+    <value>Մուտք գործեք Roblox Featherstrap-ում՝ ձեր անձնական սերվերները տեսնելու համար:</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox-ը չի ուղարկել ձեր անձնական սերվերները: Մի պահ նորից փորձեք:</value>
@@ -6904,7 +6904,7 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Մուտք գործեք Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Մուտք գործեք կամ ստեղծեք հաշիվ: Voidstrap-ը պահում է այն հենց որ դուք մուտք գործեք:</value>
+    <value>Մուտք գործեք կամ ստեղծեք հաշիվ: Featherstrap-ը պահում է այն հենց որ դուք մուտք գործեք:</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Մուտք գործեք</value>
@@ -7051,7 +7051,7 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Roblox-ը չհաջողվեց փակել: Փակեք այն ինքներդ և նորից փորձեք:</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Հեռացնե՞լ {0} -ը Voidstrap-ից: Ձեր Roblox հաշիվը չի ազդում:</value>
+    <value>Հեռացնե՞լ {0} -ը Featherstrap-ից: Ձեր Roblox հաշիվը չի ազդում:</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Դուրս եք եկել Roblox-ից</value>
@@ -7069,7 +7069,7 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Ոչ մեկը</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Մուտք գործեք կամ գրանցվեք Roblox պատուհանում: Voidstrap-ը պահում է հաշիվը հենց որ դուք մուտք գործեք:</value>
+    <value>Մուտք գործեք կամ գրանցվեք Roblox պատուհանում: Featherstrap-ը պահում է հաշիվը հենց որ դուք մուտք գործեք:</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Սեղմեք ստեղն, Esc-ը չեղարկվում է</value>
@@ -7114,7 +7114,7 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Կարծիքները չհաջողվեց բեռնել այս պահին:</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Մուտք գործեք Roblox Voidstrap-ում՝ փլագինները հավանելու, վերանայելու և հրապարակելու համար:</value>
+    <value>Մուտք գործեք Roblox Featherstrap-ում՝ փլագինները հավանելու, վերանայելու և հրապարակելու համար:</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Ձեր կարծիքը տեղադրվել է:</value>
@@ -7243,7 +7243,7 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Թույլ տվեք, որ ցանկացած AI հավելված, որն աջակցում է MCP-ին, կարդա և խմբագրի սա իրական ժամանակում</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Ընտրեք, թե որ AI հավելվածը միանալու Voidstrap-ին</value>
+    <value>Ընտրեք, թե որ AI հավելվածը միանալու Featherstrap-ին</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Միացված է</value>
@@ -7264,10 +7264,10 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Միացում...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Միացված է {0}-ին: Վերագործարկեք {0}-ը, որպեսզի այն բեռնի Voidstrap:</value>
+    <value>Միացված է {0}-ին: Վերագործարկեք {0}-ը, որպեսզի այն բեռնի Featherstrap:</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Չհաջողվեց միանալ {0}-ին: Դրա կազմաձևման ֆայլը կարող է վնասվել, տես Voidstrap մատյանը:</value>
+    <value>Չհաջողվեց միանալ {0}-ին: Դրա կազմաձևման ֆայլը կարող է վնասվել, տես Featherstrap մատյանը:</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Պատճենվել է կարգավորումը: Տեղադրեք այն ձեր AI հավելվածի MCP կարգավորումներում:</value>
@@ -7276,7 +7276,7 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Չհաջողվեց պատճենել սեղմատախտակին, նորից փորձեք:</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} -ն օգտագործում է Voidstrap</value>
+    <value>{0} -ն օգտագործում է Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>{0}կարդալ</value>
@@ -7306,7 +7306,7 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Չեղարկելով իր վերջին փոփոխությունը</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Voidstrap-ի ներկա վիճակը</value>
+    <value>Featherstrap-ի ներկա վիճակը</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>կարգավորումները</value>
@@ -7327,10 +7327,10 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>պահպանված հաշիվներ</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrap խնդիրներ</value>
+    <value>Featherstrap խնդիրներ</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>Voidstrap տեսքը</value>
+    <value>Featherstrap տեսքը</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>գերանները</value>
@@ -7432,345 +7432,345 @@ Voidstrap-ը չկարողացավ գրել աշխատասեղանի թղթապա
     <value>Չհաջողվեց ներմուծել պատկերակը՝ {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Միացնե՞լ Voidstrap «{0}» ռեժիմը:
+    <value>Միացնե՞լ Featherstrap «{0}» ռեժիմը:
 
 {1}
 
- Voidstrap ռեժիմները կարող են փոխել Voidstrap-ի աշխատանքը և փոխել դրա կարգավորումները: Միացրեք միայն այն ռեժիմները, որոնց վստահում եք:</value>
+ Featherstrap ռեժիմները կարող են փոխել Featherstrap-ի աշխատանքը և փոխել դրա կարգավորումները: Միացրեք միայն այն ռեժիմները, որոնց վստահում եք:</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap ռեժիմներ</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Featherstrap ռեժիմներ</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Voidstrap ոչ մի ռեժիմ դեռ չի բացել վահանակ: Մոդերը դրեք mods թղթապանակում և դրանք ինքնաբերաբար բեռնվում են:</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Featherstrap ոչ մի ռեժիմ դեռ չի բացել վահանակ: Մոդերը դրեք mods թղթապանակում և դրանք ինքնաբերաբար բեռնվում են:</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Բացեք mods պանակը</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Վերբեռնել ռեժիմները</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Տեղադրված ռեժիմներ</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Վերջին խնդիրներ</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Նոր ռեժիմ</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Ստեղծեք Voidstrap ռեժիմ</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Ստեղծեք Featherstrap ռեժիմ</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Ընտրեք ձևանմուշ, մուտքագրեք անուն և անմիջապես սկսեք հարմարեցնել Voidstrap-ը:</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Ընտրեք ձևանմուշ, մուտքագրեք անուն և անմիջապես սկսեք հարմարեցնել Featherstrap-ը:</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Սկսնակ ձևանմուշ</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Ինտերակտիվ վահանակի վահանակ</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Պատվերով կողագոտի էջ</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Հավելվածի ամբողջական թեմա և UI հարմարեցնող</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Կողային տողի դասավորությունը և պատկերակների կառավարիչը</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>FastFlag և կարգավորումների վերահսկիչ</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Խաղի նստաշրջան և գործարկման կեռիկ</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Դատարկ ռեժիմ</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Mod թղթապանակի անունը</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>փոքրատառեր և թվանշաններ</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Ստեղծել և խմբագրել</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Խմբագրել</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Կատարեք թեստեր</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Ջնջե՞լ Voidstrap ռեժիմը «{0}» և դրա բոլոր ֆայլերը:</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Ջնջե՞լ Featherstrap ռեժիմը «{0}» և դրա բոլոր ֆայլերը:</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Mod-ի խմբագիր՝ {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Պահպանել և վերաբեռնել</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Նոր ֆայլ</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>hooks/helper.ts կամ pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Ջնջել ֆայլը</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>Պահված {0}/{1} և վերաբեռնված ռեժիմներ:</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Ակտիվ ռեժիմի վահանակներ</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Բեռնված</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Անջատված</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Մուտքագրեք ՊՆ անունը՝ օգտագործելով փոքրատառեր և թվանշաններ:</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>«{0}» անունով ռեժիմն արդեն գոյություն ունի:</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Ներմուծում</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Տեղադրեք ռեժիմ.vsmod կամ.zip ֆայլից: Կարող եք նաև ֆայլը թողնել այս էջ:</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Արտահանեք այս ռեժիմը որպես.vsmod ֆայլ՝ այն համօգտագործելու համար</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Փոխել պատկերակը</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Սրբապատկեր</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>Ընտրեք.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Icon ֆայլեր (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap ռեժիմներ (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Featherstrap ռեժիմներ (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Այդ ֆայլը վավեր.ico պատկերակ չէ:</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>{0} -ը հնարավոր չէ ներմուծել՝
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>«{0}» անունով ռեժիմն արդեն տեղադրված է: Փոխարինե՞լ ներմուծվածով։</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>Չհաջողվեց արտահանել ռեժիմը՝
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Մեկ դատարկ ապակի՝ զրոյից սկսելու համար:</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Վահանակ՝ հաշվիչով և արագ նավիգացիայի կոճակներով:</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Ավելացնում է իր սեփական էջը Voidstrap կողագոտում:</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Ավելացնում է իր սեփական էջը Featherstrap կողագոտում:</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Վերագունավորում է ամբողջ հավելվածը և փոխում խոշորացումն ու պաստառները ուղիղ եթերում:</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Վերանվանում է, թաքցնում և փոխում է կողագոտու տարրերի պատկերակները:</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Փոփոխում է FastFlags և Voidstrap կարգավորումները վահանակից:</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Փոփոխում է FastFlags և Featherstrap կարգավորումները վահանակից:</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Արձագանքում է Roblox խաղին միանում և գործարկում է վայրեր:</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Ստեղծել</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Գրադարան</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Թարմացնել</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Բացեք GitHub-ում</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Գրադարանը բեռնվում է</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>Գրադարանը չհաջողվեց բեռնել՝ {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Ոչ մի ռեժիմ չի համապատասխանում ձեր որոնմանը:</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Տեղադրեք</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Թարմացնել</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Տեղադրված է</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Օգտագործվող անվանումը</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Կոնտակտներ՝ {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Աշխատում է անցանց</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Տեղադրե՞լ «{0}» {1} -ը @{2}-ի կողմից:
 
 {3}
 
-Voidstrap նախքան այն տեղադրելը ստուգում է յուրաքանչյուր ֆայլ գրադարանի հետ և հարցնում է նախքան ռեժիմը միացնելը:</value>
+Featherstrap նախքան այն տեղադրելը ստուգում է յուրաքանչյուր ֆայլ գրադարանի հետ և հարցնում է նախքան ռեժիմը միացնելը:</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>«{0}»-ը հնարավոր չէ տեղադրել.
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Մուտք գործեք GitHub-ով</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Դուրս գալ</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Դուք պատրաստվում եք դուրս գալ Voidstrap-ից (@{0}): Վստա՞հ եք, որ ցանկանում եք շարունակել:</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Դուք պատրաստվում եք դուրս գալ Featherstrap-ից (@{0}): Վստա՞հ եք, որ ցանկանում եք շարունակել:</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Մուտք գործեք GitHub -ով՝ ձեր սեփական ռեժիմները հրապարակելու համար: Մոդերների տեղադրման համար հաշիվ չի պահանջվում:</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>Հրատարակումը դեռ կարգավորված չէ այս նախագծում: Դեռևս կարող եք մոդերներ տեղադրել գրադարանից:</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Մուտք գործեք GitHub-ով</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Բացեք GitHub, մուտքագրեք այս կոդը և հաստատեք Voidstrap: Voidstrap-ը միայն խնդրում է մուտք գործել ձեր հանրային պահոցներ, որպեսզի այն կարողանա ձեզ համար բացել pull-ի հարցումները:</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Բացեք GitHub, մուտքագրեք այս կոդը և հաստատեք Featherstrap: Featherstrap-ը միայն խնդրում է մուտք գործել ձեր հանրային պահոցներ, որպեսզի այն կարողանա ձեզ համար բացել pull-ի հարցումները:</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Պատճենել կոդը</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>Բացեք GitHub-ը</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Սպասում ենք ձեզ հաստատել GitHub-ում</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>Մուտքը չաշխատեց՝ {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Հրապարակեք այս ռեժիմը Voidstrap mods գրադարանում</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Հրապարակեք այս ռեժիմը Featherstrap mods գրադարանում</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>Հրապարակեք {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap-ը վերբեռնում է այս ռեժիմը ձեր GitHub հաշվից @{0} և բացում է ձգման հարցում: Սպասարկիչը վերանայում է այն նախքան որևէ մեկը կարող է տեղադրել այն, և միայն ձեր հաշիվը կարող է թարմացնել այն ավելի ուշ:</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap-ը վերբեռնում է այս ռեժիմը ձեր GitHub հաշվից @{0} և բացում է ձգման հարցում: Սպասարկիչը վերանայում է այն նախքան որևէ մեկը կարող է տեղադրել այն, և միայն ձեր հաշիվը կարող է թարմացնել այն ավելի ուշ:</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Ստուգելով ռեժիմը</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Հրատարակչություն</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Նոր ռեժիմ, տարբերակ {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Թարմացրեք {0} -ից {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Ֆայլեր վերբեռնելու համար ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Ուղղեք դրանք հրապարակելուց առաջ</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>Գրախոսը ուշադիր կանդրադառնա</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Ինչ է փոխվել (ըստ ցանկության)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Հրապարակեք վերանայման համար</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>Ձեր ռեժիմն ուղարկվել է վերանայման: Դուք կարող եք հետևել այն ձգման խնդրանքով:</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Բացեք ձգման հարցումը</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>Հրատարակումը չաշխատեց՝ {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Հատկանշված</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Որոնեք, կամ փորձեք tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Առաջարկվում է առաջինը</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Լավագույն հանդիպում</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>Նորագույն</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Վերջերս թարմացվել է</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Անուն</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Այս Voidstrap ռեժիմները հանվել են գրադարանից և անջատվել են՝
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Այս Featherstrap ռեժիմները հանվել են գրադարանից և անջատվել են՝
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Ստուգված է</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>Պահպանողն անձամբ է ստուգել հենց այս տարբերակը</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Վստահելի հեղինակ</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Ստեղծված է հեղինակի կողմից, որին վստահում է պահպանողը</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Ստուգված չէ</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Միայն ավտոմատացված ստուգումները նայեցին այս ռեժիմին: Տեղադրեք այն միայն այն դեպքում, եթե վստահում եք հեղինակին:</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>«{0}» {1} by @{2} -ը ստուգված չէ։
 
 Մի տեղադրեք այն, քանի դեռ չեք վստահում @{2} -ին: Միայն ավտոմատացված ստուգումները նայեցին այս ռեժիմին, ոչ ոք անձամբ չի հաստատել, որ այն անվտանգ է:
@@ -7779,25 +7779,25 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
 
 , այնուամենայնիվ, տեղադրե՞լ:</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Վերադարձ դեպի գրադարան</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Կայքեր, որոնց հետ կապվում է</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Միացնել</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Անջատեք</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Տեղահանել</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Այս ռեժիմը խնդրում է օգտագործել ձեր Roblox հաշիվը: Voidstrap-ն ուղարկում է իր հարցումները Roblox-ին դրա համար, այնպես որ ՊՆ-ը երբեք չի տեսնում ձեր մուտքի թխուկը և չի կարող այն ուղարկել որևէ տեղ: Այն կարող է կարդալ միայն տեղեկատվություն, այլ ոչ թե գնել, առևտուր անել կամ փոխել կարգավորումները: Թույլ տվեք դա միայն այն դեպքում, եթե վստահում եք ռեժիմին:</value>
+    <value>Այս ռեժիմը խնդրում է օգտագործել ձեր Roblox հաշիվը: Featherstrap-ն ուղարկում է իր հարցումները Roblox-ին դրա համար, այնպես որ ՊՆ-ը երբեք չի տեսնում ձեր մուտքի թխուկը և չի կարող այն ուղարկել որևէ տեղ: Այն կարող է կարդալ միայն տեղեկատվություն, այլ ոչ թե գնել, առևտուր անել կամ փոխել կարգավորումները: Թույլ տվեք դա միայն այն դեպքում, եթե վստահում եք ռեժիմին:</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Օգտագործում է ձեր Roblox հաշիվը (միայն կարդալու, երբեք չի տեսնում ձեր մուտքը)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -7808,25 +7808,25 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
 
 {0}
 
-Համընկնող ռեժիմները կարող են կատարել Roblox նայեք կամ ձեզ տարօրինակ պահեք, բայց սա չի կարող խափանվել Voidstrap. Անջատեք դրանցից մեկը, եթե ինչ-որ բան սխալ է թվում:</value>
+Համընկնող ռեժիմները կարող են կատարել Roblox նայեք կամ ձեզ տարօրինակ պահեք, բայց սա չի կարող խափանվել Featherstrap. Անջատեք դրանցից մեկը, եթե ինչ-որ բան սխալ է թվում:</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Mod կարգավորումներ</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Ուղղման կարիք ունի</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Մաքրել խնդիրները</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap Mod կոդը</value>
+    <value>Featherstrap Mod կոդը</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Մոդի կոդ</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Զննեք և խմբագրեք ձեր Voidstrap ռեժիմների կոդը</value>
+    <value>Զննեք և խմբագրեք ձեր Featherstrap ռեժիմների կոդը</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Ֆայլ</value>
@@ -7916,13 +7916,13 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Նկարներ|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Այս ռեժիմը լրացուցիչ ուժ է պահանջում: Այն կարող է գործարկել իր սեփական կոդը Voidstrap-ի ներսում, ֆայլերը պահել իր սեփական թղթապանակում կամ բացել վեբ պատուհանները:
+    <value>Այս ռեժիմը լրացուցիչ ուժ է պահանջում: Այն կարող է գործարկել իր սեփական կոդը Featherstrap-ի ներսում, ֆայլերը պահել իր սեփական թղթապանակում կամ բացել վեբ պատուհանները:
 
- Voidstrap-ն արգելափակում է ծրագրերը, այլ թղթապանակները և ձեր Roblox մուտքը, բայց ոչ մի պաշտպանություն կատարյալ չէ: Շարունակեք միայն, եթե լիովին վստահում եք, թե ով է ստեղծել այս ռեժիմը: Ձեզ նորից կհարցնեն, երբ ռեժիմը փոխվի:
+ Featherstrap-ն արգելափակում է ծրագրերը, այլ թղթապանակները և ձեր Roblox մուտքը, բայց ոչ մի պաշտպանություն կատարյալ չէ: Շարունակեք միայն, եթե լիովին վստահում եք, թե ով է ստեղծել այս ռեժիմը: Ձեզ նորից կհարցնեն, երբ ռեժիմը փոխվի:
 
 Թույլատրե՞լ:</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Հզոր ռեժիմ</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8107,7 +8107,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Հերթ</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit-ը Voidstrap-ի ալֆա ընդլայնում է, և դրա վրա դեռ աշխատանք է տարվում։</value>
+    <value>Void Edit-ը Featherstrap-ի ալֆա ընդլայնում է, և դրա վրա դեռ աշխատանք է տարվում։</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Բացել ձայնագրությունները Void Edit-ում</value>
@@ -8329,7 +8329,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Խաղացեք այս խաղը նախքան այն գնահատելը</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Մուտք գործեք ձեր Roblox հաշիվ Voidstrap-ում՝ քվեարկելու համար</value>
+    <value>Մուտք գործեք ձեր Roblox հաշիվ Featherstrap-ում՝ քվեարկելու համար</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Տեղափոխել ամենաներքև</value>
@@ -8467,10 +8467,10 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Ընտրեք {0} կարգավորումները</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>{2} հավելվածից ներմուծվեց {0} կարգավորում և {1} FastFlags։ {3} կարգավորում համապատասխան Voidstrap կարգավորում չուներ։</value>
+    <value>{2} հավելվածից ներմուծվեց {0} կարգավորում և {1} FastFlags։ {3} կարգավորում համապատասխան Featherstrap կարգավորում չուներ։</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Այս կարգավորումները կկիրառվեն Voidstrap ը տեղադրելիս։</value>
+    <value>Այս կարգավորումները կկիրառվեն Featherstrap ը տեղադրելիս։</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Չհաջողվեց ներմուծել կարգավորումները՝ {0}</value>
@@ -8499,7 +8499,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Իմանալ ավելին</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Հետևեք Voidstrap-ին, ստացեք օգնություն և աջակցեք նախագծին։</value>
+    <value>Հետևեք Featherstrap-ին, ստացեք օգնություն և աջակցեք նախագծին։</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Ընկերներ</value>
@@ -8577,7 +8577,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Ցույց տալու համար ընկերներ չկան</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Մուտք գործեք Roblox Voidstrap-ում՝ ձեր ընկերներին տեսնելու համար</value>
+    <value>Մուտք գործեք Roblox Featherstrap-ում՝ ձեր ընկերներին տեսնելու համար</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox-ը չպատասխանեց, մի պահ նորից փորձեք</value>
@@ -8720,22 +8720,22 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Չհաջողվեց բեռնել կրկնարտադրման բուֆերը</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Ձեր ձայնը հնարավոր չեղավ ստուգել։ VPN, պրոքսի կամ հոսթինգի ցանցերից ձայները չեն ընդունվում։</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Այս պահին չափազանց շատ ձայներ կան, փորձեք կրկին մի քանի րոպեից։</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Փոփոխությունների մատյան</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Մոդի տեղեկություններ</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Վստահություն</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>հեղինակ՝ {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -8745,7 +8745,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Միանալիս օգտագործել խաղի պատկերակը</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Գործարկման պատուհանում Voidstrap-ի պատկերակի փոխարեն ցույց տալ այն խաղի պատկերակը, որին միանում եք։</value>
+    <value>Գործարկման պատուհանում Featherstrap-ի պատկերակի փոխարեն ցույց տալ այն խաղի պատկերակը, որին միանում եք։</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Թաքցնել լիաէկրան վերնագրի տողը</value>
@@ -8769,14 +8769,14 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Ձեր FastFlags-ն ստիպում է Roblox-ին նախընտրել Vulkan-ն, բայց Roblox VR-ն աշխատում է միայն DirectX 11-ի հետ: Միևնույն է գործարկե՞լ VR-ով:</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap-ը տեղադրում է SteamVR-ը Steam-ից և գործարկում է Roblox-ը ձեր ականջակալում, սակայն Voidstrap-ի որոշ գործառույթներ չեն կարող հասնել SteamVR-ին.
+    <value>Featherstrap-ը տեղադրում է SteamVR-ը Steam-ից և գործարկում է Roblox-ը ձեր ականջակալում, սակայն Featherstrap-ի որոշ գործառույթներ չեն կարող հասնել SteamVR-ին.
 
 • Ծածկույթները, ինչպիսիք են FPS հաշվիչը, խաչմերուկը, ստեղնաշարերը և սերվերի տվյալները, չեն ցուցադրվում ականջակալի ներսում
 • RiShade-ը և այլ շեյդերները չեն կիրառվում VR-ում
 • Կրկնակի շարժումը, Snap Tap-ն և վիրտուալ կարգավորիչը չեն աշխատում VR կարգավորիչների հետ
 • Վերնագրի գծի պահակը, պատուհանի ճշգրտումները և ամբողջ էկրանի ընտրանքները ազդում են միայն աշխատասեղանի հայելու վրա
 • FPS ապակողպումը չի կիրառվում, ձեր ականջակալը սահմանում է կադրերի արագությունը
-• SteamVR կարգավորումները, թարմացումները և սեփական ծածկույթները կառավարվում են Steam-ի, այլ ոչ թե Voidstrap-ի կողմից
+• SteamVR կարգավորումները, թարմացումները և սեփական ծածկույթները կառավարվում են Steam-ի, այլ ոչ թե Featherstrap-ի կողմից
 
 Տեղադրե՞լ SteamVR-ը հիմա:</value>
   </data>
@@ -9024,13 +9024,13 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>FRM որակի մակարդակի պարտադրումը կարող է որոշ խաղերում տեսողական խնդիրներ առաջացնել։ Օգտագործեք զգուշությամբ։</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Voidstrap պատուհանի վարքագիծը</value>
+    <value>Featherstrap պատուհանի վարքագիծը</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Roblox-ը գործարկելուց հետո Voidstrap-ը բաց պահել</value>
+    <value>Roblox-ը գործարկելուց հետո Featherstrap-ը բաց պահել</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Վերաբացել Voidstrap-ը Roblox-ը փակելուց հետո</value>
+    <value>Վերաբացել Featherstrap-ը Roblox-ը փակելուց հետո</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU GPL լիցենզիա 3.0</value>
@@ -9168,7 +9168,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Միացնել Roblox հապտիկ արձագանքը</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox-ը և Voidstrap-ը կարող են վերագրել միմյանց վերահսկիչի կարծիքը, երբ երկուսն էլ միացված են:</value>
+    <value>Roblox-ը և Featherstrap-ը կարող են վերագրել միմյանց վերահսկիչի կարծիքը, երբ երկուսն էլ միացված են:</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Կարգավորեք կարգավորիչի թրթռումը և հարմարվողական ձգանները:</value>
@@ -9186,7 +9186,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Բեռնումը կարող է երկար տևել</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Բաց պահեք Voidstrap-ը, երբ Roblox-ը գործարկվի, նորից բացեք այն Գլխավոր էջում, երբ Roblox-ը փակվի, կամ արեք երկուսն էլ:</value>
+    <value>Բաց պահեք Featherstrap-ը, երբ Roblox-ը գործարկվի, նորից բացեք այն Գլխավոր էջում, երբ Roblox-ը փակվի, կամ արեք երկուսն էլ:</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Գեներալ</value>
@@ -9405,7 +9405,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Անսահմանափակ</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap բարձր արդյունավետության շարժիչ (զրո որակի կորուստ)</value>
+    <value>Featherstrap բարձր արդյունավետության շարժիչ (զրո որակի կորուստ)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Միացնել բարձր արդյունավետության շարժիչը</value>
@@ -9432,7 +9432,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Օգտագործում է Mailbox-ի եռակի բուֆերավորումը առանց VSync-ի խցանման և սահմանափակում է NVIDIA-ի նախնական ցուցադրված շրջանակի հերթը մինչև 1 կադր:</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux նստաշրջան և ցուցադրում</value>
+    <value>Featherstrap Linux նստաշրջան և ցուցադրում</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Ընտրովի հրամանի նախածանց, ինչպիսին է mangohud կամ gamemoderun, տեղադրված է Mocktail-ի դիմաց գործարկման ժամանակ:</value>
@@ -9462,7 +9462,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Անմիջապես</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap-ը չկարողացավ ավարտել տեղադրումը այս վայրում:{0}
+    <value>Featherstrap-ը չկարողացավ ավարտել տեղադրումը այս վայրում:{0}
 
 Ընտրեք մեկ այլ պանակ և նորից փորձեք:</value>
   </data>
@@ -9551,16 +9551,16 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Sober-ը չհաջողվեց հեռացնել</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Ձեր Steam գրադարանում Roblox և Voidstrap ավելացնելու համար անցեք Desktop Mode-ին, Steam-ը պետք է մի պահ փակվի, մինչ իր գրադարանը թարմացվի:</value>
+    <value>Ձեր Steam գրադարանում Roblox և Featherstrap ավելացնելու համար անցեք Desktop Mode-ին, Steam-ը պետք է մի պահ փակվի, մինչ իր գրադարանը թարմացվի:</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Ավելացնում է Roblox և Voidstrap ձեր Steam գրադարանին գեղարվեստական ​​գործերով, որպեսզի դրանք բացվեն Game Mode-ից SteamOS-ում և Steam Deck-ում:</value>
+    <value>Ավելացնում է Roblox և Featherstrap ձեր Steam գրադարանին գեղարվեստական ​​գործերով, որպեսզի դրանք բացվեն Game Mode-ից SteamOS-ում և Steam Deck-ում:</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Մատչելիության հասանելիությունը պատրաստ է: Snap Tap-ը փոխում է միայն զուգակցված ստեղները, երբ Roblox-ը կենտրոնացված է:</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Միացրեք Voidstrap-ը Համակարգի կարգավորումներում, Գաղտնիություն և անվտանգություն, Մատչելիություն: Վերադարձեք այստեղ և միացրեք Snap Tap-ը՝ մուտքի թույլտվությունից հետո:</value>
+    <value>Միացրեք Featherstrap-ը Համակարգի կարգավորումներում, Գաղտնիություն և անվտանգություն, Մատչելիություն: Վերադարձեք այստեղ և միացրեք Snap Tap-ը՝ մուտքի թույլտվությունից հետո:</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Թույլ տվեք մեկ անգամ մուտք գործել, որպեսզի Snap Tap-ը կարողանա տիրել ստեղնաշարին, մինչ Roblox-ը կենտրոնացած է:</value>
@@ -10005,7 +10005,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Ընտրեք ֆոնային պատկեր</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Ընտրեք Voidstrap-ի տեղադրման նոր վայր</value>
+    <value>Ընտրեք Featherstrap-ի տեղադրման նոր վայր</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Մոդերի բեռնում {0}-ից</value>
@@ -10059,7 +10059,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Տեղափոխվում է</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Գտեք ձեր VoidstrapClient թղթապանակը</value>
+    <value>Գտեք ձեր FeatherstrapClient թղթապանակը</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Ընտրեք Rojo նախագծի թղթապանակ</value>
@@ -10067,8 +10067,8 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Ընտրեք ջրի անիմացիայի պատկերներ</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Voidstrap-ը մեկնարկվում է</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Featherstrap-ը մեկնարկվում է</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Ընտրեք հատուկ մահվան ձայն</value>
@@ -10239,7 +10239,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>ReShade-ը միանում է Roblox-ի Vulkan ռենդերի անցումներին և վերցնում խորության բուֆերը swapchain պատկերների հետ, այնպես որ խորության էֆեկտներն աշխատում են առանց Roblox-ի շեյդերները փոխելու։</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap-ը ներբեռնում է ReShade-ի պաշտոնական շեյդերների փաթեթը առաջին միացման ժամանակ։ Ընտրեք էֆեկտները ներքևում, դրանք կկիրառվեն Roblox-ի հաջորդ գործարկման ժամանակ։ Խաղում սեղմեք Home՝ ReShade-ի ընտրացանկը բացելու համար, և Scroll Lock՝ էֆեկտները միացնելու կամ անջատելու համար։</value>
+    <value>Featherstrap-ը ներբեռնում է ReShade-ի պաշտոնական շեյդերների փաթեթը առաջին միացման ժամանակ։ Ընտրեք էֆեկտները ներքևում, դրանք կկիրառվեն Roblox-ի հաջորդ գործարկման ժամանակ։ Խաղում սեղմեք Home՝ ReShade-ի ընտրացանկը բացելու համար, և Scroll Lock՝ էֆեկտները միացնելու կամ անջատելու համար։</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Խորության գրանցում</value>
@@ -10362,10 +10362,10 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Ամբողջ էկրանով</value>
   </data>
   <data name="Ui.Home.Wrapped2026" xml:space="preserve">
-    <value>Voidstrap փաթաթված {0}</value>
+    <value>Featherstrap փաթաթված {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap փաթաթված {0}</value>
+    <value>Featherstrap փաթաթված {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Մուտք գործեք Roblox կամ մուտքագրեք օգտվողի անուն՝ ձեր {0} Wrapped-ը ստեղծելու համար:</value>
@@ -10404,10 +10404,10 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Կրկնել</value>
   </data>
   <data name="Ui.Wrapped.Brand" xml:space="preserve">
-    <value>VOIDSTRAP Փաթաթված</value>
+    <value>Featherstrap Փաթաթված</value>
   </data>
   <data name="Ui.Wrapped.BrandWithYear" xml:space="preserve">
-    <value>VOIDSTRAP Փաթաթված {0}</value>
+    <value>Featherstrap Փաթաթված {0}</value>
   </data>
   <data name="Ui.Wrapped.ConnectTitle" xml:space="preserve">
     <value>Միացրեք Roblox հաշիվը</value>
@@ -10710,7 +10710,7 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>ՁԵՐ {0}-ը</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>Ձեր {0} Voidstrap-ի և Roblox-ի լուսանկարը:</value>
+    <value>Ձեր {0} Featherstrap-ի և Roblox-ի լուսանկարը:</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>ՓԱԹԵՐՎԱԾ</value>
@@ -10734,10 +10734,10 @@ Voidstrap նախքան այն տեղադրելը ստուգում է յուրա�
     <value>Հաշվի գործողություններ</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Հեռացնել Voidstrap-ից</value>
+    <value>Հեռացնել Featherstrap-ից</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Սա կջնջի պահպանված մուտքը Voidstrap-ից: Ձեր Roblox հաշիվը չի փոխվել:</value>
+    <value>Սա կջնջի պահպանված մուտքը Featherstrap-ից: Ձեր Roblox հաշիվը չի փոխվել:</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Գործարքներ</value>

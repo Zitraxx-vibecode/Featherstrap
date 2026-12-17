@@ -359,7 +359,7 @@ public partial class Bootstrapper
     {
         if (!string.IsNullOrEmpty(message) && message.Contains("{product}"))
         {
-            message = message.Replace("{product}", "Voidstrap");
+            message = message.Replace("{product}", "Featherstrap");
         }
         if (App.LaunchSettings.MatchmakerRejoinFlag.Active)
         {
@@ -591,11 +591,11 @@ public partial class Bootstrapper
         bool mutexExists = false;
         try
         {
-            if (Mutex.TryOpenExisting("Voidstrap-Bootstrapper", out Mutex? existing))
+            if (Mutex.TryOpenExisting("Featherstrap-Bootstrapper", out Mutex? existing))
             {
                 using (existing)
                 {
-                    App.Logger.WriteLine(LOG_IDENT, "Voidstrap-Bootstrapper mutex exists, waiting...");
+                    App.Logger.WriteLine(LOG_IDENT, "Featherstrap-Bootstrapper mutex exists, waiting...");
                     SetStatus(Strings.Bootstrapper_Status_WaitingOtherInstances);
                     mutexExists = true;
                 }
@@ -605,7 +605,7 @@ public partial class Bootstrapper
         {
             App.Logger.WriteLine(LOG_IDENT, $"Unexpected error checking mutex: {value}");
         }
-        await using AsyncMutex mutex = new(initiallyOwned: false, "Voidstrap-Bootstrapper");
+        await using AsyncMutex mutex = new(initiallyOwned: false, "Featherstrap-Bootstrapper");
         await mutex.AcquireAsync(_cancelTokenSource.Token);
         _mutex = mutex;
         if (mutexExists)
@@ -724,14 +724,7 @@ public partial class Bootstrapper
             else if (!_noConnection)
                 await ApplyModifications();
         }
-        if (IsStudioLaunch)
-        {
-            WindowsRegistry.RegisterStudio();
-        }
-        else
-        {
-            WindowsRegistry.RegisterPlayer();
-        }
+        
         await mutex.ReleaseAsync();
         if (!App.LaunchSettings.NoLaunchFlag.Active && !InstallOnly && !_cancelTokenSource.IsCancellationRequested)
         {

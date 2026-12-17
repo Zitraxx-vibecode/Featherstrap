@@ -580,14 +580,7 @@ public partial class Bootstrapper
         try
         {
             bool flag = File.Exists(Path.Combine(_latestVersionDirectory, "eurotrucks2.exe"));
-            if (App.Settings.Prop.RenameClientToEuroTrucks2 && !flag)
-            {
-                File.Move(
-                    Path.Combine(_latestVersionDirectory, "RobloxPlayerBeta.exe"),
-                    Path.Combine(_latestVersionDirectory, "eurotrucks2.exe")
-                );
-            }
-            else if (!App.Settings.Prop.RenameClientToEuroTrucks2 && flag)
+            if (flag && !File.Exists(Path.Combine(_latestVersionDirectory, "RobloxPlayerBeta.exe")))
             {
                 File.Move(
                     Path.Combine(_latestVersionDirectory, "eurotrucks2.exe"),

@@ -9,19 +9,19 @@
 		<Nullable>enable</Nullable>
 		<UseWPF>true</UseWPF>
 		<UseWindowsForms>True</UseWindowsForms>
-		<ApplicationIcon>favicon (1).ico</ApplicationIcon>
+		<ApplicationIcon>Featherstrap.ico</ApplicationIcon>
 		<ApplicationManifest>app.manifest</ApplicationManifest>
 		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
 		<RootNamespace>Voidstrap</RootNamespace>
 		<IncludePackageReferencesDuringMarkupCompilation>true</IncludePackageReferencesDuringMarkupCompilation>
 
-		<AssemblyName>Voidstrap</AssemblyName>
-		<AssemblyTitle>Voidstrap</AssemblyTitle>
-		<Product>Voidstrap</Product>
-		<Description>An alternative launcher for Roblox that provides advanced customization, performance tweaks, custom themes, mod management, and rich presence integration.</Description>
-		<Company>Voidstrap</Company>
-		<Authors>Voidstrap Contributors</Authors>
-		<Copyright>Copyright (c) Voidstrap Contributors. Licensed under MIT.</Copyright>
+		<AssemblyName>Featherstrap</AssemblyName>
+		<AssemblyTitle>Featherstrap</AssemblyTitle>
+		<Product>Featherstrap</Product>
+		<Description>Lightweight performance launcher for Roblox.</Description>
+		<Company>Featherstrap Contributors</Company>
+		<Authors>Featherstrap Contributors</Authors>
+		<Copyright>Copyright (c) Featherstrap Contributors. Licensed under MIT.</Copyright>
 		<PackageProjectUrl>https://github.com/KloBraticc/Voidstrap</PackageProjectUrl>
 		<RepositoryUrl>https://github.com/KloBraticc/Voidstrap</RepositoryUrl>
 		<PackageLicenseExpression>MIT</PackageLicenseExpression>
@@ -101,7 +101,7 @@
 	</ItemGroup>
 
 	<ItemGroup>
-		<Resource Include="Voidstrap.ico" />
+		<Resource Include="Featherstrap.ico" />
 		<Resource Include="Resources\Checkmark.ico" />
 		<Resource Include="Resources\CrossMark.ico" />
 		<Resource Include="Resources\Erik.png" />

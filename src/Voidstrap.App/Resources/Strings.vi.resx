@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap không thể xóa tuyến AssetWarp còn sót lại khỏi tệp hosts của Windows. Roblox sẽ không thể tải texture hoặc các tài nguyên khác cho đến khi tuyến này được xóa. Hãy chạy Voidstrap với quyền quản trị viên để dọn dẹp.</value>
+    <value>Featherstrap không thể xóa tuyến AssetWarp còn sót lại khỏi tệp hosts của Windows. Roblox sẽ không thể tải texture hoặc các tài nguyên khác cho đến khi tuyến này được xóa. Hãy chạy Featherstrap với quyền quản trị viên để dọn dẹp.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox đã vá Fleasion và AssetWarp nên chúng không còn hoạt động nữa. Voidstrap hiện đang xóa mọi thứ AssetWarp để lại trên hệ thống của bạn, bao gồm cấu hình, bộ nhớ đệm và chứng chỉ bảo mật của nó.
+    <value>Roblox đã vá Fleasion và AssetWarp nên chúng không còn hoạt động nữa. Featherstrap hiện đang xóa mọi thứ AssetWarp để lại trên hệ thống của bạn, bao gồm cấu hình, bộ nhớ đệm và chứng chỉ bảo mật của nó.
 
 Tiếp theo, Windows sẽ yêu cầu bạn xác nhận việc xóa chứng chỉ. Hãy nhấn Yes để hoàn tất việc dọn dẹp để Roblox tiếp tục chạy bình thường.</value>
   </data>
@@ -129,10 +129,10 @@ Tiếp theo, Windows sẽ yêu cầu bạn xác nhận việc xóa chứng chỉ
     <value>Tiến trình Roblox hiện tại đang chạy, và việc khởi động tiến trình Roblox khác sẽ đóng nó. Bạn có chắc chắn muốn tiếp tục khởi động không?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Bạn phải cài đặt Voidstrap trước khi gỡ cài đặt nó.</value>
+    <value>Bạn phải cài đặt Featherstrap trước khi gỡ cài đặt nó.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap không có đủ dung lượng ổ cứng để tải và cài đặt Roblox. Hãy giải phóng dung lượng và thử lại.</value>
+    <value>Featherstrap không có đủ dung lượng ổ cứng để tải và cài đặt Roblox. Hãy giải phóng dung lượng và thử lại.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
     <value>Đang áp dụng những chỉnh sửa cho Roblox...</value>
@@ -319,10 +319,10 @@ Tiếp theo, Windows sẽ yêu cầu bạn xác nhận việc xóa chứng chỉ
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap đã được gỡ cài đặt thành công</value>
+    <value>Featherstrap đã được gỡ cài đặt thành công</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Bạn phải tắt Roblox trước khi gỡ cài đặt Voidstrap. Bạn có muốn đóng Roblox ngay bây giờ không?</value>
+    <value>Bạn phải tắt Roblox trước khi gỡ cài đặt Featherstrap. Bạn có muốn đóng Roblox ngay bây giờ không?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox yêu cầu sử dụng các thành phần của Windows Media Foundation. Có vẻ như bạn đang thiếu chúng, có thể là do bạn đang sử dụng phiên bản N của Windows. Vui lòng cài đặt chúng trước, sau đó khởi chạy Roblox.</value>
@@ -464,7 +464,7 @@ Tiếp theo, Windows sẽ yêu cầu bạn xác nhận việc xóa chứng chỉ
     <value>Không thể tham gia máy chủ đó</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Đăng nhập tại Cài đặt &gt; Server Matchmaker để Voidstrap có thể tìm vị trí của từng máy chủ</value>
+    <value>Đăng nhập tại Cài đặt &gt; Server Matchmaker để Featherstrap có thể tìm vị trí của từng máy chủ</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Không thể xác định vị trí của bạn nên không thể sắp xếp máy chủ theo ping</value>
@@ -533,22 +533,22 @@ Tiếp theo, Windows sẽ yêu cầu bạn xác nhận việc xóa chứng chỉ
     <value>Lỗi kết nối</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap không thể kết nối tới {0}</value>
+    <value>Featherstrap không thể kết nối tới {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Sao chép dữ liệu log</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Một trường hợp ngoại lệ đã xảy ra khi đang chạy Voidstrap</value>
+    <value>Một trường hợp ngoại lệ đã xảy ra khi đang chạy Featherstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Hãy xem qua [Voidstrap Wiki]({0}) trước để xem nếu vấn đề này đã được khắc phục chưa
+    <value>Hãy xem qua [Featherstrap Wiki]({0}) trước để xem nếu vấn đề này đã được khắc phục chưa
 
 Nếu chưa, xin hay báo cáo lỗi này qua [GitHub issue]({1}) với bản copy của tệp log vừa được tạo.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Lỗi ngoại lệ Voidstrap</value>
+    <value>Lỗi ngoại lệ Featherstrap</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Tuỳ chỉnh</value>
@@ -563,10 +563,10 @@ Nếu chưa, xin hay báo cáo lỗi này qua [GitHub issue]({1}) với bản co
     <value>Giả lập Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Cổ điển)</value>
+    <value>Featherstrap (Cổ điển)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Xuyên thấu)</value>
+    <value>Featherstrap (Xuyên thấu)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Legacy (2008-2011)</value>
@@ -650,10 +650,10 @@ Nếu chưa, xin hay báo cáo lỗi này qua [GitHub issue]({1}) với bản co
     <value>Sáng</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap đã được nâng cấp lên phiên bản mới</value>
+    <value>Featherstrap đã được nâng cấp lên phiên bản mới</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Phiên bản Voidstrap bạn đã mở khác với phiên bản đã cài đặt hiện tại.
+    <value>Phiên bản Featherstrap bạn đã mở khác với phiên bản đã cài đặt hiện tại.
 Bạn có muốn nâng cấp phiên bản đã cài đặt không?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -709,7 +709,7 @@ Bạn có muốn nâng cấp phiên bản đã cài đặt không?</value>
     <value>Hãy nhớ rằng tất cả những sửa đổi của bạn sẽ không lập tức được áp dụng cho đến khi bạn đóng tất cả các tiến trình Roblox đang chạy hiện tại.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap đang hoạt động</value>
+    <value>Featherstrap đang hoạt động</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Trình khởi động</value>
@@ -730,7 +730,7 @@ Bạn có muốn nâng cấp phiên bản đã cài đặt không?</value>
     <value>Tiêu đề</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Chỉnh sửa giao diện của Voidstrap.</value>
+    <value>Chỉnh sửa giao diện của Featherstrap.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Giao diện chung</value>
@@ -748,10 +748,10 @@ Bạn có muốn nâng cấp phiên bản đã cài đặt không?</value>
     <value>Giao diện</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap sẽ tự động kiểm tra và cập nhật khi chạy Roblox.</value>
+    <value>Featherstrap sẽ tự động kiểm tra và cập nhật khi chạy Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Tự động cập nhật Voidstrap</value>
+    <value>Tự động cập nhật Featherstrap</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Ngăn chặn việc tắt trò chơi hiện tại khi bạn vô tình khởi động trò chơi khác.</value>
@@ -760,7 +760,7 @@ Bạn có muốn nâng cấp phiên bản đã cài đặt không?</value>
     <value>Hiển thị thông báo xác nhận khi mở một tiến trình Roblox khác</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Tùy chỉnh Voidstrap sẽ làm gì khi khởi động Roblox.</value>
+    <value>Tùy chỉnh Featherstrap sẽ làm gì khi khởi động Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox sẽ cài đặt lại vào lần khởi động tiếp theo.</value>
@@ -839,10 +839,10 @@ Thông tin thêm:
     <value>Các tệp biểu tượng</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap không thể được cài đặt ở đây. Vui lòng chọn một vị trí khác, hoặc sử dụng vị trí mặc định bằng cách nhấp vào nút đặt lại.</value>
+    <value>Featherstrap không thể được cài đặt ở đây. Vui lòng chọn một vị trí khác, hoặc sử dụng vị trí mặc định bằng cách nhấp vào nút đặt lại.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Thư mục bạn chọn cài đặt Voidstrap đã tồn tại và KHÔNG trống rỗng. Chúng tôi đặc biệt khuyến khích cài đặt Voidstrap vào thư mục độc lập của riêng nó.
+    <value>Thư mục bạn chọn cài đặt Featherstrap đã tồn tại và KHÔNG trống rỗng. Chúng tôi đặc biệt khuyến khích cài đặt Featherstrap vào thư mục độc lập của riêng nó.
 
 Đề xuất thay đổi sang vị trí như này:
 {0}
@@ -855,7 +855,7 @@ Chọn 'Không' sẽ bỏ qua cảnh báo này và tiếp tục cài đặt.</va
     <value>Bạn phải chọn địa điểm cài đặt</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap không có quyền ghi vào vị trí cài đặt mà bạn đã chọn. Vui lòng chọn địa điểm khác.</value>
+    <value>Featherstrap không có quyền ghi vào vị trí cài đặt mà bạn đã chọn. Vui lòng chọn địa điểm khác.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Theo dõi hoạt động</value>
@@ -906,7 +906,7 @@ Chọn 'Không' sẽ bỏ qua cảnh báo này và tiếp tục cài đặt.</va
     <value>Không thoát ra màn hình chính của Roblox</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Cho phép Voidstrap phát hiện bạn đang chơi trò Roblox gì. Một vài chức năng yêu cầu tính năng này.</value>
+    <value>Cho phép Featherstrap phát hiện bạn đang chơi trò Roblox gì. Một vài chức năng yêu cầu tính năng này.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Bật theo dõi hoạt động</value>
@@ -988,7 +988,7 @@ Chọn 'Không' sẽ bỏ qua cảnh báo này và tiếp tục cài đặt.</va
     <value>Các chỉnh sửa đã được lưu!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Cài Đặt Voidstrap</value>
+    <value>Cài Đặt Featherstrap</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Chọn ngôn ngữ ưa thích</value>
@@ -1013,7 +1013,7 @@ Một số văn bản có thể chưa được dịch sang ngôn ngữ bạn ch�
     <value>Ngôn ngữ tự động dịch</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Dịch toàn bộ giao diện Voidstrap sang bất kỳ ngôn ngữ nào. Bản dịch có sẵn được dùng trước, phần văn bản còn lại được dịch trực tiếp.</value>
+    <value>Dịch toàn bộ giao diện Featherstrap sang bất kỳ ngôn ngữ nào. Bản dịch có sẵn được dùng trước, phần văn bản còn lại được dịch trực tiếp.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (Phiên bản 4 + Giao diện người dùng mới)</value>
@@ -1022,7 +1022,7 @@ Một số văn bản có thể chưa được dịch sang ngôn ngữ bạn ch�
     <value>Kết xuất và chất lượng</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Cho phép Voidstrap quản lý Fast Flag</value>
+    <value>Cho phép Featherstrap quản lý Fast Flag</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Tắt tính năng này sẽ ngăn bất kỳ cài đặt nào ở đây được áp dụng vào Roblox.</value>
@@ -1053,7 +1053,7 @@ Một số văn bản có thể chưa được dịch sang ngôn ngữ bạn ch�
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Tệp log mới sẽ không được tạo cho lần khởi chạy này vì Voidstrap không thể ghi vào thư mục tại '{0}'</value>
+    <value>Tệp log mới sẽ không được tạo cho lần khởi chạy này vì Featherstrap không thể ghi vào thư mục tại '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Mặc định</value>
@@ -1065,7 +1065,7 @@ Một số văn bản có thể chưa được dịch sang ngôn ngữ bạn ch�
     <value>Mặc định hệ thống</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Trình cài đặt Voidstrap</value>
+    <value>Trình cài đặt Featherstrap</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Chào mừng</value>
@@ -1084,9 +1084,9 @@ Một số văn bản có thể chưa được dịch sang ngôn ngữ bạn ch�
     <value>Tiếp theo</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Cảm ơn bạn đã tải Voidstrap.
+    <value>Cảm ơn bạn đã tải Featherstrap.
 
-Quá trình cài đặt sẽ nhanh và đơn giản, sau đó bạn có thể cấu hình mọi cài đặt của Voidstrap.</value>
+Quá trình cài đặt sẽ nhanh và đơn giản, sau đó bạn có thể cấu hình mọi cài đặt của Featherstrap.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1108,16 +1108,16 @@ Quá trình cài đặt sẽ nhanh và đơn giản, sau đó bạn có thể c�
     <value>Biểu tượng Start Menu</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Đã cài đặt Voidstrap!
+    <value>Đã cài đặt Featherstrap!
 
-Roblox sẽ được cài đặt khi bạn khởi chạy nó bằng Voidstrap lần đầu tiên. Trước đó, bạn có thể muốn điều chỉnh cài đặt của Voidstrap.
+Roblox sẽ được cài đặt khi bạn khởi chạy nó bằng Featherstrap lần đầu tiên. Trước đó, bạn có thể muốn điều chỉnh cài đặt của Featherstrap.
 
-Đừng dùng lối tắt "Roblox Player", vì Voidstrap sẽ không chạy với nó. Nếu Voidstrap không xuất hiện khi khởi chạy từ trang web, hãy mở Roblox bằng Voidstrap một lần từ màn hình nền để khắc phục.
+Đừng dùng lối tắt "Roblox Player", vì Featherstrap sẽ không chạy với nó. Nếu Featherstrap không xuất hiện khi khởi chạy từ trang web, hãy mở Roblox bằng Featherstrap một lần từ màn hình nền để khắc phục.
 
 Bạn muốn làm gì?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Cấu hình cài đặt Voidstrap</value>
+    <value>Cấu hình cài đặt Featherstrap</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Chỉnh sửa tất cả những tính năng được cung cấp</value>
@@ -1129,10 +1129,10 @@ Bạn muốn làm gì?</value>
     <value>Sẽ đưa bạn đến ứng dụng màn hình nền một khi tất cả đã xong</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Gỡ cài đặt Voidstrap</value>
+    <value>Gỡ cài đặt Featherstrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Gỡ cài đặt Voidstrap sẽ xóa nó khỏi hệ thống và khôi phục trình khởi chạy Roblox mặc định nếu vẫn còn được cài đặt.
+    <value>Gỡ cài đặt Featherstrap sẽ xóa nó khỏi hệ thống và khôi phục trình khởi chạy Roblox mặc định nếu vẫn còn được cài đặt.
 
 Mọi thứ đang bị khóa hoặc đang được sử dụng sẽ tự động được dọn dẹp ngay khi được giải phóng.</value>
   </data>
@@ -1140,7 +1140,7 @@ Mọi thứ đang bị khóa hoặc đang được sử dụng sẽ tự động
     <value>Giữ lại các cài đặt và mod của tôi</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Chúng sẽ được giữ lại nơi Voidstrap đã được cài đặt, và sẽ tự động khôi phục sau khi cài đặt lại.</value>
+    <value>Chúng sẽ được giữ lại nơi Featherstrap đã được cài đặt, và sẽ tự động khôi phục sau khi cài đặt lại.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Gỡ cài đặt</value>
@@ -1149,16 +1149,16 @@ Mọi thứ đang bị khóa hoặc đang được sử dụng sẽ tự động
     <value>Khởi chạy Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap không thể tạo phím tắt cho màn hình chính và Start Menu. Hãy thử tạo chúng thông qua cài đặt.</value>
+    <value>Featherstrap không thể tạo phím tắt cho màn hình chính và Start Menu. Hãy thử tạo chúng thông qua cài đặt.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Tìm xem [Voidstrap Wiki]({0}) trước để xem nếu vấn đề này đã có phương pháp giải quyết.
+    <value>Tìm xem [Featherstrap Wiki]({0}) trước để xem nếu vấn đề này đã có phương pháp giải quyết.
 
-Nếu không, thì hãy báo cáo vấn đề này đến người quản lí của bản sao này. ĐỪNG báo cáo vấn đề này đến GitHub của Voidstrap, bởi vì đây là một bản sao không chính thức.</value>
+Nếu không, thì hãy báo cáo vấn đề này đến người quản lí của bản sao này. ĐỪNG báo cáo vấn đề này đến GitHub của Featherstrap, bởi vì đây là một bản sao không chính thức.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Cấu hình cách Voidstrap có thể được khởi chạy.</value>
+    <value>Cấu hình cách Featherstrap có thể được khởi chạy.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Chung</value>
@@ -1198,7 +1198,7 @@ Nếu không, thì hãy báo cáo vấn đề này đến người quản lí c�
     <value>Các phiên dịch viên</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Phiên bản Voidstrap mà bạn khởi chạy cũ hơn so với phiên bản bạn đã cài đặt.
+    <value>Phiên bản Featherstrap mà bạn khởi chạy cũ hơn so với phiên bản bạn đã cài đặt.
 Có thể xảy ra sự cố và các tùy chỉnh của bạn có thể bị thay đổi. Khuyến khích nên cài đặt lại.
 Bạn có muốn tiếp tục không?</value>
   </data>
@@ -1227,9 +1227,9 @@ Bạn có muốn tiếp tục không?</value>
     <value>Vui lòng thử lại sau.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap đã được cài đặt vào vị trí này trước đây và vẫn còn ở đó, tuy nhiên trình cài đặt không thể ghi đè lên tệp cài đặt cũ. 
+    <value>Featherstrap đã được cài đặt vào vị trí này trước đây và vẫn còn ở đó, tuy nhiên trình cài đặt không thể ghi đè lên tệp cài đặt cũ. 
 
-Vui lòng xóa thủ công Voidstrap.exe khỏi vị trí cài đặt hoặc thử khởi động lại hệ thống của bạn, sau đó thử cài đặt lại sau đó.</value>
+Vui lòng xóa thủ công Featherstrap.exe khỏi vị trí cài đặt hoặc thử khởi động lại hệ thống của bạn, sau đó thử cài đặt lại sau đó.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Không có sẵn</value>
@@ -1244,7 +1244,7 @@ Vui lòng xóa thủ công Voidstrap.exe khỏi vị trí cài đặt hoặc th�
     <value>Cấu hình các thông số ứng dụng như hành vi thay đổi tỷ lệ DPI và [tối ưu hóa toàn màn hình]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox chưa được cài đặt. Vui lòng khởi chạy Roblox bằng Voidstrap ít nhất một lần trước khi thử sử dụng tùy chọn này.</value>
+    <value>Roblox chưa được cài đặt. Vui lòng khởi chạy Roblox bằng Featherstrap ít nhất một lần trước khi thử sử dụng tùy chọn này.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Bạn có chắc chắn muốn hủy cài đặt không?</value>
@@ -1262,10 +1262,10 @@ Vui lòng xóa thủ công Voidstrap.exe khỏi vị trí cài đặt hoặc th�
     <value>Trích xuất biểu tượng Roblox vào thư mục</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Cho phép bạn sử dụng các biểu tượng Roblox có sẵn trong Voidstrap cho các phím tắt của bạn. [Xem cách.]({0})</value>
+    <value>Cho phép bạn sử dụng các biểu tượng Roblox có sẵn trong Featherstrap cho các phím tắt của bạn. [Xem cách.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap không thể ghi vào Registry của Windows. Có thể một phần mềm diệt virus đang can thiệp và gây ra vấn đề. Vui lòng kiểm tra để đảm bảo không có gì làm ảnh hưởng Voidstrap.</value>
+    <value>Featherstrap không thể ghi vào Registry của Windows. Có thể một phần mềm diệt virus đang can thiệp và gây ra vấn đề. Vui lòng kiểm tra để đảm bảo không có gì làm ảnh hưởng Featherstrap.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Đặt tất cả cài đặt về mặc định</value>
@@ -1319,10 +1319,10 @@ Bạn có muốn bật chế độ thử nghiệm không?</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Xuất ra</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Thay đổi cài đặt triển khai và cài đặt cho Roblox và Voidstrap.</value>
+    <value>Thay đổi cài đặt triển khai và cài đặt cho Roblox và Featherstrap.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Phiên bản</value>
@@ -1364,7 +1364,7 @@ Bạn có muốn bật chế độ thử nghiệm không?</value>
     <value>Tin nhắn</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Cảm ơn bạn đã sử dụng Bloxshade với Voidstrap</value>
+    <value>Cảm ơn bạn đã sử dụng Bloxshade với Featherstrap</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Đã bật hỗ trợ Bloxshade</value>
@@ -1382,16 +1382,16 @@ Bạn có muốn bật chế độ thử nghiệm không?</value>
     <value>Sao chép văn bản</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Tăng tốc phần cứng sẽ bị tắt trong lần khởi động Voidstrap tiếp theo.</value>
+    <value>Tăng tốc phần cứng sẽ bị tắt trong lần khởi động Featherstrap tiếp theo.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Tăng tốc phần cứng sẽ được bật lại trong lần khởi động Voidstrap tiếp theo.</value>
+    <value>Tăng tốc phần cứng sẽ được bật lại trong lần khởi động Featherstrap tiếp theo.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Cập nhật và thông báo mới nhất</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Cấu hình môi trường chạy Linux mà Voidstrap dùng để khởi chạy Roblox. Sober chạy trình chơi, Vinegar chạy Studio. Voidstrap chỉ thay đổi những tùy chọn bạn ghi đè rõ ràng.</value>
+    <value>Cấu hình môi trường chạy Linux mà Featherstrap dùng để khởi chạy Roblox. Sober chạy trình chơi, Vinegar chạy Studio. Featherstrap chỉ thay đổi những tùy chọn bạn ghi đè rõ ràng.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Dùng mặc định của Sober</value>
@@ -1517,7 +1517,7 @@ Bạn có muốn bật chế độ thử nghiệm không?</value>
     <value>Phông chữ sắc nét</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Dùng kết xuất chữ sắc nét hơn sau khi khởi động lại Voidstrap.</value>
+    <value>Dùng kết xuất chữ sắc nét hơn sau khi khởi động lại Featherstrap.</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Nền tùy chỉnh</value>
@@ -1544,7 +1544,7 @@ Bạn có muốn bật chế độ thử nghiệm không?</value>
     <value>Nền cửa sổ</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Chọn chất liệu hiển thị phía sau cửa sổ Voidstrap.</value>
+    <value>Chọn chất liệu hiển thị phía sau cửa sổ Featherstrap.</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Thu phóng trang</value>
@@ -1560,7 +1560,7 @@ Bạn có muốn bật chế độ thử nghiệm không?</value>
 
 Đăng nhập Roblox VNG lần đầu sẽ chuyển tài khoản của bạn sang VNG. Roblox cho biết bạn sẽ không thể dùng tài khoản đó trên ứng dụng Roblox toàn cầu nữa.
 
-Hãy coi việc chuyển tài khoản này là vĩnh viễn. Voidstrap không thể hoàn tác. Gỡ cài đặt VNG hoặc tắt tùy chọn này không khôi phục quyền truy cập toàn cầu. Các hạn chế về tài khoản và khu vực của VNG sẽ được áp dụng.
+Hãy coi việc chuyển tài khoản này là vĩnh viễn. Featherstrap không thể hoàn tác. Gỡ cài đặt VNG hoặc tắt tùy chọn này không khôi phục quyền truy cập toàn cầu. Các hạn chế về tài khoản và khu vực của VNG sẽ được áp dụng.
 
 Chỉ tải tệp xuống thì không chuyển tài khoản. Đăng nhập hoặc khởi chạy bằng tài khoản có sẵn có thể khiến tài khoản đó bị chuyển.
 
@@ -1570,7 +1570,7 @@ Chỉ tiếp tục nếu bạn chấp nhận mất quyền truy cập ứng dụ
     <value>Bạn có chắc không?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Cảnh báo cuối: đăng nhập Roblox VNG có thể chuyển tài khoản của bạn vĩnh viễn và mất quyền truy cập ứng dụng Roblox toàn cầu. Voidstrap không thể hoàn tác.
+    <value>Cảnh báo cuối: đăng nhập Roblox VNG có thể chuyển tài khoản của bạn vĩnh viễn và mất quyền truy cập ứng dụng Roblox toàn cầu. Featherstrap không thể hoàn tác.
 
 Nhập chính xác cụm từ bên dưới để chấp nhận hạn chế này và tiếp tục.</value>
   </data>
@@ -1752,7 +1752,7 @@ Nhập chính xác cụm từ bên dưới để chấp nhận hạn chế này 
     <value>Đã cấu hình tâm ngắm nhưng không tìm thấy cửa sổ tâm ngắm hoặc tâm ngắm compositing đang hoạt động trong tiến trình này.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Đã cấu hình thống kê nhưng không tìm thấy cửa sổ thống kê trong tiến trình này. Điều này không chứng minh việc tạo thất bại và không loại trừ tiến trình Voidstrap khác.</value>
+    <value>Đã cấu hình thống kê nhưng không tìm thấy cửa sổ thống kê trong tiến trình này. Điều này không chứng minh việc tạo thất bại và không loại trừ tiến trình Featherstrap khác.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Vùng client không viền phủ kín màn hình</value>
@@ -1797,7 +1797,7 @@ Nhập chính xác cụm từ bên dưới để chấp nhận hạn chế này 
     <value>Lấy mẫu lúc {0:HH:mm:ss.fff zzz}, làm mới mỗi giây và khi cửa sổ thay đổi</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Các số liệu này mô tả tiến trình Voidstrap hiện tại. Cửa sổ thuộc tiến trình khác có thể không được liệt kê.</value>
+    <value>Các số liệu này mô tả tiến trình Featherstrap hiện tại. Cửa sổ thuộc tiến trình khác có thể không được liệt kê.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Lớp phủ thống kê</value>
@@ -2213,7 +2213,7 @@ Nhập chính xác cụm từ bên dưới để chấp nhận hạn chế này 
     <value>Máy chủ riêng này không có trong danh sách máy chủ mà tài khoản của bạn có thể xem, nên không thể đọc số người chơi.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox chỉ chia sẻ số người chơi của máy chủ riêng với tài khoản đã đăng nhập. Hãy đăng nhập Roblox trong Voidstrap để xem.</value>
+    <value>Roblox chỉ chia sẻ số người chơi của máy chủ riêng với tài khoản đã đăng nhập. Hãy đăng nhập Roblox trong Featherstrap để xem.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox không liệt kê máy chủ dành riêng, loại dùng cho dịch chuyển và nhóm, nên không thể đọc số người chơi.</value>
@@ -2285,7 +2285,7 @@ Nhập chính xác cụm từ bên dưới để chấp nhận hạn chế này 
     <value>Tên hồ sơ</value>
   </data>
   <data name="SettingsProfiles.NameHint" xml:space="preserve">
-    <value>Ví dụ: VoidstrapProfile</value>
+    <value>Ví dụ: FeatherstrapProfile</value>
   </data>
   <data name="SettingsProfiles.Save" xml:space="preserve">
     <value>Lưu hồ sơ</value>
@@ -2321,10 +2321,10 @@ Nhập chính xác cụm từ bên dưới để chấp nhận hạn chế này 
     <value>Đã lưu "{0}"</value>
   </data>
   <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve">
-    <value>Áp dụng "{0}"? Thao tác này thay thế cài đặt Voidstrap và FastFlags hiện tại, sau đó mở lại cài đặt Voidstrap.</value>
+    <value>Áp dụng "{0}"? Thao tác này thay thế cài đặt Featherstrap và FastFlags hiện tại, sau đó mở lại cài đặt Featherstrap.</value>
   </data>
   <data name="SettingsProfiles.RestartFailed" xml:space="preserve">
-    <value>Đã áp dụng hồ sơ. Khởi động lại Voidstrap để tải lại tất cả trang cài đặt.</value>
+    <value>Đã áp dụng hồ sơ. Khởi động lại Featherstrap để tải lại tất cả trang cài đặt.</value>
   </data>
   <data name="SettingsProfiles.Restart" xml:space="preserve">
     <value>Khởi động lại ngay</value>
@@ -2417,15 +2417,15 @@ Nhập chính xác cụm từ bên dưới để chấp nhận hạn chế này 
     <value>Bản phát hành SwiftTunnel mới nhất không có trình cài đặt Windows đã xác minh cho máy tính này</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Chọn nơi lưu dữ liệu Voidstrap</value>
+    <value>Chọn nơi lưu dữ liệu Featherstrap</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap lưu cài đặt và mod tại đây. Ứng dụng vẫn ở vị trí hiện tại. Roblox được cài riêng trong Applications.</value>
+    <value>Featherstrap lưu cài đặt và mod tại đây. Ứng dụng vẫn ở vị trí hiện tại. Roblox được cài riêng trong Applications.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap đã sẵn sàng.
+    <value>Featherstrap đã sẵn sàng.
 
-Roblox sẽ được tải xuống khi bạn khởi chạy lần đầu qua Voidstrap. Bạn có thể điều chỉnh cài đặt trước khi khởi chạy.
+Roblox sẽ được tải xuống khi bạn khởi chạy lần đầu qua Featherstrap. Bạn có thể điều chỉnh cài đặt trước khi khởi chạy.
 
 Bạn muốn làm gì?</value>
   </data>
@@ -2433,7 +2433,7 @@ Bạn muốn làm gì?</value>
     <value>Roblox cho macOS</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>Voidstrap tải ứng dụng Roblox chính thức vào Applications lần đầu bạn nhấn Khởi chạy và luôn cập nhật nó sau đó. Không cần cài đặt riêng.</value>
+    <value>Featherstrap tải ứng dụng Roblox chính thức vào Applications lần đầu bạn nhấn Khởi chạy và luôn cập nhật nó sau đó. Không cần cài đặt riêng.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>Không tìm thấy tệp phương tiện đã chọn.</value>
@@ -2481,10 +2481,10 @@ Bạn muốn làm gì?</value>
     <value>Bỏ qua</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Khởi động lại Voidstrap để áp dụng thay đổi này.</value>
+    <value>Khởi động lại Featherstrap để áp dụng thay đổi này.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap đã lưu và khởi chạy Roblox!</value>
+    <value>Featherstrap đã lưu và khởi chạy Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Đã lưu các thay đổi.</value>
@@ -2505,7 +2505,7 @@ Bạn muốn làm gì?</value>
     <value>Không có thông báo mới</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Sự cố, lỗi và bản cập nhật quan trọng từ Voidstrap sẽ hiển thị ở đây.</value>
+    <value>Sự cố, lỗi và bản cập nhật quan trọng từ Featherstrap sẽ hiển thị ở đây.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Tiến</value>
@@ -2519,8 +2519,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Mở thư mục nhật ký</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Nhật ký Voidstrap</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Nhật ký Featherstrap</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Nhật ký Roblox</value>
@@ -2531,11 +2531,11 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Hỗ trợ</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Ủng hộ Voidstrap</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Ủng hộ Featherstrap</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Khởi động lại Voidstrap</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Khởi động lại Featherstrap</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Hướng dẫn cơ bản</value>
@@ -2547,7 +2547,7 @@ Bạn muốn làm gì?</value>
     <value>Trang chủ hiển thị các trò chơi Roblox nổi bật và được đề xuất. Chọn Chơi trên trò chơi để khởi chạy trò chơi đó.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Sử dụng thanh bên để chuyển giữa các trang cài đặt chính. Quá trình triển khai kiểm soát cách Roblox khởi chạy và Giao diện thay đổi giao diện của Voidstrap.</value>
+    <value>Sử dụng thanh bên để chuyển giữa các trang cài đặt chính. Quá trình triển khai kiểm soát cách Roblox khởi chạy và Giao diện thay đổi giao diện của Featherstrap.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Sử dụng nút này để thu gọn thanh bên thành biểu tượng hoặc mở rộng thanh bên để hiển thị tên trang.</value>
@@ -2556,7 +2556,7 @@ Bạn muốn làm gì?</value>
     <value>Thư viện nhóm các trò chơi Roblox đã lưu và chơi gần đây của bạn. Mở nó từ menu Trang ở thanh trên cùng.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods cho phép bạn duyệt qua các mod cộng đồng. Sử dụng menu Trang ở thanh trên cùng để quay lại đây.</value>
+    <value>Featherstrap Mods cho phép bạn duyệt qua các mod cộng đồng. Sử dụng menu Trang ở thanh trên cùng để quay lại đây.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Trong «Mod», chọn «Tùy chỉnh», rồi mở «Lớp phủ» để tùy chỉnh các mục sau. Thanh phiên, hình nền trang chủ, màu màn hình và công cụ trong game.</value>
@@ -2661,7 +2661,7 @@ Bạn muốn làm gì?</value>
     <value>Ảnh nền</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Nhập ảnh, video hoặc GIF làm nền Voidstrap.</value>
+    <value>Nhập ảnh, video hoặc GIF làm nền Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Được đặt theo ánh sáng của ảnh khi nhập. Bạn có thể thay đổi sau.</value>
@@ -2673,7 +2673,7 @@ Bạn muốn làm gì?</value>
     <value>Hiển thị nền ở mọi nơi</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Dùng nền phía sau mọi cửa sổ Voidstrap, không chỉ cửa sổ chính.</value>
+    <value>Dùng nền phía sau mọi cửa sổ Featherstrap, không chỉ cửa sổ chính.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Tuyết</value>
@@ -2691,7 +2691,7 @@ Bạn muốn làm gì?</value>
     <value>Góc cửa sổ</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Độ bo tròn góc của mọi cửa sổ Voidstrap.</value>
+    <value>Độ bo tròn góc của mọi cửa sổ Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Độ bo góc</value>
@@ -2715,13 +2715,13 @@ Bạn muốn làm gì?</value>
     <value>Nền cửa sổ</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Chọn chất liệu phía sau cửa sổ Voidstrap.</value>
+    <value>Chọn chất liệu phía sau cửa sổ Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Phông chữ ứng dụng</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Thay đổi phông chữ dùng trong toàn bộ Voidstrap.</value>
+    <value>Thay đổi phông chữ dùng trong toàn bộ Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Chọn phông chữ...</value>
@@ -2963,8 +2963,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Trình quản lý skybox</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Chọn skybox một lần. Voidstrap tải xuống và áp dụng an toàn khi Roblox khởi động.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Chọn skybox một lần. Featherstrap tải xuống và áp dụng an toàn khi Roblox khởi động.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Skybox tùy chỉnh</value>
@@ -3486,7 +3486,7 @@ Bạn muốn làm gì?</value>
     <value>NVIDIA FFlags chỉ dành cho người dùng nâng cao</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Các cài đặt này thay đổi hồ sơ trình điều khiển NVIDIA mà Roblox chạy cùng. Một giá trị sai có thể làm giảm FPS, thêm độ trễ đầu vào, giật, lỗi đồ họa hoặc treo, thậm chí khiến Roblox không mở được. Thay đổi được lưu trong trình điều khiển NVIDIA của bạn, nên vẫn còn sau khi bạn đóng hoặc gỡ cài đặt Voidstrap.</value>
+    <value>Các cài đặt này thay đổi hồ sơ trình điều khiển NVIDIA mà Roblox chạy cùng. Một giá trị sai có thể làm giảm FPS, thêm độ trễ đầu vào, giật, lỗi đồ họa hoặc treo, thậm chí khiến Roblox không mở được. Thay đổi được lưu trong trình điều khiển NVIDIA của bạn, nên vẫn còn sau khi bạn đóng hoặc gỡ cài đặt Featherstrap.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Để hoàn tác, hãy mở trình chỉnh sửa nâng cao và dùng Reset NIP, tính năng đưa mọi cài đặt NVIDIA cho Roblox về mặc định của trình điều khiển. Chỉ khi không thể đặt lại tại đây, hãy cập nhật hoặc cài lại trình điều khiển NVIDIA để khôi phục mặc định.</value>
@@ -3518,8 +3518,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Dọn dẹp</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap sẽ xóa dữ liệu cũ để tiết kiệm dung lượng</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>Featherstrap sẽ xóa dữ liệu cũ để tiết kiệm dung lượng</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Khi nào xóa các tệp</value>
@@ -3539,11 +3539,11 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>Các tệp nhật ký cũ sẽ bị xóa.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Nhật ký Voidstrap</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Nhật ký Featherstrap</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Nhật ký Voidstrap sẽ bị xóa.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Nhật ký Featherstrap sẽ bị xóa.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Dọn bộ nhớ đệm Roblox</value>
@@ -3569,7 +3569,7 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Giảm tài nguyên khi Roblox không được chọn</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
     <value>Người mai mối Voidtrap</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
@@ -3581,8 +3581,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Tham gia gì</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Cách Voidstrap chọn giữa các máy chủ tìm được</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Cách Featherstrap chọn giữa các máy chủ tìm được</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Hỏi trước khi chuyển máy chủ</value>
@@ -3599,8 +3599,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Trung tâm dữ liệu ưu tiên</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap sẽ luôn thử nơi này trước và chỉ đổi khi hết chỗ</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap sẽ luôn thử nơi này trước và chỉ đổi khi hết chỗ</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Trung tâm dữ liệu</value>
@@ -3621,7 +3621,7 @@ Bạn muốn làm gì?</value>
     <value>Khi bạn tham gia cùng bạn bè, giữ máy chủ của họ thay vì chuyển bạn sang máy chủ gần hơn</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Tắt một nơi để không bao giờ bị đưa vào đó. Nếu Roblox đưa bạn vào trung tâm bị chặn, Voidstrap sẽ chuyển bạn ra.</value>
+    <value>Tắt một nơi để không bao giờ bị đưa vào đó. Nếu Roblox đưa bạn vào trung tâm bị chặn, Featherstrap sẽ chuyển bạn ra.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Tìm theo thành phố, khu vực hoặc quốc gia</value>
@@ -3638,8 +3638,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Trò chơi bỏ qua</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Thêm chúng ở đây và Voidstrap sẽ tham gia bình thường, không bao giờ chuyển bạn.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Thêm chúng ở đây và Featherstrap sẽ tham gia bình thường, không bao giờ chuyển bạn.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Tìm trò chơi theo tên hoặc dán place id</value>
@@ -3647,14 +3647,14 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Bỏ qua</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Không bao giờ để Voidstrap chọn máy chủ cho trò chơi này</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Không bao giờ để Featherstrap chọn máy chủ cho trò chơi này</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Mã địa điểm</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Để Voidstrap chọn máy chủ cho trò chơi này trở lại</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Để Featherstrap chọn máy chủ cho trò chơi này trở lại</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Nâng cao</value>
@@ -3671,14 +3671,14 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Giới hạn kết nối lại</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap ngừng thử sau số lần kết nối lại này để không bao giờ bị lặp.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>Featherstrap ngừng thử sau số lần kết nối lại này để không bao giờ bị lặp.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Tham gia API</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Điểm cuối tham gia Roblox mà Voidstrap hỏi vị trí máy chủ. Chỉ đổi nếu việc tham gia ngừng hoạt động.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Điểm cuối tham gia Roblox mà Featherstrap hỏi vị trí máy chủ. Chỉ đổi nếu việc tham gia ngừng hoạt động.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Chế độ toàn màn hình</value>
@@ -3822,10 +3822,10 @@ Bạn muốn làm gì?</value>
     <value>Ngăn cách các nhóm bằng dấu phẩy và các phím bằng dấu cách.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Trên Linux, Snap Tap chỉ chiếm bàn phím khi Sober đang được chọn và trả lại khi bạn chuyển đi. Sober khởi động trên X11 khi Snap Tap bật để Voidstrap biết khi nào nó được chọn.</value>
+    <value>Trên Linux, Snap Tap chỉ chiếm bàn phím khi Sober đang được chọn và trả lại khi bạn chuyển đi. Sober khởi động trên X11 khi Snap Tap bật để Featherstrap biết khi nào nó được chọn.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Trên macOS, hãy cho phép quyền Trợ năng cho Voidstrap. Snap Tap theo bố cục bàn phím của bạn, chỉ đổi các phím ghép cặp khi Roblox được chọn và khôi phục nhập liệu bình thường khi bạn chuyển đi hoặc tắt nó.</value>
+    <value>Trên macOS, hãy cho phép quyền Trợ năng cho Featherstrap. Snap Tap theo bố cục bàn phím của bạn, chỉ đổi các phím ghép cặp khi Roblox được chọn và khôi phục nhập liệu bình thường khi bạn chuyển đi hoặc tắt nó.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Khởi động và khay hệ thống</value>
@@ -3884,8 +3884,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Vị trí cài đặt</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Di chuyển nơi cài đặt Voidstrap. Ứng dụng tự khởi động lại khi xong.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Di chuyển nơi cài đặt Featherstrap. Ứng dụng tự khởi động lại khi xong.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Duyệt...</value>
@@ -3896,11 +3896,11 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Cập nhật lên bản thử nghiệm ngay khi được phát hành. Chúng ít được kiểm thử hơn bản thường và có thể lỗi, nên hãy tắt trừ khi bạn muốn bản sớm.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Khởi chạy Roblox không qua Voidstrap</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Khởi chạy Roblox không qua Featherstrap</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Tham gia trò chơi từ trình duyệt sẽ mở thẳng Roblox, còn khởi chạy từ Voidstrap sẽ đóng nó ngay khi Roblox bắt đầu. Lớp phủ và mọi tính năng Voidstrap khác trong trò chơi ngừng hoạt động.</value>
+    <value>Tham gia trò chơi từ trình duyệt sẽ mở thẳng Roblox, còn khởi chạy từ Featherstrap sẽ đóng nó ngay khi Roblox bắt đầu. Lớp phủ và mọi tính năng Featherstrap khác trong trò chơi ngừng hoạt động.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Nhận diện</value>
@@ -3926,13 +3926,13 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Tăng tốc phần cứng</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Dùng GPU để hiển thị Voidstrap. Tắt để tương thích hoặc giảm dùng bộ nhớ video.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Dùng GPU để hiển thị Featherstrap. Tắt để tương thích hoặc giảm dùng bộ nhớ video.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Hiển thị Discord RPC của Voidstrap.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Hiển thị Discord RPC của Featherstrap.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
     <value>RPC Voidtrap</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
@@ -4016,8 +4016,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Nền tảng kết xuất</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Chọn nền tảng đồ họa mà Voidstrap dùng để vẽ chính nó. Tự động chọn nền tảng nhanh nhất hệ thống bạn hỗ trợ. Thay đổi có hiệu lực ở lần khởi động Voidstrap tiếp theo.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Chọn nền tảng đồ họa mà Featherstrap dùng để vẽ chính nó. Tự động chọn nền tảng nhanh nhất hệ thống bạn hỗ trợ. Thay đổi có hiệu lực ở lần khởi động Featherstrap tiếp theo.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Lớp phủ</value>
@@ -4040,8 +4040,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Thông báo thử</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Thông báo của Voidstrap trông như thế này.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Thông báo của Featherstrap trông như thế này.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Gửi thông báo thử</value>
@@ -4109,8 +4109,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Tốc độ biến mất</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Tiêu đề Voidstrap</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Tiêu đề Featherstrap</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Huy hiệu và lời nhắc phím tắt theo Máy chủ</value>
@@ -4544,8 +4544,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Tìm tab</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Phiên Voidstrap</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Phiên Featherstrap</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Bạn bè trong máy chủ này</value>
@@ -4706,8 +4706,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Mở trong trình soạn thảo khác</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Lưu ở đó sẽ cập nhật Voidstrap ngay.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Lưu ở đó sẽ cập nhật Featherstrap ngay.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Tùy chọn tìm kiếm</value>
@@ -4790,8 +4790,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Phiên Studio</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Áp dụng FastFlags của Voidstrap</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Áp dụng FastFlags của Featherstrap</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Ghi FastFlags từ trình chỉnh sửa vào cấu hình Studio của Vinegar.</value>
@@ -4875,7 +4875,7 @@ Bạn muốn làm gì?</value>
     <value>Thêm trò chơi này vào thư viện</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Thư viện của bạn trống. Hãy chơi một trò chơi qua Voidstrap hoặc thêm bằng PlaceId từ thanh bên.</value>
+    <value>Thư viện của bạn trống. Hãy chơi một trò chơi qua Featherstrap hoặc thêm bằng PlaceId từ thanh bên.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Sự kiện</value>
@@ -5084,14 +5084,14 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Điều khiển cường độ làm mượt khung hình NVIDIA SILK.</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Duyệt và quản lý tiện ích mở rộng cho Voidstrap và cộng đồng.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Duyệt và quản lý tiện ích mở rộng cho Featherstrap và cộng đồng.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Tìm tiện ích mở rộng</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Tài nguyên Voidstrap</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Tài nguyên Featherstrap</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Quay lại tiện ích mở rộng</value>
@@ -5237,8 +5237,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, mở trong Tiện ích mở rộng</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Plugin Studio của Voidstrap, mở trong Tiện ích mở rộng</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Plugin Studio của Featherstrap, mở trong Tiện ích mở rộng</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Đổi vị trí cài đặt</value>
@@ -5252,8 +5252,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Người đóng góp chính</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Những người đã làm nên Voidstrap.</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Những người đã làm nên Featherstrap.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Yêu thương mọi người có mục đích.</value>
@@ -5280,7 +5280,7 @@ Bạn muốn làm gì?</value>
     <value>Phần mềm này chứa mã nguồn do NVIDIA Corporation cung cấp. Tạo khung hình dùng thư viện FRUC của NVIDIA Optical Flow SDK trên GPU NVIDIA được hỗ trợ.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Tùy chọn thanh trên cùng cổ điển dựng lại hai mod cộng đồng. Giao diện và hành vi của thanh trên cùng và menu trò chơi giai đoạn 2014 đến 2015 lấy từ "2014 2015 Topbar and Menu (Improvised GUI)" của HockuTM. Ẩn thanh trên cùng hiện đại dùng "NoGuiRBX, Hide TopBar!" của Einshine. Cả hai được dùng với lòng biết ơn theo điều khoản Creative Commons BY NC ND 4.0, tệp được tải thẳng từ GameBanana thay vì đóng gói kèm, và không tác giả nào liên kết với Voidstrap.</value>
+    <value>Tùy chọn thanh trên cùng cổ điển dựng lại hai mod cộng đồng. Giao diện và hành vi của thanh trên cùng và menu trò chơi giai đoạn 2014 đến 2015 lấy từ "2014 2015 Topbar and Menu (Improvised GUI)" của HockuTM. Ẩn thanh trên cùng hiện đại dùng "NoGuiRBX, Hide TopBar!" của Einshine. Cả hai được dùng với lòng biết ơn theo điều khoản Creative Commons BY NC ND 4.0, tệp được tải thẳng từ GameBanana thay vì đóng gói kèm, và không tác giả nào liên kết với Featherstrap.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>Thanh trên cùng và menu 2014 2015 của HockuTM</value>
@@ -5289,7 +5289,7 @@ Bạn muốn làm gì?</value>
     <value>Mod cộng đồng</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Mod cộng đồng liệt kê các bài đăng Roblox từ GameBanana và Kliko's Mods, do TheKliko duy trì cho modloader của Kliko. Voidstrap không liên kết hay được bên nào xác nhận. Mọi mod, hình ảnh và mô tả thuộc về tác giả của chúng, được ghi công ở mỗi mục. Voidstrap chỉ đọc dữ liệu công khai và không bao giờ tải lên bất cứ thứ gì thay bạn.</value>
+    <value>Mod cộng đồng liệt kê các bài đăng Roblox từ GameBanana và Kliko's Mods, do TheKliko duy trì cho modloader của Kliko. Featherstrap không liên kết hay được bên nào xác nhận. Mọi mod, hình ảnh và mô tả thuộc về tác giả của chúng, được ghi công ở mỗi mục. Featherstrap chỉ đọc dữ liệu công khai và không bao giờ tải lên bất cứ thứ gì thay bạn.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5298,7 +5298,7 @@ Bạn muốn làm gì?</value>
     <value>Trình tạo mod</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Trình tạo mod cho Voidstrap, được tạo bởi Meddsam và SquireDot.</value>
+    <value>Trình tạo mod cho Featherstrap, được tạo bởi Meddsam và SquireDot.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Không thấy lớp phủ?</value>
@@ -5480,8 +5480,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Chưa có tin tức</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Bản cập nhật và thông báo mới của Voidstrap sẽ hiện ở đây</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Bản cập nhật và thông báo mới của Featherstrap sẽ hiện ở đây</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Trước đó</value>
@@ -5670,7 +5670,7 @@ Bạn muốn làm gì?</value>
     <value>Đang tải thông báo</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Cảm ơn mọi người đã giúp Voidstrap tiếp tục hoạt động.</value>
+    <value>Cảm ơn mọi người đã giúp Featherstrap tiếp tục hoạt động.</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Những người đặc biệt</value>
@@ -5720,8 +5720,8 @@ Bạn muốn làm gì?</value>
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Tích hợp màn hình nền Linux</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap sẽ được thêm vào menu ứng dụng và đăng ký cho liên kết Roblox. Bạn cũng có thể tạo trình khởi chạy trên màn hình nền.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap sẽ được thêm vào menu ứng dụng và đăng ký cho liên kết Roblox. Bạn cũng có thể tạo trình khởi chạy trên màn hình nền.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Tạo trình khởi chạy trên màn hình nền</value>
@@ -5912,7 +5912,7 @@ Thử gỡ bỏ lại?</value>
     <value>Đang chờ mod đang được tạo hoàn tất</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Hình nền trang chủ cần quyền Ghi màn hình trên macOS để nhìn thấy màn hình chính của Roblox. Hãy cho phép Voidstrap trong Cài đặt hệ thống, Quyền riêng tư và bảo mật, Ghi màn hình, rồi khởi động lại Voidstrap. Nó chỉ đọc cửa sổ Roblox và không bao giờ ghi hay lưu bất cứ thứ gì.</value>
+    <value>Hình nền trang chủ cần quyền Ghi màn hình trên macOS để nhìn thấy màn hình chính của Roblox. Hãy cho phép Featherstrap trong Cài đặt hệ thống, Quyền riêng tư và bảo mật, Ghi màn hình, rồi khởi động lại Featherstrap. Nó chỉ đọc cửa sổ Roblox và không bao giờ ghi hay lưu bất cứ thứ gì.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Trang mod</value>
@@ -5969,7 +5969,7 @@ Lỗi: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Không thể tạo lối tắt.
 
-Voidstrap không thể ghi vào thư mục màn hình nền.</value>
+Featherstrap không thể ghi vào thư mục màn hình nền.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Đã tạo lối tắt:
@@ -6574,7 +6574,7 @@ Lỗi: {0}</value>
   <data name="Enums.Theme.UltraGray" xml:space="preserve">
     <value>siêu xám</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
     <value>Voidtrap</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
@@ -6836,7 +6836,7 @@ Lỗi: {0}</value>
     <value>Rosemary {0} đã được cài đặt</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Chưa được cài đặt, Voidstrap sẽ cài Rosemary khi bạn khởi chạy</value>
+    <value>Chưa được cài đặt, Featherstrap sẽ cài Rosemary khi bạn khởi chạy</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>Roblox cho macOS {0} đã sẵn sàng</value>
@@ -6926,7 +6926,7 @@ Lỗi: {0}</value>
     <value>Hiển thị mục yêu thích Roblox trong Thư viện</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Thêm các trò chơi bạn đã yêu thích trên Roblox vào Thư viện Voidstrap của bạn.</value>
+    <value>Thêm các trò chơi bạn đã yêu thích trên Roblox vào Thư viện Featherstrap của bạn.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Cảnh báo cập nhật trò chơi yêu thích</value>
@@ -6964,7 +6964,7 @@ Hãy gửi tệp đó cho người đang giúp bạn. Các thông tin cá nhân 
     <value>Đang tải máy chủ riêng của bạn</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Đăng nhập Roblox trong Voidstrap để xem máy chủ riêng của bạn.</value>
+    <value>Đăng nhập Roblox trong Featherstrap để xem máy chủ riêng của bạn.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox không gửi máy chủ riêng của bạn. Hãy thử lại sau giây lát.</value>
@@ -7210,7 +7210,7 @@ Hãy gửi tệp đó cho người đang giúp bạn. Các thông tin cá nhân 
     <value>Đăng nhập Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Đăng nhập hoặc tạo tài khoản. Voidstrap sẽ lưu ngay khi bạn đăng nhập.</value>
+    <value>Đăng nhập hoặc tạo tài khoản. Featherstrap sẽ lưu ngay khi bạn đăng nhập.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Đăng nhập</value>
@@ -7357,7 +7357,7 @@ Hãy gửi tệp đó cho người đang giúp bạn. Các thông tin cá nhân 
     <value>Không thể đóng Roblox. Hãy tự đóng rồi thử lại.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Xóa {0} khỏi Voidstrap? Tài khoản Roblox của bạn không bị ảnh hưởng.</value>
+    <value>Xóa {0} khỏi Featherstrap? Tài khoản Roblox của bạn không bị ảnh hưởng.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Đã đăng xuất khỏi Roblox</value>
@@ -7375,7 +7375,7 @@ Hãy gửi tệp đó cho người đang giúp bạn. Các thông tin cá nhân 
     <value>Không có</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Đăng nhập hoặc đăng ký trong cửa sổ Roblox. Voidstrap sẽ lưu tài khoản ngay khi bạn đăng nhập.</value>
+    <value>Đăng nhập hoặc đăng ký trong cửa sổ Roblox. Featherstrap sẽ lưu tài khoản ngay khi bạn đăng nhập.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Nhấn một phím, Esc để hủy</value>
@@ -7420,7 +7420,7 @@ Hãy gửi tệp đó cho người đang giúp bạn. Các thông tin cá nhân 
     <value>Không thể tải đánh giá lúc này.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Đăng nhập Roblox trong Voidstrap để thích, đánh giá và xuất bản plugin.</value>
+    <value>Đăng nhập Roblox trong Featherstrap để thích, đánh giá và xuất bản plugin.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Đánh giá của bạn đã được đăng.</value>
@@ -7549,7 +7549,7 @@ Hãy gửi tệp đó cho người đang giúp bạn. Các thông tin cá nhân 
     <value>Cho phép bất kỳ ứng dụng AI nào hỗ trợ MCP đọc và chỉnh sửa nội dung này theo thời gian thực</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Chọn ứng dụng AI để kết nối với Voidstrap</value>
+    <value>Chọn ứng dụng AI để kết nối với Featherstrap</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Đã kết nối</value>
@@ -7570,10 +7570,10 @@ Hãy gửi tệp đó cho người đang giúp bạn. Các thông tin cá nhân 
     <value>Đang kết nối...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Đã kết nối với {0}. Khởi động lại {0} để nó tải Voidstrap.</value>
+    <value>Đã kết nối với {0}. Khởi động lại {0} để nó tải Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Không thể kết nối với {0}. Tệp cấu hình của nó có thể bị hỏng, hãy xem nhật ký Voidstrap.</value>
+    <value>Không thể kết nối với {0}. Tệp cấu hình của nó có thể bị hỏng, hãy xem nhật ký Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Đã sao chép thiết lập. Dán vào phần cài đặt MCP của ứng dụng AI.</value>
@@ -7582,7 +7582,7 @@ Hãy gửi tệp đó cho người đang giúp bạn. Các thông tin cá nhân 
     <value>Không thể sao chép vào bộ nhớ tạm, hãy thử lại.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} đang dùng Voidstrap</value>
+    <value>{0} đang dùng Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Đang đọc {0}</value>
@@ -7612,7 +7612,7 @@ Hãy gửi tệp đó cho người đang giúp bạn. Các thông tin cá nhân 
     <value>Đang hoàn tác thay đổi gần nhất</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>trạng thái hiện tại của Voidstrap</value>
+    <value>trạng thái hiện tại của Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>cài đặt</value>
@@ -7633,10 +7633,10 @@ Hãy gửi tệp đó cho người đang giúp bạn. Các thông tin cá nhân 
     <value>tài khoản đã lưu</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>sự cố của Voidstrap</value>
+    <value>sự cố của Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>giao diện Voidstrap</value>
+    <value>giao diện Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>nhật ký</value>
@@ -7738,345 +7738,345 @@ Hãy gửi tệp đó cho người đang giúp bạn. Các thông tin cá nhân 
     <value>Không thể nhập biểu tượng: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Bật mod Voidstrap "{0}"?
+    <value>Bật mod Featherstrap "{0}"?
 
 {1}
 
-Mod Voidstrap có thể thay đổi cách Voidstrap hoạt động và thay đổi cài đặt của nó. Chỉ bật những mod mà bạn tin tưởng.</value>
+Mod Featherstrap có thể thay đổi cách Featherstrap hoạt động và thay đổi cài đặt của nó. Chỉ bật những mod mà bạn tin tưởng.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Mod Voidstrap</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Mod Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Chưa có mod Voidstrap nào mở bảng. Hãy đặt mod vào thư mục mod và chúng sẽ tự động được tải.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Chưa có mod Featherstrap nào mở bảng. Hãy đặt mod vào thư mục mod và chúng sẽ tự động được tải.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Mở thư mục mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Tải lại mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Mod đã cài đặt</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Sự cố gần đây</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Mod mới</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Tạo mod Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Tạo mod Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Chọn mẫu, nhập tên và bắt đầu tùy chỉnh Voidstrap ngay lập tức.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Chọn mẫu, nhập tên và bắt đầu tùy chỉnh Featherstrap ngay lập tức.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Mẫu khởi đầu</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Bảng điều khiển tương tác</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Trang thanh bên tùy chỉnh</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Trình tùy chỉnh giao diện và chủ đề toàn ứng dụng</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Trình quản lý bố cục và biểu tượng thanh bên</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>Bộ điều khiển FastFlag và cài đặt</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Hook phiên trò chơi và khởi chạy</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Mod trống</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Tên thư mục mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>chữ thường và chữ số</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Tạo và chỉnh sửa</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Chỉnh sửa</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Chạy thử nghiệm</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Xóa mod Voidstrap &quot;{0}&quot; và tất cả tệp của nó?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Xóa mod Featherstrap &quot;{0}&quot; và tất cả tệp của nó?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Trình sửa mod: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Lưu và tải lại</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Tệp mới</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>hooks/helper.ts hoặc pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Xóa tệp</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>Đã lưu {0}/{1} và tải lại các mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Bảng mod đang hoạt động</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Đã tải</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Tắt</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Nhập tên mod bằng chữ thường và chữ số.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>Mod có tên &quot;{0}&quot; đã tồn tại.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Nhập</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Cài đặt mod từ tệp.vsmod hoặc.zip. Bạn cũng có thể thả tệp vào trang này.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Xuất mod này thành tệp.vsmod để chia sẻ</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Đổi biểu tượng</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Biểu tượng</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>Chọn .ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Tệp biểu tượng (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Mod Voidstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Mod Featherstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Tệp đó không phải biểu tượng .ico hợp lệ.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>Không thể nhập {0}:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>Đã có mod tên &quot;{0}&quot; được cài đặt. Thay thế bằng mod vừa nhập?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>Không thể xuất mod:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Một bảng trống để bạn bắt đầu từ đầu.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Một bảng có bộ đếm và các nút điều hướng nhanh.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Thêm trang riêng vào thanh bên của Voidstrap.</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Thêm trang riêng vào thanh bên của Featherstrap.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Đổi màu toàn bộ ứng dụng, thu phóng và biểu ngữ theo thời gian thực.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Đổi tên, ẩn và thay biểu tượng các mục trên thanh bên.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Chỉnh sửa FastFlags và cài đặt Voidstrap từ một bảng.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Chỉnh sửa FastFlags và cài đặt Featherstrap từ một bảng.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Phản hồi khi vào trò chơi Roblox và khởi chạy địa điểm.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Tạo</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Thư viện</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Làm mới</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Mở trên GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Đang tải thư viện</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>Không thể tải thư viện: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Không có mod nào khớp với tìm kiếm của bạn.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Cài đặt</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Cập nhật</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Đã cài đặt</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Tên đã được dùng</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Kết nối tới: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Hoạt động ngoại tuyến</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Cài đặt &quot;{0}&quot; {1} của @{2}?
 
 {3}
 
-Voidstrap kiểm tra từng tệp với thư viện trước khi cài đặt và sẽ hỏi trước khi bật mod.</value>
+Featherstrap kiểm tra từng tệp với thư viện trước khi cài đặt và sẽ hỏi trước khi bật mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>Không thể cài đặt &quot;{0}&quot;:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Đăng nhập bằng GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Đăng xuất</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Bạn sắp đăng xuất khỏi Voidstrap (@{0}). Bạn có chắc chắn muốn tiếp tục không?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Bạn sắp đăng xuất khỏi Featherstrap (@{0}). Bạn có chắc chắn muốn tiếp tục không?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Đăng nhập bằng GitHub để xuất bản mod của riêng bạn. Cài đặt mod không cần tài khoản.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>Bản dựng này chưa thiết lập tính năng xuất bản. Bạn vẫn có thể cài đặt mod từ thư viện.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Đăng nhập bằng GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Mở GitHub, nhập mã này và chấp thuận Voidstrap. Voidstrap chỉ xin quyền truy cập các kho công khai của bạn để có thể mở pull request thay bạn.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Mở GitHub, nhập mã này và chấp thuận Featherstrap. Featherstrap chỉ xin quyền truy cập các kho công khai của bạn để có thể mở pull request thay bạn.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Sao chép mã</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>Mở GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Đang chờ bạn chấp thuận trên GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>Đăng nhập không thành công: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Xuất bản mod này lên thư viện mod của Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Xuất bản mod này lên thư viện mod của Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>Xuất bản {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap tải mod này lên từ tài khoản GitHub @{0} của bạn và mở một pull request. Người duy trì sẽ xem xét trước khi bất kỳ ai có thể cài đặt, và sau này chỉ tài khoản của bạn mới cập nhật được.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap tải mod này lên từ tài khoản GitHub @{0} của bạn và mở một pull request. Người duy trì sẽ xem xét trước khi bất kỳ ai có thể cài đặt, và sau này chỉ tài khoản của bạn mới cập nhật được.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Đang kiểm tra mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Đang xuất bản</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Mod mới, phiên bản {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Cập nhật từ {0} lên {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Tệp sẽ tải lên ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Hãy sửa những điều này trước khi xuất bản</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>Người duyệt sẽ xem kỹ</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Những gì đã thay đổi (không bắt buộc)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Gửi để duyệt</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>Mod của bạn đã được gửi để duyệt. Bạn có thể theo dõi trong pull request.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Mở pull request</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>Xuất bản không thành công: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Nổi bật</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Tìm kiếm, hoặc thử tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Nổi bật trước</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Khớp nhất</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>Mới nhất</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Mới cập nhật</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Tên</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Các mod Voidstrap này đã bị gỡ khỏi thư viện và đã được tắt:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Các mod Featherstrap này đã bị gỡ khỏi thư viện và đã được tắt:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Đã xác minh</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>Người duy trì đã tự kiểm tra đúng phiên bản này</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Tác giả đáng tin cậy</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Do tác giả mà người duy trì tin tưởng tạo ra</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Chưa xác minh</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Mod này chỉ được kiểm tra tự động. Chỉ cài đặt nếu bạn tin tưởng tác giả.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>&quot;{0}&quot; {1} của @{2} chưa được xác minh.
 
 ĐỪNG cài đặt trừ khi bạn tin tưởng @{2}. Mod này chỉ được kiểm tra tự động và chưa ai tự xác nhận rằng nó an toàn.
@@ -8085,25 +8085,25 @@ Voidstrap kiểm tra từng tệp với thư viện trước khi cài đặt và
 
 Vẫn cài đặt?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Quay lại thư viện</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Các trang web mà nó kết nối</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Bật</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Tắt</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Gỡ cài đặt</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Mod này muốn dùng tài khoản Roblox của bạn. Voidstrap gửi yêu cầu tới Roblox thay cho mod, nên mod không bao giờ thấy cookie đăng nhập của bạn và không thể gửi nó đi đâu. Mod chỉ có thể đọc thông tin, không thể mua, trao đổi hay đổi cài đặt. Chỉ cho phép nếu bạn tin tưởng mod này.</value>
+    <value>Mod này muốn dùng tài khoản Roblox của bạn. Featherstrap gửi yêu cầu tới Roblox thay cho mod, nên mod không bao giờ thấy cookie đăng nhập của bạn và không thể gửi nó đi đâu. Mod chỉ có thể đọc thông tin, không thể mua, trao đổi hay đổi cài đặt. Chỉ cho phép nếu bạn tin tưởng mod này.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Dùng tài khoản Roblox của bạn (chỉ đọc, không bao giờ thấy thông tin đăng nhập)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -8114,25 +8114,25 @@ Vẫn cài đặt?</value>
 
 {0}
 
-Cac mod bi chong cheo co the khien Roblox hien thi hoac hoat dong bat thuong, nhung dieu nay khong bao gio gay loi cho Voidstrap. Hay tat mot trong so chung neu co bat thuong.</value>
+Cac mod bi chong cheo co the khien Roblox hien thi hoac hoat dong bat thuong, nhung dieu nay khong bao gio gay loi cho Featherstrap. Hay tat mot trong so chung neu co bat thuong.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Cài đặt mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Cần sửa</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Xóa sự cố</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Mã mod Voidstrap</value>
+    <value>Mã mod Featherstrap</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Mã mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Duyệt và chỉnh sửa mã các mod Voidstrap của bạn</value>
+    <value>Duyệt và chỉnh sửa mã các mod Featherstrap của bạn</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Tệp</value>
@@ -8222,13 +8222,13 @@ Cac mod bi chong cheo co the khien Roblox hien thi hoac hoat dong bat thuong, nh
     <value>Ảnh|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Mod này yêu cầu thêm quyền. Mod có thể chạy mã riêng trong Voidstrap, lưu tệp trong thư mục riêng hoặc mở cửa sổ web.
+    <value>Mod này yêu cầu thêm quyền. Mod có thể chạy mã riêng trong Featherstrap, lưu tệp trong thư mục riêng hoặc mở cửa sổ web.
 
-Voidstrap chặn các chương trình, thư mục khác và thông tin đăng nhập Roblox của bạn, nhưng không có biện pháp bảo vệ nào hoàn hảo. Chỉ tiếp tục nếu bạn hoàn toàn tin tưởng người tạo mod này. Bạn sẽ được hỏi lại mỗi khi mod thay đổi.
+Featherstrap chặn các chương trình, thư mục khác và thông tin đăng nhập Roblox của bạn, nhưng không có biện pháp bảo vệ nào hoàn hảo. Chỉ tiếp tục nếu bạn hoàn toàn tin tưởng người tạo mod này. Bạn sẽ được hỏi lại mỗi khi mod thay đổi.
 
 Cho phép?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Mod mạnh</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8412,7 +8412,7 @@ Cho phép?</value>
     <value>Hàng đợi</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit là một tiện ích mở rộng bản alpha dành cho Voidstrap và vẫn đang được tiếp tục phát triển.</value>
+    <value>Void Edit là một tiện ích mở rộng bản alpha dành cho Featherstrap và vẫn đang được tiếp tục phát triển.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Mở bản ghi trong Void Edit</value>
@@ -8664,7 +8664,7 @@ Cho phép?</value>
     <value>Không thích</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Đăng nhập tài khoản Roblox của bạn trong Voidstrap để bình chọn</value>
+    <value>Đăng nhập tài khoản Roblox của bạn trong Featherstrap để bình chọn</value>
   </data>
   <data name="Library.Vote.PlayFirst" xml:space="preserve">
     <value>Hãy chơi trò chơi này trước khi đánh giá</value>
@@ -8772,10 +8772,10 @@ Cho phép?</value>
     <value>Chọn cài đặt của {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Đã nhập {0} cài đặt và {1} FastFlags từ {2}. {3} cài đặt không có cài đặt tương ứng trong Voidstrap.</value>
+    <value>Đã nhập {0} cài đặt và {1} FastFlags từ {2}. {3} cài đặt không có cài đặt tương ứng trong Featherstrap.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Các cài đặt này sẽ được áp dụng khi bạn cài đặt Voidstrap.</value>
+    <value>Các cài đặt này sẽ được áp dụng khi bạn cài đặt Featherstrap.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Không thể nhập cài đặt: {0}</value>
@@ -8804,7 +8804,7 @@ Người chơi: {2}</value>
     <value>Tìm hiểu thêm</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Theo dõi Voidstrap, nhận trợ giúp và ủng hộ dự án.</value>
+    <value>Theo dõi Featherstrap, nhận trợ giúp và ủng hộ dự án.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Bạn</value>
@@ -8882,7 +8882,7 @@ Người chơi: {2}</value>
     <value>Không có bạn bè để hiển thị</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Đăng nhập vào Roblox trong Voidstrap để gặp bạn bè của bạn</value>
+    <value>Đăng nhập vào Roblox trong Featherstrap để gặp bạn bè của bạn</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox không phản hồi, hãy thử lại sau giây lát</value>
@@ -9025,22 +9025,22 @@ Người chơi: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Không thể tải bộ đệm phát lại</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Không thể xác minh phiếu bầu của bạn. Phiếu bầu từ mạng VPN, proxy hoặc lưu trữ không được chấp nhận.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Hiện có quá nhiều phiếu bầu, hãy thử lại sau vài phút.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Nhật ký thay đổi</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Thông tin mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Độ tin cậy</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>bởi {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -9050,7 +9050,7 @@ Người chơi: {2}</value>
     <value>Dùng biểu tượng của trò chơi khi tham gia</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Hiển thị biểu tượng của trò chơi bạn đang tham gia trong cửa sổ khởi chạy thay cho biểu tượng Voidstrap.</value>
+    <value>Hiển thị biểu tượng của trò chơi bạn đang tham gia trong cửa sổ khởi chạy thay cho biểu tượng Featherstrap.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Ẩn thanh tiêu đề toàn màn hình</value>
@@ -9074,14 +9074,14 @@ Người chơi: {2}</value>
     <value>FastFlags của bạn khiến Roblox thích Vulkan hơn, nhưng Roblox VR chỉ hoạt động với DirectX 11. Vẫn khởi chạy trong VR?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap cài đặt SteamVR thông qua Steam và khởi chạy Roblox trong tai nghe của bạn, nhưng một số tính năng của Voidstrap không thể đạt được SteamVR:
+    <value>Featherstrap cài đặt SteamVR thông qua Steam và khởi chạy Roblox trong tai nghe của bạn, nhưng một số tính năng của Featherstrap không thể đạt được SteamVR:
 
 • Các lớp phủ như bộ đếm FPS, tâm ngắm, tổ hợp phím và thông tin máy chủ không hiển thị bên trong tai nghe
 • RiShade và các shader khác không áp dụng trong VR
 • Chuyển động kép, Snap Tap và bộ điều khiển ảo không hoạt động với bộ điều khiển VR
 • Thanh bảo vệ thanh tiêu đề, chỉnh sửa cửa sổ và tùy chọn toàn màn hình chỉ ảnh hưởng đến gương màn hình
 • Mở khóa FPS không áp dụng, tai nghe của bạn sẽ đặt tốc độ khung hình
-• Cài đặt, cập nhật và lớp phủ riêng của SteamVR được quản lý bởi Steam chứ không phải Voidstrap
+• Cài đặt, cập nhật và lớp phủ riêng của SteamVR được quản lý bởi Steam chứ không phải Featherstrap
 
 Cài đặt SteamVR ngay bây giờ?</value>
   </data>
@@ -9329,13 +9329,13 @@ Cài đặt SteamVR ngay bây giờ?</value>
     <value>Ép mức chất lượng FRM có thể gây ra lỗi hình ảnh trong một số trò chơi. Hãy sử dụng một cách thận trọng.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Hành vi của cửa sổ Voidstrap</value>
+    <value>Hành vi của cửa sổ Featherstrap</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Giữ Voidstrap mở sau khi khởi chạy Roblox</value>
+    <value>Giữ Featherstrap mở sau khi khởi chạy Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Mở lại Voidstrap sau khi đóng Roblox</value>
+    <value>Mở lại Featherstrap sau khi đóng Roblox</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Giấy phép GNU GPL 3.0</value>
@@ -9473,7 +9473,7 @@ Cài đặt SteamVR ngay bây giờ?</value>
     <value>Kích hoạt phản hồi xúc giác Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox và Voidstrap có thể ghi đè phản hồi của bộ điều khiển của nhau khi cả hai đều được bật.</value>
+    <value>Roblox và Featherstrap có thể ghi đè phản hồi của bộ điều khiển của nhau khi cả hai đều được bật.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Định cấu hình độ rung của bộ điều khiển và kích hoạt thích ứng.</value>
@@ -9491,7 +9491,7 @@ Cài đặt SteamVR ngay bây giờ?</value>
     <value>Có thể mất nhiều thời gian để tải</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Giữ Voidstrap mở khi Roblox khởi chạy, mở lại nó trên Trang chủ khi Roblox đóng hoặc thực hiện cả hai.</value>
+    <value>Giữ Featherstrap mở khi Roblox khởi chạy, mở lại nó trên Trang chủ khi Roblox đóng hoặc thực hiện cả hai.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Tổng quan</value>
@@ -9710,7 +9710,7 @@ Cài đặt SteamVR ngay bây giờ?</value>
     <value>Không giới hạn</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Công cụ hiệu suất cao Voidstrap (Không giảm chất lượng)</value>
+    <value>Công cụ hiệu suất cao Featherstrap (Không giảm chất lượng)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Kích hoạt công cụ hiệu suất cao</value>
@@ -9737,7 +9737,7 @@ Cài đặt SteamVR ngay bây giờ?</value>
     <value>Sử dụng bộ đệm ba Hộp thư mà không có điểm dừng VSync và giới hạn xếp hàng khung hình được kết xuất trước NVIDIA ở 1 khung hình.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Phiên và hiển thị Voidstrap Linux</value>
+    <value>Phiên và hiển thị Featherstrap Linux</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Tiền tố lệnh tùy chọn như mangohud hoặc gamemoderun đặt trước Mocktail khi khởi chạy.</value>
@@ -9767,7 +9767,7 @@ Cài đặt SteamVR ngay bây giờ?</value>
     <value>ngay lập tức</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap không thể hoàn tất cài đặt vào vị trí này.{0}
+    <value>Featherstrap không thể hoàn tất cài đặt vào vị trí này.{0}
 
 Hãy chọn một thư mục khác và thử lại.</value>
   </data>
@@ -9856,16 +9856,16 @@ Hãy chọn một thư mục khác và thử lại.</value>
     <value>Không thể xóa Sober</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Chuyển sang Chế độ máy tính để bàn để thêm Roblox và Voidstrap vào thư viện Steam của bạn, Steam phải đóng trong giây lát trong khi thư viện của nó được cập nhật.</value>
+    <value>Chuyển sang Chế độ máy tính để bàn để thêm Roblox và Featherstrap vào thư viện Steam của bạn, Steam phải đóng trong giây lát trong khi thư viện của nó được cập nhật.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Thêm Roblox và Voidstrap vào thư viện Steam của bạn cùng với tác phẩm nghệ thuật để chúng mở từ Chế độ trò chơi trên SteamOS và Steam Deck.</value>
+    <value>Thêm Roblox và Featherstrap vào thư viện Steam của bạn cùng với tác phẩm nghệ thuật để chúng mở từ Chế độ trò chơi trên SteamOS và Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Truy cập trợ năng đã sẵn sàng. Snap Tap chỉ thay đổi các phím được ghép nối trong khi Roblox được tập trung.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Kích hoạt Voidstrap trong Cài đặt hệ thống, Quyền riêng tư &amp; Bảo mật, Trợ năng. Quay lại đây và bật Snap Tap sau khi cấp quyền truy cập.</value>
+    <value>Kích hoạt Featherstrap trong Cài đặt hệ thống, Quyền riêng tư &amp; Bảo mật, Trợ năng. Quay lại đây và bật Snap Tap sau khi cấp quyền truy cập.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Cấp quyền truy cập một lần để Snap Tap có thể tiếp quản bàn phím trong khi Roblox được tập trung.</value>
@@ -10310,7 +10310,7 @@ Bật RiShade?</value>
     <value>Chọn ảnh nền</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Chọn vị trí cài đặt Voidstrap mới</value>
+    <value>Chọn vị trí cài đặt Featherstrap mới</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Đang tải mod từ {0}</value>
@@ -10364,7 +10364,7 @@ Bật RiShade?</value>
     <value>Đang di chuyển</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Tìm thư mục VoidstrapClient của bạn</value>
+    <value>Tìm thư mục FeatherstrapClient của bạn</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Chọn thư mục dự án Rojo</value>
@@ -10372,8 +10372,8 @@ Bật RiShade?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Chọn ảnh động nước</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Đang khởi động Voidstrap</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Đang khởi động Featherstrap</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Chọn âm thanh chết tuỳ chỉnh</value>
@@ -10544,7 +10544,7 @@ Bật RiShade?</value>
     <value>ReShade móc vào các render pass Vulkan của Roblox và lấy bộ đệm độ sâu cùng ảnh swapchain, nên hiệu ứng độ sâu hoạt động mà không chạm vào shader của Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap tải gói shader ReShade chính thức vào lần đầu bạn bật. Chọn hiệu ứng bên dưới, chúng áp dụng vào lần khởi động Roblox tiếp theo. Trong game, nhấn Home để mở menu ReShade và Scroll Lock để bật hoặc tắt hiệu ứng.</value>
+    <value>Featherstrap tải gói shader ReShade chính thức vào lần đầu bạn bật. Chọn hiệu ứng bên dưới, chúng áp dụng vào lần khởi động Roblox tiếp theo. Trong game, nhấn Home để mở menu ReShade và Scroll Lock để bật hoặc tắt hiệu ứng.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Thu độ sâu</value>
@@ -10670,7 +10670,7 @@ Bật RiShade?</value>
     <value>Dây Voidtrap được bọc {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap Wrapped {0}</value>
+    <value>Featherstrap Wrapped {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Đăng nhập vào Roblox hoặc nhập tên người dùng để tạo {0} Wrapped của bạn.</value>
@@ -10709,10 +10709,10 @@ Bật RiShade?</value>
     <value>Phát lại</value>
   </data>
   <data name="Ui.Wrapped.Brand" xml:space="preserve">
-    <value>VOIDSTRAP ĐƯỢC BỌC</value>
+    <value>Featherstrap ĐƯỢC BỌC</value>
   </data>
   <data name="Ui.Wrapped.BrandWithYear" xml:space="preserve">
-    <value>VOIDSTRAP BAO BÌ {0}</value>
+    <value>Featherstrap BAO BÌ {0}</value>
   </data>
   <data name="Ui.Wrapped.ConnectTitle" xml:space="preserve">
     <value>Kết nối tài khoản Roblox</value>
@@ -11015,7 +11015,7 @@ Bật RiShade?</value>
     <value>{0} CỦA BẠN</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>Ảnh chụp nhanh {0} Voidstrap và Roblox của bạn.</value>
+    <value>Ảnh chụp nhanh {0} Featherstrap và Roblox của bạn.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>ĐÓNG</value>
@@ -11039,10 +11039,10 @@ Bật RiShade?</value>
     <value>Hành động tài khoản</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Xóa khỏi Voidstrap</value>
+    <value>Xóa khỏi Featherstrap</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Việc này sẽ xóa thông tin đăng nhập đã lưu khỏi Voidstrap. Tài khoản Roblox của bạn không bị thay đổi.</value>
+    <value>Việc này sẽ xóa thông tin đăng nhập đã lưu khỏi Featherstrap. Tài khoản Roblox của bạn không bị thay đổi.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Giao dịch</value>

@@ -1,4 +1,4 @@
-<base:WpfUiWindow x:Class="Voidstrap.UI.Elements.Editor.KeystrokeThemeEditorWindow"
+﻿<base:WpfUiWindow x:Class="Voidstrap.UI.Elements.Editor.KeystrokeThemeEditorWindow"
                   xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                   xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
                   xmlns:base="clr-namespace:Voidstrap.UI.Elements.Base"
@@ -12,7 +12,7 @@
                   Closing="OnWindowClosing"
                   Background="{DynamicResource CardBackgroundFillColorDefaultBrush}">
   <FrameworkElement.Resources>
-    <ResourceDictionary Source="/Voidstrap;component/UI/Elements/Editor/VisualStudioTheme.xaml" />
+    <ResourceDictionary Source="/Featherstrap;component/UI/Elements/Editor/VisualStudioTheme.xaml" />
   </FrameworkElement.Resources>
   <Grid>
     <Grid.RowDefinitions>

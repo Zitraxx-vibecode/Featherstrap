@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap, Windows hosts dosyasında kalan AssetWarp yönlendirmesini kaldıramadı. Bu kaldırılana kadar Roblox doku veya diğer varlıkları yükleyemez. Temizlemek için Voidstrap'i yönetici olarak çalıştırın.</value>
+    <value>Featherstrap, Windows hosts dosyasında kalan AssetWarp yönlendirmesini kaldıramadı. Bu kaldırılana kadar Roblox doku veya diğer varlıkları yükleyemez. Temizlemek için Featherstrap'i yönetici olarak çalıştırın.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox, Fleasion ve AssetWarp'ı yamaladı, bu yüzden artık çalışmıyorlar. Voidstrap şimdi AssetWarp'ın sisteminizde bıraktığı yapılandırmalar, önbellek ve güvenlik sertifikası dahil her şeyi kaldırıyor.
+    <value>Roblox, Fleasion ve AssetWarp'ı yamaladı, bu yüzden artık çalışmıyorlar. Featherstrap şimdi AssetWarp'ın sisteminizde bıraktığı yapılandırmalar, önbellek ve güvenlik sertifikası dahil her şeyi kaldırıyor.
 
 Ardından Windows sizden sertifikanın silinmesini onaylamanızı isteyecek. Temizliği tamamlamak ve Roblox'un normal şekilde çalışmaya devam etmesi için Yes'e tıklayın.</value>
   </data>
@@ -129,10 +129,10 @@ Ardından Windows sizden sertifikanın silinmesini onaylamanızı isteyecek. Tem
     <value>Roblox şu anda çalışıyor ve başka bir istemcinin başlatılması onu kapatacaktır. Başlatmak istediğinizden emin misiniz?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Voidstrap'i silmek için ilk önce kurmalısınız.</value>
+    <value>Featherstrap'i silmek için ilk önce kurmalısınız.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap, Roblox'u indirmek ve kurmak için yeterli disk alanına sahip değil. Lütfen biraz disk alanı boşaltın ve tekrar deneyin.</value>
+    <value>Featherstrap, Roblox'u indirmek ve kurmak için yeterli disk alanına sahip değil. Lütfen biraz disk alanı boşaltın ve tekrar deneyin.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
     <value>Roblox modifikasyonları uygulanıyor...</value>
@@ -319,10 +319,10 @@ Ardından Windows sizden sertifikanın silinmesini onaylamanızı isteyecek. Tem
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap başarıyla kaldırıldı</value>
+    <value>Featherstrap başarıyla kaldırıldı</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox şu an çalışıyor, ancak Voidstrap'ı kaldırmak için kapalı olması gerekiyor. Roblox'u şimdi kapatmak ister misiniz?</value>
+    <value>Roblox şu an çalışıyor, ancak Featherstrap'ı kaldırmak için kapalı olması gerekiyor. Roblox'u şimdi kapatmak ister misiniz?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Büyük ihtimalle Windows'un N sürümünü kullandığınız için Windows Media Foundation bileşenleri eksik olabilir ve bu yüzden Roblox'u açamıyor olabilirsiniz. Lütfen bu bileşenleri kurun ve ardından Roblox'u tekrar başlatın.</value>
@@ -464,7 +464,7 @@ Ardından Windows sizden sertifikanın silinmesini onaylamanızı isteyecek. Tem
     <value>O sunucuya katılınamadı</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Voidstrap'in her sunucunun nerede olduğunu bulabilmesi için Ayarlar &gt; Server Matchmaker bölümünden giriş yapın</value>
+    <value>Featherstrap'in her sunucunun nerede olduğunu bulabilmesi için Ayarlar &gt; Server Matchmaker bölümünden giriş yapın</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Konumunuz bulunamadı, bu yüzden sunucular pinge göre sıralanamıyor</value>
@@ -533,22 +533,22 @@ Ardından Windows sizden sertifikanın silinmesini onaylamanızı isteyecek. Tem
     <value>Bağlantı hatası</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap {0} ile bağlantı kuramıyor</value>
+    <value>Featherstrap {0} ile bağlantı kuramıyor</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Kayıt içeriğini kopyala</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Voidstrap çalıştırılırken bir istisna oluştu</value>
+    <value>Featherstrap çalıştırılırken bir istisna oluştu</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Bu sorunun halihazırda bir düzeltmeyle giderilip giderilmediğini görmek için önce [Voidstrap Wiki]({0})'yi kontrol ediniz.
+    <value>Bu sorunun halihazırda bir düzeltmeyle giderilip giderilmediğini görmek için önce [Featherstrap Wiki]({0})'yi kontrol ediniz.
 
 Değilse, lütfen bu sorunu oluşturulan kayıt dosyasının bir kopyasıyla birlikte [GitHub sorunu]({1}) aracılığıyla bildirin.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap İstisnası</value>
+    <value>Featherstrap İstisnası</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Özel</value>
@@ -563,10 +563,10 @@ Değilse, lütfen bu sorunu oluşturulan kayıt dosyasının bir kopyasıyla bir
     <value>Sahte Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klasik)</value>
+    <value>Featherstrap (Klasik)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Cam)</value>
+    <value>Featherstrap (Cam)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Eski (2008-2011)</value>
@@ -644,10 +644,10 @@ Değilse, lütfen bu sorunu oluşturulan kayıt dosyasının bir kopyasıyla bir
     <value>Aydınlık</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap yeni bir sürüme yükseltildi</value>
+    <value>Featherstrap yeni bir sürüme yükseltildi</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Başlattığınız Voidstrap sürümü şu anda yüklü olan sürümden farklı.
+    <value>Başlattığınız Featherstrap sürümü şu anda yüklü olan sürümden farklı.
 Yüklü sürümü yükseltmek ister misiniz?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -703,7 +703,7 @@ Yüklü sürümü yükseltmek ister misiniz?</value>
     <value>Şu anda açık olan tüm Roblox istemcilerini kapatana kadar tüm değişikliklerinizin hemen uygulanmayacağını lütfen unutmayın.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap zaten çalışıyor</value>
+    <value>Featherstrap zaten çalışıyor</value>
   </data>
   <data name="Menu.Appearance.Customisation.Description" xml:space="preserve">
     <value>Diğer çeşitli özelleştirilebilir seçenekleri yapılandırın.</value>
@@ -721,7 +721,7 @@ Yüklü sürümü yükseltmek ister misiniz?</value>
     <value>Başlık</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Voidstrap'in nasıl görünmesi gerektiğini yapılandırın.</value>
+    <value>Featherstrap'in nasıl görünmesi gerektiğini yapılandırın.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Global Tema</value>
@@ -739,10 +739,10 @@ Yüklü sürümü yükseltmek ister misiniz?</value>
     <value>Görünüş</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap, Roblox'u başlattığınızda kendini otomatik olarak kontrol edecek ve güncelleyecektir.</value>
+    <value>Featherstrap, Roblox'u başlattığınızda kendini otomatik olarak kontrol edecek ve güncelleyecektir.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Voidstrap'i otomatik olarak güncelle</value>
+    <value>Featherstrap'i otomatik olarak güncelle</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Mevcut oyununuzun kapanmasını önlemek için başka bir oyunun yanlışlıkla başlatılmasını engelleyin.</value>
@@ -751,7 +751,7 @@ Yüklü sürümü yükseltmek ister misiniz?</value>
     <value>Başka bir Roblox istemcisi başlatılırken onay iste</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Voidstrap'ın Roblox'u başlatınca yapması gerektiğini yapılandırın.</value>
+    <value>Featherstrap'ın Roblox'u başlatınca yapması gerektiğini yapılandırın.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox, sonraki başlangıçta yeniden kurulacak.</value>
@@ -830,10 +830,10 @@ Bunu, diğer insanlar tarafından yapılan ve performansı artırmayı vaat eden
     <value>İkon Dosyaları</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap buraya kurulamaz. Lütfen farklı bir konum seçin veya sıfırla düğmesine tıklayarak varsayılan konumu kullanmaya devam edin.</value>
+    <value>Featherstrap buraya kurulamaz. Lütfen farklı bir konum seçin veya sıfırla düğmesine tıklayarak varsayılan konumu kullanmaya devam edin.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Voidstrap'i kurmak için seçtiğiniz klasör zaten var ve boş DEĞİL. Voidstrap'in kendi bağımsız klasörüne kurulması şiddetle tavsiye edilir.
+    <value>Featherstrap'i kurmak için seçtiğiniz klasör zaten var ve boş DEĞİL. Featherstrap'in kendi bağımsız klasörüne kurulması şiddetle tavsiye edilir.
 
 Aşağıdaki konuma değiştirilmesi önerilir:
 {0}
@@ -846,7 +846,7 @@ Aşağıdaki konuma değiştirilmesi önerilir:
     <value>Bir kurulum konumu seçmelisin</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap'in seçtiğiniz kurulum konumuna yazma erişimi yok. Lütfen başka bir konum seçin.</value>
+    <value>Featherstrap'in seçtiğiniz kurulum konumuna yazma erişimi yok. Lütfen başka bir konum seçin.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Etkinlik takibi</value>
@@ -897,7 +897,7 @@ Aşağıdaki konuma değiştirilmesi önerilir:
     <value>Masaüstü uygulamasına çıkma</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Voidstrap'in hangi Roblox oyununu oynadığınızı algılamasını sağlar. Bazı özellikler bunu gerektirebilir.</value>
+    <value>Featherstrap'in hangi Roblox oyununu oynadığınızı algılamasını sağlar. Bazı özellikler bunu gerektirebilir.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Etkinlik takibini etkinleştirin</value>
@@ -979,7 +979,7 @@ Aşağıdaki konuma değiştirilmesi önerilir:
     <value>Ayarlar kaydedildi!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrap Ayarları</value>
+    <value>Featherstrap Ayarları</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Tercih edilen dili seçiniz</value>
@@ -1004,7 +1004,7 @@ Bazı metinler seçtiğiniz dile çevrilmemiş olabilir.</value>
     <value>Otomatik çeviri dili</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Voidstrap arayüzünün tamamını istediğiniz dile çevirin. Önce yerleşik çeviriler kullanılır, kalan metin canlı olarak çevrilir.</value>
+    <value>Featherstrap arayüzünün tamamını istediğiniz dile çevirin. Önce yerleşik çeviriler kullanılır, kalan metin canlı olarak çevrilir.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + Yeni UI)</value>
@@ -1013,7 +1013,7 @@ Bazı metinler seçtiğiniz dile çevrilmemiş olabilir.</value>
     <value>İşleme ve Grafikler</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Voidstrap'in Fast Flag'ları yönetmesine izin verin</value>
+    <value>Featherstrap'in Fast Flag'ları yönetmesine izin verin</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Bunun yetkisini almak burada ayarlanan herhangi birşeyin Roblox'a uygulamamasını sağlayacak.</value>
@@ -1044,7 +1044,7 @@ Bazı metinler seçtiğiniz dile çevrilmemiş olabilir.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Bu başlatma için herhangi bir kayıt dosyası yazılmıyacak çünkü Voidstrap '{0}' konumundaki klasöre yazamıyor</value>
+    <value>Bu başlatma için herhangi bir kayıt dosyası yazılmıyacak çünkü Featherstrap '{0}' konumundaki klasöre yazamıyor</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Varsayılan</value>
@@ -1056,7 +1056,7 @@ Bazı metinler seçtiğiniz dile çevrilmemiş olabilir.</value>
     <value>Sistem varsayılanı</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap Yükleyicisi</value>
+    <value>Featherstrap Yükleyicisi</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Hoş geldiniz</value>
@@ -1075,9 +1075,9 @@ Bazı metinler seçtiğiniz dile çevrilmemiş olabilir.</value>
     <value>İleri</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Voidstrap ı indirdiğiniz için teşekkürler.
+    <value>Featherstrap ı indirdiğiniz için teşekkürler.
 
-Kurulum hızlı ve basit olacak, ardından Voidstrap ayarlarının herhangi birini yapılandırabilirsiniz.</value>
+Kurulum hızlı ve basit olacak, ardından Featherstrap ayarlarının herhangi birini yapılandırabilirsiniz.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1099,16 +1099,16 @@ Kurulum hızlı ve basit olacak, ardından Voidstrap ayarlarının herhangi biri
     <value>Başlat Menü simgesi</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Voidstrap başarıyla yüklendi.
+    <value>Featherstrap başarıyla yüklendi.
 
-Roblox henüz yüklenmedi, Voidstrap'ı ilk defa başlattığınızda yüklenecektir. Ancak, bunu yapmadan önce, Voidstrap'ın ayarlarını yapılandırmak isteyebilirsiniz.
+Roblox henüz yüklenmedi, Featherstrap'ı ilk defa başlattığınızda yüklenecektir. Ancak, bunu yapmadan önce, Featherstrap'ın ayarlarını yapılandırmak isteyebilirsiniz.
 
-Ayrıca, Roblox'u başlatmak için "Roblox Player" kısayolunu kullanmaktan sakının, yoksa Voidstrap Roblox ile başlatılmayacaktır. Eğer siteden başlattığınızda Voidstrap'ı göremezseniz, düzeltmek için Roblox'u Voidstrap ile masaüstünden bir kez başlatmanız yeterlidir.
+Ayrıca, Roblox'u başlatmak için "Roblox Player" kısayolunu kullanmaktan sakının, yoksa Featherstrap Roblox ile başlatılmayacaktır. Eğer siteden başlattığınızda Featherstrap'ı göremezseniz, düzeltmek için Roblox'u Featherstrap ile masaüstünden bir kez başlatmanız yeterlidir.
 
 Ne yapmak istersiniz?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Voidstrap'ın ayarlarını yapılandır</value>
+    <value>Featherstrap'ın ayarlarını yapılandır</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Sunduğu tüm özelliklerle ince ayar yapın</value>
@@ -1120,10 +1120,10 @@ Ne yapmak istersiniz?</value>
     <value>Her şey bittikten sonra masaüstü uygulamasına bırakılacaksınız</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Voidstrap'ı kaldır</value>
+    <value>Featherstrap'ı kaldır</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Voidstrap ı kaldırmak onu sisteminizden siler ve hâlâ yüklüyse varsayılan Roblox başlatıcısını geri yükler.
+    <value>Featherstrap ı kaldırmak onu sisteminizden siler ve hâlâ yüklüyse varsayılan Roblox başlatıcısını geri yükler.
 
 Kilitli veya kullanımda olan her şey serbest bırakıldığında otomatik olarak temizlenir.</value>
   </data>
@@ -1131,7 +1131,7 @@ Kilitli veya kullanımda olan her şey serbest bırakıldığında otomatik olar
     <value>Ayarlarımı ve modlarımı tut</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Voidstrap'ın yüklü olduğu yerde tutulacak, ve bir yeniden yükleme de otomatik olarak geri yüklenecektir.</value>
+    <value>Featherstrap'ın yüklü olduğu yerde tutulacak, ve bir yeniden yükleme de otomatik olarak geri yüklenecektir.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Kaldır</value>
@@ -1140,16 +1140,16 @@ Kilitli veya kullanımda olan her şey serbest bırakıldığında otomatik olar
     <value>Roblox'u başlat</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap Masaüstü ve Başlat menüsüne kısayollar oluşturamadı. Daha sonra ayarlardan oluşturmayı deneyin.</value>
+    <value>Featherstrap Masaüstü ve Başlat menüsüne kısayollar oluşturamadı. Daha sonra ayarlardan oluşturmayı deneyin.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Bu sorunun daha önce bir düzeltme ile ele alınıp alınmadığını görmek için önce [Voidstrap Wiki'yi]({0}) kontrol edin.
+    <value>Bu sorunun daha önce bir düzeltme ile ele alınıp alınmadığını görmek için önce [Featherstrap Wiki'yi]({0}) kontrol edin.
 
-Eğer sorun ele alınmadıysa, lütfen bu istisnayı bu versiyonun geliştiricilerine bildirin. Bu istisnayı SAKIN Voidstrap'ın GitHub issues sayfasına bildirmeyin, çünkü bu bir resmî olmayan yapıdır.</value>
+Eğer sorun ele alınmadıysa, lütfen bu istisnayı bu versiyonun geliştiricilerine bildirin. Bu istisnayı SAKIN Featherstrap'ın GitHub issues sayfasına bildirmeyin, çünkü bu bir resmî olmayan yapıdır.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Voidstrap'ın nasıl kolayca başlatılabileceğini yapılandırın.</value>
+    <value>Featherstrap'ın nasıl kolayca başlatılabileceğini yapılandırın.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Genel</value>
@@ -1189,7 +1189,7 @@ Eğer sorun ele alınmadıysa, lütfen bu istisnayı bu versiyonun geliştiricil
     <value>Çevirmenler</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Başlattığınız Voidstrap sürümü şu anda yüklü olan sürümden daha eski.
+    <value>Başlattığınız Featherstrap sürümü şu anda yüklü olan sürümden daha eski.
 Sorunlar oluşabilir ve ayarlarınız değişebilir. Yeniden kurulum önerilir.
 Devam etmek istediğinizden emin misiniz?</value>
   </data>
@@ -1218,9 +1218,9 @@ Devam etmek istediğinizden emin misiniz?</value>
     <value>Lütfen daha sonra tekrar deneyin.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap önceden bu yola yüklendi ve hâlâ burada, fakat yükleyici eski çalıştırılabilirin üzerine yazamıyor.
+    <value>Featherstrap önceden bu yola yüklendi ve hâlâ burada, fakat yükleyici eski çalıştırılabilirin üzerine yazamıyor.
 
-Lütfen manuel olarak yükleme yolundan Voidstrap.exe'yi silin veya sisteminizi yeniden başlatmayı deneyin, ve sonra yüklemeyi yeniden deneyin.</value>
+Lütfen manuel olarak yükleme yolundan Featherstrap.exe'yi silin veya sisteminizi yeniden başlatmayı deneyin, ve sonra yüklemeyi yeniden deneyin.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Mevcut değil</value>
@@ -1235,7 +1235,7 @@ Lütfen manuel olarak yükleme yolundan Voidstrap.exe'yi silin veya sisteminizi 
     <value>DPI ölçeklendirme ve [tam ekran optimizasyonları]({0}) gibi uygulama parametrelerini yapılandırın.</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox henüz yüklenmedi. Bu seçeneği kullanmaya çalışmadan önce lütfen Roblox'u Voidstrap'ı kullanarak en az bir kere başlatın.</value>
+    <value>Roblox henüz yüklenmedi. Bu seçeneği kullanmaya çalışmadan önce lütfen Roblox'u Featherstrap'ı kullanarak en az bir kere başlatın.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Yüklemeyi iptal etmek istediğinizden emin misiniz?</value>
@@ -1253,10 +1253,10 @@ Lütfen manuel olarak yükleme yolundan Voidstrap.exe'yi silin veya sisteminizi 
     <value>Roblox simgelerini klasöre çıkar</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Kısayollarınız için Voidstrap'ın çeşitli Roblox simgelerini kullanmanızı sağlar. [Nasıl olduğunu görün.]({0})</value>
+    <value>Kısayollarınız için Featherstrap'ın çeşitli Roblox simgelerini kullanmanızı sağlar. [Nasıl olduğunu görün.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap Windows Kayıt Defterine yazamıyor. Bir antivirüs yazılımı muhtemelen müdahale ediyor ve sorunlara neden oluyor. Lütfen Voidstrap'ın operasyonunu sınırlayan bir şeyin olmadığını kontrol edin.</value>
+    <value>Featherstrap Windows Kayıt Defterine yazamıyor. Bir antivirüs yazılımı muhtemelen müdahale ediyor ve sorunlara neden oluyor. Lütfen Featherstrap'ın operasyonunu sınırlayan bir şeyin olmadığını kontrol edin.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Her şeyi varsayılanlara sıfırla</value>
@@ -1310,10 +1310,10 @@ Test modu açmak ister misiniz?</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Dışa aktar</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Roblox ve Voidstrap için dağıtım ve yükleme ayarlarını değiştirin.</value>
+    <value>Roblox ve Featherstrap için dağıtım ve yükleme ayarlarını değiştirin.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Sürüm</value>
@@ -1358,7 +1358,7 @@ Test modu açmak ister misiniz?</value>
     <value>Mesaj</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Voidstrap ile Bloxshade kullandığınız için teşekkürler</value>
+    <value>Featherstrap ile Bloxshade kullandığınız için teşekkürler</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Bloxshade desteği etkinleştirildi</value>
@@ -1376,16 +1376,16 @@ Test modu açmak ister misiniz?</value>
     <value>Metni kopyala</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Donanım hızlandırma Voidstrap'in bir sonraki başlangıcında devre dışı bırakılacaktır.</value>
+    <value>Donanım hızlandırma Featherstrap'in bir sonraki başlangıcında devre dışı bırakılacaktır.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Donanım hızlandırma Voidstrap'in bir sonraki başlangıcında tekrar etkinleştirilecektir.</value>
+    <value>Donanım hızlandırma Featherstrap'in bir sonraki başlangıcında tekrar etkinleştirilecektir.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Son güncellemeler ve duyurular</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Voidstrap'in Roblox'u başlattığı Linux çalışma ortamlarını yapılandırın. Sober oynatıcıyı, Vinegar ise Studio'yu çalıştırır. Voidstrap yalnızca açıkça geçersiz kıldığınız seçenekleri değiştirir.</value>
+    <value>Featherstrap'in Roblox'u başlattığı Linux çalışma ortamlarını yapılandırın. Sober oynatıcıyı, Vinegar ise Studio'yu çalıştırır. Featherstrap yalnızca açıkça geçersiz kıldığınız seçenekleri değiştirir.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Sober varsayılanını kullan</value>
@@ -1511,7 +1511,7 @@ Test modu açmak ister misiniz?</value>
     <value>Net yazı tipi</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Voidstrap yeniden başlatıldıktan sonra daha keskin metin işleme kullanır.</value>
+    <value>Featherstrap yeniden başlatıldıktan sonra daha keskin metin işleme kullanır.</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Özel arka plan</value>
@@ -1538,7 +1538,7 @@ Test modu açmak ister misiniz?</value>
     <value>Pencere arka planı</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Voidstrap pencerelerinin arkasında gösterilen malzemeyi seçin.</value>
+    <value>Featherstrap pencerelerinin arkasında gösterilen malzemeyi seçin.</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Sayfa yakınlaştırma</value>
@@ -1554,7 +1554,7 @@ Test modu açmak ister misiniz?</value>
 
 Roblox VNG'ye ilk kez giriş yapmak hesabınızı VNG'ye taşır. Roblox, bu hesabı artık küresel Roblox uygulamasında kullanamayacağınızı belirtiyor.
 
-Bu hesap taşımayı kalıcı olarak kabul edin. Voidstrap bunu geri alamaz. VNG'yi kaldırmak veya bu seçeneği devre dışı bırakmak küresel hesap erişimini geri getirmez. VNG hesap ve bölge kısıtlamaları uygulanır.
+Bu hesap taşımayı kalıcı olarak kabul edin. Featherstrap bunu geri alamaz. VNG'yi kaldırmak veya bu seçeneği devre dışı bırakmak küresel hesap erişimini geri getirmez. VNG hesap ve bölge kısıtlamaları uygulanır.
 
 Yalnızca dosyaları indirmek hesabınızı taşımaz. Mevcut bir hesapla giriş yapmak veya başlatmak o hesabı taşımaya maruz bırakabilir.
 
@@ -1564,7 +1564,7 @@ Yalnızca VNG ile kullandığınız her hesap için küresel uygulama erişimini
     <value>Emin misiniz?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Son uyarı: Roblox VNG'ye giriş yapmak hesabınızı kalıcı olarak taşıyabilir ve küresel Roblox uygulamasına erişimi kaldırabilir. Voidstrap bunu geri alamaz.
+    <value>Son uyarı: Roblox VNG'ye giriş yapmak hesabınızı kalıcı olarak taşıyabilir ve küresel Roblox uygulamasına erişimi kaldırabilir. Featherstrap bunu geri alamaz.
 
 Bu kısıtlamaları kabul edip devam etmek için aşağıda gösterilen ifadeyi tam olarak yazın.</value>
   </data>
@@ -1746,7 +1746,7 @@ Bu kısıtlamaları kabul edip devam etmek için aşağıda gösterilen ifadeyi 
     <value>Artı imleci yapılandırıldı, ancak bu işlemde ne bir artı imleci penceresi ne de etkin bir birleştirici artı imleci bulundu.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>İstatistikler yapılandırıldı, ancak bu işlemde istatistik penceresi bulunamadı. Bu, oluşturma hatasını kanıtlamaz ve başka bir Voidstrap işlemini dışlamaz.</value>
+    <value>İstatistikler yapılandırıldı, ancak bu işlemde istatistik penceresi bulunamadı. Bu, oluşturma hatasını kanıtlamaz ve başka bir Featherstrap işlemini dışlamaz.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Kenarlıksız istemci monitörünü kaplıyor</value>
@@ -1791,7 +1791,7 @@ Bu kısıtlamaları kabul edip devam etmek için aşağıda gösterilen ifadeyi 
     <value>Örnek {0:HH:mm:ss.fff zzz}, her saniye ve pencere değişikliklerinde yenilenir</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Bu değerler bu Voidstrap işlemini açıklar. Başka bir işleme ait pencereler listelenmeyebilir.</value>
+    <value>Bu değerler bu Featherstrap işlemini açıklar. Başka bir işleme ait pencereler listelenmeyebilir.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>İstatistik katmanı</value>
@@ -2207,7 +2207,7 @@ Bu kısıtlamaları kabul edip devam etmek için aşağıda gösterilen ifadeyi 
     <value>Bu özel sunucu, hesabınızın görebildiği sunucu listesinde yok, bu yüzden oyuncu sayısı okunamıyor.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox özel sunucuların oyuncu sayısını yalnızca giriş yapmış bir hesapla paylaşır. Görmek için Voidstrap'te Roblox'a giriş yapın.</value>
+    <value>Roblox özel sunucuların oyuncu sayısını yalnızca giriş yapmış bir hesapla paylaşır. Görmek için Featherstrap'te Roblox'a giriş yapın.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox, ışınlanmalar ve gruplar için kullanılan ayrılmış sunucuları listelemez, bu yüzden oyuncu sayıları okunamaz.</value>
@@ -2279,7 +2279,7 @@ Bu kısıtlamaları kabul edip devam etmek için aşağıda gösterilen ifadeyi 
     <value>Profil adı</value>
   </data>
   <data name="SettingsProfiles.NameHint" xml:space="preserve">
-    <value>Örnek: VoidstrapProfile</value>
+    <value>Örnek: FeatherstrapProfile</value>
   </data>
   <data name="SettingsProfiles.Save" xml:space="preserve">
     <value>Profili kaydet</value>
@@ -2315,10 +2315,10 @@ Bu kısıtlamaları kabul edip devam etmek için aşağıda gösterilen ifadeyi 
     <value>"{0}" kaydedildi</value>
   </data>
   <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve">
-    <value>"{0}" uygulansın mı? Bu, mevcut Voidstrap ayarlarınızı ve FastFlags'i değiştirir, ardından Voidstrap ayarlarını yeniden açar.</value>
+    <value>"{0}" uygulansın mı? Bu, mevcut Featherstrap ayarlarınızı ve FastFlags'i değiştirir, ardından Featherstrap ayarlarını yeniden açar.</value>
   </data>
   <data name="SettingsProfiles.RestartFailed" xml:space="preserve">
-    <value>Profil uygulandı. Tüm ayar sayfalarını yenilemek için Voidstrap'i yeniden başlatın.</value>
+    <value>Profil uygulandı. Tüm ayar sayfalarını yenilemek için Featherstrap'i yeniden başlatın.</value>
   </data>
   <data name="SettingsProfiles.Restart" xml:space="preserve">
     <value>Şimdi yeniden başlat</value>
@@ -2411,15 +2411,15 @@ Bu kısıtlamaları kabul edip devam etmek için aşağıda gösterilen ifadeyi 
     <value>En son SwiftTunnel sürümünde bu bilgisayar için doğrulanmış bir Windows yükleyicisi yok</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Voidstrap verilerinin nerede saklanacağını seçin</value>
+    <value>Featherstrap verilerinin nerede saklanacağını seçin</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap ayarlarını ve modlarını burada tutar. Uygulama mevcut konumunda kalır. Roblox ayrı olarak Uygulamalar klasörüne yüklenir.</value>
+    <value>Featherstrap ayarlarını ve modlarını burada tutar. Uygulama mevcut konumunda kalır. Roblox ayrı olarak Uygulamalar klasörüne yüklenir.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap hazır.
+    <value>Featherstrap hazır.
 
-Roblox, Voidstrap üzerinden ilk kez başlattığınızda indirilecek. Başlatmadan önce ayarlarınızı düzenleyebilirsiniz.
+Roblox, Featherstrap üzerinden ilk kez başlattığınızda indirilecek. Başlatmadan önce ayarlarınızı düzenleyebilirsiniz.
 
 Ne yapmak istersiniz?</value>
   </data>
@@ -2427,7 +2427,7 @@ Ne yapmak istersiniz?</value>
     <value>macOS için Roblox</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>Voidstrap, Başlat'a ilk tıkladığınızda resmi Roblox uygulamasını Uygulamalar klasörüne indirir ve sonrasında güncel tutar. Ayrı bir kurulum gerekmez.</value>
+    <value>Featherstrap, Başlat'a ilk tıkladığınızda resmi Roblox uygulamasını Uygulamalar klasörüne indirir ve sonrasında güncel tutar. Ayrı bir kurulum gerekmez.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>Seçilen medya dosyası bulunamadı.</value>
@@ -2475,10 +2475,10 @@ Ne yapmak istersiniz?</value>
     <value>Kapat</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Bu değişikliği uygulamak için Voidstrap'i yeniden başlatın.</value>
+    <value>Bu değişikliği uygulamak için Featherstrap'i yeniden başlatın.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap kaydetti ve Roblox'u başlattı!</value>
+    <value>Featherstrap kaydetti ve Roblox'u başlattı!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Değişiklikler kaydedildi.</value>
@@ -2499,7 +2499,7 @@ Ne yapmak istersiniz?</value>
     <value>Yeni bildirim yok</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Voidstrap'ten gelen çökmeler, hatalar ve önemli güncellemeler burada görünür.</value>
+    <value>Featherstrap'ten gelen çökmeler, hatalar ve önemli güncellemeler burada görünür.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>İleri</value>
@@ -2513,8 +2513,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Günlük klasörünü aç</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap günlükleri</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap günlükleri</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox günlükleri</value>
@@ -2525,11 +2525,11 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Destek</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Voidstrap'i destekleyin</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Featherstrap'i destekleyin</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Voidstrap'i yeniden başlat</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Featherstrap'i yeniden başlat</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Temel eğitim</value>
@@ -2541,7 +2541,7 @@ Ne yapmak istersiniz?</value>
     <value>Ev şovlarında öne çıkan ve önerilen Roblox oyunları. Başlatmak için Oyunda Oyna'yı seçin.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Ana ayarlar sayfaları arasında geçiş yapmak için kenar çubuğunu kullanın. Dağıtım, Roblox'un nasıl başlatılacağını kontrol eder ve Görünüm, Voidstrap'in görünümünü değiştirir.</value>
+    <value>Ana ayarlar sayfaları arasında geçiş yapmak için kenar çubuğunu kullanın. Dağıtım, Roblox'un nasıl başlatılacağını kontrol eder ve Görünüm, Featherstrap'in görünümünü değiştirir.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Kenar çubuğunu simgelerle daraltmak veya sayfa adlarını gösterecek şekilde genişletmek için bu düğmeyi kullanın.</value>
@@ -2550,7 +2550,7 @@ Ne yapmak istersiniz?</value>
     <value>Kütüphane, kaydettiğiniz ve yakın zamanda oynadığınız Roblox oyunlarını gruplandırır. Üst çubuktaki Sayfalar menüsünden açın.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods, topluluk modlarına göz atmanızı sağlar. Buraya geri dönmek için üst çubuktaki Sayfalar menüsünü kullanın.</value>
+    <value>Featherstrap Mods, topluluk modlarına göz atmanızı sağlar. Buraya geri dönmek için üst çubuktaki Sayfalar menüsünü kullanın.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>«Modlar» bölümünde «Özelleştir» sekmesini seçin, ardından bu öğeleri özelleştirmek için «Katmanlar» bölümünü açın. Oturum çubuğu, ana sayfa arka planı, ekran renkleri ve oyun içi araçlar.</value>
@@ -2655,7 +2655,7 @@ Ne yapmak istersiniz?</value>
     <value>Arka plan resmi</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Voidstrap arka planı olarak bir resim, video veya GIF içe aktarın.</value>
+    <value>Featherstrap arka planı olarak bir resim, video veya GIF içe aktarın.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>İçe aktarırken resmin ışığına göre ayarlanır. Sonradan değiştirebilirsiniz.</value>
@@ -2667,7 +2667,7 @@ Ne yapmak istersiniz?</value>
     <value>Arka planı her yerde göster</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Arka planı yalnızca ana pencerede değil, her Voidstrap penceresinin arkasında kullanır.</value>
+    <value>Arka planı yalnızca ana pencerede değil, her Featherstrap penceresinin arkasında kullanır.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Kar</value>
@@ -2685,7 +2685,7 @@ Ne yapmak istersiniz?</value>
     <value>Pencere köşeleri</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Her Voidstrap penceresinin köşelerinin ne kadar yuvarlak olduğu.</value>
+    <value>Her Featherstrap penceresinin köşelerinin ne kadar yuvarlak olduğu.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Köşe yuvarlaklığı</value>
@@ -2709,13 +2709,13 @@ Ne yapmak istersiniz?</value>
     <value>Pencere arka planı</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Voidstrap pencerelerinin arkasındaki malzemeyi seçin.</value>
+    <value>Featherstrap pencerelerinin arkasındaki malzemeyi seçin.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Uygulama yazı tipi</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Voidstrap genelinde kullanılan yazı tipini değiştirin.</value>
+    <value>Featherstrap genelinde kullanılan yazı tipini değiştirin.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Yazı tipi seç...</value>
@@ -2957,8 +2957,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Skybox yöneticisi</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Bir kez skybox seçin. Voidstrap, Roblox başladığında onu indirir ve güvenle uygular.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Bir kez skybox seçin. Featherstrap, Roblox başladığında onu indirir ve güvenle uygular.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Özel skybox</value>
@@ -3480,7 +3480,7 @@ Ne yapmak istersiniz?</value>
     <value>NVIDIA FFlags yalnızca ileri düzey kullanıcılar içindir</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Bu ayarlar Roblox'un çalıştığı NVIDIA sürücü profilini değiştirir. Yanlış bir değer FPS'i düşürebilir, giriş gecikmesi, takılma, grafik hataları veya çökmelere yol açabilir, hatta Roblox'un açılmasını engelleyebilir. Değişiklikler NVIDIA sürücünüze kaydedilir, bu yüzden Voidstrap'i kapattıktan veya kaldırdıktan sonra da kalır.</value>
+    <value>Bu ayarlar Roblox'un çalıştığı NVIDIA sürücü profilini değiştirir. Yanlış bir değer FPS'i düşürebilir, giriş gecikmesi, takılma, grafik hataları veya çökmelere yol açabilir, hatta Roblox'un açılmasını engelleyebilir. Değişiklikler NVIDIA sürücünüze kaydedilir, bu yüzden Featherstrap'i kapattıktan veya kaldırdıktan sonra da kalır.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Geri almak için gelişmiş düzenleyiciyi açın ve Reset NIP seçeneğini kullanın. Bu, Roblox için her NVIDIA ayarını sürücü varsayılanına döndürür. Yalnızca burada sıfırlayamıyorsanız varsayılanları geri yüklemek için NVIDIA sürücülerinizi güncelleyin veya yeniden yükleyin.</value>
@@ -3512,8 +3512,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Temizleyici</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap yer kazanmak için eski verileri kaldırır</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>Featherstrap yer kazanmak için eski verileri kaldırır</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Dosyalar ne zaman silinsin</value>
@@ -3533,11 +3533,11 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>Eski günlük dosyaları silinir.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap günlükleri</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap günlükleri</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Voidstrap günlükleri silinir.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Featherstrap günlükleri silinir.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Roblox önbelleğini temizle</value>
@@ -3563,8 +3563,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Roblox odakta değilken kaynakları azalt</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Çöpçatan</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Featherstrap Çöpçatan</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Etkinleştir</value>
@@ -3575,8 +3575,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Neye katılınsın</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Voidstrap'in bulduğu sunucular arasından nasıl seçim yaptığı</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Featherstrap'in bulduğu sunucular arasından nasıl seçim yaptığı</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Sunucu değiştirmeden önce sor</value>
@@ -3593,8 +3593,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Tercih edilen veri merkezi</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap her zaman önce bunu dener ve yalnızca yer olmadığında başkasına geçer</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap her zaman önce bunu dener ve yalnızca yer olmadığında başkasına geçer</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Veri merkezleri</value>
@@ -3615,7 +3615,7 @@ Ne yapmak istersiniz?</value>
     <value>Bir arkadaşınıza katıldığınızda sizi daha yakın bir sunucuya taşımak yerine onun sunucusunda tutar</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Asla oraya yerleştirilmemek için birini kapatın. Roblox sizi engellenmiş bir veri merkezine koyarsa Voidstrap sizi oradan çıkarır.</value>
+    <value>Asla oraya yerleştirilmemek için birini kapatın. Roblox sizi engellenmiş bir veri merkezine koyarsa Featherstrap sizi oradan çıkarır.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Şehir, bölge veya ülkeye göre ara</value>
@@ -3632,8 +3632,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Atlanan oyunlar</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Bunları buraya ekleyin, Voidstrap normal şekilde katılır ve sizi asla taşımaz.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Bunları buraya ekleyin, Featherstrap normal şekilde katılır ve sizi asla taşımaz.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Bir oyunu adıyla arayın veya bir place id yapıştırın</value>
@@ -3641,14 +3641,14 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Atla</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Bu oyun için Voidstrap'in asla sunucu seçmesine izin verme</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Bu oyun için Featherstrap'in asla sunucu seçmesine izin verme</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Yer kimliği</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Bu oyun için Voidstrap'in yeniden sunucu seçmesine izin ver</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Bu oyun için Featherstrap'in yeniden sunucu seçmesine izin ver</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Gelişmiş</value>
@@ -3665,14 +3665,14 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Yeniden bağlanma sınırı</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap asla döngüye girmemek için bu kadar yeniden bağlanmadan sonra denemeyi bırakır.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>Featherstrap asla döngüye girmemek için bu kadar yeniden bağlanmadan sonra denemeyi bırakır.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>API'ye katılın</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Voidstrap'in sunucu konumlarını sorduğu Roblox katılım uç noktası. Yalnızca katılımlar çalışmayı bırakırsa değiştirin.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Featherstrap'in sunucu konumlarını sorduğu Roblox katılım uç noktası. Yalnızca katılımlar çalışmayı bırakırsa değiştirin.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Tam ekran modu</value>
@@ -3816,10 +3816,10 @@ Ne yapmak istersiniz?</value>
     <value>Grupları virgülle, tuşları boşlukla ayırın.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Linux'ta Snap Tap klavyeyi yalnızca Sober odaktayken devralır ve başka pencereye geçtiğinizde geri verir. Snap Tap açıkken Sober X11 üzerinde başlar, böylece Voidstrap ne zaman odakta olduğunu anlayabilir.</value>
+    <value>Linux'ta Snap Tap klavyeyi yalnızca Sober odaktayken devralır ve başka pencereye geçtiğinizde geri verir. Snap Tap açıkken Sober X11 üzerinde başlar, böylece Featherstrap ne zaman odakta olduğunu anlayabilir.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>macOS'ta Voidstrap için Erişilebilirlik erişimine izin verin. Snap Tap klavye düzeninizi izler, eşleşen tuşları yalnızca Roblox odaktayken değiştirir ve başka pencereye geçtiğinizde ya da kapattığınızda normal girişi geri yükler.</value>
+    <value>macOS'ta Featherstrap için Erişilebilirlik erişimine izin verin. Snap Tap klavye düzeninizi izler, eşleşen tuşları yalnızca Roblox odaktayken değiştirir ve başka pencereye geçtiğinizde ya da kapattığınızda normal girişi geri yükler.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Başlangıç ve sistem tepsisi</value>
@@ -3878,8 +3878,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Kurulum konumu</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Voidstrap'in kurulu olduğu yeri taşır. İşlem bitince uygulama otomatik olarak yeniden başlar.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Featherstrap'in kurulu olduğu yeri taşır. İşlem bitince uygulama otomatik olarak yeniden başlar.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Gözat...</value>
@@ -3890,11 +3890,11 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Test sürümlerine yayımlanır yayımlanmaz güncellenir. Bunlar normal sürümlerden daha az test edilmiştir ve bozulabilir, bu yüzden erken sürüm istemiyorsanız kapalı bırakın.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Roblox'u Voidstrap olmadan başlat</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Roblox'u Featherstrap olmadan başlat</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Tarayıcıdan oyuna katılmak Roblox'u doğrudan açar, Voidstrap'ten başlatıldığında ise Roblox açılır açılmaz Voidstrap kapanır. Katmanlar ve oyun içindeki diğer tüm Voidstrap özellikleri çalışmaz.</value>
+    <value>Tarayıcıdan oyuna katılmak Roblox'u doğrudan açar, Featherstrap'ten başlatıldığında ise Roblox açılır açılmaz Featherstrap kapanır. Katmanlar ve oyun içindeki diğer tüm Featherstrap özellikleri çalışmaz.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Tanımla</value>
@@ -3920,14 +3920,14 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Donanım hızlandırma</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Voidstrap'i çizmek için GPU kullanır. Uyumluluk veya daha az video belleği için kapatın.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Featherstrap'i çizmek için GPU kullanır. Uyumluluk veya daha az video belleği için kapatın.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Voidstrap'in Discord RPC'sini gösterir.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Featherstrap'in Discord RPC'sini gösterir.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Fabrika ayarlarına sıfırla</value>
@@ -4010,8 +4010,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Oluşturucu arka ucu</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Voidstrap'in kendini çizdiği grafik arka ucunu seçer. Otomatik, sisteminizin desteklediği en hızlısını seçer. Değişiklik Voidstrap bir sonraki açılışında geçerli olur.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Featherstrap'in kendini çizdiği grafik arka ucunu seçer. Otomatik, sisteminizin desteklediği en hızlısını seçer. Değişiklik Featherstrap bir sonraki açılışında geçerli olur.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Katman</value>
@@ -4034,8 +4034,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Test bildirimi</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Voidstrap bildirimleri böyle görünür.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Featherstrap bildirimleri böyle görünür.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Test bildirimi gönder</value>
@@ -4103,8 +4103,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Çıkış hızı</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap başlığı</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Featherstrap başlığı</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Rozetler ve kısayol hatırlatıcısı Sunucu ayarını izler</value>
@@ -4538,8 +4538,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Sekmelerde ara</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap oturumu</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Featherstrap oturumu</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Bu sunucudaki arkadaşlar</value>
@@ -4700,8 +4700,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Başka bir düzenleyicide aç</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Orada kaydetmek Voidstrap'i hemen günceller.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Orada kaydetmek Featherstrap'i hemen günceller.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Arama seçenekleri</value>
@@ -4784,8 +4784,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Studio oturumu</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Voidstrap FastFlags uygula</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Featherstrap FastFlags uygula</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Düzenleyicideki FastFlags değerlerini Vinegar Studio yapılandırmasına yazar.</value>
@@ -4869,7 +4869,7 @@ Ne yapmak istersiniz?</value>
     <value>Bu oyunu kütüphanene ekle</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Kütüphaneniz boş. Voidstrap üzerinden bir oyun oynayın veya kenar çubuğundan PlaceId ile bir tane ekleyin.</value>
+    <value>Kütüphaneniz boş. Featherstrap üzerinden bir oyun oynayın veya kenar çubuğundan PlaceId ile bir tane ekleyin.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Etkinlikler</value>
@@ -5078,14 +5078,14 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>NVIDIA SILK kare yumuşatma yoğunluğunu denetler.</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Voidstrap ve topluluğu için uzantılara göz atın ve yönetin.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Featherstrap ve topluluğu için uzantılara göz atın ve yönetin.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Uzantı ara</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap varlıkları</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Featherstrap varlıkları</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Uzantılara dön</value>
@@ -5231,8 +5231,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, Uzantılar'da aç</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio eklentisi, Uzantılar'da aç</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Featherstrap Studio eklentisi, Uzantılar'da aç</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Kurulum konumunu değiştir</value>
@@ -5246,8 +5246,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Ana katkıda bulunanlar</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Voidstrap'i mümkün kılan kişiler.</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Featherstrap'i mümkün kılan kişiler.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Herkesi bir amaçla sev.</value>
@@ -5274,7 +5274,7 @@ Ne yapmak istersiniz?</value>
     <value>Bu yazılım NVIDIA Corporation tarafından sağlanan kaynak kodu içerir. Kare üretimi, desteklenen NVIDIA GPU'larda NVIDIA Optical Flow SDK FRUC kütüphanesini kullanır.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Klasik üst çubuk seçeneği iki topluluk modunu yeniden oluşturur. 2014 ile 2015 arası üst çubuk ve oyun menüsü görselleri ile davranışı HockuTM tarafından yapılan "2014 2015 Topbar and Menu (Improvised GUI)" modundan gelir. Modern üst çubuğu gizlemek için Einshine tarafından yapılan "NoGuiRBX, Hide TopBar!" kullanılır. İkisi de Creative Commons BY NC ND 4.0 koşullarıyla teşekkürle kullanılır, dosyaları paketlenmek yerine doğrudan GameBanana'dan indirilir ve yazarlardan hiçbiri Voidstrap ile bağlantılı değildir.</value>
+    <value>Klasik üst çubuk seçeneği iki topluluk modunu yeniden oluşturur. 2014 ile 2015 arası üst çubuk ve oyun menüsü görselleri ile davranışı HockuTM tarafından yapılan "2014 2015 Topbar and Menu (Improvised GUI)" modundan gelir. Modern üst çubuğu gizlemek için Einshine tarafından yapılan "NoGuiRBX, Hide TopBar!" kullanılır. İkisi de Creative Commons BY NC ND 4.0 koşullarıyla teşekkürle kullanılır, dosyaları paketlenmek yerine doğrudan GameBanana'dan indirilir ve yazarlardan hiçbiri Featherstrap ile bağlantılı değildir.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>HockuTM tarafından 2014 2015 üst çubuk ve menü</value>
@@ -5283,7 +5283,7 @@ Ne yapmak istersiniz?</value>
     <value>Topluluk modları</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Topluluk modları, TheKliko'nun Kliko modloader'ı için yönettiği Kliko's Mods ile GameBanana'daki Roblox gönderimlerini listeler. Voidstrap ikisiyle de bağlantılı değildir ve onlar tarafından desteklenmez. Tüm modlar, görseller ve açıklamalar, her girdide belirtilen yazarlarına aittir. Voidstrap yalnızca herkese açık verilerini okur ve sizin adınıza asla bir şey yüklemez.</value>
+    <value>Topluluk modları, TheKliko'nun Kliko modloader'ı için yönettiği Kliko's Mods ile GameBanana'daki Roblox gönderimlerini listeler. Featherstrap ikisiyle de bağlantılı değildir ve onlar tarafından desteklenmez. Tüm modlar, görseller ve açıklamalar, her girdide belirtilen yazarlarına aittir. Featherstrap yalnızca herkese açık verilerini okur ve sizin adınıza asla bir şey yüklemez.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5292,7 +5292,7 @@ Ne yapmak istersiniz?</value>
     <value>Mod Oluşturucu</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Mod Oluşturucu, Voidstrap için Meddsam ve SquireDot tarafından oluşturuldu.</value>
+    <value>Mod Oluşturucu, Featherstrap için Meddsam ve SquireDot tarafından oluşturuldu.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Katmanları göremiyor musunuz?</value>
@@ -5474,8 +5474,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Henüz haber yok</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Yeni Voidstrap güncellemeleri ve duyuruları burada görünecek</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Yeni Featherstrap güncellemeleri ve duyuruları burada görünecek</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Daha önce</value>
@@ -5664,7 +5664,7 @@ Ne yapmak istersiniz?</value>
     <value>Bildirimler yükleniyor</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Voidstrap'in devam etmesine yardım eden herkese teşekkürler.</value>
+    <value>Featherstrap'in devam etmesine yardım eden herkese teşekkürler.</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Özel kişiler</value>
@@ -5714,8 +5714,8 @@ Ne yapmak istersiniz?</value>
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Linux masaüstü entegrasyonu</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap uygulama menüsüne eklenecek ve Roblox bağlantıları için kaydedilecek. Masaüstünde bir başlatıcı da oluşturabilirsiniz.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap uygulama menüsüne eklenecek ve Roblox bağlantıları için kaydedilecek. Masaüstünde bir başlatıcı da oluşturabilirsiniz.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Masaüstü başlatıcısı oluştur</value>
@@ -5906,7 +5906,7 @@ Kaldırma yeniden denensin mi?</value>
     <value>Zaten oluşturulmakta olan modun bitmesi bekleniyor</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Ana sayfa arka planı, Roblox ana ekranını görebilmek için macOS üzerinde Ekran Kaydı erişimine ihtiyaç duyar. Sistem Ayarları, Gizlilik ve Güvenlik, Ekran Kaydı bölümünden Voidstrap uygulamasına izin verin, ardından Voidstrap uygulamasını yeniden başlatın. Yalnızca Roblox penceresini okur ve hiçbir şeyi kaydetmez veya saklamaz.</value>
+    <value>Ana sayfa arka planı, Roblox ana ekranını görebilmek için macOS üzerinde Ekran Kaydı erişimine ihtiyaç duyar. Sistem Ayarları, Gizlilik ve Güvenlik, Ekran Kaydı bölümünden Featherstrap uygulamasına izin verin, ardından Featherstrap uygulamasını yeniden başlatın. Yalnızca Roblox penceresini okur ve hiçbir şeyi kaydetmez veya saklamaz.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Mod sayfaları</value>
@@ -5963,7 +5963,7 @@ Hata: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Kısayol oluşturulamadı.
 
-Voidstrap masaüstü klasörüne yazamadı.</value>
+Featherstrap masaüstü klasörüne yazamadı.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Kısayol oluşturuldu:
@@ -6574,7 +6574,7 @@ Hata: {0}</value>
   <data name="Enums.Theme.UltraGray" xml:space="preserve">
     <value>UltraGri</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
     <value>Boşluk şeridi</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
@@ -6836,7 +6836,7 @@ Hata: {0}</value>
     <value>Rosemary {0} yüklü</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Henüz yüklü değil, Voidstrap başlatırken Rosemary'yi yükler</value>
+    <value>Henüz yüklü değil, Featherstrap başlatırken Rosemary'yi yükler</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS için Roblox {0} hazır</value>
@@ -6926,7 +6926,7 @@ Hata: {0}</value>
     <value>Roblox favorilerini Kitaplıkta göster</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Roblox'ta favorilere eklediğiniz oyunları Voidstrap Kitaplığınıza ekler.</value>
+    <value>Roblox'ta favorilere eklediğiniz oyunları Featherstrap Kitaplığınıza ekler.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Favori oyun güncelleme uyarıları</value>
@@ -6964,7 +6964,7 @@ Bu dosyayı size yardım eden kişiye gönderin. Bilgisayar kullanıcı adınız
     <value>Özel sunucularınız yükleniyor</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Özel sunucularınızı görmek için Voidstrap'te Roblox'a giriş yapın.</value>
+    <value>Özel sunucularınızı görmek için Featherstrap'te Roblox'a giriş yapın.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox özel sunucularınızı göndermedi. Biraz sonra tekrar deneyin.</value>
@@ -7210,7 +7210,7 @@ Bu dosyayı size yardım eden kişiye gönderin. Bilgisayar kullanıcı adınız
     <value>Roblox'a giriş yapın</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Giriş yapın veya bir hesap oluşturun. Voidstrap, giriş yaptığınız anda hesabı kaydeder.</value>
+    <value>Giriş yapın veya bir hesap oluşturun. Featherstrap, giriş yaptığınız anda hesabı kaydeder.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Giriş yap</value>
@@ -7357,7 +7357,7 @@ Bu dosyayı size yardım eden kişiye gönderin. Bilgisayar kullanıcı adınız
     <value>Roblox kapatılamadı. Kendiniz kapatıp tekrar deneyin.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>{0} Voidstrap'tan kaldırılsın mı? Roblox hesabınız etkilenmez.</value>
+    <value>{0} Featherstrap'tan kaldırılsın mı? Roblox hesabınız etkilenmez.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Roblox oturumu kapatıldı</value>
@@ -7375,7 +7375,7 @@ Bu dosyayı size yardım eden kişiye gönderin. Bilgisayar kullanıcı adınız
     <value>Yok</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Roblox penceresinde giriş yapın veya kaydolun. Voidstrap, giriş yaptığınız anda hesabı kaydeder.</value>
+    <value>Roblox penceresinde giriş yapın veya kaydolun. Featherstrap, giriş yaptığınız anda hesabı kaydeder.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Bir tuşa basın, Esc iptal eder</value>
@@ -7420,7 +7420,7 @@ Bu dosyayı size yardım eden kişiye gönderin. Bilgisayar kullanıcı adınız
     <value>Değerlendirmeler şu anda yüklenemedi.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Eklentileri beğenmek, değerlendirmek ve yayınlamak için Voidstrap'te Roblox'a giriş yapın.</value>
+    <value>Eklentileri beğenmek, değerlendirmek ve yayınlamak için Featherstrap'te Roblox'a giriş yapın.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Değerlendirmeniz yayınlandı.</value>
@@ -7549,7 +7549,7 @@ Bu dosyayı size yardım eden kişiye gönderin. Bilgisayar kullanıcı adınız
     <value>MCP destekleyen herhangi bir YZ uygulamasının bunu gerçek zamanlı olarak okumasına ve düzenlemesine izin verin</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Voidstrap'e bağlanacak yapay zekâ uygulamasını seçin</value>
+    <value>Featherstrap'e bağlanacak yapay zekâ uygulamasını seçin</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Bağlı</value>
@@ -7570,10 +7570,10 @@ Bu dosyayı size yardım eden kişiye gönderin. Bilgisayar kullanıcı adınız
     <value>Bağlanıyor...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>{0} ile bağlantı kuruldu. Voidstrap'i yüklemesi için {0} uygulamasını yeniden başlatın.</value>
+    <value>{0} ile bağlantı kuruldu. Featherstrap'i yüklemesi için {0} uygulamasını yeniden başlatın.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>{0} ile bağlantı kurulamadı. Yapılandırma dosyası bozuk olabilir, Voidstrap günlüğüne bakın.</value>
+    <value>{0} ile bağlantı kurulamadı. Yapılandırma dosyası bozuk olabilir, Featherstrap günlüğüne bakın.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Kurulum kopyalandı. Yapay zekâ uygulamanızın MCP ayarlarına yapıştırın.</value>
@@ -7582,7 +7582,7 @@ Bu dosyayı size yardım eden kişiye gönderin. Bilgisayar kullanıcı adınız
     <value>Panoya kopyalanamadı, tekrar deneyin.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} Voidstrap'i kullanıyor</value>
+    <value>{0} Featherstrap'i kullanıyor</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Okunuyor: {0}</value>
@@ -7612,7 +7612,7 @@ Bu dosyayı size yardım eden kişiye gönderin. Bilgisayar kullanıcı adınız
     <value>Son değişiklik geri alınıyor</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Voidstrap'in mevcut durumu</value>
+    <value>Featherstrap'in mevcut durumu</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>ayarlar</value>
@@ -7633,10 +7633,10 @@ Bu dosyayı size yardım eden kişiye gönderin. Bilgisayar kullanıcı adınız
     <value>kayıtlı hesaplar</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrap sorunları</value>
+    <value>Featherstrap sorunları</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>Voidstrap görünümü</value>
+    <value>Featherstrap görünümü</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>günlükler</value>
@@ -7738,345 +7738,345 @@ Bu dosyayı size yardım eden kişiye gönderin. Bilgisayar kullanıcı adınız
     <value>Simge içe aktarılamadı: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>"{0}" Voidstrap modu açılsın mı?
+    <value>"{0}" Featherstrap modu açılsın mı?
 
 {1}
 
-Voidstrap modları Voidstrap'in çalışma şeklini ve ayarlarını değiştirebilir. Yalnızca güvendiğiniz modları açın.</value>
+Featherstrap modları Featherstrap'in çalışma şeklini ve ayarlarını değiştirebilir. Yalnızca güvendiğiniz modları açın.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap modları</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Featherstrap modları</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Henüz hiçbir Voidstrap modu bir panel açmadı. Modları mod klasörüne koyun, otomatik olarak yüklenir.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Henüz hiçbir Featherstrap modu bir panel açmadı. Modları mod klasörüne koyun, otomatik olarak yüklenir.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Mod klasörünü aç</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Modları yeniden yükle</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Yüklü modlar</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Son sorunlar</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Yeni mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Voidstrap modu oluştur</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Featherstrap modu oluştur</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Bir şablon seçin, bir ad girin ve Voidstrap'i hemen özelleştirmeye başlayın.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Bir şablon seçin, bir ad girin ve Featherstrap'i hemen özelleştirmeye başlayın.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Başlangıç şablonu</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Etkileşimli kontrol paneli</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Özel kenar çubuğu sayfası</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Tam uygulama teması ve arayüz özelleştirici</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Kenar çubuğu düzeni ve simge yöneticisi</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>FastFlag ve ayar denetleyicisi</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Oyun oturumu ve başlatma kancası</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Boş mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Mod klasör adı</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>küçük harfler ve rakamlar</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Oluştur ve düzenle</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Düzenle</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Testleri çalıştır</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>&quot;{0}&quot; Voidstrap modu ve tüm dosyaları silinsin mi?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>&quot;{0}&quot; Featherstrap modu ve tüm dosyaları silinsin mi?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Mod düzenleyici: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Kaydet ve yeniden yükle</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Yeni dosya</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>hooks/helper.ts veya pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Dosyayı sil</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>{0}/{1} kaydedildi ve modlar yeniden yüklendi.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Etkin mod panelleri</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Yüklendi</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Kapalı</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Küçük harfler ve rakamlar kullanarak bir mod adı girin.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>&quot;{0}&quot; adlı bir mod zaten var.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>İçe aktar</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>.vsmod veya .zip dosyasından bir mod yükleyin. Dosyayı bu sayfaya da bırakabilirsiniz.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Paylaşmak için bu modu .vsmod dosyası olarak dışa aktarın</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Simgeyi değiştir</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Simge</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>.ico seçin</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Simge dosyaları (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap modları (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Featherstrap modları (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Bu dosya geçerli bir .ico simgesi değil.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>{0} içe aktarılamadı:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>&quot;{0}&quot; adlı bir mod zaten yüklü. İçe aktarılanla değiştirilsin mi?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>Mod dışa aktarılamadı:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Sıfırdan başlamanız için boş bir panel.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Sayaç ve hızlı gezinme düğmeleri içeren bir panel.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Voidstrap kenar çubuğuna kendi sayfasını ekler.</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Featherstrap kenar çubuğuna kendi sayfasını ekler.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Tüm uygulamanın renklerini, yakınlaştırmayı ve başlıkları canlı olarak değiştirir.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Kenar çubuğu öğelerini yeniden adlandırır, gizler ve simgelerini değiştirir.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Bir panelden FastFlags ve Voidstrap ayarlarını düzenler.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Bir panelden FastFlags ve Featherstrap ayarlarını düzenler.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Roblox oyunlarına katılmaya tepki verir ve yerleri başlatır.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Oluştur</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Kitaplık</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Yenile</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>GitHub'da aç</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Kitaplık yükleniyor</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>Kitaplık yüklenemedi: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Aramanızla eşleşen mod yok.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Yükle</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Güncelle</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Yüklü</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Ad kullanımda</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Bağlandığı yerler: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Çevrimdışı çalışır</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>@{2} tarafından yapılan &quot;{0}&quot; {1} yüklensin mi?
 
 {3}
 
-Voidstrap yüklemeden önce her dosyayı kitaplıkla karşılaştırır ve modu açmadan önce sorar.</value>
+Featherstrap yüklemeden önce her dosyayı kitaplıkla karşılaştırır ve modu açmadan önce sorar.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>&quot;{0}&quot; yüklenemedi:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>GitHub ile giriş yapın</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Çıkış yapın</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Voidstrap (@{0}) oturumunu kapatmak üzeresiniz. Devam etmek istediğinizden emin misiniz?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Featherstrap (@{0}) oturumunu kapatmak üzeresiniz. Devam etmek istediğinizden emin misiniz?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Kendi modlarınızı yayımlamak için GitHub ile giriş yapın. Mod yüklemek için hesap gerekmez.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>Yayımlama bu sürümde henüz ayarlanmadı. Kitaplıktan mod yüklemeye devam edebilirsiniz.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>GitHub ile giriş yapın</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>GitHub'ı açın, bu kodu girin ve Voidstrap'e izin verin. Voidstrap sizin adınıza pull request açabilmek için yalnızca herkese açık depolarınıza erişim ister.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>GitHub'ı açın, bu kodu girin ve Featherstrap'e izin verin. Featherstrap sizin adınıza pull request açabilmek için yalnızca herkese açık depolarınıza erişim ister.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Kodu kopyala</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>GitHub'ı aç</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>GitHub'da onayınız bekleniyor</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>Giriş yapılamadı: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Bu modu Voidstrap mod kitaplığında yayımlayın</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Bu modu Featherstrap mod kitaplığında yayımlayın</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>{0} yayımla</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap bu modu @{0} GitHub hesabınızdan yükler ve bir pull request açar. Bakımcı, kimse yükleyemeden önce inceler ve daha sonra yalnızca sizin hesabınız güncelleyebilir.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap bu modu @{0} GitHub hesabınızdan yükler ve bir pull request açar. Bakımcı, kimse yükleyemeden önce inceler ve daha sonra yalnızca sizin hesabınız güncelleyebilir.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Mod denetleniyor</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Yayımlanıyor</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Yeni mod, sürüm {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>{0} sürümünden {1} sürümüne güncelleme</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Yüklenecek dosyalar ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Yayımlamadan önce bunları düzeltin</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>İnceleyen kişi yakından bakacak</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Neler değişti (isteğe bağlı)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>İncelemeye gönder</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>Modunuz incelemeye gönderildi. Pull request'te takip edebilirsiniz.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Pull request'i aç</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>Yayımlanamadı: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Öne çıkan</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Arayın veya şunu deneyin: tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Önce öne çıkanlar</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>En iyi eşleşme</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>En yeni</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Son güncellenen</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Ad</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Bu Voidstrap modları kitaplıktan kaldırıldı ve kapatıldı:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Bu Featherstrap modları kitaplıktan kaldırıldı ve kapatıldı:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Doğrulandı</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>Bakımcı tam olarak bu sürümü kendisi kontrol etti</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Güvenilir yazar</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Bakımcının güvendiği bir yazar tarafından yapıldı</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Doğrulanmadı</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Bu modu yalnızca otomatik denetimler inceledi. Yalnızca yazara güveniyorsanız yükleyin.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>@{2} tarafından yapılan &quot;{0}&quot; {1} doğrulanmadı.
 
 @{2} kişisine güvenmiyorsanız YÜKLEMEYİN. Bu modu yalnızca otomatik denetimler inceledi ve kimse güvenli olduğunu bizzat onaylamadı.
@@ -8085,25 +8085,25 @@ Voidstrap yüklemeden önce her dosyayı kitaplıkla karşılaştırır ve modu 
 
 Yine de yüklensin mi?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Kitaplığa dön</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Bağlandığı web siteleri</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Aç</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Kapat</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Kaldır</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Bu mod Roblox hesabınızı kullanmak istiyor. Voidstrap isteklerini onun yerine Roblox'a gönderir, böylece mod giriş çerezinizi hiç görmez ve hiçbir yere gönderemez. Yalnızca bilgi okuyabilir, satın alamaz, takas yapamaz veya ayarları değiştiremez. Yalnızca moda güveniyorsanız izin verin.</value>
+    <value>Bu mod Roblox hesabınızı kullanmak istiyor. Featherstrap isteklerini onun yerine Roblox'a gönderir, böylece mod giriş çerezinizi hiç görmez ve hiçbir yere gönderemez. Yalnızca bilgi okuyabilir, satın alamaz, takas yapamaz veya ayarları değiştiremez. Yalnızca moda güveniyorsanız izin verin.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Roblox hesabınızı kullanır (salt okunur, girişinizi hiç görmez)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -8114,25 +8114,25 @@ Yine de yüklensin mi?</value>
 
 {0}
 
-Birbiriyle cakisan modlar Roblox un tuhaf gorunmesine veya davranmasina yol acabilir ancak bu durum Voidstrap i asla cokertmez. Bir sorun gorunurse modlardan birini kapatin.</value>
+Birbiriyle cakisan modlar Roblox un tuhaf gorunmesine veya davranmasina yol acabilir ancak bu durum Featherstrap i asla cokertmez. Bir sorun gorunurse modlardan birini kapatin.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Mod ayarları</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Düzeltilmesi gerekiyor</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Sorunları temizle</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap mod kodu</value>
+    <value>Featherstrap mod kodu</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Mod Kodu</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Voidstrap modlarınızın kodunu görüntüleyin ve düzenleyin</value>
+    <value>Featherstrap modlarınızın kodunu görüntüleyin ve düzenleyin</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Dosya</value>
@@ -8222,13 +8222,13 @@ Birbiriyle cakisan modlar Roblox un tuhaf gorunmesine veya davranmasina yol acab
     <value>Resimler|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Bu mod ek izinler istiyor. Voidstrap içinde kendi kodunu çalıştırabilir, kendi klasöründe dosya tutabilir veya web pencereleri açabilir.
+    <value>Bu mod ek izinler istiyor. Featherstrap içinde kendi kodunu çalıştırabilir, kendi klasöründe dosya tutabilir veya web pencereleri açabilir.
 
-Voidstrap programları, diğer klasörleri ve Roblox oturumunuzu engeller, ancak hiçbir koruma kusursuz değildir. Yalnızca bu modun yapımcısına tamamen güveniyorsanız devam edin. Mod her değiştiğinde yeniden sorulacaktır.
+Featherstrap programları, diğer klasörleri ve Roblox oturumunuzu engeller, ancak hiçbir koruma kusursuz değildir. Yalnızca bu modun yapımcısına tamamen güveniyorsanız devam edin. Mod her değiştiğinde yeniden sorulacaktır.
 
 İzin verilsin mi?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Güçlü mod</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8412,7 +8412,7 @@ Voidstrap programları, diğer klasörleri ve Roblox oturumunuzu engeller, ancak
     <value>Sıra</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit, Voidstrap için bir alfa uzantısıdır ve üzerinde çalışılmaya devam edilmektedir.</value>
+    <value>Void Edit, Featherstrap için bir alfa uzantısıdır ve üzerinde çalışılmaya devam edilmektedir.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Kayıtları Void Edit'te aç</value>
@@ -8664,7 +8664,7 @@ Voidstrap programları, diğer klasörleri ve Roblox oturumunuzu engeller, ancak
     <value>Beğenme</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Oy vermek için Voidstrap içinde Roblox hesabınıza giriş yapın</value>
+    <value>Oy vermek için Featherstrap içinde Roblox hesabınıza giriş yapın</value>
   </data>
   <data name="Library.Vote.PlayFirst" xml:space="preserve">
     <value>Puanlamadan önce bu oyunu oynayın</value>
@@ -8772,10 +8772,10 @@ Voidstrap programları, diğer klasörleri ve Roblox oturumunuzu engeller, ancak
     <value>{0} ayarlarını seçin</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>{2} uygulamasından {0} ayar ve {1} FastFlags içe aktarıldı. {3} ayarın Voidstrap içinde karşılığı yoktu.</value>
+    <value>{2} uygulamasından {0} ayar ve {1} FastFlags içe aktarıldı. {3} ayarın Featherstrap içinde karşılığı yoktu.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Bu ayarlar Voidstrap yüklendiğinde uygulanacak.</value>
+    <value>Bu ayarlar Featherstrap yüklendiğinde uygulanacak.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Ayarlar içe aktarılamadı: {0}</value>
@@ -8804,7 +8804,7 @@ Oyuncular: {2}</value>
     <value>Daha fazla bilgi</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Voidstrap’i takip edin, yardım alın ve projeyi destekleyin.</value>
+    <value>Featherstrap’i takip edin, yardım alın ve projeyi destekleyin.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Arkadaşlar</value>
@@ -8882,7 +8882,7 @@ Oyuncular: {2}</value>
     <value>Gösterilecek arkadaş yok</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Arkadaşlarınızı görmek için Voidstrap'de Roblox hesabında oturum açın</value>
+    <value>Arkadaşlarınızı görmek için Featherstrap'de Roblox hesabında oturum açın</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox yanıt vermedi, biraz sonra tekrar deneyin</value>
@@ -9025,22 +9025,22 @@ Oyuncular: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Tekrar arabelleği yüklenemedi</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Oyunuz doğrulanamadı. VPN, proxy veya barındırma ağlarından gelen oylar kabul edilmez.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Şu anda çok fazla oy var, birkaç dakika sonra tekrar deneyin.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Değişiklik günlüğü</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Mod bilgileri</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Güven</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>{0} tarafından</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -9050,7 +9050,7 @@ Oyuncular: {2}</value>
     <value>Katılırken oyunun simgesini kullanın</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Başlatma penceresinde Voidstrap simgesi yerine katıldığınız oyunun simgesini gösterir.</value>
+    <value>Başlatma penceresinde Featherstrap simgesi yerine katıldığınız oyunun simgesini gösterir.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Tam ekran başlık çubuğunu gizle</value>
@@ -9074,14 +9074,14 @@ Oyuncular: {2}</value>
     <value>FastFlags'nuz Roblox'nun Vulkan'yu tercih etmesine neden olur, ancak Roblox VR yalnızca DirectX 11 ile çalışır. Yine de VR'da başlatılsın mı?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap, SteamVR'yu Steam aracılığıyla yükler ve kulaklığınızda Roblox'yu başlatır, ancak bazı Voidstrap özellikleri SteamVR'ya ulaşamaz:
+    <value>Featherstrap, SteamVR'yu Steam aracılığıyla yükler ve kulaklığınızda Roblox'yu başlatır, ancak bazı Featherstrap özellikleri SteamVR'ya ulaşamaz:
 
 • FPS sayacı, artı işareti, tuş vuruşları ve sunucu bilgileri gibi katmanlar kulaklığın içinde gösterilmiyor
 • RiShade ve diğer gölgelendiriciler VR'de geçerli değildir
 • Çift hareket, Snap Tap ve sanal kontrol cihazı VR kontrol cihazlarıyla çalışmaz
 • Başlık çubuğu koruması, pencere ayarları ve tam ekran seçenekleri yalnızca masaüstü aynasını etkiler
 • FPS kilit açma geçerli değil, kare hızını kulaklığınız belirliyor
-• SteamVR ayarları, güncellemeleri ve kendi katmanları Voidstrap tarafından değil Steam tarafından yönetilir
+• SteamVR ayarları, güncellemeleri ve kendi katmanları Featherstrap tarafından değil Steam tarafından yönetilir
 
 SteamVR şimdi kurulsun mu?</value>
   </data>
@@ -9329,13 +9329,13 @@ SteamVR şimdi kurulsun mu?</value>
     <value>FRM kalite seviyesini zorlamak bazı oyunlarda görsel sorunlara neden olabilir. Dikkatli kullanın.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Voidstrap pencere davranışı</value>
+    <value>Featherstrap pencere davranışı</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Roblox başlatıldıktan sonra Voidstrap’i açık tut</value>
+    <value>Roblox başlatıldıktan sonra Featherstrap’i açık tut</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Roblox kapandıktan sonra Voidstrap'i yeniden açın</value>
+    <value>Roblox kapandıktan sonra Featherstrap'i yeniden açın</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU GPL Lisansı 3.0</value>
@@ -9473,7 +9473,7 @@ SteamVR şimdi kurulsun mu?</value>
     <value>Roblox dokunsal geri bildirimini etkinleştir</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox ve Voidstrap, her ikisi de etkinleştirildiğinde birbirlerinin denetleyici geri bildirimlerinin üzerine yazabilir.</value>
+    <value>Roblox ve Featherstrap, her ikisi de etkinleştirildiğinde birbirlerinin denetleyici geri bildirimlerinin üzerine yazabilir.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Denetleyici titreşimini ve uyarlanabilir tetikleyicileri yapılandırın.</value>
@@ -9491,7 +9491,7 @@ SteamVR şimdi kurulsun mu?</value>
     <value>Yükleme uzun sürebilir</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Roblox başlatıldığında Voidstrap'i açık tutun, Roblox kapatıldığında Ana sayfada yeniden açın veya her ikisini de yapın.</value>
+    <value>Roblox başlatıldığında Featherstrap'i açık tutun, Roblox kapatıldığında Ana sayfada yeniden açın veya her ikisini de yapın.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Genel</value>
@@ -9710,7 +9710,7 @@ SteamVR şimdi kurulsun mu?</value>
     <value>Sınırsız</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap Yüksek Performanslı Motor (Sıfır Kalite Kaybı)</value>
+    <value>Featherstrap Yüksek Performanslı Motor (Sıfır Kalite Kaybı)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Yüksek Performanslı Motoru Etkinleştir</value>
@@ -9737,7 +9737,7 @@ SteamVR şimdi kurulsun mu?</value>
     <value>VSync duraklaması olmadan Posta Kutusu üçlü arabelleğe alma özelliğini kullanır ve NVIDIA önceden oluşturulmuş kare sıralamasını 1 kareyle sınırlar.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux Oturumu ve Görüntüleme</value>
+    <value>Featherstrap Linux Oturumu ve Görüntüleme</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Başlatma sırasında Mocktail'in önüne yerleştirilen mangohud veya gamemoderun gibi isteğe bağlı komut öneki.</value>
@@ -9767,7 +9767,7 @@ SteamVR şimdi kurulsun mu?</value>
     <value>Hemen</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap bu konuma yüklemeyi tamamlayamadı.{0}
+    <value>Featherstrap bu konuma yüklemeyi tamamlayamadı.{0}
 
 Farklı bir klasör seçip tekrar deneyin.</value>
   </data>
@@ -9856,16 +9856,16 @@ Farklı bir klasör seçip tekrar deneyin.</value>
     <value>Sober kaldırılamadı</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Roblox ve Voidstrap'i Steam kitaplığınıza eklemek için Masaüstü Moduna geçin, Steam'in kitaplığı güncellenirken bir süreliğine kapanması gerekir.</value>
+    <value>Roblox ve Featherstrap'i Steam kitaplığınıza eklemek için Masaüstü Moduna geçin, Steam'in kitaplığı güncellenirken bir süreliğine kapanması gerekir.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Roblox ve Voidstrap'i sanat eserleriyle birlikte Steam kitaplığınıza ekler, böylece SteamOS ve Steam Deck'te Oyun Modundan açılırlar.</value>
+    <value>Roblox ve Featherstrap'i sanat eserleriyle birlikte Steam kitaplığınıza ekler, böylece SteamOS ve Steam Deck'te Oyun Modundan açılırlar.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Erişilebilirlik erişimi hazır. Snap Tap yalnızca Roblox odaklanmışken eşleştirilmiş tuşları değiştirir.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Sistem Ayarları, Gizlilik ve Güvenlik, Erişilebilirlik bölümünde Voidstrap'i etkinleştirin. Buraya geri dönün ve erişim verdikten sonra Snap Tap'ı etkinleştirin.</value>
+    <value>Sistem Ayarları, Gizlilik ve Güvenlik, Erişilebilirlik bölümünde Featherstrap'i etkinleştirin. Buraya geri dönün ve erişim verdikten sonra Snap Tap'ı etkinleştirin.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Roblox odaklanırken Snap Tap'in klavyeyi devralabilmesi için bir kez erişim izni verin.</value>
@@ -10310,7 +10310,7 @@ RiShade etkinleştirilsin mi?</value>
     <value>Arka plan resmini seç</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Yeni Voidstrap kurulum konumunu seç</value>
+    <value>Yeni Featherstrap kurulum konumunu seç</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>{0} kaynağından modlar yükleniyor</value>
@@ -10364,7 +10364,7 @@ RiShade etkinleştirilsin mi?</value>
     <value>Taşınıyor</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>VoidstrapClient klasörünüzü bulun</value>
+    <value>FeatherstrapClient klasörünüzü bulun</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Rojo proje klasörünü seç</value>
@@ -10372,8 +10372,8 @@ RiShade etkinleştirilsin mi?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Su animasyonu görsellerini seç</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Voidstrap başlatılıyor</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Featherstrap başlatılıyor</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Özel ölüm sesi seç</value>
@@ -10544,7 +10544,7 @@ RiShade etkinleştirilsin mi?</value>
     <value>ReShade, Roblox'un Vulkan render geçişlerine bağlanır ve derinlik arabelleğini swapchain görüntüleriyle birlikte alır; böylece derinlik efektleri Roblox'un gölgelendiricilerine dokunmadan çalışır.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap, ilk açtığınızda resmi ReShade gölgelendirici paketini indirir. Efektleri aşağıdan seçin, Roblox bir sonraki açılışta uygulanır. Oyunda ReShade menüsünü açmak için Home'a, efektleri açıp kapatmak için Scroll Lock'a basın.</value>
+    <value>Featherstrap, ilk açtığınızda resmi ReShade gölgelendirici paketini indirir. Efektleri aşağıdan seçin, Roblox bir sonraki açılışta uygulanır. Oyunda ReShade menüsünü açmak için Home'a, efektleri açıp kapatmak için Scroll Lock'a basın.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Derinlik yakalama</value>
@@ -10670,7 +10670,7 @@ RiShade etkinleştirilsin mi?</value>
     <value>Boşluk Kayışı Sarılmış {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap Sarılmış {0}</value>
+    <value>Featherstrap Sarılmış {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Roblox adresinde oturum açın veya {0} Wrapped adresinizi oluşturmak için bir kullanıcı adı girin.</value>
@@ -10712,7 +10712,7 @@ RiShade etkinleştirilsin mi?</value>
     <value>BOŞLUK ŞERİDİ SARILI</value>
   </data>
   <data name="Ui.Wrapped.BrandWithYear" xml:space="preserve">
-    <value>VOIDSTRAP SARILI {0}</value>
+    <value>Featherstrap SARILI {0}</value>
   </data>
   <data name="Ui.Wrapped.ConnectTitle" xml:space="preserve">
     <value>Bir Roblox hesabı bağlayın</value>
@@ -11015,7 +11015,7 @@ RiShade etkinleştirilsin mi?</value>
     <value>{0}'NİZ</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>{0} Voidstrap ve Roblox anlık görüntüsünüz.</value>
+    <value>{0} Featherstrap ve Roblox anlık görüntüsünüz.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>SARILI</value>
@@ -11039,10 +11039,10 @@ RiShade etkinleştirilsin mi?</value>
     <value>Hesap işlemleri</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Voidstrap'tan kaldır</value>
+    <value>Featherstrap'tan kaldır</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Bu, kayıtlı oturum açma bilgilerini Voidstrap'ten siler. Roblox hesabınız değişmedi.</value>
+    <value>Bu, kayıtlı oturum açma bilgilerini Featherstrap'ten siler. Roblox hesabınız değişmedi.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>İşlemler</value>

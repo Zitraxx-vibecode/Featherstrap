@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap, Windows होस्ट फ़ाइल से बचे हुए AssetWarp रूटिंग को नहीं हटा सका। Roblox बनावट या अन्य संपत्तियों को तब तक लोड नहीं कर पाएगा जब तक इसे हटा नहीं दिया जाता। इसे साफ़ करने के लिए व्यवस्थापक के रूप मेंVoidstrap चलाएँ।</value>
+    <value>Featherstrap, Windows होस्ट फ़ाइल से बचे हुए AssetWarp रूटिंग को नहीं हटा सका। Roblox बनावट या अन्य संपत्तियों को तब तक लोड नहीं कर पाएगा जब तक इसे हटा नहीं दिया जाता। इसे साफ़ करने के लिए व्यवस्थापक के रूप मेंFeatherstrap चलाएँ।</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox ने Fleasion और AssetWarp को पैच कर दिया है, इसलिए वे अब काम नहीं करते हैं। Voidstrap अब आपके सिस्टम पर बचे सभी AssetWarp को हटा रहा है, जिसमें इसकी कॉन्फ़िगरेशन, कैश और सुरक्षा प्रमाणपत्र शामिल हैं।
+    <value>Roblox ने Fleasion और AssetWarp को पैच कर दिया है, इसलिए वे अब काम नहीं करते हैं। Featherstrap अब आपके सिस्टम पर बचे सभी AssetWarp को हटा रहा है, जिसमें इसकी कॉन्फ़िगरेशन, कैश और सुरक्षा प्रमाणपत्र शामिल हैं।
 
 Windows आपसे आगे प्रमाणपत्र हटाने की पुष्टि करने के लिए कहेगा। सफ़ाई समाप्त करने के लिए हाँ पर क्लिक करें ताकिRoblox सामान्य रूप से चलता रहे।</value>
   </data>
@@ -129,13 +129,13 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>Roblox वर्तमान में चल रहा है, और एक अन्य इंस्टेंस लॉन्च करने से यह बंद हो जाएगा। क्या आप वाकई लॉन्चिंग जारी रखना चाहते हैं?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>अनइंस्टॉल करने से पहले आपको Voidstrap इंस्टॉल करना होगा।</value>
+    <value>अनइंस्टॉल करने से पहले आपको Featherstrap इंस्टॉल करना होगा।</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap में Robloxको डाउनलोड और इंस्टॉल करने के लिए पर्याप्त डिस्क स्थान नहीं है। कृपया कुछ डिस्क स्थान खाली करें और पुनः प्रयास करें।</value>
+    <value>Featherstrap में Robloxको डाउनलोड और इंस्टॉल करने के लिए पर्याप्त डिस्क स्थान नहीं है। कृपया कुछ डिस्क स्थान खाली करें और पुनः प्रयास करें।</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Voidstrap संशोधन लागू किया जा रहा है...</value>
+    <value>Featherstrap संशोधन लागू किया जा रहा है...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>{product}को कॉन्फ़िगर किया जा रहा है...</value>
@@ -328,10 +328,10 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap सफलतापूर्वक अनइंस्टॉल हो गया है</value>
+    <value>Featherstrap सफलतापूर्वक अनइंस्टॉल हो गया है</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox वर्तमान में चल रहा है, लेकिन Voidstrapको अनइंस्टॉल करने से पहले इसे बंद किया जाना चाहिए। क्या आपRoblox को अभी बंद करना चाहेंगे?</value>
+    <value>Roblox वर्तमान में चल रहा है, लेकिन Featherstrapको अनइंस्टॉल करने से पहले इसे बंद किया जाना चाहिए। क्या आपRoblox को अभी बंद करना चाहेंगे?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox को Windows मीडिया फाउंडेशन घटकों के उपयोग की आवश्यकता है। ऐसा प्रतीत होता है कि आप उन्हें मिस कर रहे हैं, संभवतः इसलिए क्योंकि आप Windows के N संस्करण का उपयोग कर रहे हैं। कृपया पहले उन्हें इंस्टॉल करें, और फिरRoblox लॉन्च करें।</value>
@@ -479,7 +479,7 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>उस सर्वर से नहीं जुड़ सका</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>सेटिंग्स &gt; सर्वर मैचमेकर के माध्यम से साइन इन करें ताकि Voidstrap पता लगा सके कि प्रत्येक सर्वर कहां है</value>
+    <value>सेटिंग्स &gt; सर्वर मैचमेकर के माध्यम से साइन इन करें ताकि Featherstrap पता लगा सके कि प्रत्येक सर्वर कहां है</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>आपका स्थान नहीं मिल सका, इसलिए सर्वर को पिंग द्वारा रैंक नहीं किया जा सकता</value>
@@ -548,22 +548,22 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>कनेक्टिविटी त्रुटि</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap, {0}से कनेक्ट करने में असमर्थ है</value>
+    <value>Featherstrap, {0}से कनेक्ट करने में असमर्थ है</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>लॉग सामग्री कॉपी करें</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>ब्लॉक्सस्ट्रैप/Voidstrapचलाते समय एक अपवाद उत्पन्न हुआ</value>
+    <value>ब्लॉक्सस्ट्रैप/Featherstrapचलाते समय एक अपवाद उत्पन्न हुआ</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>यह देखने के लिए पहले [Voidstrap विकी] ({0}) की जांच करें कि क्या इस समस्या को पहले ही ठीक कर दिया गया है।
+    <value>यह देखने के लिए पहले [Featherstrap विकी] ({0}) की जांच करें कि क्या इस समस्या को पहले ही ठीक कर दिया गया है।
 
 यदि नहीं, तो कृपया इस अपवाद को [GitHub अंक] ({1}) के माध्यम से बनाई गई लॉग फ़ाइल की एक प्रति के साथ रिपोर्ट करें।</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap अपवाद</value>
+    <value>Featherstrap अपवाद</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>रिवाज़</value>
@@ -578,10 +578,10 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>फेक बायफ्रॉन (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (क्लासिक)</value>
+    <value>Featherstrap (क्लासिक)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (ग्लास)</value>
+    <value>Featherstrap (ग्लास)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>विरासत (2008 - 2011)</value>
@@ -700,14 +700,14 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
   <data name="Enums.Theme.Blue" xml:space="preserve">
     <value>नीला</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
     <value>वॉयडस्ट्रैप</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap को एक नए संस्करण में अपग्रेड किया गया है</value>
+    <value>Featherstrap को एक नए संस्करण में अपग्रेड किया गया है</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>आपके द्वारा लॉन्च किया गया Voidstrap का संस्करण आपके द्वारा वर्तमान में इंस्टॉल किए गए संस्करण से भिन्न है।
+    <value>आपके द्वारा लॉन्च किया गया Featherstrap का संस्करण आपके द्वारा वर्तमान में इंस्टॉल किए गए संस्करण से भिन्न है।
 क्या आप अपने वर्तमान में स्थापित संस्करण को अपग्रेड करना चाहेंगे?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -763,7 +763,7 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>कृपया ध्यान दें कि आपके सभी परिवर्तन तब तक तुरंत लागू नहीं होंगे जब तक आप वर्तमान में खुले सभी Roblox इंस्टेंसेस को बंद नहीं कर देते।</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap पहले से ही चल रहा है</value>
+    <value>Featherstrap पहले से ही चल रहा है</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>बूटस्ट्रैपर</value>
@@ -784,7 +784,7 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>शीर्षक</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>कॉन्फ़िगर करें कि Voidstrap कैसा दिखना चाहिए।</value>
+    <value>कॉन्फ़िगर करें कि Featherstrap कैसा दिखना चाहिए।</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>वैश्विक थीम</value>
@@ -802,10 +802,10 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>उपस्थिति</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Robloxलॉन्च करते समयVoidstrap स्वचालित रूप से जांच करेगा और अपडेट करेगा।</value>
+    <value>Robloxलॉन्च करते समयFeatherstrap स्वचालित रूप से जांच करेगा और अपडेट करेगा।</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Voidstrapको स्वचालित रूप से अपडेट करें</value>
+    <value>Featherstrapको स्वचालित रूप से अपडेट करें</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>गलती से कोई दूसरा गेम लॉन्च करने से अपने मौजूदा गेम को बंद होने से रोकें।</value>
@@ -814,7 +814,7 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>अन्य Roblox इंस्टेंस लॉन्च करते समय पुष्टि करने का संकेत दें</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>कॉन्फ़िगर करें कि Robloxलॉन्च करते समय Voidstrap को क्या करना चाहिए।</value>
+    <value>कॉन्फ़िगर करें कि Robloxलॉन्च करते समय Featherstrap को क्या करना चाहिए।</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox को अगले लॉन्च पर नए सिरे से स्थापित किया जाएगा।</value>
@@ -893,10 +893,10 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>चिह्न फ़ाइलें</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap यहां स्थापित नहीं किया जा सकता. कृपया कोई भिन्न स्थान चुनें, या रीसेट बटन पर क्लिक करके डिफ़ॉल्ट स्थान का उपयोग करें।</value>
+    <value>Featherstrap यहां स्थापित नहीं किया जा सकता. कृपया कोई भिन्न स्थान चुनें, या रीसेट बटन पर क्लिक करके डिफ़ॉल्ट स्थान का उपयोग करें।</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Voidstrap को स्थापित करने के लिए आपने जो फ़ोल्डर चुना है वह पहले से मौजूद है और खाली नहीं है। Voidstrap को अपने स्वयं के स्वतंत्र फ़ोल्डर में स्थापित करने की पुरजोर अनुशंसा की जाती है।
+    <value>Featherstrap को स्थापित करने के लिए आपने जो फ़ोल्डर चुना है वह पहले से मौजूद है और खाली नहीं है। Featherstrap को अपने स्वयं के स्वतंत्र फ़ोल्डर में स्थापित करने की पुरजोर अनुशंसा की जाती है।
 
 निम्नलिखित स्थान में परिवर्तन का सुझाव दिया गया है:
 {0}
@@ -909,7 +909,7 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>आपको एक इंस्टॉल स्थान निर्धारित करना होगा</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap के पास आपके द्वारा चुने गए इंस्टॉल स्थान तक लेखन पहुंच नहीं है। कृपया कोई अन्य स्थान चुनें.</value>
+    <value>Featherstrap के पास आपके द्वारा चुने गए इंस्टॉल स्थान तक लेखन पहुंच नहीं है। कृपया कोई अन्य स्थान चुनें.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>गतिविधि ट्रैकिंग</value>
@@ -960,7 +960,7 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>डेस्कटॉप ऐप से बाहर न निकलें</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Voidstrap को यह पता लगाने की अनुमति देता है कि आप कौन सा Roblox गेम खेल रहे हैं। कुछ सुविधाओं के लिए इसकी आवश्यकता हो सकती है.</value>
+    <value>Featherstrap को यह पता लगाने की अनुमति देता है कि आप कौन सा Roblox गेम खेल रहे हैं। कुछ सुविधाओं के लिए इसकी आवश्यकता हो सकती है.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>गतिविधि ट्रैकिंग सक्षम करें</value>
@@ -1039,10 +1039,10 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>अगली बार जब आप Robloxलॉन्च करेंगे तो परिवर्तन प्रभावी होंगे।</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Voidstrap सेटिंग्स सहेजी गईं!</value>
+    <value>Featherstrap सेटिंग्स सहेजी गईं!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrap सेटिंग्स</value>
+    <value>Featherstrap सेटिंग्स</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>पसंदीदा भाषा चुनें</value>
@@ -1067,7 +1067,7 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>स्वचालित अनुवाद भाषा</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>संपूर्ण Voidstrap इंटरफ़ेस का किसी भी भाषा में अनुवाद करें। पहले मूल अनुवादों का उपयोग किया जाता है, और शेष पाठ का लाइव अनुवाद किया जाता है।</value>
+    <value>संपूर्ण Featherstrap इंटरफ़ेस का किसी भी भाषा में अनुवाद करें। पहले मूल अनुवादों का उपयोग किया जाता है, और शेष पाठ का लाइव अनुवाद किया जाता है।</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + नया यूआई)</value>
@@ -1076,7 +1076,7 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>प्रतिपादन और ग्राफिक्स</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Voidstrap को Fast Flagsप्रबंधित करने की अनुमति दें</value>
+    <value>Featherstrap को Fast Flagsप्रबंधित करने की अनुमति दें</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>इसे अक्षम करने से यहां कॉन्फ़िगर की गई किसी भी चीज़ को Robloxपर लागू होने से रोका जा सकेगा।</value>
@@ -1107,7 +1107,7 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>इस लॉन्च के लिए कोई लॉग फ़ाइल नहीं लिखी जाएगी क्योंकि Voidstrap '{0}' पर फ़ोल्डर में लिखने में असमर्थ है</value>
+    <value>इस लॉन्च के लिए कोई लॉग फ़ाइल नहीं लिखी जाएगी क्योंकि Featherstrap '{0}' पर फ़ोल्डर में लिखने में असमर्थ है</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>गलती करना</value>
@@ -1119,7 +1119,7 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>प्रणालीगत चूक</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap इंस्टालर</value>
+    <value>Featherstrap इंस्टालर</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>स्वागत</value>
@@ -1138,9 +1138,9 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>अगला</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Voidstrapडाउनलोड करने के लिए धन्यवाद।
+    <value>Featherstrapडाउनलोड करने के लिए धन्यवाद।
 
-यह इंस्टॉलेशन प्रक्रिया त्वरित और सरल होगी, और आप इंस्टॉलेशन के बाद Voidstrapकी किसी भी सेटिंग को कॉन्फ़िगर करने में सक्षम होंगे।</value>
+यह इंस्टॉलेशन प्रक्रिया त्वरित और सरल होगी, और आप इंस्टॉलेशन के बाद Featherstrapकी किसी भी सेटिंग को कॉन्फ़िगर करने में सक्षम होंगे।</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1162,16 +1162,16 @@ Windows आपसे आगे प्रमाणपत्र हटाने �
     <value>प्रारंभ मेनू आइकन</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Voidstrap स्थापित किया गया है! जब आप इसे पहली बारVoidstrap के साथ लॉन्च करेंगे तो 
+    <value>Featherstrap स्थापित किया गया है! जब आप इसे पहली बारFeatherstrap के साथ लॉन्च करेंगे तो 
  
-Roblox इंस्टॉल हो जाएगा। इससे पहले, आपVoidstrap की सेटिंग्स को समायोजित करना चाह सकते हैं। 
+Roblox इंस्टॉल हो जाएगा। इससे पहले, आपFeatherstrap की सेटिंग्स को समायोजित करना चाह सकते हैं। 
  
-"Roblox प्लेयर" शॉर्टकट का उपयोग न करेंVoidstrap इसके साथ नहीं चलेगा। यदि वेबसाइट से लॉन्च करते समयVoidstrap दिखाई नहीं देता है, तो इसे ठीक करने के लिए डेस्कटॉप से एक बारVoidstrap के साथRoblox खोलें। 
+"Roblox प्लेयर" शॉर्टकट का उपयोग न करेंFeatherstrap इसके साथ नहीं चलेगा। यदि वेबसाइट से लॉन्च करते समयFeatherstrap दिखाई नहीं देता है, तो इसे ठीक करने के लिए डेस्कटॉप से एक बारFeatherstrap के साथRoblox खोलें। 
  
 आप क्या करना चाहेंगे?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Voidstrapकी सेटिंग कॉन्फ़िगर करें</value>
+    <value>Featherstrapकी सेटिंग कॉन्फ़िगर करें</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>इसमें दी जाने वाली सभी सुविधाओं में बदलाव करें</value>
@@ -1183,10 +1183,10 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>सब कुछ हो जाने पर आपको डेस्कटॉप ऐप में छोड़ दिया जाएगा</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Voidstrapअनइंस्टॉल करें</value>
+    <value>Featherstrapअनइंस्टॉल करें</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>की स्थापना रद्द Voidstrap इसे आपके सिस्टम से हटा देगा और डिफ़ॉल्ट को पुनर्स्थापित कर देगा Roblox लॉन्चर यदि यह अभी भी स्थापित है।  
+    <value>की स्थापना रद्द Featherstrap इसे आपके सिस्टम से हटा देगा और डिफ़ॉल्ट को पुनर्स्थापित कर देगा Roblox लॉन्चर यदि यह अभी भी स्थापित है।  
 
 जो कुछ भी बंद है या उपयोग में है वह रिलीज़ होते ही स्वचालित रूप से साफ़ हो जाएगा।</value>
   </data>
@@ -1194,7 +1194,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>मेरी सेटिंग्स और मॉड रखें</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>उन्हें वहीं रखा जाएगा जहां Voidstrap स्थापित किया गया था, और पुनः इंस्टॉल करने पर स्वचालित रूप से पुनर्स्थापित हो जाएंगे।</value>
+    <value>उन्हें वहीं रखा जाएगा जहां Featherstrap स्थापित किया गया था, और पुनः इंस्टॉल करने पर स्वचालित रूप से पुनर्स्थापित हो जाएंगे।</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>अनइंस्टॉल करें</value>
@@ -1203,16 +1203,16 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>Robloxलॉन्च करें</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap डेस्कटॉप और स्टार्ट मेनू के लिए शॉर्टकट बनाने में असमर्थ था। बाद में सेटिंग्स के माध्यम से उन्हें बनाने का प्रयास करें।</value>
+    <value>Featherstrap डेस्कटॉप और स्टार्ट मेनू के लिए शॉर्टकट बनाने में असमर्थ था। बाद में सेटिंग्स के माध्यम से उन्हें बनाने का प्रयास करें।</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>यह देखने के लिए पहले [Voidstrap विकी] ({0}) की जांच करें कि क्या इस समस्या को पहले ही ठीक कर दिया गया है।
+    <value>यह देखने के लिए पहले [Featherstrap विकी] ({0}) की जांच करें कि क्या इस समस्या को पहले ही ठीक कर दिया गया है।
 
-यदि नहीं, तो कृपया इस अपवाद की सूचना इस कांटे के अनुरक्षकों को दें। इसेVoidstrap के GitHub मुद्दों पर रिपोर्ट न करें, क्योंकि यह एक अनौपचारिक निर्माण है।</value>
+यदि नहीं, तो कृपया इस अपवाद की सूचना इस कांटे के अनुरक्षकों को दें। इसेFeatherstrap के GitHub मुद्दों पर रिपोर्ट न करें, क्योंकि यह एक अनौपचारिक निर्माण है।</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>कॉन्फ़िगर करें कि Voidstrap को आसानी से कैसे लॉन्च किया जा सकता है।</value>
+    <value>कॉन्फ़िगर करें कि Featherstrap को आसानी से कैसे लॉन्च किया जा सकता है।</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>सामान्य</value>
@@ -1252,7 +1252,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>अनुवादकों</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>आपके द्वारा लॉन्च किया गया Voidstrap का संस्करण आपके द्वारा वर्तमान में इंस्टॉल किए गए संस्करण से पुराना है।
+    <value>आपके द्वारा लॉन्च किया गया Featherstrap का संस्करण आपके द्वारा वर्तमान में इंस्टॉल किए गए संस्करण से पुराना है।
 समस्याएँ उत्पन्न हो सकती हैं और आपकी सेटिंग्स बदली जा सकती हैं। पुनः स्थापित करने की अनुशंसा की जाती है.
 क्या आप वाकई जारी रखना चाहते हैं?</value>
   </data>
@@ -1281,9 +1281,9 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>कृपया बाद में पुन: प्रयास करें।</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap इस स्थान पर पहले भी स्थापित किया जा चुका है और अभी भी मौजूद है, हालाँकि इंस्टॉलर पुराने निष्पादन योग्य को अधिलेखित नहीं कर सकता है। 
+    <value>Featherstrap इस स्थान पर पहले भी स्थापित किया जा चुका है और अभी भी मौजूद है, हालाँकि इंस्टॉलर पुराने निष्पादन योग्य को अधिलेखित नहीं कर सकता है। 
 
-कृपया मैन्युअल रूप से हटाएं Voidstrap.exe इंस्टॉल स्थान से या अपने सिस्टम को पुनरारंभ करने का प्रयास करें, और फिर बाद में इंस्टॉलेशन का पुनः प्रयास करें।</value>
+कृपया मैन्युअल रूप से हटाएं Featherstrap.exe इंस्टॉल स्थान से या अपने सिस्टम को पुनरारंभ करने का प्रयास करें, और फिर बाद में इंस्टॉलेशन का पुनः प्रयास करें।</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>उपलब्ध नहीं है</value>
@@ -1298,7 +1298,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>DPI स्केलिंग व्यवहार और [पूर्णस्क्रीन अनुकूलन] ({0}) जैसे एप्लिकेशन पैरामीटर कॉन्फ़िगर करें।</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox अभी तक स्थापित नहीं किया गया है. कृपया इस विकल्प का उपयोग करने से पहले कम से कम एक बार Voidstrap का उपयोग करकेRoblox लॉन्च करें।</value>
+    <value>Roblox अभी तक स्थापित नहीं किया गया है. कृपया इस विकल्प का उपयोग करने से पहले कम से कम एक बार Featherstrap का उपयोग करकेRoblox लॉन्च करें।</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>क्या आप वाकई इंस्टॉलेशन रद्द करना चाहते हैं?</value>
@@ -1316,10 +1316,10 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>फ़ोल्डर में Roblox आइकन निकालें</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>आपको अपने शॉर्टकट के लिए Voidstrapकी Roblox आइकन की रेंज का उपयोग करने की अनुमति देता है। [देखें कैसे।]({0})</value>
+    <value>आपको अपने शॉर्टकट के लिए Featherstrapकी Roblox आइकन की रेंज का उपयोग करने की अनुमति देता है। [देखें कैसे।]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap, Windows रजिस्ट्री को लिखने में असमर्थ है। एक एंटीवायरस संभवतः हस्तक्षेप कर रहा है और समस्याएँ पैदा कर रहा है। कृपया यह सुनिश्चित करने के लिए जांचें कि ऐसा कुछ भी नहीं है जोVoidstrap के संचालन को प्रतिबंधित करेगा।</value>
+    <value>Featherstrap, Windows रजिस्ट्री को लिखने में असमर्थ है। एक एंटीवायरस संभवतः हस्तक्षेप कर रहा है और समस्याएँ पैदा कर रहा है। कृपया यह सुनिश्चित करने के लिए जांचें कि ऐसा कुछ भी नहीं है जोFeatherstrap के संचालन को प्रतिबंधित करेगा।</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>सब कुछ डिफ़ॉल्ट पर रीसेट करें</value>
@@ -1379,10 +1379,10 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>निर्यात</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Roblox और Voidstrapके लिए परिनियोजन और स्थापना सेटिंग्स बदलें।</value>
+    <value>Roblox और Featherstrapके लिए परिनियोजन और स्थापना सेटिंग्स बदलें।</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>संस्करण</value>
@@ -1433,7 +1433,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>संदेश</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Voidstrapके साथ ब्लॉक्सशेड का उपयोग करने के लिए धन्यवाद</value>
+    <value>Featherstrapके साथ ब्लॉक्सशेड का उपयोग करने के लिए धन्यवाद</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>ब्लॉक्सशेड समर्थन सक्षम किया गया है</value>
@@ -1451,10 +1451,10 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>पाठ कॉपी करें</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>अगली बार Voidstrap प्रारंभ होने पर हार्डवेयर त्वरण अक्षम कर दिया जाएगा।</value>
+    <value>अगली बार Featherstrap प्रारंभ होने पर हार्डवेयर त्वरण अक्षम कर दिया जाएगा।</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>अगली बार Voidstrap प्रारंभ होने पर हार्डवेयर त्वरण पुनः सक्षम किया जाएगा।</value>
+    <value>अगली बार Featherstrap प्रारंभ होने पर हार्डवेयर त्वरण पुनः सक्षम किया जाएगा।</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>नवीनतम अपडेट और घोषणाएँ</value>
@@ -1463,7 +1463,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>Sober</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Linux रनटाइम कॉन्फ़िगर करें Voidstrap ने Roblox लॉन्च किया। Sober प्लेयर चलाता है, Vinegar स्टूडियो चलाता है। Voidstrap केवल उन विकल्पों को बदलता है जिन्हें आप स्पष्ट रूप से ओवरराइड करते हैं।</value>
+    <value>Linux रनटाइम कॉन्फ़िगर करें Featherstrap ने Roblox लॉन्च किया। Sober प्लेयर चलाता है, Vinegar स्टूडियो चलाता है। Featherstrap केवल उन विकल्पों को बदलता है जिन्हें आप स्पष्ट रूप से ओवरराइड करते हैं।</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Sober डिफ़ॉल्ट का उपयोग करें</value>
@@ -1589,7 +1589,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>फ़ॉन्ट साफ़ करें</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Voidstrap पुनरारंभ होने के बाद तीव्र टेक्स्ट रेंडरिंग का उपयोग करता है।</value>
+    <value>Featherstrap पुनरारंभ होने के बाद तीव्र टेक्स्ट रेंडरिंग का उपयोग करता है।</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>कस्टम पृष्ठभूमि</value>
@@ -1616,7 +1616,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>खिड़की की पृष्ठभूमि</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Voidstrap विंडोज़ के पीछे दिखाई गई सामग्री चुनें।</value>
+    <value>Featherstrap विंडोज़ के पीछे दिखाई गई सामग्री चुनें।</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>पृष्ठ ज़ूम</value>
@@ -1632,7 +1632,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
 
 जारी रखने से पहले पढ़ें पहली बार Roblox VNG में लॉग इन करने से आपका खाता VNG पर माइग्रेट हो जाता है। Roblox बताता है कि अब आप वैश्विक Roblox ऐप में उस खाते का उपयोग नहीं कर पाएंगे।
 
-इस खाता माइग्रेशन को स्थायी मानें। Voidstrap इसे उलट नहीं सकता. VNG को अनइंस्टॉल करने या इस विकल्प को अक्षम करने से वैश्विक खाता पहुंच बहाल नहीं होती है। VNG खाता और क्षेत्रीय प्रतिबंध लागू होंगे।
+इस खाता माइग्रेशन को स्थायी मानें। Featherstrap इसे उलट नहीं सकता. VNG को अनइंस्टॉल करने या इस विकल्प को अक्षम करने से वैश्विक खाता पहुंच बहाल नहीं होती है। VNG खाता और क्षेत्रीय प्रतिबंध लागू होंगे।
 
 केवल फ़ाइलें डाउनलोड करने से आपका खाता माइग्रेट नहीं होता है। किसी मौजूदा खाते से साइन इन करना या लॉन्च करना उस खाते को माइग्रेशन के लिए उजागर कर सकता है।
 
@@ -1642,7 +1642,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>क्या आपको यकीन है?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>अंतिम चेतावनी: Roblox VNG में साइन इन करने से आपका खाता स्थायी रूप से माइग्रेट हो सकता है और वैश्विक Roblox ऐप तक पहुंच समाप्त हो सकती है। Voidstrap इसे उलट नहीं सकता.
+    <value>अंतिम चेतावनी: Roblox VNG में साइन इन करने से आपका खाता स्थायी रूप से माइग्रेट हो सकता है और वैश्विक Roblox ऐप तक पहुंच समाप्त हो सकती है। Featherstrap इसे उलट नहीं सकता.
 
 इन प्रतिबंधों को स्वीकार करने और जारी रखने के लिए नीचे दिखाए गए सटीक वाक्यांश को टाइप करें।</value>
   </data>
@@ -1830,7 +1830,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>क्रॉसहेयर कॉन्फ़िगर किया गया है, लेकिन इस प्रक्रिया में न तो क्रॉसहेयर विंडो और न ही सक्रिय कंपोजिटर क्रॉसहेयर पाया गया।</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>आँकड़े कॉन्फ़िगर किए गए हैं, लेकिन इस प्रक्रिया में कोई आँकड़े विंडो नहीं मिली। यह निर्माण विफलता स्थापित नहीं करता है या किसी अन्य Voidstrap प्रक्रिया को खारिज नहीं करता है।</value>
+    <value>आँकड़े कॉन्फ़िगर किए गए हैं, लेकिन इस प्रक्रिया में कोई आँकड़े विंडो नहीं मिली। यह निर्माण विफलता स्थापित नहीं करता है या किसी अन्य Featherstrap प्रक्रिया को खारिज नहीं करता है।</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>बॉर्डरलेस क्लाइंट इसके मॉनिटर को कवर करता है</value>
@@ -1875,7 +1875,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>नमूना {0:HH:mm:ss.fff zzz}, हर सेकंड ताज़ा और विंडो परिवर्तन पर</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>ये रीडिंग इस Voidstrap प्रक्रिया का वर्णन करती हैं। किसी अन्य प्रक्रिया के स्वामित्व वाले Windows को सूचीबद्ध नहीं किया जा सकता है।</value>
+    <value>ये रीडिंग इस Featherstrap प्रक्रिया का वर्णन करती हैं। किसी अन्य प्रक्रिया के स्वामित्व वाले Windows को सूचीबद्ध नहीं किया जा सकता है।</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>आँकड़े ओवरले</value>
@@ -2117,7 +2117,7 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
     <value>यह निजी सर्वर उस सर्वर सूची में नहीं है जिसे आपका खाता देख सकता है, इसलिए इसके खिलाड़ियों की संख्या नहीं पढ़ी जा सकती।</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox केवल हस्ताक्षरित खाते के साथ निजी सर्वर प्लेयर की संख्या साझा करता है। इसे देखने के लिए Voidstrap मेंRoblox में साइन इन करें।</value>
+    <value>Roblox केवल हस्ताक्षरित खाते के साथ निजी सर्वर प्लेयर की संख्या साझा करता है। इसे देखने के लिए Featherstrap मेंRoblox में साइन इन करें।</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox टेलीपोर्ट और पार्टियों के लिए उपयोग किए जाने वाले आरक्षित सर्वरों को सूचीबद्ध नहीं करता है, इसलिए उनके खिलाड़ियों की संख्या को पढ़ा नहीं जा सकता है।</value>
@@ -2162,8 +2162,8 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>प्रोफ़ाइल लागू नहीं की जा सकी और पिछली सेटिंग्स पुनर्स्थापित नहीं की जा सकीं.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>सहेजी गई प्रोफ़ाइल "{0}" को अपनी वर्तमान सेटिंग्स से बदलें?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>सहेजा गया "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>"{0}" लागू करें? यह आपकी वर्तमान Voidstrap सेटिंग्स और FastFlagsको बदल देता है, फिर Voidstrap सेटिंग्स को फिर से खोल देता है।</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>प्रोफ़ाइल लागू की गई थी. सभी सेटिंग पेजों को ताज़ा करने के लिए Voidstrap को पुनरारंभ करें।</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>"{0}" लागू करें? यह आपकी वर्तमान Featherstrap सेटिंग्स और FastFlagsको बदल देता है, फिर Featherstrap सेटिंग्स को फिर से खोल देता है।</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>प्रोफ़ाइल लागू की गई थी. सभी सेटिंग पेजों को ताज़ा करने के लिए Featherstrap को पुनरारंभ करें।</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>अब पुनःचालू करें</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>सहेजी गई प्रोफ़ाइल "{0}" हटाएं? आपकी वर्तमान सेटिंग वैसी ही रहेंगी जैसी वे हैं।</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>"{0}" हटा दिया गया।</value></data>
@@ -2195,13 +2195,13 @@ Roblox इंस्टॉल हो जाएगा। इससे पहले
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel पंजीकृत है लेकिन इसकी ऐप फ़ाइलें गायब हैं। इसकी मरम्मत के लिए इसे अनइंस्टॉल करें और दोबारा इंस्टॉल करें</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>नवीनतम SwiftTunnel रिलीज़ में इस कंप्यूटर के लिए कोई सत्यापित Windows इंस्टॉलर नहीं है</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>चुनें कि Voidstrap डेटा कहाँ संग्रहीत करना है</value>
+    <value>चुनें कि Featherstrap डेटा कहाँ संग्रहीत करना है</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap यहां अपनी सेटिंग्स और मॉड रखता है। एप्लिकेशन अपने वर्तमान स्थान पर रहता है. Roblox एप्लिकेशन में अलग से इंस्टॉल किया गया है।</value>
+    <value>Featherstrap यहां अपनी सेटिंग्स और मॉड रखता है। एप्लिकेशन अपने वर्तमान स्थान पर रहता है. Roblox एप्लिकेशन में अलग से इंस्टॉल किया गया है।</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap तैयार है. जब आप इसे पहली बारVoidstrap के माध्यम से लॉन्च करेंगे तो
+    <value>Featherstrap तैयार है. जब आप इसे पहली बारFeatherstrap के माध्यम से लॉन्च करेंगे तो
 
 Roblox डाउनलोड हो जाएगा। आप लॉन्च करने से पहले अपनी सेटिंग्स समायोजित कर सकते हैं।
 
@@ -2211,7 +2211,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>macOSके लिएRoblox</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>जब आप पहली बार लॉन्च पर क्लिक करते हैं तोVoidstrap आधिकारिक Roblox ऐप को एप्लिकेशन में डाउनलोड करता है, और उसके बाद इसे अपडेट रखता है। अलग से स्थापना की आवश्यकता नहीं है.</value>
+    <value>जब आप पहली बार लॉन्च पर क्लिक करते हैं तोFeatherstrap आधिकारिक Roblox ऐप को एप्लिकेशन में डाउनलोड करता है, और उसके बाद इसे अपडेट रखता है। अलग से स्थापना की आवश्यकता नहीं है.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>चयनित मीडिया फ़ाइल नहीं मिल सकी.</value>
@@ -2259,10 +2259,10 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>नकार देना</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>इस परिवर्तन को लागू करने के लिए Voidstrap को पुनरारंभ करें।</value>
+    <value>इस परिवर्तन को लागू करने के लिए Featherstrap को पुनरारंभ करें।</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap सहेजा गया और Robloxलॉन्च किया गया!</value>
+    <value>Featherstrap सहेजा गया और Robloxलॉन्च किया गया!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>परिवर्तन सहेजे गए हैं.</value>
@@ -2283,7 +2283,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>आप सब फंस गए हैं</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Voidstrap से क्रैश, त्रुटियां और महत्वपूर्ण अपडेट यहां दिखाई देते हैं।</value>
+    <value>Featherstrap से क्रैश, त्रुटियां और महत्वपूर्ण अपडेट यहां दिखाई देते हैं।</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>आगे</value>
@@ -2297,8 +2297,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>लॉग फ़ोल्डर खोलें</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap लॉग</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap लॉग</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox लॉग</value>
@@ -2309,11 +2309,11 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>सहायता</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Voidstrapका समर्थन करें</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Featherstrapका समर्थन करें</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Voidstrapपुनः प्रारंभ करें</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Featherstrapपुनः प्रारंभ करें</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>बुनियादी ट्यूटोरियल</value>
@@ -2325,7 +2325,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>होम पेज पर चुनिंदा और सुझाए गए Roblox गेम दिखते हैं। गेम शुरू करने के लिए खेलें चुनें।</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>मुख्य सेटिंग पृष्ठों के बीच स्विच करने के लिए साइडबार का उपयोग करें। परिनियोजन नियंत्रित करता है कि Roblox कैसे लॉन्च होता है, और उपस्थिति बदल जाती है कि Voidstrap कैसा दिखता है।</value>
+    <value>मुख्य सेटिंग पृष्ठों के बीच स्विच करने के लिए साइडबार का उपयोग करें। परिनियोजन नियंत्रित करता है कि Roblox कैसे लॉन्च होता है, और उपस्थिति बदल जाती है कि Featherstrap कैसा दिखता है।</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>इस बटन का उपयोग साइडबार को आइकनों में संक्षिप्त करने या पेज नाम दिखाने के लिए इसका विस्तार करने के लिए करें।</value>
@@ -2334,7 +2334,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>लाइब्रेरी आपके सहेजे गए और हाल ही में खेले गए Roblox गेम्स को समूहित करती है। इसे शीर्ष बार में पेज मेनू से खोलें।</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap मॉड्स आपको सामुदायिक मॉड ब्राउज़ करने देता है। यहां वापस आने के लिए शीर्ष बार में पेज मेनू का उपयोग करें।</value>
+    <value>Featherstrap मॉड्स आपको सामुदायिक मॉड ब्राउज़ करने देता है। यहां वापस आने के लिए शीर्ष बार में पेज मेनू का उपयोग करें।</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>«मॉड» में «अनुकूलित करें» चुनें, फिर इन चीज़ों को अपनी पसंद के मुताबिक बदलने के लिए «ओवरले» खोलें। सत्र डॉक, होमपेज पृष्ठभूमि, स्क्रीन रंग और गेम टूल्स में।</value>
@@ -2439,7 +2439,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>पृष्ठभूमि छवि</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Voidstrap पृष्ठभूमि के रूप में एक छवि, वीडियो या GIF आयात करें।</value>
+    <value>Featherstrap पृष्ठभूमि के रूप में एक छवि, वीडियो या GIF आयात करें।</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>आयात पर छवि प्रकाश व्यवस्था से सेट करें। आप इसे बाद में बदल सकते हैं.</value>
@@ -2451,7 +2451,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>हर जगह पृष्ठभूमि दिखाएँ</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>प्रत्येक Voidstrap विंडो के पीछे की पृष्ठभूमि का उपयोग करता है, न कि केवल मुख्य विंडो के पीछे।</value>
+    <value>प्रत्येक Featherstrap विंडो के पीछे की पृष्ठभूमि का उपयोग करता है, न कि केवल मुख्य विंडो के पीछे।</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>बर्फ</value>
@@ -2469,7 +2469,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>खिड़की के कोने</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>प्रत्येक Voidstrap विंडो के कोने कितने गोल हैं।</value>
+    <value>प्रत्येक Featherstrap विंडो के कोने कितने गोल हैं।</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>कोने की गोलाई</value>
@@ -2493,13 +2493,13 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>विंडो पृष्ठभूमि</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Voidstrap विंडोज़ के पीछे की सामग्री चुनें।</value>
+    <value>Featherstrap विंडोज़ के पीछे की सामग्री चुनें।</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>एप्लिकेशन फ़ॉन्ट</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>संपूर्ण Voidstrapमें प्रयुक्त फ़ॉन्ट बदलें।</value>
+    <value>संपूर्ण Featherstrapमें प्रयुक्त फ़ॉन्ट बदलें।</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>फ़ॉन्ट चुनें...</value>
@@ -2741,8 +2741,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>स्काईबॉक्स प्रबंधक</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>एक बार स्काईबॉक्स चुनें। Roblox प्रारंभ होने पर Voidstrap इसे सुरक्षित रूप से डाउनलोड और लागू करता है।</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>एक बार स्काईबॉक्स चुनें। Roblox प्रारंभ होने पर Featherstrap इसे सुरक्षित रूप से डाउनलोड और लागू करता है।</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>कस्टम स्काईबॉक्स</value>
@@ -3264,7 +3264,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>NVIDIA FFlags केवल उन्नत उपयोगकर्ताओं के लिए हैं</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>ये सेटिंग्स NVIDIA ड्राइवर प्रोफ़ाइल को बदल देती हैं जिसके साथ Roblox चलता है। एक गलत मान आपके FPSको कम कर सकता है, इनपुट में देरी कर सकता है, रुकावट, दृश्य गड़बड़ी या क्रैश का कारण बन सकता है, और यहां तक कि Roblox को शुरू होने से भी रोक सकता है। परिवर्तन आपके NVIDIA ड्राइवर में सहेजे जाते हैं, इसलिए आपके द्वारा Voidstrapको बंद करने या अनइंस्टॉल करने के बाद भी वे बने रहते हैं।</value>
+    <value>ये सेटिंग्स NVIDIA ड्राइवर प्रोफ़ाइल को बदल देती हैं जिसके साथ Roblox चलता है। एक गलत मान आपके FPSको कम कर सकता है, इनपुट में देरी कर सकता है, रुकावट, दृश्य गड़बड़ी या क्रैश का कारण बन सकता है, और यहां तक कि Roblox को शुरू होने से भी रोक सकता है। परिवर्तन आपके NVIDIA ड्राइवर में सहेजे जाते हैं, इसलिए आपके द्वारा Featherstrapको बंद करने या अनइंस्टॉल करने के बाद भी वे बने रहते हैं।</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>उन्हें पूर्ववत करने के लिए, उन्नत संपादक खोलें और रीसेट एनआईपी का उपयोग करें, जो Roblox के लिए प्रत्येक NVIDIA सेटिंग को ड्राइवर डिफ़ॉल्ट पर वापस रखता है। केवल यदि आप उन्हें यहां रीसेट नहीं कर सकते हैं, तो डिफ़ॉल्ट को पुनर्स्थापित करने के लिए अपने NVIDIA ड्राइवरों को अपडेट करें या पुनः इंस्टॉल करें।</value>
@@ -3296,8 +3296,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>क्लीनर</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>जगह बचाने के लिएVoidstrap पुराना डेटा हटा देगा</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>जगह बचाने के लिएFeatherstrap पुराना डेटा हटा देगा</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>फ़ाइलें कब हटा देनी चाहिए</value>
@@ -3317,11 +3317,11 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>पुरानी लॉग फ़ाइलें हटा दी जाएंगी.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap लॉग</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap लॉग</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Voidstrap लॉग हटा दिए जाएंगे.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Featherstrap लॉग हटा दिए जाएंगे.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Roblox कैश साफ़ करें</value>
@@ -3347,8 +3347,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Roblox के फोकसहीन होने पर संसाधनों को कम करें</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap दियासलाई बनानेवाला</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Featherstrap दियासलाई बनानेवाला</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>सक्षम</value>
@@ -3359,8 +3359,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>क्या जोड़ना है</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Voidstrap अपने द्वारा खोजे गए सर्वरों के बीच कैसे चयन करता है</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Featherstrap अपने द्वारा खोजे गए सर्वरों के बीच कैसे चयन करता है</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>सर्वर ले जाने से पहले पूछें</value>
@@ -3377,8 +3377,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>पसंदीदा डेटासेंटर</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap हमेशा पहले इसे आज़माएगा और तभी वापस आएगा जब इसमें कोई जगह नहीं होगी</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap हमेशा पहले इसे आज़माएगा और तभी वापस आएगा जब इसमें कोई जगह नहीं होगी</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>डाटासेंटर</value>
@@ -3399,7 +3399,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>किसी दोस्त से जुड़ने पर आपको नज़दीकी सर्वर पर ले जाने के बजाय उसी का सर्वर रखें</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>एक को बंद कर दें ताकि उसे वहां कभी न रखा जाए। यदि Roblox आपको अवरुद्ध डेटासेंटर में डालता है, तो Voidstrap आपको बाहर निकाल देता है।</value>
+    <value>एक को बंद कर दें ताकि उसे वहां कभी न रखा जाए। यदि Roblox आपको अवरुद्ध डेटासेंटर में डालता है, तो Featherstrap आपको बाहर निकाल देता है।</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>शहर, क्षेत्र या देश के अनुसार खोजें</value>
@@ -3416,8 +3416,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>खेल छोड़ दिया</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>उन्हें यहां जोड़ें और Voidstrap सामान्य रूप से जुड़ जाता है और आपको कभी हिलाता नहीं है।</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>उन्हें यहां जोड़ें और Featherstrap सामान्य रूप से जुड़ जाता है और आपको कभी हिलाता नहीं है।</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>नाम से गेम खोजें, या स्थान आईडी चिपकाएँ</value>
@@ -3425,14 +3425,14 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>छोडना</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Voidstrap को इस गेम के लिए कभी भी सर्वर चुनने न दें</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Featherstrap को इस गेम के लिए कभी भी सर्वर चुनने न दें</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>स्थान आईडी</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Voidstrap को इस गेम के लिए फिर से सर्वर चुनने दें</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Featherstrap को इस गेम के लिए फिर से सर्वर चुनने दें</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>विकसित</value>
@@ -3449,14 +3449,14 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>सीमा पुनः कनेक्ट करें</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>इतने सारे पुनः कनेक्ट होने के बादVoidstrap प्रयास करना बंद कर देता है इसलिए यह कभी भी लूप नहीं कर सकता।</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>इतने सारे पुनः कनेक्ट होने के बादFeatherstrap प्रयास करना बंद कर देता है इसलिए यह कभी भी लूप नहीं कर सकता।</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>APIसे जुड़ें</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>कौन सा Roblox एंडपॉइंट Voidstrap से जुड़ता है, सर्वर स्थानों के बारे में पूछता है। केवल तभी बदलें जब जॉइन काम करना बंद कर दें।</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>कौन सा Roblox एंडपॉइंट Featherstrap से जुड़ता है, सर्वर स्थानों के बारे में पूछता है। केवल तभी बदलें जब जॉइन काम करना बंद कर दें।</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>पूर्ण स्क्रीन मोड</value>
@@ -3600,10 +3600,10 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>समूहों को अल्पविराम से और कुंजियों को रिक्त स्थान से अलग करें।</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Linuxपर, स्नैप टैप केवल कीबोर्ड पर कब्ज़ा करता है जबकि Sober केंद्रित होता है और जब आप स्विच करते हैं तो इसे वापस सौंप देता है। Sober, X11 पर शुरू होता है जबकि स्नैप टैप चालू होता है इसलिए Voidstrap बता सकता है कि यह कब केंद्रित है।</value>
+    <value>Linuxपर, स्नैप टैप केवल कीबोर्ड पर कब्ज़ा करता है जबकि Sober केंद्रित होता है और जब आप स्विच करते हैं तो इसे वापस सौंप देता है। Sober, X11 पर शुरू होता है जबकि स्नैप टैप चालू होता है इसलिए Featherstrap बता सकता है कि यह कब केंद्रित है।</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>macOSपर, Voidstrapके लिए एक्सेसिबिलिटी एक्सेस की अनुमति दें। स्नैप टैप आपके कीबोर्ड लेआउट का अनुसरण करता है, केवल Roblox केंद्रित होने पर युग्मित कुंजियाँ बदलता है, और जब आप स्विच करते हैं या इसे बंद करते हैं तो सामान्य इनपुट पुनर्स्थापित करता है।</value>
+    <value>macOSपर, Featherstrapके लिए एक्सेसिबिलिटी एक्सेस की अनुमति दें। स्नैप टैप आपके कीबोर्ड लेआउट का अनुसरण करता है, केवल Roblox केंद्रित होने पर युग्मित कुंजियाँ बदलता है, और जब आप स्विच करते हैं या इसे बंद करते हैं तो सामान्य इनपुट पुनर्स्थापित करता है।</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>स्टार्टअप और ट्रे</value>
@@ -3662,8 +3662,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>इंस्टॉल स्थान</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>वहां जाएं जहां Voidstrap स्थापित है। पूरा होने पर ऐप स्वचालित रूप से पुनरारंभ हो जाता है।</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>वहां जाएं जहां Featherstrap स्थापित है। पूरा होने पर ऐप स्वचालित रूप से पुनरारंभ हो जाता है।</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>ब्राउज़ करें...</value>
@@ -3674,11 +3674,11 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>परीक्षण बिल्ड के अपडेट प्रकाशित होते ही। ये सामान्य रिलीज़ की तुलना में कम परीक्षण किए जाते हैं और टूट सकते हैं, इसलिए जब तक आप जल्दी निर्माण नहीं चाहते, इसे छोड़ दें।</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Voidstrapके बिना Roblox लॉन्च करें</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Featherstrapके बिना Roblox लॉन्च करें</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>आपके ब्राउज़र से गेम में शामिल होने से सीधे Roblox खुलता है, और Voidstrap से लॉन्च होने पर Roblox शुरू होने पर यह बंद हो जाता है। गेम Voidstrap में ओवरले और अन्य सभी सुविधाएं काम करना बंद कर देती हैं।</value>
+    <value>आपके ब्राउज़र से गेम में शामिल होने से सीधे Roblox खुलता है, और Featherstrap से लॉन्च होने पर Roblox शुरू होने पर यह बंद हो जाता है। गेम Featherstrap में ओवरले और अन्य सभी सुविधाएं काम करना बंद कर देती हैं।</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>पहचान करना</value>
@@ -3704,14 +3704,14 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>हार्डवेयर एक्सिलरेशन</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Voidstrapको प्रस्तुत करने के लिए GPU का उपयोग करता है। अनुकूलता या कम वीडियो मेमोरी उपयोग के लिए इसे बंद करें।</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Featherstrapको प्रस्तुत करने के लिए GPU का उपयोग करता है। अनुकूलता या कम वीडियो मेमोरी उपयोग के लिए इसे बंद करें।</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
     <value>वॉयडस्ट्रैप्स डिसॉर्डर आरपीसी प्रदर्शित करता है।</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap आरपीसी</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap आरपीसी</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>नए यंत्र जैसी सेटिंग</value>
@@ -3794,8 +3794,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>रेंडरर बैकएंड</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>ग्राफ़िक्स बैकएंड को चुनता है Voidstrap स्वयं को खींचता है। स्वचालित रूप से आपके सिस्टम द्वारा समर्थित सबसे तेज़ को चुनता है। इसे बदलना अगली बार Voidstrap प्रारंभ होने पर प्रभावी होगा।</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>ग्राफ़िक्स बैकएंड को चुनता है Featherstrap स्वयं को खींचता है। स्वचालित रूप से आपके सिस्टम द्वारा समर्थित सबसे तेज़ को चुनता है। इसे बदलना अगली बार Featherstrap प्रारंभ होने पर प्रभावी होगा।</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>उपरिशायी</value>
@@ -3818,8 +3818,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>परीक्षण अधिसूचना</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Voidstrap सूचनाएं इस प्रकार दिखती हैं.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Featherstrap सूचनाएं इस प्रकार दिखती हैं.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>एक परीक्षण अधिसूचना भेजें</value>
@@ -3887,8 +3887,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>बाहर निकलने की गति</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap हेडर</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Featherstrap हेडर</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>बैज और शॉर्टकट अनुस्मारक सर्वर का अनुसरण करते हैं</value>
@@ -4322,8 +4322,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>टैब खोजें</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap सत्र</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Featherstrap सत्र</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>दोस्तों इस सर्वर में</value>
@@ -4532,8 +4532,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>किसी अन्य संपादक में खोलें</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>वहां सहेजने से तुरंत Voidstrap अपडेट हो जाता है।</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>वहां सहेजने से तुरंत Featherstrap अपडेट हो जाता है।</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>विकल्प खोजें</value>
@@ -4616,8 +4616,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>स्टूडियो सत्र</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Voidstrap FastFlagsलागू करें</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Featherstrap FastFlagsलागू करें</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>संपादक से FastFlags को Vinegar स्टूडियो कॉन्फ़िगरेशन में लिखता है।</value>
@@ -4701,7 +4701,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>इस गेम को अपनी लाइब्रेरी में जोड़ें</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>आपकी लाइब्रेरी खाली है. Voidstrap के माध्यम से कोई गेम खेलें या साइडबार से PlaceId द्वारा एक गेम जोड़ें।</value>
+    <value>आपकी लाइब्रेरी खाली है. Featherstrap के माध्यम से कोई गेम खेलें या साइडबार से PlaceId द्वारा एक गेम जोड़ें।</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>घटनाएँ</value>
@@ -4910,14 +4910,14 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>NVIDIA SILK फ़्रेम स्मूथिंग तीव्रता को नियंत्रित करता है।</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Voidstrap और उसके समुदाय के लिए एक्सटेंशन ब्राउज़ करें और प्रबंधित करें।</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Featherstrap और उसके समुदाय के लिए एक्सटेंशन ब्राउज़ करें और प्रबंधित करें।</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>एक्सटेंशन खोजें</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap संपत्ति</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Featherstrap संपत्ति</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>एक्सटेंशन पर वापस जाएँ</value>
@@ -5063,8 +5063,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>रोजो, एक्सटेंशन में खुला</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap स्टूडियो प्लगइन, एक्सटेंशन में खुला</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Featherstrap स्टूडियो प्लगइन, एक्सटेंशन में खुला</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>इंस्टॉल स्थान बदलें</value>
@@ -5078,8 +5078,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>मुख्य योगदानकर्ता</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>वे लोग जिन्होंने Voidstrap को संभव बनाया।</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>वे लोग जिन्होंने Featherstrap को संभव बनाया।</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>हर किसी को एक उद्देश्य के साथ प्यार करें।</value>
@@ -5106,7 +5106,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>इस सॉफ़्टवेयर में NVIDIA Corporation द्वारा प्रदान किया गया स्रोत कोड शामिल है। फ़्रेम जेनरेशन समर्थित NVIDIA GPU पर NVIDIA ऑप्टिकल फ्लो SDK FRUC लाइब्रेरी का उपयोग करता है।</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>क्लासिक टॉपबार विकल्प दो सामुदायिक मॉड का पुनर्निर्माण करता है। 2014 से 2015 टॉपबार और गेम मेनू कलाकृति और व्यवहार HockuTM द्वारा "2014 2015 टॉपबार और मेनू (इम्प्रोवाइज्ड जीयूआई)" से आते हैं। आधुनिक टॉपबार को छुपाने के लिए "NoGuiRBX, Hide TopBar!" का उपयोग किया जाता है। आइंशाइन द्वारा. दोनों का उपयोग उनके क्रिएटिव कॉमन्स BY NC ND 4.0 शर्तों के तहत धन्यवाद के साथ किया जाता है, उनकी फ़ाइलें बंडल के बजाय सीधे GameBanana से डाउनलोड की जाती हैं, और कोई भी लेखक Voidstrapसे संबद्ध नहीं है।</value>
+    <value>क्लासिक टॉपबार विकल्प दो सामुदायिक मॉड का पुनर्निर्माण करता है। 2014 से 2015 टॉपबार और गेम मेनू कलाकृति और व्यवहार HockuTM द्वारा "2014 2015 टॉपबार और मेनू (इम्प्रोवाइज्ड जीयूआई)" से आते हैं। आधुनिक टॉपबार को छुपाने के लिए "NoGuiRBX, Hide TopBar!" का उपयोग किया जाता है। आइंशाइन द्वारा. दोनों का उपयोग उनके क्रिएटिव कॉमन्स BY NC ND 4.0 शर्तों के तहत धन्यवाद के साथ किया जाता है, उनकी फ़ाइलें बंडल के बजाय सीधे GameBanana से डाउनलोड की जाती हैं, और कोई भी लेखक Featherstrapसे संबद्ध नहीं है।</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 टॉपबार और मेनू HockuTM द्वारा</value>
@@ -5115,7 +5115,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>सामुदायिक मॉड</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>सामुदायिक मॉड्स गेमबनाना और क्लिको के मॉड्स से Roblox सबमिशन को सूचीबद्ध करता है, जिसे क्लिको के मॉडलोडर के लिए द क्लिको द्वारा बनाए रखा जाता है। Voidstrap किसी से भी संबद्ध या समर्थित नहीं है। सभी मॉड, चित्र और विवरण उनके लेखकों के हैं, जिन्हें प्रत्येक सूची में श्रेय दिया जाता है। Voidstrap केवल उनका सार्वजनिक डेटा पढ़ता है और आपकी ओर से कभी भी कुछ भी अपलोड नहीं करता है।</value>
+    <value>सामुदायिक मॉड्स गेमबनाना और क्लिको के मॉड्स से Roblox सबमिशन को सूचीबद्ध करता है, जिसे क्लिको के मॉडलोडर के लिए द क्लिको द्वारा बनाए रखा जाता है। Featherstrap किसी से भी संबद्ध या समर्थित नहीं है। सभी मॉड, चित्र और विवरण उनके लेखकों के हैं, जिन्हें प्रत्येक सूची में श्रेय दिया जाता है। Featherstrap केवल उनका सार्वजनिक डेटा पढ़ता है और आपकी ओर से कभी भी कुछ भी अपलोड नहीं करता है।</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5124,7 +5124,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>मॉड जेनरेटर</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Voidstrap के लिए मॉड जनरेटर Meddsam और SquireDot द्वारा बनाया गया।</value>
+    <value>Featherstrap के लिए मॉड जनरेटर Meddsam और SquireDot द्वारा बनाया गया।</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>ओवरले नहीं देख सकते?</value>
@@ -5306,8 +5306,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>अभी तक कोई खबर नहीं</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>नए Voidstrap अपडेट और घोषणाएँ यहाँ दिखाई देंगी</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>नए Featherstrap अपडेट और घोषणाएँ यहाँ दिखाई देंगी</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>पहले</value>
@@ -5496,7 +5496,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>नोटिस लोड हो रहा है</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Voidstrap को चालू रखने में मदद करने वाले सभी लोगों को धन्यवाद।</value>
+    <value>Featherstrap को चालू रखने में मदद करने वाले सभी लोगों को धन्यवाद।</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>विशेष लोग</value>
@@ -5546,8 +5546,8 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Linux डेस्कटॉप एकीकरण</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap को एप्लिकेशन मेनू में जोड़ा जाएगा और Roblox लिंक के लिए पंजीकृत किया जाएगा। आप डेस्कटॉप पर एक लॉन्चर भी बना सकते हैं.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap को एप्लिकेशन मेनू में जोड़ा जाएगा और Roblox लिंक के लिए पंजीकृत किया जाएगा। आप डेस्कटॉप पर एक लॉन्चर भी बना सकते हैं.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>एक डेस्कटॉप लॉन्चर बनाएं</value>
@@ -5738,7 +5738,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
     <value>पहले से जेनरेट हो रहे मॉड के ख़त्म होने का इंतज़ार किया जा रहा है</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Roblox होम स्क्रीन देखने के लिए होमपेज पृष्ठभूमि को macOS पर स्क्रीन रिकॉर्डिंग एक्सेस की आवश्यकता है। सिस्टम सेटिंग्स, गोपनीयता और सुरक्षा, स्क्रीन रिकॉर्डिंग में Voidstrap को अनुमति दें, फिर Voidstrap को पुनरारंभ करें। यह केवल Roblox विंडो को पढ़ता है और कभी भी कुछ भी रिकॉर्ड या सहेजता नहीं है।</value>
+    <value>Roblox होम स्क्रीन देखने के लिए होमपेज पृष्ठभूमि को macOS पर स्क्रीन रिकॉर्डिंग एक्सेस की आवश्यकता है। सिस्टम सेटिंग्स, गोपनीयता और सुरक्षा, स्क्रीन रिकॉर्डिंग में Featherstrap को अनुमति दें, फिर Featherstrap को पुनरारंभ करें। यह केवल Roblox विंडो को पढ़ता है और कभी भी कुछ भी रिकॉर्ड या सहेजता नहीं है।</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>मॉड पेज</value>
@@ -5795,7 +5795,7 @@ Roblox डाउनलोड हो जाएगा। आप लॉन्च �
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>शॉर्टकट बनाने में विफल.
 
-Voidstrap डेस्कटॉप फ़ोल्डर में नहीं लिख सका।</value>
+Featherstrap डेस्कटॉप फ़ोल्डर में नहीं लिख सका।</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>शॉर्टकट बनाया गया:
@@ -6530,7 +6530,7 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>Rosemary {0} स्थापित है</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>अभी तक स्थापित नहीं है, जब आप लॉन्च करते हैं तो Voidstrap Rosemary स्थापित करता है</value>
+    <value>अभी तक स्थापित नहीं है, जब आप लॉन्च करते हैं तो Featherstrap Rosemary स्थापित करता है</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} तैयार है</value>
@@ -6620,7 +6620,7 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>लाइब्रेरी में Roblox पसंदीदा दिखाएं</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Roblox पर आपके पसंदीदा गेम को आपकी Voidstrap लाइब्रेरी में जोड़ता है।</value>
+    <value>Roblox पर आपके पसंदीदा गेम को आपकी Featherstrap लाइब्रेरी में जोड़ता है।</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>पसंदीदा गेम अपडेट अलर्ट</value>
@@ -6658,7 +6658,7 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>आपके निजी सर्वर लोड हो रहे हैं</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>अपने निजी सर्वर देखने के लिए Voidstrap में Roblox में साइन इन करें।</value>
+    <value>अपने निजी सर्वर देखने के लिए Featherstrap में Roblox में साइन इन करें।</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox ने आपके निजी सर्वर नहीं भेजे। थोड़ी देर में पुनः प्रयास करें.</value>
@@ -6904,7 +6904,7 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>Robloxमें साइन इन करें</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>लॉग इन करें या खाता बनाएं। आपके साइन इन होते ही Voidstrap इसे सेव कर देता है।</value>
+    <value>लॉग इन करें या खाता बनाएं। आपके साइन इन होते ही Featherstrap इसे सेव कर देता है।</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>लॉग इन करें</value>
@@ -7051,7 +7051,7 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>Roblox बंद नहीं किया जा सका. इसे स्वयं बंद करें और पुनः प्रयास करें।</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>{0} को Voidstrapसे हटाएं? आपका Roblox खाता प्रभावित नहीं होगा.</value>
+    <value>{0} को Featherstrapसे हटाएं? आपका Roblox खाता प्रभावित नहीं होगा.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Robloxसे साइन आउट किया गया</value>
@@ -7069,7 +7069,7 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>कोई नहीं</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Roblox विंडो में साइन इन या साइन अप करें। आपके साइन इन होते ही Voidstrap अकाउंट सेव कर देता है।</value>
+    <value>Roblox विंडो में साइन इन या साइन अप करें। आपके साइन इन होते ही Featherstrap अकाउंट सेव कर देता है।</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>एक कुंजी दबाएँ, Esc रद्द हो जाता है</value>
@@ -7114,7 +7114,7 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>समीक्षाएँ अभी लोड नहीं की जा सकीं.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>प्लगइन्स को पसंद करने, समीक्षा करने और प्रकाशित करने के लिए Voidstrap में Roblox में साइन इन करें।</value>
+    <value>प्लगइन्स को पसंद करने, समीक्षा करने और प्रकाशित करने के लिए Featherstrap में Roblox में साइन इन करें।</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>आपकी समीक्षा पोस्ट की गई थी.</value>
@@ -7243,7 +7243,7 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>एमसीपी का समर्थन करने वाले किसी भी एआई ऐप को वास्तविक समय में इसे पढ़ने और संपादित करने दें</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Voidstrapसे कनेक्ट करने के लिए कौन सा AI ऐप चुनें</value>
+    <value>Featherstrapसे कनेक्ट करने के लिए कौन सा AI ऐप चुनें</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>जुड़े हुए</value>
@@ -7264,10 +7264,10 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>कनेक्ट हो रहा है...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>{0}से जुड़ा। {0}को पुनरारंभ करें ताकि यह Voidstrapलोड हो।</value>
+    <value>{0}से जुड़ा। {0}को पुनरारंभ करें ताकि यह Featherstrapलोड हो।</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>{0}से कनेक्ट नहीं हो सका. इसकी कॉन्फ़िगरेशन फ़ाइल क्षतिग्रस्त हो सकती है, Voidstrap लॉग देखें।</value>
+    <value>{0}से कनेक्ट नहीं हो सका. इसकी कॉन्फ़िगरेशन फ़ाइल क्षतिग्रस्त हो सकती है, Featherstrap लॉग देखें।</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>सेटअप की प्रतिलिपि बनाई गई. इसे अपने AI ऐप की MCP सेटिंग में पेस्ट करें।</value>
@@ -7276,7 +7276,7 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>क्लिपबोर्ड पर कॉपी नहीं किया जा सका, पुनः प्रयास करें।</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0}, Voidstrapका उपयोग कर रहा है</value>
+    <value>{0}, Featherstrapका उपयोग कर रहा है</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>{0}पढ़ना</value>
@@ -7306,7 +7306,7 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>इसके अंतिम परिवर्तन को पूर्ववत किया जा रहा है</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Voidstrapकी वर्तमान स्थिति</value>
+    <value>Featherstrapकी वर्तमान स्थिति</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>सेटिंग्स</value>
@@ -7327,10 +7327,10 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>सहेजे गए खाते</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrap समस्याएं</value>
+    <value>Featherstrap समस्याएं</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>Voidstrap लुक</value>
+    <value>Featherstrap लुक</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>लॉग</value>
@@ -7432,345 +7432,345 @@ Voidstrap डेस्कटॉप फ़ोल्डर में नहीं 
     <value>आइकन आयात नहीं किया जा सका: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Voidstrap मॉड "{0}" चालू करें?
+    <value>Featherstrap मॉड "{0}" चालू करें?
 
 {1}
 
- Voidstrap मॉड Voidstrap के काम करने के तरीके को बदल सकते हैं और इसकी सेटिंग्स को बदल सकते हैं। केवल उन्हीं मॉड को चालू करें जिन पर आपको भरोसा है।</value>
+ Featherstrap मॉड Featherstrap के काम करने के तरीके को बदल सकते हैं और इसकी सेटिंग्स को बदल सकते हैं। केवल उन्हीं मॉड को चालू करें जिन पर आपको भरोसा है।</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap मॉड</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Featherstrap मॉड</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>किसी भी Voidstrap मॉड ने अभी तक कोई फलक नहीं खोला है। मॉड फ़ोल्डर में मॉड डालें और वे स्वचालित रूप से लोड हो जाते हैं।</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>किसी भी Featherstrap मॉड ने अभी तक कोई फलक नहीं खोला है। मॉड फ़ोल्डर में मॉड डालें और वे स्वचालित रूप से लोड हो जाते हैं।</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>मॉड फ़ोल्डर खोलें</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>मॉड पुनः लोड करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>स्थापित मॉड</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>हाल की समस्याएँ</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>नया मॉड</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>एक Voidstrap मॉड बनाएं</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>एक Featherstrap मॉड बनाएं</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>एक टेम्प्लेट चुनें, एक नाम दर्ज करें और तुरंत Voidstrap को कस्टमाइज़ करना शुरू करें।</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>एक टेम्प्लेट चुनें, एक नाम दर्ज करें और तुरंत Featherstrap को कस्टमाइज़ करना शुरू करें।</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>स्टार्टर टेम्पलेट</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>इंटरैक्टिव डैशबोर्ड फलक</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>कस्टम साइडबार पेज</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>पूर्ण ऐप थीम और यूआई कस्टमाइज़र</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>साइडबार लेआउट और आइकन प्रबंधक</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>FastFlag और सेटिंग्स नियंत्रक</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>गेम सत्र और लॉन्च हुक</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>खाली मॉड</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>मॉड फ़ोल्डर का नाम</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>छोटे अक्षर और अंक</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>बनाएं और संपादित करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>संपादन करना</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>परीक्षण चलाएँ</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Voidstrap मॉड "{0}" और इसकी सभी फ़ाइलें हटाएं?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Featherstrap मॉड "{0}" और इसकी सभी फ़ाइलें हटाएं?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>मॉड संपादक: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>सहेजें और पुनः लोड करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>नई फ़ाइल</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>हुक/हेल्पर.ts या pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>फ़ाइल नष्ट करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>सहेजे गए {0}/{1} और पुनः लोड किए गए मॉड।</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>सक्रिय मॉड पैन</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>लदा हुआ</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>बंद</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>छोटे अक्षरों और अंकों का उपयोग करके एक मॉड नाम दर्ज करें।</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>"{0}" नामक एक मॉड पहले से मौजूद है।</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>आयात</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>.vsmod या.zip फ़ाइल से एक मॉड इंस्टॉल करें। आप फ़ाइल को इस पृष्ठ पर भी छोड़ सकते हैं.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>इसे साझा करने के लिए इस मॉड को.vsmod फ़ाइल के रूप में निर्यात करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>आइकन बदलें</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>आइकन</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value> .ico चुनें</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>चिह्न फ़ाइलें (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap मॉड (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Featherstrap मॉड (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>वह फ़ाइल मान्य .ico आइकन नहीं है.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>{0} आयात नहीं किया जा सका:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>"{0}" नामक एक मॉड पहले से ही स्थापित है। इसे आयातित से बदलें?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>मॉड निर्यात नहीं किया जा सका:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>शुरू से शुरू करने के लिए एक खाली फलक।</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>काउंटर और त्वरित नेविगेशन बटन वाला एक फलक।</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Voidstrap साइडबार में अपना स्वयं का पेज जोड़ता है।</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Featherstrap साइडबार में अपना स्वयं का पेज जोड़ता है।</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>पूरे ऐप को फिर से रंग देता है और ज़ूम और बैनर को लाइव बदल देता है।</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>साइडबार आइटमों का नाम बदलें, छिपाएं और आइकन बदलें।</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>एक फलक से FastFlags और Voidstrap सेटिंग्स संपादित करता है।</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>एक फलक से FastFlags और Featherstrap सेटिंग्स संपादित करता है।</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Roblox गेम जॉइन और लॉन्च स्थानों पर प्रतिक्रिया करता है।</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>बनाएं</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>पुस्तकालय</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>ताज़ा करना</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>GitHubपर खोलें</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>लाइब्रेरी लोड हो रही है</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>लाइब्रेरी लोड नहीं की जा सकी: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>कोई भी मॉड आपकी खोज से मेल नहीं खाता.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>स्थापित करना</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>अद्यतन</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>स्थापित</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>उपयोग में नाम</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>संपर्क: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>ऑफ़लाइन काम करता है</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>स्थापित करना "{0}" {1} द्वारा @{2}?
 
 {3}
 
-Voidstrap इंस्टॉल करने से पहले प्रत्येक फ़ाइल को लाइब्रेरी से जांचता है, और मॉड चालू करने से पहले पूछता है।</value>
+Featherstrap इंस्टॉल करने से पहले प्रत्येक फ़ाइल को लाइब्रेरी से जांचता है, और मॉड चालू करने से पहले पूछता है।</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" स्थापित नहीं किया जा सका:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>GitHubके साथ साइन इन करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>साइन आउट</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>आप Voidstrap (@{0}) से साइन आउट करने वाले हैं। क्या आप वाकई जारी रखना चाहते हैं?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>आप Featherstrap (@{0}) से साइन आउट करने वाले हैं। क्या आप वाकई जारी रखना चाहते हैं?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>अपने स्वयं के मॉड प्रकाशित करने के लिए GitHub के साथ साइन इन करें। मॉड इंस्टॉल करने के लिए किसी खाते की आवश्यकता नहीं है।</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>इस बिल्ड में प्रकाशन अभी तक सेट नहीं किया गया है। आप अभी भी लाइब्रेरी से मॉड इंस्टॉल कर सकते हैं।</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>GitHubके साथ साइन इन करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>GitHubखोलें, इस कोड को दर्ज करें और Voidstrapको मंजूरी दें। Voidstrapकेवल आपके सार्वजनिक रिपॉजिटरी तक पहुंच मांगता है, इसलिए यह आपके लिए पुल अनुरोध खोल सकता है।</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>GitHubखोलें, इस कोड को दर्ज करें और Featherstrapको मंजूरी दें। Featherstrapकेवल आपके सार्वजनिक रिपॉजिटरी तक पहुंच मांगता है, इसलिए यह आपके लिए पुल अनुरोध खोल सकता है।</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>कोड कॉपी करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>GitHubखोलें</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>GitHubपर आपके अनुमोदन की प्रतीक्षा की जा रही है</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>साइन इन काम नहीं किया: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>इस मॉड को Voidstrap मॉड लाइब्रेरी में प्रकाशित करें</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>इस मॉड को Featherstrap मॉड लाइब्रेरी में प्रकाशित करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>{0}प्रकाशित करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap इस मॉड को आपके GitHub खाते @{0} से अपलोड करता है और एक पुल अनुरोध खोलता है। किसी के भी इसे इंस्टॉल करने से पहले अनुरक्षक इसकी समीक्षा करता है और बाद में केवल आपका खाता ही इसे अपडेट कर सकता है।</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap इस मॉड को आपके GitHub खाते @{0} से अपलोड करता है और एक पुल अनुरोध खोलता है। किसी के भी इसे इंस्टॉल करने से पहले अनुरक्षक इसकी समीक्षा करता है और बाद में केवल आपका खाता ही इसे अपडेट कर सकता है।</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>मॉड की जाँच हो रही है</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>प्रकाशित करना</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>नया मॉड, संस्करण {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>{0} से {1}तक अपडेट करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>अपलोड करने के लिए फ़ाइलें ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>प्रकाशन से पहले इन्हें ठीक करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>समीक्षक बारीकी से देखेगा</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>क्या बदला (वैकल्पिक)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>समीक्षा हेतु प्रकाशित करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>आपका मॉड समीक्षा के लिए भेजा गया था. आप पुल अनुरोध पर इसका अनुसरण कर सकते हैं।</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>पुल अनुरोध खोलें</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>प्रकाशन कार्य नहीं हुआ: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>प्रदर्शित</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>खोजें, या टैग आज़माएँ:थीम:नाम द्वारा सत्यापित है</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>सबसे पहले प्रदर्शित</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>सबसे अच्छा मैच</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>नवीनतम</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>हाल ही में अद्यतन किया गया</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>नाम</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>इन Voidstrap मॉड को लाइब्रेरी से हटा दिया गया है और बंद कर दिया गया है:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>इन Featherstrap मॉड को लाइब्रेरी से हटा दिया गया है और बंद कर दिया गया है:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>सत्यापित</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>अनुरक्षक ने व्यक्तिगत रूप से इस सटीक संस्करण की जाँच की</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>विश्वसनीय लेखक</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>एक लेखक द्वारा बनाया गया जिस पर अनुचर को भरोसा है</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>सत्यापित नहीं है</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>केवल स्वचालित जाँचों ने ही इस मॉड को देखा। इसे तभी इंस्टॉल करें जब आपको लेखक पर भरोसा हो।</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>@{2} द्वारा "{0}" {1} सत्यापित नहीं है।
 
 इसे तब तक इंस्टॉल न करें जब तक आपको @{2} पर भरोसा न हो। केवल स्वचालित जाँचों ने ही इस मॉड को देखा, किसी ने भी व्यक्तिगत रूप से इसकी सुरक्षित होने की पुष्टि नहीं की है।
@@ -7779,25 +7779,25 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
 
 फिर भी इंस्टॉल करें?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>पुस्तकालय में वापस</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>जिन वेबसाइटों से यह संपर्क करता है</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>चालू करो</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>बंद करें</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>अनइंस्टॉल करें</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>यह मॉड आपके Roblox खाते का उपयोग करने के लिए कहता है। Voidstrap इसके लिए अपने अनुरोध Roblox को भेजता है, इसलिए मॉड कभी भी आपकी लॉगिन कुकी नहीं देखता है और इसे कहीं भी नहीं भेज सकता है। यह केवल जानकारी पढ़ सकता है, खरीद, व्यापार या सेटिंग नहीं बदल सकता। यदि आप मॉड पर भरोसा करते हैं तो ही इसकी अनुमति दें।</value>
+    <value>यह मॉड आपके Roblox खाते का उपयोग करने के लिए कहता है। Featherstrap इसके लिए अपने अनुरोध Roblox को भेजता है, इसलिए मॉड कभी भी आपकी लॉगिन कुकी नहीं देखता है और इसे कहीं भी नहीं भेज सकता है। यह केवल जानकारी पढ़ सकता है, खरीद, व्यापार या सेटिंग नहीं बदल सकता। यदि आप मॉड पर भरोसा करते हैं तो ही इसकी अनुमति दें।</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>आपके Roblox खाते का उपयोग करता है (केवल पढ़ने के लिए, आपका लॉगिन कभी नहीं देखता)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -7808,25 +7808,25 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
 
 {0}
 
-ओवरलैपिंग मॉड बना सकते हैं Roblox अजीब दिखें या व्यवहार करें, लेकिन यह क्रैश नहीं हो सकता Voidstrap. अगर कुछ गलत लगे तो उनमें से एक को बंद कर दें।</value>
+ओवरलैपिंग मॉड बना सकते हैं Roblox अजीब दिखें या व्यवहार करें, लेकिन यह क्रैश नहीं हो सकता Featherstrap. अगर कुछ गलत लगे तो उनमें से एक को बंद कर दें।</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>मॉड सेटिंग्स</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>ठीक करने की जरूरत है</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>समस्याएँ साफ़ करें</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap मॉड कोड</value>
+    <value>Featherstrap मॉड कोड</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>मॉड कोड</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>अपने Voidstrap मॉड का कोड ब्राउज़ करें और संपादित करें</value>
+    <value>अपने Featherstrap मॉड का कोड ब्राउज़ करें और संपादित करें</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>फ़ाइल</value>
@@ -7916,13 +7916,13 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>छवियाँ|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>यह मॉड अतिरिक्त बिजली मांगता है। यह Voidstrapके अंदर अपना कोड चला सकता है, फ़ाइलों को अपने फ़ोल्डर में रख सकता है या वेब विंडो खोल सकता है।
+    <value>यह मॉड अतिरिक्त बिजली मांगता है। यह Featherstrapके अंदर अपना कोड चला सकता है, फ़ाइलों को अपने फ़ोल्डर में रख सकता है या वेब विंडो खोल सकता है।
 
- Voidstrapप्रोग्राम, अन्य फ़ोल्डर्स और आपके Roblox लॉगिन को ब्लॉक करता है, लेकिन कोई भी सुरक्षा सही नहीं है। केवल तभी जारी रखें जब आपको पूरा भरोसा हो कि यह मॉड किसने बनाया है। जब भी मॉड बदलेगा तो आपसे दोबारा पूछा जाएगा।
+ Featherstrapप्रोग्राम, अन्य फ़ोल्डर्स और आपके Roblox लॉगिन को ब्लॉक करता है, लेकिन कोई भी सुरक्षा सही नहीं है। केवल तभी जारी रखें जब आपको पूरा भरोसा हो कि यह मॉड किसने बनाया है। जब भी मॉड बदलेगा तो आपसे दोबारा पूछा जाएगा।
 
 इसकी अनुमति दें?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>शक्तिशाली मॉड</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8107,7 +8107,7 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>कतार</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit, Voidstrap के लिए एक अल्फ़ा एक्सटेंशन है और इस पर अभी भी काम चल रहा है।</value>
+    <value>Void Edit, Featherstrap के लिए एक अल्फ़ा एक्सटेंशन है और इस पर अभी भी काम चल रहा है।</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>रिकॉर्डिंग Void Edit में खोलें</value>
@@ -8329,7 +8329,7 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>रेटिंग देने से पहले यह गेम खेलें</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>वोट करने के लिए Voidstrap में अपने Roblox खाते में साइन इन करें</value>
+    <value>वोट करने के लिए Featherstrap में अपने Roblox खाते में साइन इन करें</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>सबसे नीचे ले जाएं</value>
@@ -8467,10 +8467,10 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>{0} सेटिंग्स चुनें</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>{2} से {0} सेटिंग्स और {1} FastFlags इम्पोर्ट हुए। {3} सेटिंग्स की कोई मिलती जुलती Voidstrap सेटिंग नहीं थी।</value>
+    <value>{2} से {0} सेटिंग्स और {1} FastFlags इम्पोर्ट हुए। {3} सेटिंग्स की कोई मिलती जुलती Featherstrap सेटिंग नहीं थी।</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Voidstrap इंस्टॉल करने पर ये सेटिंग्स लागू होंगी।</value>
+    <value>Featherstrap इंस्टॉल करने पर ये सेटिंग्स लागू होंगी।</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>सेटिंग्स इम्पोर्ट नहीं हो सकीं: {0}</value>
@@ -8499,7 +8499,7 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>और जानें</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Voidstrap को फ़ॉलो करें, मदद पाएँ और प्रोजेक्ट का समर्थन करें।</value>
+    <value>Featherstrap को फ़ॉलो करें, मदद पाएँ और प्रोजेक्ट का समर्थन करें।</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>दोस्त</value>
@@ -8577,7 +8577,7 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>दिखाने के लिए कोई मित्र नहीं</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>अपने दोस्तों को देखने के लिए Voidstrap में Roblox पर साइन इन करें</value>
+    <value>अपने दोस्तों को देखने के लिए Featherstrap में Roblox पर साइन इन करें</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox ने उत्तर नहीं दिया, थोड़ी देर में पुनः प्रयास करें</value>
@@ -8720,22 +8720,22 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>रीप्ले बफ़र लोड नहीं हो सका</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>आपका वोट सत्यापित नहीं हो सका। VPN, प्रॉक्सी या होस्टिंग नेटवर्क से आने वाले वोट स्वीकार नहीं किए जाते।</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>अभी बहुत अधिक वोट हैं, कुछ मिनट बाद फिर से कोशिश करें।</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>बदलाव सूची</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>मॉड की जानकारी</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>भरोसा</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>{0} द्वारा</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -8745,7 +8745,7 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>जुड़ते समय गेम का आइकन इस्तेमाल करें</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>लॉन्च विंडो में Voidstrap आइकन की जगह उस गेम का आइकन दिखाएं जिसमें आप शामिल हो रहे हैं।</value>
+    <value>लॉन्च विंडो में Featherstrap आइकन की जगह उस गेम का आइकन दिखाएं जिसमें आप शामिल हो रहे हैं।</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>फ़ुलस्क्रीन टाइटल बार छिपाएं</value>
@@ -8769,14 +8769,14 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>आपका FastFlags Roblox को Vulkan पसंद करता है, लेकिन Roblox VR केवल DirectX 11 के साथ काम करता है। फिर भी वीआर में लॉन्च करें?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap Steam के माध्यम से SteamVR स्थापित करता है और आपके हेडसेट में Roblox लॉन्च करता है, लेकिन कुछ Voidstrap सुविधाएँ SteamVR तक नहीं पहुंच पाती हैं:
+    <value>Featherstrap Steam के माध्यम से SteamVR स्थापित करता है और आपके हेडसेट में Roblox लॉन्च करता है, लेकिन कुछ Featherstrap सुविधाएँ SteamVR तक नहीं पहुंच पाती हैं:
 
 • FPS काउंटर, क्रॉसहेयर, कीस्ट्रोक्स और सर्वर जानकारी जैसे ओवरले हेडसेट के अंदर दिखाई नहीं देते हैं
 • RiShade और अन्य शेडर्स VR में लागू नहीं होते हैं
 • डबल मूवमेंट, Snap Tap और वर्चुअल कंट्रोलर VR नियंत्रकों के साथ काम नहीं करते हैं
 • टाइटल बार गार्ड, विंडो ट्विक्स और फ़ुलस्क्रीन विकल्प केवल डेस्कटॉप मिरर को प्रभावित करते हैं
 • FPS अनलॉक लागू नहीं होता है, आपका हेडसेट फ़्रेम दर सेट करता है
-• SteamVR सेटिंग्स, अपडेट और इसके स्वयं के ओवरले Steam द्वारा प्रबंधित किए जाते हैं, Voidstrap द्वारा नहीं
+• SteamVR सेटिंग्स, अपडेट और इसके स्वयं के ओवरले Steam द्वारा प्रबंधित किए जाते हैं, Featherstrap द्वारा नहीं
 
 अभी SteamVR इंस्टॉल करें?</value>
   </data>
@@ -9024,13 +9024,13 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>FRM गुणवत्ता स्तर को ज़बरदस्ती लागू करने से कुछ गेम्स में दृश्य समस्याएँ हो सकती हैं। इसे सावधानी से इस्तेमाल करें।</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Voidstrap विंडो का व्यवहार</value>
+    <value>Featherstrap विंडो का व्यवहार</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Roblox शुरू करने के बाद Voidstrap खुला रखें</value>
+    <value>Roblox शुरू करने के बाद Featherstrap खुला रखें</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Roblox बंद होने के बाद Voidstrap फिर से खोलें</value>
+    <value>Roblox बंद होने के बाद Featherstrap फिर से खोलें</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU GPL लाइसेंस 3.0</value>
@@ -9168,7 +9168,7 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>Roblox हैप्टिक फीडबैक सक्षम करें</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox और Voidstrap दोनों सक्षम होने पर एक दूसरे के नियंत्रक फ़ीडबैक को अधिलेखित कर सकते हैं।</value>
+    <value>Roblox और Featherstrap दोनों सक्षम होने पर एक दूसरे के नियंत्रक फ़ीडबैक को अधिलेखित कर सकते हैं।</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>नियंत्रक कंपन और अनुकूली ट्रिगर कॉन्फ़िगर करें।</value>
@@ -9186,7 +9186,7 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>लोड होने में काफ़ी समय लग सकता है</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Roblox लॉन्च होने पर Voidstrap को खुला रखें, Roblox बंद होने पर इसे होम पेज पर फिर से खोलें, या दोनों करें।</value>
+    <value>Roblox लॉन्च होने पर Featherstrap को खुला रखें, Roblox बंद होने पर इसे होम पेज पर फिर से खोलें, या दोनों करें।</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>सामान्य</value>
@@ -9405,7 +9405,7 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>असीमित</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap उच्च प्रदर्शन इंजन (शून्य गुणवत्ता हानि)</value>
+    <value>Featherstrap उच्च प्रदर्शन इंजन (शून्य गुणवत्ता हानि)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>उच्च प्रदर्शन इंजन सक्षम करें</value>
@@ -9432,7 +9432,7 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>VSync स्टॉल के बिना मेलबॉक्स ट्रिपल बफ़रिंग का उपयोग करता है और NVIDIA पूर्व रेंडर फ़्रेम कतार को 1 फ़्रेम तक सीमित करता है।</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux सत्र और प्रदर्शन</value>
+    <value>Featherstrap Linux सत्र और प्रदर्शन</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>लॉन्च करते समय mangohud या gamemoderun जैसे वैकल्पिक कमांड उपसर्ग को Mocktail के सामने रखा जाता है।</value>
@@ -9462,7 +9462,7 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>तुरंत</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap इस स्थान पर स्थापित करना समाप्त नहीं कर सका।{0}
+    <value>Featherstrap इस स्थान पर स्थापित करना समाप्त नहीं कर सका।{0}
 
 कोई भिन्न फ़ोल्डर चुनें और पुनः प्रयास करें.</value>
   </data>
@@ -9551,16 +9551,16 @@ Voidstrap इंस्टॉल करने से पहले प्रत्
     <value>Sober को हटाया नहीं जा सका</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>अपनी Steam लाइब्रेरी में Roblox और Voidstrap जोड़ने के लिए डेस्कटॉप मोड पर स्विच करें, Steam को अपनी लाइब्रेरी अपडेट होने तक एक पल के लिए बंद करना होगा।</value>
+    <value>अपनी Steam लाइब्रेरी में Roblox और Featherstrap जोड़ने के लिए डेस्कटॉप मोड पर स्विच करें, Steam को अपनी लाइब्रेरी अपडेट होने तक एक पल के लिए बंद करना होगा।</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>कलाकृति के साथ आपकी Steam लाइब्रेरी में Roblox और Voidstrap जोड़ता है, ताकि वे SteamOS और Steam Deck पर गेम मोड से खुल सकें।</value>
+    <value>कलाकृति के साथ आपकी Steam लाइब्रेरी में Roblox और Featherstrap जोड़ता है, ताकि वे SteamOS और Steam Deck पर गेम मोड से खुल सकें।</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>अभिगम्यता पहुंच तैयार है. स्नैप टैप केवल युग्मित कुंजियों को बदलता है जबकि Roblox केंद्रित है।</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>सिस्टम सेटिंग्स, गोपनीयता और सुरक्षा, पहुंच में Voidstrap सक्षम करें। यहां वापस आएं और एक्सेस देने के बाद स्नैप टैप को सक्षम करें।</value>
+    <value>सिस्टम सेटिंग्स, गोपनीयता और सुरक्षा, पहुंच में Featherstrap सक्षम करें। यहां वापस आएं और एक्सेस देने के बाद स्नैप टैप को सक्षम करें।</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. एक बार एक्सेस प्रदान करें ताकि Roblox फोकस होने पर स्नैप टैप कीबोर्ड पर कब्ज़ा कर सके।</value>
@@ -10005,7 +10005,7 @@ RiShade चालू करें?</value>
     <value>पृष्ठभूमि छवि चुनें</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Voidstrap के लिए नया इंस्टॉल स्थान चुनें</value>
+    <value>Featherstrap के लिए नया इंस्टॉल स्थान चुनें</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>{0} से मॉड लोड हो रहे हैं</value>
@@ -10059,7 +10059,7 @@ RiShade चालू करें?</value>
     <value>ले जाया जा रहा है</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>अपना VoidstrapClient फ़ोल्डर खोजें</value>
+    <value>अपना FeatherstrapClient फ़ोल्डर खोजें</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Rojo प्रोजेक्ट फ़ोल्डर चुनें</value>
@@ -10067,8 +10067,8 @@ RiShade चालू करें?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>पानी एनिमेशन छवियाँ चुनें</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Voidstrap शुरू हो रहा है</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Featherstrap शुरू हो रहा है</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>कस्टम मृत्यु ध्वनि चुनें</value>
@@ -10239,7 +10239,7 @@ RiShade चालू करें?</value>
     <value>ReShade Roblox के Vulkan रेंडर पास से जुड़ता है और swapchain इमेज के साथ डेप्थ बफ़र लेता है, ताकि Roblox के शेडर छुए बिना डेप्थ इफ़ेक्ट चलें।</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>पहली बार चालू करने पर Voidstrap आधिकारिक ReShade शेडर पैक डाउनलोड करता है। नीचे इफ़ेक्ट चुनें, Roblox के अगली बार शुरू होने पर लागू होंगे। गेम में ReShade मेनू खोलने के लिए Home और इफ़ेक्ट चालू या बंद करने के लिए Scroll Lock दबाएँ।</value>
+    <value>पहली बार चालू करने पर Featherstrap आधिकारिक ReShade शेडर पैक डाउनलोड करता है। नीचे इफ़ेक्ट चुनें, Roblox के अगली बार शुरू होने पर लागू होंगे। गेम में ReShade मेनू खोलने के लिए Home और इफ़ेक्ट चालू या बंद करने के लिए Scroll Lock दबाएँ।</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>डेप्थ कैप्चर</value>
@@ -10365,7 +10365,7 @@ RiShade चालू करें?</value>
     <value>वॉयडस्ट्रैप रैप्ड {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap Wrapped {0}</value>
+    <value>Featherstrap Wrapped {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Roblox में साइन इन करें या अपना {0} Wrapped उत्पन्न करने के लिए एक उपयोगकर्ता नाम दर्ज करें।</value>
@@ -10737,7 +10737,7 @@ RiShade चालू करें?</value>
     <value>वॉयडस्ट्रैप से निकालें</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>यह Voidstrap से सहेजा गया लॉगिन हटा देता है। आपका Roblox खाता नहीं बदला गया है.</value>
+    <value>यह Featherstrap से सहेजा गया लॉगिन हटा देता है। आपका Roblox खाता नहीं बदला गया है.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>लेनदेन</value>

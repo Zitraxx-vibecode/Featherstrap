@@ -9,7 +9,7 @@ namespace Voidstrap.Utility;
 
 internal static class Branding
 {
-    public const string DefaultName = "Voidstrap";
+    public const string DefaultName = "Featherstrap";
 
     public const int MaxNameLength = 32;
 

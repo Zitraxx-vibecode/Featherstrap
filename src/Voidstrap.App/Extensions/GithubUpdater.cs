@@ -15,6 +15,8 @@ namespace Voidstrap.Extensions;
 
 public static class GithubUpdater
 {
+    private const bool UpdatesEnabled = false;
+
     private const long MaxUpdateBytes = 536870912L;
 
     private static readonly HttpClient http = CreateClient();
@@ -28,6 +30,11 @@ public static class GithubUpdater
 
     public static async Task<string?> GetLatestVersionTagAsync(CancellationToken cancellationToken = default)
     {
+        cancellationToken.ThrowIfCancellationRequested();
+        return null;
+        if (!UpdatesEnabled)
+            return null;
+
         try
         {
             cancellationToken.ThrowIfCancellationRequested();
@@ -92,6 +99,11 @@ public static class GithubUpdater
 
     public static async Task<bool> DownloadAndInstallUpdate(string tag, CancellationToken cancellationToken = default)
     {
+        cancellationToken.ThrowIfCancellationRequested();
+        return false;
+        if (!UpdatesEnabled)
+            return false;
+
         try
         {
             cancellationToken.ThrowIfCancellationRequested();

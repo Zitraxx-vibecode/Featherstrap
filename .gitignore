@@ -355,3 +355,9 @@ MigrationBackup/
 # Nix build output links
 /result
 /result-*
+
+AppSettings.json
+AppSettings.json.bak
+build-win/
+native/**/target/
+*_wpftmp*

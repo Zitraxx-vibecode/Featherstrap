@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap no ha pogut eliminar l'encaminament AssetWarp sobrant del fitxer hosts Windows. Roblox no podrà carregar textures ni altres actius fins que no s'elimini. Executeu Voidstrap com a administrador per esborrar-lo.</value>
+    <value>Featherstrap no ha pogut eliminar l'encaminament AssetWarp sobrant del fitxer hosts Windows. Roblox no podrà carregar textures ni altres actius fins que no s'elimini. Executeu Featherstrap com a administrador per esborrar-lo.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox ha pegat Fleasion i AssetWarp, de manera que ja no funcionen. Voidstrap ara elimina tot el que queda AssetWarp al vostre sistema, incloses les seves configuracions, la memòria cau i el certificat de seguretat.
+    <value>Roblox ha pegat Fleasion i AssetWarp, de manera que ja no funcionen. Featherstrap ara elimina tot el que queda AssetWarp al vostre sistema, incloses les seves configuracions, la memòria cau i el certificat de seguretat.
 
 Windows us demanarà que confirmeu la supressió del certificat a continuació. Feu clic a Sí per acabar la neteja perquè Roblox continuï funcionant amb normalitat.</value>
   </data>
@@ -129,13 +129,13 @@ Windows us demanarà que confirmeu la supressió del certificat a continuació. 
     <value>Roblox s'està executant, i en llançar una altra instància es tancarà. Esteu segur que voleu continuar llançant-vos?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Primer heu d'instal·lar Voidstrap abans de desinstal·lar-lo.</value>
+    <value>Primer heu d'instal·lar Featherstrap abans de desinstal·lar-lo.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap no té prou espai al disc per descarregar i instal·lar Roblox. Si us plau, allibereu una mica d'espai al disc i torneu-ho a provar.</value>
+    <value>Featherstrap no té prou espai al disc per descarregar i instal·lar Roblox. Si us plau, allibereu una mica d'espai al disc i torneu-ho a provar.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>S'estan aplicant modificacions Voidstrap...</value>
+    <value>S'estan aplicant modificacions Featherstrap...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>S'està configurant {product}...</value>
@@ -328,10 +328,10 @@ Windows us demanarà que confirmeu la supressió del certificat a continuació. 
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap s'ha desinstal·lat correctament</value>
+    <value>Featherstrap s'ha desinstal·lat correctament</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox s'està executant, però s'ha de tancar abans de desinstal·lar Voidstrap. Vols tancar Roblox ara?</value>
+    <value>Roblox s'està executant, però s'ha de tancar abans de desinstal·lar Featherstrap. Vols tancar Roblox ara?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox requereix l'ús de components Windows Media Foundation. Sembla que els trobeu a faltar, probablement perquè feu servir una edició N de Windows. Instal·leu-los primer i, a continuació, inicieu Roblox.</value>
@@ -479,7 +479,7 @@ Windows us demanarà que confirmeu la supressió del certificat a continuació. 
     <value>No s'ha pogut unir a aquest servidor</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Inicieu la sessió a Configuració &gt; Server Matchmaker perquè Voidstrap pugui trobar on es troba cada servidor</value>
+    <value>Inicieu la sessió a Configuració &gt; Server Matchmaker perquè Featherstrap pugui trobar on es troba cada servidor</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>No s'ha pogut trobar la vostra ubicació, de manera que els servidors no es poden classificar mitjançant ping</value>
@@ -548,22 +548,22 @@ Windows us demanarà que confirmeu la supressió del certificat a continuació. 
     <value>Error de connectivitat</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap no es pot connectar a {0}</value>
+    <value>Featherstrap no es pot connectar a {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Copia el contingut del registre</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>S'ha produït una excepció durant l'execució de Corestrap/Voidstrap</value>
+    <value>S'ha produït una excepció durant l'execució de Corestrap/Featherstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Comproveu primer el [Voidstrap Wiki]({0}) per veure si aquest problema ja s'ha solucionat amb una solució.
+    <value>Comproveu primer el [Featherstrap Wiki]({0}) per veure si aquest problema ja s'ha solucionat amb una solució.
 
 Si no, informeu d'aquesta excepció mitjançant un [ problemaGitHub ]({1}) juntament amb una còpia del fitxer de registre que s'ha creat.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap Excepció</value>
+    <value>Featherstrap Excepció</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Personalitzat</value>
@@ -578,10 +578,10 @@ Si no, informeu d'aquesta excepció mitjançant un [ problemaGitHub ]({1}) junta
     <value>Fake Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (clàssic)</value>
+    <value>Featherstrap (clàssic)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (vidre)</value>
+    <value>Featherstrap (vidre)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Llegat (2008-2011)</value>
@@ -700,14 +700,14 @@ Si no, informeu d'aquesta excepció mitjançant un [ problemaGitHub ]({1}) junta
   <data name="Enums.Theme.Blue" xml:space="preserve">
     <value>Blau</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
     <value>Corretja del buit</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap s'ha actualitzat a una nova versió</value>
+    <value>Featherstrap s'ha actualitzat a una nova versió</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>La versió de Voidstrap que heu llançat és diferent de la versió que teniu instal·lada actualment.
+    <value>La versió de Featherstrap que heu llançat és diferent de la versió que teniu instal·lada actualment.
 Voleu actualitzar la vostra versió instal·lada actualment?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -763,7 +763,7 @@ Voleu actualitzar la vostra versió instal·lada actualment?</value>
     <value>Tingueu en compte que no tots els vostres canvis s'aplicaran immediatament fins que tanqueu totes les instàncies Roblox obertes actualment.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap ja s'està executant</value>
+    <value>Featherstrap ja s'està executant</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -784,7 +784,7 @@ Voleu actualitzar la vostra versió instal·lada actualment?</value>
     <value>Títol</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Configureu com hauria de ser Voidstrap.</value>
+    <value>Configureu com hauria de ser Featherstrap.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Tema global</value>
@@ -802,10 +802,10 @@ Voleu actualitzar la vostra versió instal·lada actualment?</value>
     <value>Aparença</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap es comprovarà i actualitzarà automàticament quan s'iniciï Roblox.</value>
+    <value>Featherstrap es comprovarà i actualitzarà automàticament quan s'iniciï Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Actualitza automàticament Voidstrap</value>
+    <value>Actualitza automàticament Featherstrap</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Eviteu que els tancaments del vostre joc existent en iniciï un altre accidentalment.</value>
@@ -814,7 +814,7 @@ Voleu actualitzar la vostra versió instal·lada actualment?</value>
     <value>Sol·liciteu la confirmació quan inicieu una altra instància Roblox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Configureu què ha de fer Voidstrap quan inicieu Roblox.</value>
+    <value>Configureu què ha de fer Featherstrap quan inicieu Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox s'instal·larà recentment el proper llançament.</value>
@@ -893,10 +893,10 @@ NO utilitzeu això per importar "llistes de banderes" grans fetes per altres per
     <value>Fitxers d'icones</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap no es pot instal·lar aquí. Si us plau, trieu una ubicació diferent o utilitzeu la ubicació predeterminada fent clic al botó de restabliment.</value>
+    <value>Featherstrap no es pot instal·lar aquí. Si us plau, trieu una ubicació diferent o utilitzeu la ubicació predeterminada fent clic al botó de restabliment.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>La carpeta per a la qual heu triat instal·lar Voidstrap ja existeix i NO està buida. És molt recomanable que Voidstrap s'instal·li a la seva pròpia carpeta independent.
+    <value>La carpeta per a la qual heu triat instal·lar Featherstrap ja existeix i NO està buida. És molt recomanable que Featherstrap s'instal·li a la seva pròpia carpeta independent.
 
 Es recomana canviar a la ubicació següent:
 {0}
@@ -909,7 +909,7 @@ Seleccioneu "No" ignorarà aquest avís i continuarà la instal·lació.</value>
     <value>Heu d'establir una ubicació d'instal·lació</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap no té accés d'escriptura a la ubicació d'instal·lació que heu seleccionat. Si us plau, trieu una altra ubicació.</value>
+    <value>Featherstrap no té accés d'escriptura a la ubicació d'instal·lació que heu seleccionat. Si us plau, trieu una altra ubicació.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Seguiment de l'activitat</value>
@@ -960,7 +960,7 @@ Seleccioneu "No" ignorarà aquest avís i continuarà la instal·lació.</value>
     <value>No surtis a l'aplicació d'escriptori</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Permet que Voidstrap detecti a quin joc Roblox estàs jugant. Algunes funcions poden requerir això.</value>
+    <value>Permet que Featherstrap detecti a quin joc Roblox estàs jugant. Algunes funcions poden requerir això.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Activa el seguiment de l'activitat</value>
@@ -1039,10 +1039,10 @@ Seleccioneu "No" ignorarà aquest avís i continuarà la instal·lació.</value>
     <value>Els canvis tindran efecte la propera vegada que inicieu Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Configuració Voidstrap desada!</value>
+    <value>Configuració Featherstrap desada!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Configuració Voidstrap</value>
+    <value>Configuració Featherstrap</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Trieu l'idioma preferit</value>
@@ -1067,7 +1067,7 @@ Seleccioneu "No" ignorarà aquest avís i continuarà la instal·lació.</value>
     <value>Idioma de traducció automàtica</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Tradueix tota la interfície Voidstrap a qualsevol idioma. Primer s'utilitzen traduccions natives i el text restant es tradueix en directe.</value>
+    <value>Tradueix tota la interfície Featherstrap a qualsevol idioma. Primer s'utilitzen traduccions natives i el text restant es tradueix en directe.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + nova IU)</value>
@@ -1076,7 +1076,7 @@ Seleccioneu "No" ignorarà aquest avís i continuarà la instal·lació.</value>
     <value>Renderització i gràfics</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Permet que Voidstrap gestioni Fast Flags</value>
+    <value>Permet que Featherstrap gestioni Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Desactivar això evitarà que qualsevol cosa configurada aquí s'apliqui a Roblox.</value>
@@ -1107,7 +1107,7 @@ Seleccioneu "No" ignorarà aquest avís i continuarà la instal·lació.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>No s'escriurà cap fitxer de registre per a aquest llançament perquè Voidstrap no pot escriure a la carpeta a "{0}"</value>
+    <value>No s'escriurà cap fitxer de registre per a aquest llançament perquè Featherstrap no pot escriure a la carpeta a "{0}"</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Per defecte</value>
@@ -1119,7 +1119,7 @@ Seleccioneu "No" ignorarà aquest avís i continuarà la instal·lació.</value>
     <value>Sistema per defecte</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Instal·lador Voidstrap</value>
+    <value>Instal·lador Featherstrap</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Benvingut</value>
@@ -1138,9 +1138,9 @@ Seleccioneu "No" ignorarà aquest avís i continuarà la instal·lació.</value>
     <value>A continuació</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Gràcies per descarregar Voidstrap.
+    <value>Gràcies per descarregar Featherstrap.
 
-Aquest procés d'instal·lació serà ràpid i senzill, i podreu configurar qualsevol dels paràmetres de Voidstrap després de la instal·lació.</value>
+Aquest procés d'instal·lació serà ràpid i senzill, i podreu configurar qualsevol dels paràmetres de Featherstrap després de la instal·lació.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1162,16 +1162,16 @@ Aquest procés d'instal·lació serà ràpid i senzill, i podreu configurar qual
     <value>Icona del menú Inici</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>S'ha instal·lat Voidstrap! 
+    <value>S'ha instal·lat Featherstrap! 
  
-Roblox s'instal·larà quan l'inicieu amb Voidstrap per primera vegada. Abans d'això, és possible que vulgueu ajustar la configuració de Voidstrap. 
+Roblox s'instal·larà quan l'inicieu amb Featherstrap per primera vegada. Abans d'això, és possible que vulgueu ajustar la configuració de Featherstrap. 
  
-No utilitzeu la drecera "Roblox Player"Voidstrap no s'executarà amb ella. Si Voidstrap no apareix quan s'inicia des del lloc web, obriu Roblox amb Voidstrap una vegada des de l'escriptori per solucionar-ho. 
+No utilitzeu la drecera "Roblox Player"Featherstrap no s'executarà amb ella. Si Featherstrap no apareix quan s'inicia des del lloc web, obriu Roblox amb Featherstrap una vegada des de l'escriptori per solucionar-ho. 
  
 Què t'agradaria fer?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Configureu la configuració de Voidstrap</value>
+    <value>Configureu la configuració de Featherstrap</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Ajusta amb totes les característiques que ofereix</value>
@@ -1183,10 +1183,10 @@ Què t'agradaria fer?</value>
     <value>Us deixarà a l'aplicació d'escriptori un cop tot estigui fet</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Desinstal·leu Voidstrap</value>
+    <value>Desinstal·leu Featherstrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>La desinstal·lació de Voidstrap l'eliminarà del vostre sistema i restaurarà el llançador Roblox predeterminat si encara està instal·lat. 
+    <value>La desinstal·lació de Featherstrap l'eliminarà del vostre sistema i restaurarà el llançador Roblox predeterminat si encara està instal·lat. 
  
 Qualsevol cosa que estigui bloquejada o en ús es netejarà automàticament un cop s'alliberi.</value>
   </data>
@@ -1194,7 +1194,7 @@ Qualsevol cosa que estigui bloquejada o en ús es netejarà automàticament un c
     <value>Manté la meva configuració i modificacions</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Es mantindran on s'ha instal·lat Voidstrap i es restauraran automàticament en una reinstal·lació.</value>
+    <value>Es mantindran on s'ha instal·lat Featherstrap i es restauraran automàticament en una reinstal·lació.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Desinstal·la</value>
@@ -1203,16 +1203,16 @@ Qualsevol cosa que estigui bloquejada o en ús es netejarà automàticament un c
     <value>Inicieu Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap no ha pogut crear dreceres per a l'escriptori i el menú Inici. Proveu de crear-los més tard mitjançant la configuració.</value>
+    <value>Featherstrap no ha pogut crear dreceres per a l'escriptori i el menú Inici. Proveu de crear-los més tard mitjançant la configuració.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Comproveu primer el [Voidstrap Wiki]({0}) per veure si aquest problema ja s'ha solucionat amb una solució.
+    <value>Comproveu primer el [Featherstrap Wiki]({0}) per veure si aquest problema ja s'ha solucionat amb una solució.
 
-Si no, si us plau, informeu d'aquesta excepció als responsables d'aquesta bifurcació. NO informeu això als problemes GitHub de Voidstrap, ja que es tracta d'una compilació no oficial.</value>
+Si no, si us plau, informeu d'aquesta excepció als responsables d'aquesta bifurcació. NO informeu això als problemes GitHub de Featherstrap, ja que es tracta d'una compilació no oficial.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Configureu com es pot llançar Voidstrap fàcilment.</value>
+    <value>Configureu com es pot llançar Featherstrap fàcilment.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>General</value>
@@ -1252,7 +1252,7 @@ Si no, si us plau, informeu d'aquesta excepció als responsables d'aquesta bifur
     <value>Traductors</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>La versió de Voidstrap que heu llançat és més antiga que la que teniu instal·lada actualment.
+    <value>La versió de Featherstrap que heu llançat és més antiga que la que teniu instal·lada actualment.
 Es poden produir problemes i la vostra configuració es pot alterar. Es recomana una reinstal·lació.
 Esteu segur que voleu continuar?</value>
   </data>
@@ -1281,9 +1281,9 @@ Esteu segur que voleu continuar?</value>
     <value>Si us plau, torna-ho a provar més tard.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap s'ha instal·lat en aquesta ubicació abans i encara està present, però l'instal·lador no pot sobreescriure l'executable antic. 
+    <value>Featherstrap s'ha instal·lat en aquesta ubicació abans i encara està present, però l'instal·lador no pot sobreescriure l'executable antic. 
  
-Si us plau, suprimiu manualment Voidstrap.exe de la ubicació d'instal·lació o proveu de reiniciar el vostre sistema i després torneu a intentar la instal·lació.</value>
+Si us plau, suprimiu manualment Featherstrap.exe de la ubicació d'instal·lació o proveu de reiniciar el vostre sistema i després torneu a intentar la instal·lació.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>No disponible</value>
@@ -1298,7 +1298,7 @@ Si us plau, suprimiu manualment Voidstrap.exe de la ubicació d'instal·lació o
     <value>Configureu els paràmetres de l'aplicació, com ara el comportament d'escala DPI i [optimitzacions de pantalla completa]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox encara no s'ha instal·lat. Si us plau, inicieu Roblox amb Voidstrap almenys una vegada abans d'intentar utilitzar aquesta opció.</value>
+    <value>Roblox encara no s'ha instal·lat. Si us plau, inicieu Roblox amb Featherstrap almenys una vegada abans d'intentar utilitzar aquesta opció.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Esteu segur que voleu cancel·lar la instal·lació?</value>
@@ -1316,10 +1316,10 @@ Si us plau, suprimiu manualment Voidstrap.exe de la ubicació d'instal·lació o
     <value>Extreu les icones Roblox a la carpeta</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Et permet utilitzar la gamma d'icones Roblox de Voidstrap per a les teves dreceres. [Veure com.]({0})</value>
+    <value>Et permet utilitzar la gamma d'icones Roblox de Featherstrap per a les teves dreceres. [Veure com.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap no pot escriure al registre Windows. És probable que un antivirus interfereixi i provoqui problemes. Si us plau, comproveu que no hi hagi res que restringeixi el funcionament de Voidstrap.</value>
+    <value>Featherstrap no pot escriure al registre Windows. És probable que un antivirus interfereixi i provoqui problemes. Si us plau, comproveu que no hi hagi res que restringeixi el funcionament de Featherstrap.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Restableix-ho tot als valors predeterminats</value>
@@ -1379,10 +1379,10 @@ Voleu habilitar el mode de prova?</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Exporta</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Canvieu la configuració de desplegament i instal·lació per a Roblox i Voidstrap.</value>
+    <value>Canvieu la configuració de desplegament i instal·lació per a Roblox i Featherstrap.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Versió</value>
@@ -1433,7 +1433,7 @@ Voleu habilitar el mode de prova?</value>
     <value>Missatge</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Gràcies per utilitzar Bloxshade amb Voidstrap</value>
+    <value>Gràcies per utilitzar Bloxshade amb Featherstrap</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>S'ha habilitat el suport de Bloxshade</value>
@@ -1451,10 +1451,10 @@ Voleu habilitar el mode de prova?</value>
     <value>Copia el text</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>L'acceleració de maquinari es desactivarà la propera vegada que s'iniciï Voidstrap.</value>
+    <value>L'acceleració de maquinari es desactivarà la propera vegada que s'iniciï Featherstrap.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>L'acceleració de maquinari es tornarà a habilitar la propera vegada que s'iniciï Voidstrap.</value>
+    <value>L'acceleració de maquinari es tornarà a habilitar la propera vegada que s'iniciï Featherstrap.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Últimes novetats i anuncis</value>
@@ -1463,7 +1463,7 @@ Voleu habilitar el mode de prova?</value>
     <value>Sobri</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Configureu els temps d'execució de Linux amb què Voidstrap llança Roblox. Sober executa el reproductor, Vinegar executa Studio. Voidstrap només canvia les opcions que anul·leu explícitament.</value>
+    <value>Configureu els temps d'execució de Linux amb què Featherstrap llança Roblox. Sober executa el reproductor, Vinegar executa Studio. Featherstrap només canvia les opcions que anul·leu explícitament.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Utilitzeu Sober per defecte</value>
@@ -1589,7 +1589,7 @@ Voleu habilitar el mode de prova?</value>
     <value>Esborra el tipus de lletra</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Utilitza una representació de text més nítida després de reiniciar Voidstrap.</value>
+    <value>Utilitza una representació de text més nítida després de reiniciar Featherstrap.</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Fons personalitzat</value>
@@ -1616,7 +1616,7 @@ Voleu habilitar el mode de prova?</value>
     <value>Teló de fons de la finestra</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Trieu el material que es mostra darrere de les finestres Voidstrap.</value>
+    <value>Trieu el material que es mostra darrere de les finestres Featherstrap.</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Zoom de la pàgina</value>
@@ -1632,7 +1632,7 @@ Voleu habilitar el mode de prova?</value>
 
 Si inicieu sessió a Roblox VNG per primera vegada, migra el vostre compte a VNG. Roblox indica que ja no podreu utilitzar aquest compte a l'aplicació global Roblox.
 
-Tracteu aquesta migració del compte com a permanent. Voidstrap no pot revertir-ho. Desinstal·lar VNG o desactivar aquesta opció no restaura l'accés global al compte. S'aplicaran restriccions regionals i del compte VNG.
+Tracteu aquesta migració del compte com a permanent. Featherstrap no pot revertir-ho. Desinstal·lar VNG o desactivar aquesta opció no restaura l'accés global al compte. S'aplicaran restriccions regionals i del compte VNG.
 
 La baixada dels fitxers sol no migra el vostre compte. Iniciar sessió o iniciar-se amb un compte existent pot exposar aquest compte a la migració.
 
@@ -1642,7 +1642,7 @@ Continueu només si accepteu perdre l'accés global a l'aplicació per a qualsev
     <value>N'estàs segur?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Avís final: iniciar sessió a Roblox VNG pot migrar el vostre compte de manera permanent i eliminar l'accés a l'aplicació Roblox global. Voidstrap no pot revertir això.
+    <value>Avís final: iniciar sessió a Roblox VNG pot migrar el vostre compte de manera permanent i eliminar l'accés a l'aplicació Roblox global. Featherstrap no pot revertir això.
 
 Escriviu la frase exacta que es mostra a continuació per acceptar aquestes restriccions i continuar.</value>
   </data>
@@ -1830,7 +1830,7 @@ Escriviu la frase exacta que es mostra a continuació per acceptar aquestes rest
     <value>La retícula està configurada, però en aquest procés no s'ha trobat ni una finestra de retícula ni cap punt de mira de compositor actiu.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Les estadístiques estan configurades, però no s'ha trobat cap finestra d'estadístiques en aquest procés. Això no estableix un error de creació ni descarta un altre procés Voidstrap.</value>
+    <value>Les estadístiques estan configurades, però no s'ha trobat cap finestra d'estadístiques en aquest procés. Això no estableix un error de creació ni descarta un altre procés Featherstrap.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>El client sense fronteres cobreix el seu monitor</value>
@@ -1875,7 +1875,7 @@ Escriviu la frase exacta que es mostra a continuació per acceptar aquestes rest
     <value>{0:HH:mm:ss.fff zzz}mostrat, actualitzat cada segon i canvis de finestra</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Aquestes lectures descriuen aquest procés Voidstrap. És possible que Windows pertanyi a un altre procés no aparegui a la llista.</value>
+    <value>Aquestes lectures descriuen aquest procés Featherstrap. És possible que Windows pertanyi a un altre procés no aparegui a la llista.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Superposició d'estadístiques</value>
@@ -2117,7 +2117,7 @@ Escriviu la frase exacta que es mostra a continuació per acceptar aquestes rest
     <value>Aquest servidor privat no es troba a la llista de servidors que pot veure el vostre compte, de manera que no es pot llegir el seu recompte de jugadors.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox només comparteix el nombre de jugadors del servidor privat amb un compte iniciat. Inicieu la sessió a Roblox a Voidstrap per veure'l.</value>
+    <value>Roblox només comparteix el nombre de jugadors del servidor privat amb un compte iniciat. Inicieu la sessió a Roblox a Featherstrap per veure'l.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox no inclou servidors reservats, utilitzats per a teleports i festes, de manera que el seu recompte de jugadors no es pot llegir.</value>
@@ -2150,7 +2150,7 @@ Escriviu la frase exacta que es mostra a continuació per acceptar aquestes rest
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Servidors privats</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Configuració dels perfils</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Nom del perfil</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Exemple: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Exemple: FeatherstrapProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Desa el perfil</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Perfils guardats</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Aplica el perfil</value></data>
@@ -2162,8 +2162,8 @@ Escriviu la frase exacta que es mostra a continuació per acceptar aquestes rest
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>No s'ha pogut aplicar el perfil i no s'ha pogut restaurar la configuració anterior.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Voleu substituir el perfil desat "{0}" amb la vostra configuració actual?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>S'ha desat "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Apliqueu "{0}"? Això substitueix la configuració actual de Voidstrap i FastFlagsi, a continuació, torna a obrir la configuració de Voidstrap.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>S'ha aplicat el perfil. Reinicieu Voidstrap per actualitzar totes les pàgines de configuració.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Apliqueu "{0}"? Això substitueix la configuració actual de Featherstrap i FastFlagsi, a continuació, torna a obrir la configuració de Featherstrap.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>S'ha aplicat el perfil. Reinicieu Featherstrap per actualitzar totes les pàgines de configuració.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Reinicia ara</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Vols suprimir el perfil desat "{0}"? La vostra configuració actual es mantindrà com està.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>S'ha suprimit "{0}".</value></data>
@@ -2195,15 +2195,15 @@ Escriviu la frase exacta que es mostra a continuació per acceptar aquestes rest
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel està registrat, però falten els fitxers de l'aplicació. Desinstal·leu-lo i torneu-lo a instal·lar per reparar-lo</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>La darrera versió de SwiftTunnel no té cap instal·lador Windows verificat per a aquest ordinador</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Trieu on emmagatzemar les dades Voidstrap</value>
+    <value>Trieu on emmagatzemar les dades Featherstrap</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap manté la seva configuració i modificacions aquí. L'aplicació es manté a la seva ubicació actual. Roblox s'instal·la per separat a Aplicacions.</value>
+    <value>Featherstrap manté la seva configuració i modificacions aquí. L'aplicació es manté a la seva ubicació actual. Roblox s'instal·la per separat a Aplicacions.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap està llest.
+    <value>Featherstrap està llest.
 
-Roblox es baixarà quan l'inicieu a través de Voidstrap per primera vegada. Podeu ajustar la vostra configuració abans d'iniciar-lo.
+Roblox es baixarà quan l'inicieu a través de Featherstrap per primera vegada. Podeu ajustar la vostra configuració abans d'iniciar-lo.
 
 Què t'agradaria fer?</value>
   </data>
@@ -2211,7 +2211,7 @@ Què t'agradaria fer?</value>
     <value>Roblox per a macOS</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>Voidstrap descarrega l'aplicació oficial Roblox a Aplicacions la primera vegada que feu clic a Inicia, i després la manté actualitzada. No es requereix cap instal·lació independent.</value>
+    <value>Featherstrap descarrega l'aplicació oficial Roblox a Aplicacions la primera vegada que feu clic a Inicia, i després la manté actualitzada. No es requereix cap instal·lació independent.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>No s'ha pogut trobar el fitxer multimèdia seleccionat.</value>
@@ -2259,10 +2259,10 @@ Què t'agradaria fer?</value>
     <value>Descartar</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Reinicieu Voidstrap per aplicar aquest canvi.</value>
+    <value>Reinicieu Featherstrap per aplicar aquest canvi.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap desat i llançat Roblox!</value>
+    <value>Featherstrap desat i llançat Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>S'han desat els canvis.</value>
@@ -2283,7 +2283,7 @@ Què t'agradaria fer?</value>
     <value>Esteu tots atrapats</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Els bloquejos, els errors i les actualitzacions importants de Voidstrap es mostren aquí.</value>
+    <value>Els bloquejos, els errors i les actualitzacions importants de Featherstrap es mostren aquí.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Endavant</value>
@@ -2297,8 +2297,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Obriu la carpeta de registres</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap Registres</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap Registres</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox Registres</value>
@@ -2309,11 +2309,11 @@ Què t'agradaria fer?</value>
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Suport</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Suport Voidstrap</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Suport Featherstrap</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Reinicieu Voidstrap</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Reinicieu Featherstrap</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Tutoria bàsica</value>
@@ -2325,7 +2325,7 @@ Què t'agradaria fer?</value>
     <value>Mostra a casa jocs de Roblox destacats i recomanats. Seleccioneu Juga en un joc per iniciar-lo.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Utilitzeu la barra lateral per canviar entre les pàgines de configuració principals. El desplegament controla com es llança Roblox i l'aparença canvia l'aspecte de Voidstrap.</value>
+    <value>Utilitzeu la barra lateral per canviar entre les pàgines de configuració principals. El desplegament controla com es llança Roblox i l'aparença canvia l'aspecte de Featherstrap.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Utilitzeu aquest botó per reduir la barra lateral a icones o expandir-la per mostrar els noms de les pàgines.</value>
@@ -2334,7 +2334,7 @@ Què t'agradaria fer?</value>
     <value>La biblioteca agrupa els vostres jocs de Roblox desats i als quals heu jugat recentment. Obriu-lo des del menú Pàgines de la barra superior.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods us permet navegar pels mods de la comunitat. Utilitzeu el menú Pàgines de la barra superior per tornar aquí.</value>
+    <value>Featherstrap Mods us permet navegar pels mods de la comunitat. Utilitzeu el menú Pàgines de la barra superior per tornar aquí.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>A «Mods», selecciona «Personalitza» i obre «Superposicions» per personalitzar aquests elements. Base de sessió, fons de la pàgina d&apos;inici, color de la pantalla i eines de joc.</value>
@@ -2439,7 +2439,7 @@ Què t'agradaria fer?</value>
     <value>Imatge de fons</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Importa una imatge, un vídeo o un GIF com a fons Voidstrap.</value>
+    <value>Importa una imatge, un vídeo o un GIF com a fons Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Estableix des de la il·luminació de la imatge a la importació. Podeu canviar-ho després.</value>
@@ -2451,7 +2451,7 @@ Què t'agradaria fer?</value>
     <value>Mostra el fons a tot arreu</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Utilitza el fons darrere de cada finestra Voidstrap, no només la principal.</value>
+    <value>Utilitza el fons darrere de cada finestra Featherstrap, no només la principal.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Neu</value>
@@ -2469,7 +2469,7 @@ Què t'agradaria fer?</value>
     <value>Cantonades de les finestres</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Com són rodones les cantonades de cada finestra Voidstrap.</value>
+    <value>Com són rodones les cantonades de cada finestra Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Rodoneïtat de cantonada</value>
@@ -2493,13 +2493,13 @@ Què t'agradaria fer?</value>
     <value>Teló de fons de la finestra</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Trieu el material darrere de les finestres Voidstrap.</value>
+    <value>Trieu el material darrere de les finestres Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Tipus de lletra de l'aplicació</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Canvieu el tipus de lletra utilitzat a tot Voidstrap.</value>
+    <value>Canvieu el tipus de lletra utilitzat a tot Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Tria font...</value>
@@ -2741,8 +2741,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Skybox Manager</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Trieu un skybox una vegada. Voidstrap es descarrega i l'aplica de manera segura quan s'inicia Roblox.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Trieu un skybox una vegada. Featherstrap es descarrega i l'aplica de manera segura quan s'inicia Roblox.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Skybox personalitzat</value>
@@ -3264,7 +3264,7 @@ Què t'agradaria fer?</value>
     <value>ElsNVIDIA FFlags només són per a usuaris avançats</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Aquesta configuració canvia el perfil de controlador NVIDIA amb el qual s'executa Roblox. Un valor incorrecte pot reduir el vostre FPS, afegir retard d'entrada, provocar tartamudes, fallades visuals o bloquejos, i fins i tot pot impedir que s'iniciï Roblox. Els canvis es guarden al controlador NVIDIA, de manera que es mantenen després de tancar o desinstal·lar Voidstrap.</value>
+    <value>Aquesta configuració canvia el perfil de controlador NVIDIA amb el qual s'executa Roblox. Un valor incorrecte pot reduir el vostre FPS, afegir retard d'entrada, provocar tartamudes, fallades visuals o bloquejos, i fins i tot pot impedir que s'iniciï Roblox. Els canvis es guarden al controlador NVIDIA, de manera que es mantenen després de tancar o desinstal·lar Featherstrap.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Per desfer-los, obriu l'Editor avançat i utilitzeu Restableix NIP, que torna a posar cada paràmetre NVIDIA per a Roblox al controlador predeterminat. Només si no els podeu restablir aquí, actualitzeu o torneu a instal·lar els controladors NVIDIA per restaurar els valors predeterminats.</value>
@@ -3296,8 +3296,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Netejador</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap eliminarà les dades antigues per estalviar espai</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>Featherstrap eliminarà les dades antigues per estalviar espai</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Quan s'han d'eliminar els fitxers</value>
@@ -3317,11 +3317,11 @@ Què t'agradaria fer?</value>
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>Els fitxers de registre antics se suprimiran.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Registres Voidstrap</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Registres Featherstrap</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Els registres Voidstrap se suprimiran.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Els registres Featherstrap se suprimiran.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Netegeu la memòria cau Roblox</value>
@@ -3347,8 +3347,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Redueix els recursos quan Roblox no està enfocat</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Featherstrap Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Activa</value>
@@ -3359,8 +3359,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>A què unir-se</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Com tria Voidstrap entre els servidors que troba</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Com tria Featherstrap entre els servidors que troba</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Pregunteu abans de moure servidors</value>
@@ -3377,8 +3377,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Centre de dades preferit</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap sempre provarà aquest primer i només retrocedirà quan no tingui espai</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap sempre provarà aquest primer i només retrocedirà quan no tingui espai</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Centres de dades</value>
@@ -3399,7 +3399,7 @@ Què t'agradaria fer?</value>
     <value>Quan t'uneixis a un amic, mantén el seu servidor en lloc de moure't a un de més proper</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Apagueu-ne un per no posar-hi mai. Si Roblox us posa en un centre de dades bloquejat, Voidstrap us trasllada.</value>
+    <value>Apagueu-ne un per no posar-hi mai. Si Roblox us posa en un centre de dades bloquejat, Featherstrap us trasllada.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Cerca per ciutat, regió o país</value>
@@ -3416,8 +3416,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Partits saltats</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Afegeix-los aquí i Voidstrap s'uneix amb normalitat i no et mou mai.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Afegeix-los aquí i Featherstrap s'uneix amb normalitat i no et mou mai.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Cerqueu un joc pel nom o enganxeu un identificador de lloc</value>
@@ -3425,14 +3425,14 @@ Què t'agradaria fer?</value>
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Saltar</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Mai deixis que Voidstrap escolliu un servidor per a aquest joc</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Mai deixis que Featherstrap escolliu un servidor per a aquest joc</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>ID del lloc</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Deixeu que Voidstrap torni a triar servidors per a aquest joc</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Deixeu que Featherstrap torni a triar servidors per a aquest joc</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Avançat</value>
@@ -3449,14 +3449,14 @@ Què t'agradaria fer?</value>
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Torneu a connectar el límit</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap deixa d'intentar-ho després d'aquestes tantes connexions, de manera que mai no pot fer un bucle.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>Featherstrap deixa d'intentar-ho després d'aquestes tantes connexions, de manera que mai no pot fer un bucle.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Uneix-te a API</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Quin punt final d'unió Roblox Voidstrap demana les ubicacions del servidor. Canvieu només si les unions deixen de funcionar.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Quin punt final d'unió Roblox Featherstrap demana les ubicacions del servidor. Canvieu només si les unions deixen de funcionar.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Mode de pantalla completa</value>
@@ -3600,10 +3600,10 @@ Què t'agradaria fer?</value>
     <value>Separeu els grups amb comes i les tecles amb espais.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>A l' Linux, Snap Tap només s'encarrega del teclat mentre Sober està enfocat i el retorna quan en canvies. Sober comença a X11 mentre Snap Tap està activat perquè Voidstrap pugui saber quan està enfocat.</value>
+    <value>A l' Linux, Snap Tap només s'encarrega del teclat mentre Sober està enfocat i el retorna quan en canvies. Sober comença a X11 mentre Snap Tap està activat perquè Featherstrap pugui saber quan està enfocat.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>A macOS, permet l'accés d'accessibilitat per a Voidstrap. Snap Tap segueix la disposició del vostre teclat, canvia les tecles aparellades només mentre Roblox està enfocat i restaura l'entrada normal quan la desactiveu o la desactiveu.</value>
+    <value>A macOS, permet l'accés d'accessibilitat per a Featherstrap. Snap Tap segueix la disposició del vostre teclat, canvia les tecles aparellades només mentre Roblox està enfocat i restaura l'entrada normal quan la desactiveu o la desactiveu.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Posada en marxa i safata</value>
@@ -3662,8 +3662,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Instal·leu la ubicació</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Mou on està instal·lat Voidstrap. L'aplicació es reinicia automàticament quan s'hagi acabat.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Mou on està instal·lat Featherstrap. L'aplicació es reinicia automàticament quan s'hagi acabat.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Navega...</value>
@@ -3674,11 +3674,11 @@ Què t'agradaria fer?</value>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Actualitzacions per provar les compilacions tan bon punt es publiquin. Aquestes versions estan menys provades que les versions normals i es poden trencar, així que deixeu-ho desactivat tret que vulgueu versions primerenques.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Inicieu Roblox sense Voidstrap</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Inicieu Roblox sense Featherstrap</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Unir-vos a un joc des del vostre navegador obre Roblox directament, i el llançament des de Voidstrap el tanca un cop s'inicia Roblox. Les superposicions i totes les altres funcions del joc Voidstrap deixen de funcionar.</value>
+    <value>Unir-vos a un joc des del vostre navegador obre Roblox directament, i el llançament des de Featherstrap el tanca un cop s'inicia Roblox. Les superposicions i totes les altres funcions del joc Featherstrap deixen de funcionar.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Identificar</value>
@@ -3704,14 +3704,14 @@ Què t'agradaria fer?</value>
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Acceleració de maquinari</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Utilitza GPU per renderitzar Voidstrap. Desactiveu-ho per compatibilitat o per reduir l'ús de la memòria de vídeo.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Utilitza GPU per renderitzar Featherstrap. Desactiveu-ho per compatibilitat o per reduir l'ús de la memòria de vídeo.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Mostra Voidstraps Discord RPC.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Mostra Featherstraps Discord RPC.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Restabliment de fàbrica</value>
@@ -3794,8 +3794,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Backend del renderitzador</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Tria el backend gràfic amb el qual es dibuixa Voidstrap. Automàtica tria la més ràpida que admet el vostre sistema. Canviar-ho tindrà efecte la propera vegada que s'iniciï Voidstrap.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Tria el backend gràfic amb el qual es dibuixa Featherstrap. Automàtica tria la més ràpida que admet el vostre sistema. Canviar-ho tindrà efecte la propera vegada que s'iniciï Featherstrap.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Superposició</value>
@@ -3818,8 +3818,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Notificació de prova</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Així es veuen les notificacions Voidstrap.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Així es veuen les notificacions Featherstrap.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Envia una notificació de prova</value>
@@ -3887,8 +3887,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Velocitat de sortida</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Capçalera Voidstrap</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Capçalera Featherstrap</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Les insígnies i el recordatori de la drecera segueixen Server</value>
@@ -4322,8 +4322,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Cerca pestanyes</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Sessió Voidstrap</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Sessió Featherstrap</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Amics en aquest servidor</value>
@@ -4532,8 +4532,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Obre en un altre editor</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Desar-hi actualitzacions Voidstrap immediatament.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Desar-hi actualitzacions Featherstrap immediatament.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Opcions de cerca</value>
@@ -4616,8 +4616,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Sessió d'estudi</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Aplica Voidstrap FastFlags</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Aplica Featherstrap FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Escriu el FastFlags des de l'editor a la configuració de Vinegar Studio.</value>
@@ -4701,7 +4701,7 @@ Què t'agradaria fer?</value>
     <value>Afegeix aquest joc a la teva biblioteca</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>La teva biblioteca està buida. Juga a un joc mitjançant Voidstrap o afegeix-ne un mitjançant PlaceId des de la barra lateral.</value>
+    <value>La teva biblioteca està buida. Juga a un joc mitjançant Featherstrap o afegeix-ne un mitjançant PlaceId des de la barra lateral.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Esdeveniments</value>
@@ -4910,14 +4910,14 @@ Què t'agradaria fer?</value>
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Controla la intensitat de suavització del marc NVIDIA SILK.</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Exploreu i gestioneu les extensions per a Voidstrap i la seva comunitat.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Exploreu i gestioneu les extensions per a Featherstrap i la seva comunitat.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Cerca extensions</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap Actius</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Featherstrap Actius</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Torna a les extensions</value>
@@ -5063,8 +5063,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, obert a Extensions</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Connector Voidstrap Studio, obert a Extensions</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Connector Featherstrap Studio, obert a Extensions</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Canvia la ubicació d'instal·lació</value>
@@ -5078,8 +5078,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Col·laboradors principals</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Les persones que van fer possible Voidstrap.</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Les persones que van fer possible Featherstrap.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Estima a tothom amb un propòsit.</value>
@@ -5106,7 +5106,7 @@ Què t'agradaria fer?</value>
     <value>Aquest programari conté el codi font proporcionat per NVIDIA Corporation. La generació de fotogrames utilitza la biblioteca NVIDIA Optical Flow SDK FRUC a les GPU NVIDIA compatibles.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>L'opció clàssica de la barra superior reconstrueix dues modificacions de comunitat. L'art i el comportament de la barra superior i del menú del joc del 2014 al 2015 provenen de "2014 2015 Topbar and Menu (Improvised GUI)" de HockuTM. Ocultar la barra superior moderna utilitza "NoGuiRBX, Hide TopBar!" per Einshine. Tots dos s'utilitzen amb agraïment sota els seus termes Creative Commons BY NC ND 4.0, els seus fitxers es descarreguen directament de GameBanana en lloc d'agrupar-se i cap dels dos autors està afiliat a Voidstrap.</value>
+    <value>L'opció clàssica de la barra superior reconstrueix dues modificacions de comunitat. L'art i el comportament de la barra superior i del menú del joc del 2014 al 2015 provenen de "2014 2015 Topbar and Menu (Improvised GUI)" de HockuTM. Ocultar la barra superior moderna utilitza "NoGuiRBX, Hide TopBar!" per Einshine. Tots dos s'utilitzen amb agraïment sota els seus termes Creative Commons BY NC ND 4.0, els seus fitxers es descarreguen directament de GameBanana en lloc d'agrupar-se i cap dels dos autors està afiliat a Featherstrap.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Barra superior i menú de HockuTM</value>
@@ -5115,7 +5115,7 @@ Què t'agradaria fer?</value>
     <value>Mods de comunitat</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Community Mods enumera els enviaments Roblox de GameBanana i Kliko's Mods, mantinguts per TheKliko per al modloader de Kliko. Voidstrap no està afiliat ni avalat per cap dels dos. Tots els mods, imatges i descripcions pertanyen als seus autors, que s'acrediten a cada llistat. Voidstrap només llegeix les seves dades públiques i mai penja res en nom teu.</value>
+    <value>Community Mods enumera els enviaments Roblox de GameBanana i Kliko's Mods, mantinguts per TheKliko per al modloader de Kliko. Featherstrap no està afiliat ni avalat per cap dels dos. Tots els mods, imatges i descripcions pertanyen als seus autors, que s'acrediten a cada llistat. Featherstrap només llegeix les seves dades públiques i mai penja res en nom teu.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5124,7 +5124,7 @@ Què t'agradaria fer?</value>
     <value>Generador de mods</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Generador de modificacions per a Voidstrap creat per Meddsam i SquireDot.</value>
+    <value>Generador de modificacions per a Featherstrap creat per Meddsam i SquireDot.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>No podeu veure les superposicions?</value>
@@ -5306,8 +5306,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Encara no hi ha notícies</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Les noves actualitzacions i anuncis de Voidstrap es mostraran aquí</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Les noves actualitzacions i anuncis de Featherstrap es mostraran aquí</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Abans</value>
@@ -5496,7 +5496,7 @@ Què t'agradaria fer?</value>
     <value>Carregant avisos</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Gràcies a tots els que ajuden a mantenir Voidstrap en marxa.</value>
+    <value>Gràcies a tots els que ajuden a mantenir Featherstrap en marxa.</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Gent especial</value>
@@ -5546,8 +5546,8 @@ Què t'agradaria fer?</value>
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Integració d'escriptoriLinux</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap s'afegirà al menú de l'aplicació i es registrarà als enllaços Roblox. També podeu crear un llançador a l'escriptori.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap s'afegirà al menú de l'aplicació i es registrarà als enllaços Roblox. També podeu crear un llançador a l'escriptori.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Creeu un llançador d'escriptori</value>
@@ -5738,7 +5738,7 @@ Tornar a provar l'eliminació?</value>
     <value>Esperant que finalitzi el mod que ja s'està generant</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>El fons de la pàgina d'inici necessita accés a la gravació de pantalla a macOS per veure la pantalla d'inici de Roblox. Permet Voidstrap a Configuració del sistema, Privadesa i seguretat, Enregistrament de pantalla i, a continuació, reinicieu Voidstrap. Només llegeix la finestra Roblox i mai no enregistra ni desa res.</value>
+    <value>El fons de la pàgina d'inici necessita accés a la gravació de pantalla a macOS per veure la pantalla d'inici de Roblox. Permet Featherstrap a Configuració del sistema, Privadesa i seguretat, Enregistrament de pantalla i, a continuació, reinicieu Featherstrap. Només llegeix la finestra Roblox i mai no enregistra ni desa res.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Pàgines de modificacions</value>
@@ -5795,7 +5795,7 @@ Error: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>No s'ha pogut crear la drecera.
 
-Voidstrap no ha pogut escriure a la carpeta de l'escriptori.</value>
+Featherstrap no ha pogut escriure a la carpeta de l'escriptori.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Drecera creada:
@@ -6530,7 +6530,7 @@ Error: {0}</value>
     <value>Rosemary {0} està instal·lat</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Encara no s'ha instal·lat, Voidstrap instal·la Rosemary quan l'inicieu</value>
+    <value>Encara no s'ha instal·lat, Featherstrap instal·la Rosemary quan l'inicieu</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} està llest</value>
@@ -6620,7 +6620,7 @@ Error: {0}</value>
     <value>Mostra els preferits de Roblox a la biblioteca</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Afegeix els jocs que has fet preferits a Roblox a la teva biblioteca Voidstrap.</value>
+    <value>Afegeix els jocs que has fet preferits a Roblox a la teva biblioteca Featherstrap.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Alertes d'actualització de jocs preferits</value>
@@ -6658,7 +6658,7 @@ Envieu aquest fitxer a qui us ajudi. Les dades personals com el nom d'usuari de 
     <value>Carregant els vostres servidors privats</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Inicieu la sessió a Roblox a Voidstrap per veure els vostres servidors privats.</value>
+    <value>Inicieu la sessió a Roblox a Featherstrap per veure els vostres servidors privats.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox no ha enviat els vostres servidors privats. Torna-ho a provar d'aquí a un moment.</value>
@@ -6904,7 +6904,7 @@ Envieu aquest fitxer a qui us ajudi. Les dades personals com el nom d'usuari de 
     <value>Inicieu la sessió a Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Inicieu sessió o creeu un compte. Voidstrap el desa tan bon punt inicieu la sessió.</value>
+    <value>Inicieu sessió o creeu un compte. Featherstrap el desa tan bon punt inicieu la sessió.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Inicieu sessió</value>
@@ -7051,7 +7051,7 @@ Envieu aquest fitxer a qui us ajudi. Les dades personals com el nom d'usuari de 
     <value>No s'ha pogut tancar Roblox. Tanca'l tu mateix i torna-ho a provar.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Eliminar {0} de Voidstrap? El vostre compte Roblox no es veu afectat.</value>
+    <value>Eliminar {0} de Featherstrap? El vostre compte Roblox no es veu afectat.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>S'ha tancat la sessió de Roblox</value>
@@ -7069,7 +7069,7 @@ Envieu aquest fitxer a qui us ajudi. Les dades personals com el nom d'usuari de 
     <value>Cap</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Inicieu la sessió o registreu-vos a la finestra Roblox. Voidstrap desa el compte tan bon punt inicieu la sessió.</value>
+    <value>Inicieu la sessió o registreu-vos a la finestra Roblox. Featherstrap desa el compte tan bon punt inicieu la sessió.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Premeu una tecla, Esc cancel·la</value>
@@ -7114,7 +7114,7 @@ Envieu aquest fitxer a qui us ajudi. Les dades personals com el nom d'usuari de 
     <value>No s'han pogut carregar les ressenyes en aquest moment.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Inicieu la sessió a Roblox a Voidstrap per agradar, revisar i publicar connectors.</value>
+    <value>Inicieu la sessió a Roblox a Featherstrap per agradar, revisar i publicar connectors.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>La teva ressenya s'ha publicat.</value>
@@ -7243,7 +7243,7 @@ Envieu aquest fitxer a qui us ajudi. Les dades personals com el nom d'usuari de 
     <value>Permet que qualsevol aplicació d'IA que admeti MCP llegeix i editi això en temps real</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Trieu quina aplicació d'IA us connecteu a Voidstrap</value>
+    <value>Trieu quina aplicació d'IA us connecteu a Featherstrap</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Connectat</value>
@@ -7264,10 +7264,10 @@ Envieu aquest fitxer a qui us ajudi. Les dades personals com el nom d'usuari de 
     <value>S'està connectant...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Connectat a {0}. Reinicieu {0} perquè carregui Voidstrap.</value>
+    <value>Connectat a {0}. Reinicieu {0} perquè carregui Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>No s'ha pogut connectar a {0}. El seu fitxer de configuració pot estar danyat, consulteu el registre Voidstrap.</value>
+    <value>No s'ha pogut connectar a {0}. El seu fitxer de configuració pot estar danyat, consulteu el registre Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>S'ha copiat la configuració. Enganxeu-lo a la configuració MCP de la vostra aplicació AI.</value>
@@ -7276,7 +7276,7 @@ Envieu aquest fitxer a qui us ajudi. Les dades personals com el nom d'usuari de 
     <value>No s'ha pogut copiar al porta-retalls, torna-ho a provar.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} està utilitzant Voidstrap</value>
+    <value>{0} està utilitzant Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Llegint {0}</value>
@@ -7306,7 +7306,7 @@ Envieu aquest fitxer a qui us ajudi. Les dades personals com el nom d'usuari de 
     <value>Desfent el seu darrer canvi</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Estat actual de Voidstrap</value>
+    <value>Estat actual de Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>configuracions</value>
@@ -7327,10 +7327,10 @@ Envieu aquest fitxer a qui us ajudi. Les dades personals com el nom d'usuari de 
     <value>comptes guardats</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Problemes Voidstrap</value>
+    <value>Problemes Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>l'aspecte Voidstrap</value>
+    <value>l'aspecte Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>els troncs</value>
@@ -7432,345 +7432,345 @@ Envieu aquest fitxer a qui us ajudi. Les dades personals com el nom d'usuari de 
     <value>No s'ha pogut importar la icona: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Activar el mod Voidstrap "{0}"?
+    <value>Activar el mod Featherstrap "{0}"?
 
 {1}
 
-Els mods Voidstrap poden canviar el funcionament de Voidstrap i canviar-ne la configuració. Activa només els mods en els quals confies.</value>
+Els mods Featherstrap poden canviar el funcionament de Featherstrap i canviar-ne la configuració. Activa només els mods en els quals confies.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Mods Voidstrap</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Mods Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Encara no hi ha cap mod Voidstrap obert un panell. Posa les modificacions a la carpeta de modificacions i es carreguen automàticament.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Encara no hi ha cap mod Featherstrap obert un panell. Posa les modificacions a la carpeta de modificacions i es carreguen automàticament.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Obriu la carpeta de modificacions</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Torna a carregar els mods</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Mods instal·lats</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Problemes recents</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Nou mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Creeu un mod Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Creeu un mod Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Trieu una plantilla, introduïu un nom i comenceu a personalitzar Voidstrap immediatament.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Trieu una plantilla, introduïu un nom i comenceu a personalitzar Featherstrap immediatament.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Plantilla d'inici</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Tauler de control interactiu</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Pàgina de barra lateral personalitzada</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Tema complet de l'aplicació i personalitzador de la interfície d'usuari</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Disseny de la barra lateral i gestor d'icones</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>FastFlag i controlador de configuració</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Sessió de joc i ganxo de llançament</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Mod en blanc</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Nom de la carpeta de modificacions</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>lletres minúscules i dígits</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Crear i editar</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Edita</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Executar proves</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Vols suprimir el mod Voidstrap "{0}" i tots els seus fitxers?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Vols suprimir el mod Featherstrap "{0}" i tots els seus fitxers?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Editor de mods: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Desa i torna a carregar</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Nou fitxer</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>hooks/helper.ts o pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Esborra el fitxer</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>S'han desat {0}/{1} i s'han tornat a carregar.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Panells de modificacions actius</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Carregat</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Apagat</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Introduïu un nom de modificació amb lletres minúscules i dígits.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>Ja existeix un mod anomenat "{0}".</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Importar</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Instal·leu un mod des d'un fitxer.vsmod o.zip. També podeu deixar anar el fitxer en aquesta pàgina.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Exporteu aquest mod com a fitxer.vsmod per compartir-lo</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Canvia la icona</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Icona</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>Trieu.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Fitxers d'icones (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Mods Voidstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Mods Featherstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Aquest fitxer no és una icona.ico vàlida.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>No s'ha pogut importar {0}:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>Un mod anomenat "{0}" ja està instal·lat. Substituir-lo per l'importat?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>No s'ha pogut exportar el mod:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Un panell buit per començar des de zero.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Un panell amb un comptador i botons de navegació ràpida.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Afegeix la seva pròpia pàgina a la barra lateral Voidstrap.</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Afegeix la seva pròpia pàgina a la barra lateral Featherstrap.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Recoloreix tota l'aplicació i canvia el zoom i els bàners en directe.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Canvia el nom, amaga i canvia les icones dels elements de la barra lateral.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Edita la configuració de FastFlags i Voidstrap des d'un panell.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Edita la configuració de FastFlags i Featherstrap des d'un panell.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Reacciona a les unions de jocs Roblox i llança llocs.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Crear</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Biblioteca</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Actualitzar</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Obre a GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Carregant la biblioteca</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>No s'ha pogut carregar la biblioteca: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>No hi ha modificacions que coincideixin amb la teva cerca.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Instal·lar</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Actualització</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Instal·lat</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Nom en ús</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Contactes: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Funciona fora de línia</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Instal·leu "{0}" {1} per @{2}?
 
 {3}
 
-Voidstrap comprova tots els fitxers amb la biblioteca abans d'instal·lar-lo i pregunta abans d'activar el mod.</value>
+Featherstrap comprova tots els fitxers amb la biblioteca abans d'instal·lar-lo i pregunta abans d'activar el mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" no s'ha pogut instal·lar:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Inicieu la sessió amb GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Tanca la sessió</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Esteu a punt de tancar la sessió de Voidstrap (@{0}). Esteu segur que voleu continuar?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Esteu a punt de tancar la sessió de Featherstrap (@{0}). Esteu segur que voleu continuar?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Inicieu la sessió amb GitHub per publicar les vostres pròpies modificacions. La instal·lació de modificacions no necessita cap compte.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>La publicació encara no està configurada en aquesta compilació. Encara podeu instal·lar modificacions des de la biblioteca.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Inicieu la sessió amb GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Obriu GitHub, introduïu aquest codi i aproveu Voidstrap. Voidstrap només demana accés als vostres repositoris públics, de manera que us pot obrir sol·licituds d'extracció.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Obriu GitHub, introduïu aquest codi i aproveu Featherstrap. Featherstrap només demana accés als vostres repositoris públics, de manera que us pot obrir sol·licituds d'extracció.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Copia el codi</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>Obre GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Esperant que ho aprovis a GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>L'inici de sessió no ha funcionat: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publiqueu aquest mod a la biblioteca de modificacions Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Publiqueu aquest mod a la biblioteca de modificacions Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>Publicar {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap carrega aquest mod des del vostre compte GitHub @{0} i obre una sol·licitud d'extracció. El responsable el revisa abans que ningú el pugui instal·lar i només el vostre compte el podrà actualitzar més tard.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap carrega aquest mod des del vostre compte GitHub @{0} i obre una sol·licitud d'extracció. El responsable el revisa abans que ningú el pugui instal·lar i només el vostre compte el podrà actualitzar més tard.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Comprovant el mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Publicació</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Nou mod, versió {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Actualització de {0} a {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Fitxers per carregar ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Corregiu-los abans de publicar-los</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>El revisor ho mirarà de prop</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Què ha canviat (opcional)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Publicar per a revisió</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>El vostre mod s'ha enviat a revisió. Podeu seguir-lo a la sol·licitud d'extracció.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Obre la sol·licitud d'extracció</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>La publicació no va funcionar: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Destacat</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Cerqueu o proveu tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Destacat primer</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Millor partit</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>El més nou</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Actualitzat recentment</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Nom</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Aquests mods Voidstrap es van retirar de la biblioteca i s'han desactivat:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Aquests mods Featherstrap es van retirar de la biblioteca i s'han desactivat:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Verificat</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>El responsable va comprovar personalment aquesta versió exacta</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Autor de confiança</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Fet per un autor en el qual confia el mantenedor</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>No verificat</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Només les comprovacions automatitzades van mirar aquest mod. Instal·leu-lo només si confieu en l'autor.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>"{0}" {1} per @{2} no està verificat.
 
 NO l'instal·leu tret que confieu en @{2} . Només les comprovacions automatitzades van mirar aquest mod, ningú no ha confirmat personalment que sigui segur.
@@ -7779,25 +7779,25 @@ NO l'instal·leu tret que confieu en @{2} . Només les comprovacions automatitza
 
 Instal·lar-lo igualment?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Torna a la biblioteca</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Llocs web amb els quals contacta</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Enceneu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Apagueu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Desinstal·la</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Aquest mod demana utilitzar el vostre compte Roblox. Voidstrap envia les seves sol·licituds a Roblox, de manera que el mod mai veu la vostra galeta d'inici de sessió i no la pot enviar enlloc. Només pot llegir informació, no comprar, comerciar o canviar la configuració. Només permeteu-ho si confieu en el mod.</value>
+    <value>Aquest mod demana utilitzar el vostre compte Roblox. Featherstrap envia les seves sol·licituds a Roblox, de manera que el mod mai veu la vostra galeta d'inici de sessió i no la pot enviar enlloc. Només pot llegir informació, no comprar, comerciar o canviar la configuració. Només permeteu-ho si confieu en el mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Utilitza el teu compte Roblox (només de lectura, mai veu el teu inici de sessió)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -7808,25 +7808,25 @@ Instal·lar-lo igualment?</value>
 
 {0}
 
-Les modificacions superposades poden fer que Roblox sembli o es comporti de manera estranya, però això no pot bloquejar Voidstrap. Apagueu un d'ells si hi ha alguna cosa malament.</value>
+Les modificacions superposades poden fer que Roblox sembli o es comporti de manera estranya, però això no pot bloquejar Featherstrap. Apagueu un d'ells si hi ha alguna cosa malament.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Configuració del mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Necessita arreglar</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Problemes clars</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Codi de modificació Voidstrap</value>
+    <value>Codi de modificació Featherstrap</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Codi mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Navegueu i editeu el codi dels vostres mods Voidstrap</value>
+    <value>Navegueu i editeu el codi dels vostres mods Featherstrap</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Fitxer</value>
@@ -7916,13 +7916,13 @@ Les modificacions superposades poden fer que Roblox sembli o es comporti de mane
     <value>Imatges|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Aquest mod demana potència addicional. Pot executar el seu propi codi dins de Voidstrap, mantenir els fitxers a la seva pròpia carpeta o obrir finestres web.
+    <value>Aquest mod demana potència addicional. Pot executar el seu propi codi dins de Featherstrap, mantenir els fitxers a la seva pròpia carpeta o obrir finestres web.
 
- Voidstrap bloqueja programes, altres carpetes i el vostre inici de sessió Roblox, però cap protecció és perfecta. Continueu només si confieu plenament en qui va fer aquest mod. Se us demanarà de nou cada vegada que canviï el mod.
+ Featherstrap bloqueja programes, altres carpetes i el vostre inici de sessió Roblox, però cap protecció és perfecta. Continueu només si confieu plenament en qui va fer aquest mod. Se us demanarà de nou cada vegada que canviï el mod.
 
 Ho permets?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Potent mod</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8106,7 +8106,7 @@ Ho permets?</value>
     <value>Cua</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit és una extensió alfa per a Voidstrap i encara s'hi està treballant.</value>
+    <value>Void Edit és una extensió alfa per a Featherstrap i encara s'hi està treballant.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Obre les gravacions al Void Edit</value>
@@ -8328,7 +8328,7 @@ Ho permets?</value>
     <value>Juga a aquest joc abans de valorar-lo</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Inicia la sessió al teu compte de Roblox a Voidstrap per votar</value>
+    <value>Inicia la sessió al teu compte de Roblox a Featherstrap per votar</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Mou a baix de tot</value>
@@ -8466,10 +8466,10 @@ Ho permets?</value>
     <value>Selecciona la configuració de {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>S’han importat {0} opcions i {1} FastFlags des de {2}. {3} opcions no tenien cap opció equivalent a Voidstrap.</value>
+    <value>S’han importat {0} opcions i {1} FastFlags des de {2}. {3} opcions no tenien cap opció equivalent a Featherstrap.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Aquesta configuració s’aplicarà quan instal·lis Voidstrap.</value>
+    <value>Aquesta configuració s’aplicarà quan instal·lis Featherstrap.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>No s’ha pogut importar la configuració: {0}</value>
@@ -8498,7 +8498,7 @@ Jugadors: {2}</value>
     <value>Més informació</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Segueix Voidstrap, obtén ajuda i dona suport al projecte.</value>
+    <value>Segueix Featherstrap, obtén ajuda i dona suport al projecte.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Amics</value>
@@ -8576,7 +8576,7 @@ Jugadors: {2}</value>
     <value>No hi ha amics per mostrar</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Inicia la sessió a Roblox a Voidstrap per veure els teus amics</value>
+    <value>Inicia la sessió a Roblox a Featherstrap per veure els teus amics</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox no ha respost, torna-ho a provar en un moment</value>
@@ -8719,22 +8719,22 @@ Jugadors: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>No s’ha pogut carregar la memòria de repetició</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>No s'ha pogut verificar el teu vot. No s'accepten vots des de xarxes VPN, servidors intermediaris o d'allotjament.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Ara mateix hi ha massa vots, torna-ho a provar d'aquí a uns minuts.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Registre de canvis</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Informació del mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Confiança</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>per {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -8744,7 +8744,7 @@ Jugadors: {2}</value>
     <value>Utilitza la icona del joc en unir-te</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Mostra la icona del joc al qual t'uneixes a la finestra d'inici en lloc de la icona de Voidstrap.</value>
+    <value>Mostra la icona del joc al qual t'uneixes a la finestra d'inici en lloc de la icona de Featherstrap.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Amaga la barra de títol a pantalla completa</value>
@@ -8768,14 +8768,14 @@ Jugadors: {2}</value>
     <value>El vostre FastFlags fa que Roblox prefereixi Vulkan, però Roblox VR només funciona amb DirectX 11. Llançar a VR de totes maneres?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap instal·la SteamVR a Steam i llança Roblox als vostres auriculars, però algunes funcions de Voidstrap no poden arribar a SteamVR:
+    <value>Featherstrap instal·la SteamVR a Steam i llança Roblox als vostres auriculars, però algunes funcions de Featherstrap no poden arribar a SteamVR:
 
 • Les superposicions com ara el comptador FPS, el punt de mira, les pulsacions de tecla i la informació del servidor no es mostren dins dels auriculars
 • RiShade i altres shaders no s'apliquen a la realitat virtual
 • Doble moviment, Snap Tap i el controlador virtual no funcionen amb els controladors VR
 • La protecció de la barra de títol, els ajustaments de la finestra i les opcions de pantalla completa només afecten el mirall de l'escriptori
 • El desbloqueig FPS no s'aplica, els auriculars estableixen la velocitat de fotogrames
-• La configuració, les actualitzacions i les seves pròpies superposicions de SteamVR les gestiona Steam, no Voidstrap
+• La configuració, les actualitzacions i les seves pròpies superposicions de SteamVR les gestiona Steam, no Featherstrap
 
 Instal·leu SteamVR ara?</value>
   </data>
@@ -9023,13 +9023,13 @@ Instal·leu SteamVR ara?</value>
     <value>Forçar el nivell de qualitat FRM pot causar problemes visuals en alguns jocs. Fes-lo servir amb precaució.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Comportament de la finestra de Voidstrap</value>
+    <value>Comportament de la finestra de Featherstrap</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Mantén Voidstrap obert després d’iniciar Roblox</value>
+    <value>Mantén Featherstrap obert després d’iniciar Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Torna a obrir Voidstrap quan es tanca Roblox</value>
+    <value>Torna a obrir Featherstrap quan es tanca Roblox</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Llicència GNU GPL 3.0</value>
@@ -9167,7 +9167,7 @@ Instal·leu SteamVR ara?</value>
     <value>Activa el feedback hàptic de Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox i Voidstrap poden sobreescriure els comentaris del controlador de l&#x27;altre quan tots dos estan activats.</value>
+    <value>Roblox i Featherstrap poden sobreescriure els comentaris del controlador de l&#x27;altre quan tots dos estan activats.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Configureu la vibració del controlador i els disparadors adaptatius.</value>
@@ -9185,7 +9185,7 @@ Instal·leu SteamVR ara?</value>
     <value>La càrrega pot trigar força</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Manteniu Voidstrap obert quan s'iniciï Roblox, torneu-lo a obrir a la pàgina d'inici quan es tanqui Roblox o feu les dues coses.</value>
+    <value>Manteniu Featherstrap obert quan s'iniciï Roblox, torneu-lo a obrir a la pàgina d'inici quan es tanqui Roblox o feu les dues coses.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>General</value>
@@ -9404,7 +9404,7 @@ Instal·leu SteamVR ara?</value>
     <value>Il·limitat</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Motor d'alt rendiment Voidstrap (pèrdua de qualitat zero)</value>
+    <value>Motor d'alt rendiment Featherstrap (pèrdua de qualitat zero)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Habilita el motor d'alt rendiment</value>
@@ -9431,7 +9431,7 @@ Instal·leu SteamVR ara?</value>
     <value>Utilitza la memòria intermèdia triple de la bústia de correu sense bloqueig de VSync i limita la cua de fotogrames pre renderitzats de NVIDIA a 1 fotograma.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux Sessió i visualització</value>
+    <value>Featherstrap Linux Sessió i visualització</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Prefix d'ordre opcional, com ara mangohud o gamemoderun, col·locat davant de Mocktail quan s'inicia.</value>
@@ -9461,7 +9461,7 @@ Instal·leu SteamVR ara?</value>
     <value>Immediatament</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap no s'ha pogut acabar d'instal·lar en aquesta ubicació.{0}
+    <value>Featherstrap no s'ha pogut acabar d'instal·lar en aquesta ubicació.{0}
 
 Tria una carpeta diferent i torna-ho a provar.</value>
   </data>
@@ -9550,16 +9550,16 @@ Tria una carpeta diferent i torna-ho a provar.</value>
     <value>No s'ha pogut eliminar Sober</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Canvieu al mode d'escriptori per afegir Roblox i Voidstrap a la vostra biblioteca Steam, Steam s'ha de tancar un moment mentre la seva biblioteca s'actualitza.</value>
+    <value>Canvieu al mode d'escriptori per afegir Roblox i Featherstrap a la vostra biblioteca Steam, Steam s'ha de tancar un moment mentre la seva biblioteca s'actualitza.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Afegeix Roblox i Voidstrap a la vostra biblioteca Steam amb il·lustracions, de manera que s'obren des del mode de joc a SteamOS i Steam Deck.</value>
+    <value>Afegeix Roblox i Featherstrap a la vostra biblioteca Steam amb il·lustracions, de manera que s'obren des del mode de joc a SteamOS i Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>L'accés d'accessibilitat està llest. Snap Tap només canvia les tecles aparellades mentre Roblox està enfocat.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Activeu Voidstrap a Configuració del sistema, Privadesa i seguretat, Accessibilitat. Torneu aquí i activeu Snap Tap després de concedir l'accés.</value>
+    <value>Activeu Featherstrap a Configuració del sistema, Privadesa i seguretat, Accessibilitat. Torneu aquí i activeu Snap Tap després de concedir l'accés.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Concedeix l'accés una vegada perquè Snap Tap pugui fer-se càrrec del teclat mentre l'Roblox està enfocat.</value>
@@ -10004,7 +10004,7 @@ Vols activar RiShade?</value>
     <value>Trieu una imatge de fons</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Trieu una ubicació nova per instal·lar Voidstrap</value>
+    <value>Trieu una ubicació nova per instal·lar Featherstrap</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>S'estan carregant mods de {0}</value>
@@ -10058,7 +10058,7 @@ Vols activar RiShade?</value>
     <value>S'està movent</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Localitzeu la carpeta VoidstrapClient</value>
+    <value>Localitzeu la carpeta FeatherstrapClient</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Trieu una carpeta de projecte Rojo</value>
@@ -10066,8 +10066,8 @@ Vols activar RiShade?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Trieu imatges d'animació d'aigua</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>S'està iniciant Voidstrap</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>S'està iniciant Featherstrap</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Trieu un so de mort personalitzat</value>
@@ -10238,7 +10238,7 @@ Vols activar RiShade?</value>
     <value>ReShade s'enganxa als passos de renderitzat Vulkan de Roblox i agafa el buffer de profunditat amb les imatges de la swapchain, així els efectes de profunditat funcionen sense tocar els ombrejadors de Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap baixa el paquet oficial d'ombrejadors de ReShade el primer cop que l'actives. Tria els efectes a sota, s'apliquen el proper cop que s'iniciï Roblox. Al joc, prem Inici (Home) per obrir el menú de ReShade i Scroll Lock per activar o desactivar els efectes.</value>
+    <value>Featherstrap baixa el paquet oficial d'ombrejadors de ReShade el primer cop que l'actives. Tria els efectes a sota, s'apliquen el proper cop que s'iniciï Roblox. Al joc, prem Inici (Home) per obrir el menú de ReShade i Scroll Lock per activar o desactivar els efectes.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Captura de profunditat</value>
@@ -10364,7 +10364,7 @@ Vols activar RiShade?</value>
     <value>Corretja buida embolicada {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap embolicat {0}</value>
+    <value>Featherstrap embolicat {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Inicieu la sessió a Roblox o introduïu un nom d'usuari per generar el vostre {0} Wrapped.</value>
@@ -10709,7 +10709,7 @@ Vols activar RiShade?</value>
     <value>EL TEU {0}</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>La vostra instantània de Voidstrap i Roblox de {0}.</value>
+    <value>La vostra instantània de Featherstrap i Roblox de {0}.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>Embolicat</value>
@@ -10733,10 +10733,10 @@ Vols activar RiShade?</value>
     <value>Accions del compte</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Eliminar de Voidstrap</value>
+    <value>Eliminar de Featherstrap</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Això elimina l'inici de sessió desat de Voidstrap. El vostre compte de Roblox no ha canviat.</value>
+    <value>Això elimina l'inici de sessió desat de Featherstrap. El vostre compte de Roblox no ha canviat.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Transaccions</value>

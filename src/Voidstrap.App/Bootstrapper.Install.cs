@@ -302,7 +302,7 @@ public partial class Bootstrapper
                 if (Voidstrap.Utility.Platform.IsWindows)
                 {
                     using RegistryKey registryKey = Registry.CurrentUser.CreateSubKey(
-                        "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap"
+                        "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Featherstrap"
                     );
                     registryKey?.SetValueSafe("EstimatedSize", (int)Math.Clamp(combinedKilobytes, 0L, int.MaxValue));
                 }

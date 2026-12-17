@@ -3,15 +3,23 @@ using System.Collections.Generic;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
+using System.Management;
+using System.Xml.Linq;
 
 namespace Voidstrap.Utility;
 
 internal static class CpuInfo
 {
+    private static string? _cachedModelName;
+    private static int? _cachedPhysicalCores;
     public static string? GetModelName()
     {
+        if (_cachedModelName != null)
+            return _cachedModelName;
         try
         {
+            if (Platform.IsWindows)
+                return _cachedModelName = GetWindowsModelName();
             if (Platform.IsFreeBSD)
                 return Voidstrap.Core.UnixSystem.SysctlString("hw.model");
             if (Platform.UsesLinuxHost)
@@ -47,8 +55,12 @@ internal static class CpuInfo
 
     public static int GetPhysicalCoreCount()
     {
+        if (_cachedPhysicalCores.HasValue)
+            return _cachedPhysicalCores.Value;
         try
         {
+            if (Platform.IsWindows)
+                return (_cachedPhysicalCores = GetWindowsPhysicalCoreCount()).Value;
             if (Platform.IsFreeBSD && Voidstrap.Core.UnixSystem.SysctlNumber("kern.smp.cores") is long freeBsdCores && freeBsdCores > 0)
                 return (int)freeBsdCores;
             if (Platform.UsesLinuxHost)
@@ -100,7 +112,44 @@ internal static class CpuInfo
         }
         return 0;
     }
+    private static string? GetWindowsModelName()
+    {
+        try
+        {
+            using ManagementObjectSearcher searcher = new("SELECT Name FROM Win32_Processor");
+            foreach (ManagementBaseObject item in searcher.Get())
+            {
+                using (item)
+                {
+                    string? name = item["Name"]?.ToString()?.Trim();
+                    if (!string.IsNullOrEmpty(name))
+                        return name;
+                }
+            }
+        }
+        catch { }
+        return null;
+    }
 
+    private static int GetWindowsPhysicalCoreCount()
+    {
+            try
+        {
+                    using ManagementObjectSearcher searcher = new("SELECT NumberOfCores FROM Win32_Processor");
+        int cores = 0;
+                    foreach (ManagementBaseObject item in searcher.Get())
+                        {
+                            using (item)
+                cores += Convert.ToInt32(item["NumberOfCores"]);
+                        }
+                    return cores > 0 ? cores : 0;
+                }
+            catch
+        {
+                    return 0;
+                }
+        }
+    
     private static string? ValueOf(string line)
     {
         int separator = line.IndexOf(':');

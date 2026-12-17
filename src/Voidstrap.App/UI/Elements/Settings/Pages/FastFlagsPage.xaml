@@ -224,7 +224,8 @@
           </ui:CardAction>
     <StackPanel Margin="0,12,0,0" HorizontalAlignment="Right" Orientation="Horizontal">
       <ComboBox Name="RecommendedProfileBox" SelectedIndex="0">
-        <ComboBoxItem Content="{resources:Loc Ui_FastFlags_Profile_BalancedRecommended}" Tag="Balanced" />
+		<ComboBoxItem Content="Auto (Hardware Recommended)" Tag="Auto" />
+		<ComboBoxItem Content="{resources:Loc Ui_FastFlags_Profile_BalancedRecommended}" Tag="Balanced" />
         <ComboBoxItem Content="{resources:Loc Ui_FastFlags_Profile_Performance}" Tag="Performance" />
         <ComboBoxItem Content="{resources:Loc Ui_FastFlags_Profile_Quality}" Tag="Quality" />
       </ComboBox>

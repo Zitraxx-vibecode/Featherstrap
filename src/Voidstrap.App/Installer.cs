@@ -54,9 +54,9 @@ internal sealed partial class Installer
 
     public bool IsImplicitInstall { get; }
 
-    private static string DesktopShortcut => Path.Combine(Paths.Desktop, "Voidstrap" + Voidstrap.Utility.Shortcut.Suffix);
+    private static string DesktopShortcut => Path.Combine(Paths.Desktop, "Featherstrap" + Voidstrap.Utility.Shortcut.Suffix);
 
-    private static string StartMenuShortcut => Path.Combine(Paths.WindowsStartMenu, "Voidstrap.lnk");
+    private static string StartMenuShortcut => Path.Combine(Paths.WindowsStartMenu, "Featherstrap.lnk");
 
     public bool ExistingDataPresent => File.Exists(Path.Combine(InstallLocation, "Settings.json"));
 
@@ -120,10 +120,10 @@ internal sealed partial class Installer
                 delegate
                 {
                     using RegistryKey registryKey = Registry.CurrentUser.CreateSubKey(
-                        "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap"
+                        "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Featherstrap"
                     );
                     registryKey.SetValueSafe("DisplayIcon", Paths.Application + ",0");
-                    registryKey.SetValueSafe("DisplayName", "Voidstrap");
+                    registryKey.SetValueSafe("DisplayName", "Featherstrap");
                     registryKey.SetValueSafe("DisplayVersion", App.Version);
                     if (registryKey.GetValue("InstallDate") == null)
                     {
@@ -131,7 +131,7 @@ internal sealed partial class Installer
                     }
                     registryKey.SetValueSafe("InstallLocation", Paths.Base);
                     registryKey.SetValueSafe("NoRepair", 1);
-                    registryKey.SetValueSafe("Publisher", "Voidstrap");
+                    registryKey.SetValueSafe("Publisher", "Featherstrap");
                     registryKey.SetValueSafe("ModifyPath", "\"" + Paths.Application + "\" -settings");
                     registryKey.SetValueSafe("QuietUninstallString", "\"" + Paths.Application + "\" -uninstall -quiet");
                     registryKey.SetValueSafe("UninstallString", "\"" + Paths.Application + "\" -uninstall");
@@ -141,8 +141,7 @@ internal sealed partial class Installer
                 }
             );
             TrySafe("api registration", WindowsRegistry.RegisterApis);
-            TrySafe("player registration", WindowsRegistry.RegisterPlayer);
-            TrySafe("studio protocol registration", () => WindowsRegistry.RegisterStudioProtocol(Paths.Application, "-studio \"%1\""));
+  
         }
         App.Settings.Load(alertFailure: false);
         App.State.Load(alertFailure: false);
@@ -156,10 +155,7 @@ internal sealed partial class Installer
         if (PendingImport?.Settings.ContainsKey(nameof(EnableAnalytics)) != true)
             App.Settings.Prop.EnableAnalytics = EnableAnalytics;
         App.Settings.SaveChecked();
-        if (App.IsStudioVisible)
-        {
-            TrySafe("studio registration", WindowsRegistry.RegisterStudio);
-        }
+        
         if (Voidstrap.Utility.Platform.IsWindows)
         {
             if (CreateDesktopShortcuts)
@@ -204,7 +200,7 @@ internal sealed partial class Installer
         {
             return host.Paths.Storage.ApplicationSupport;
         }
-        return Path.Combine(Paths.LocalAppData, "Voidstrap");
+        return Path.Combine(Paths.LocalAppData, "Featherstrap");
     }
 
     private bool ValidateLocation()
@@ -247,7 +243,7 @@ internal sealed partial class Installer
                 Voidstrap.Utility.Platform.UsesLinuxHost
                 && string.Equals(
                     Path.GetFileName(Path.TrimEndingDirectorySeparator(InstallLocation)),
-                    "voidstrap",
+                    "featherstrap",
                     StringComparison.OrdinalIgnoreCase
                 )
             )
@@ -332,12 +328,12 @@ internal sealed partial class Installer
         {
             if (
                 !IsImplicitInstall
-                && !InstallLocation.EndsWith("Voidstrap", StringComparison.InvariantCultureIgnoreCase)
+                && !InstallLocation.EndsWith("Featherstrap", StringComparison.InvariantCultureIgnoreCase)
                 && Directory.Exists(InstallLocation)
                 && Directory.EnumerateFileSystemEntries(InstallLocation).Any()
             )
             {
-                string text = Path.Combine(InstallLocation, "Voidstrap");
+                string text = Path.Combine(InstallLocation, "Featherstrap");
                 switch (
                     Frontend.ShowMessageBox(
                         string.Format(Strings.Menu_InstallLocation_NotEmpty, text),
@@ -357,7 +353,7 @@ internal sealed partial class Installer
             }
             try
             {
-                string path = Path.Combine(InstallLocation, "VoidstrapWriteTest.txt");
+                string path = Path.Combine(InstallLocation, "FeatherstrapWriteTest.txt");
                 Directory.CreateDirectory(InstallLocation);
                 File.WriteAllText(path, "");
                 File.Delete(path);
@@ -374,7 +370,7 @@ internal sealed partial class Installer
         return string.IsNullOrEmpty(InstallLocationError);
     }
 
-    private static readonly string[] PreservedFolders = ["Config", "VoidstrapMods", "AppMods", "AppModData", "ModWeb", "Themes", "Modifications"];
+    private static readonly string[] PreservedFolders = ["Config", "FeatherstrapMods", "FeatherstrapAppMods", "AppModData", "ModWeb", "Themes", "Modifications"];
 
     private static readonly string[] CloudEnvVars = ["OneDrive", "OneDriveConsumer", "OneDriveCommercial"];
 
@@ -746,12 +742,12 @@ internal sealed partial class Installer
                 TrySafe("old Roblox clients", Voidstrap.Utility.LegacyClientCleanup.RemoveOldClients);
                 TrySafe("classic client redirect", Voidstrap.Integrations.OrcHostsCleanup.RemoveWithElevation);
             }
-            TrySafe("protocol handlers", RestoreRobloxHandlers);
+            TrySafe("protocol handlers", () => WindowsRegistry.Unregister("featherstrap"));
             TrySafe(
-                "registry Software\\Voidstrap",
+                "registry Software\\Featherstrap",
                 delegate
                 {
-                    Registry.CurrentUser.DeleteSubKeyTree("Software\\Voidstrap", throwOnMissingSubKey: false);
+                    Registry.CurrentUser.DeleteSubKeyTree("Software\\Featherstrap", throwOnMissingSubKey: false);
                 }
             );
         }
@@ -764,7 +760,7 @@ internal sealed partial class Installer
         {
             if (!Directory.Exists(path))
                 return null;
-            string aside = Path.Combine(Path.GetTempPath(), "VoidstrapLogs" + Environment.ProcessId);
+            string aside = Path.Combine(Path.GetTempPath(), "FeatherstrapLogs" + Environment.ProcessId);
             if (Directory.Exists(aside))
                 Directory.Delete(aside, recursive: true);
             Directory.Move(path, aside);
@@ -778,7 +774,7 @@ internal sealed partial class Installer
 
     private static void RestoreRobloxHandlers()
     {
-        WindowsRegistry.Unregister("voidstrap");
+        WindowsRegistry.Unregister("featherstrap");
         using RegistryKey? registryKey = Registry.CurrentUser.OpenSubKey(
             "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\roblox-player"
         );
@@ -925,7 +921,7 @@ internal sealed partial class Installer
         list2.Add(
             delegate
             {
-                ForceDeleteDirectory(Path.Combine(Path.GetTempPath(), "Voidstrap"));
+                ForceDeleteDirectory(Path.Combine(Path.GetTempPath(), "Featherstrap"));
             }
         );
 
@@ -934,7 +930,7 @@ internal sealed partial class Installer
             {
                 if (Voidstrap.Utility.Platform.IsWindows)
                     Registry.CurrentUser.DeleteSubKeyTree(
-                        "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap",
+                        "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Featherstrap",
                         throwOnMissingSubKey: false
                     );
             }
@@ -1014,7 +1010,7 @@ internal sealed partial class Installer
             )
                 throw new InvalidOperationException("The deferred cleanup target is not an owned install path");
 
-            string markerName = ".Voidstrap.cleanup." + Guid.NewGuid().ToString("N");
+            string markerName = ".Featherstrap.cleanup." + Guid.NewGuid().ToString("N");
             string markerPath = Path.Combine(root, markerName);
             using Process current = Process.GetCurrentProcess();
             var payload = new DeferredCleanupPayload
@@ -1054,7 +1050,7 @@ internal sealed partial class Installer
         try
         {
             FileInfo marker = new(Path.GetFullPath(markerArgument));
-            if (!marker.Exists || marker.Length > 16384 || !marker.Name.StartsWith(".Voidstrap.cleanup.", StringComparison.Ordinal))
+            if (!marker.Exists || marker.Length > 16384 || !marker.Name.StartsWith(".Featherstrap.cleanup.", StringComparison.Ordinal))
                 return;
             payload = JsonSerializer.Deserialize<DeferredCleanupPayload>(File.ReadAllBytes(marker.FullName));
             if (payload == null || !string.Equals(payload.MarkerName, marker.Name, StringComparison.Ordinal))
@@ -1077,15 +1073,15 @@ internal sealed partial class Installer
             if (
                 !IsOwnedInstallRoot(root)
                 || Path.GetFileName(payload.MarkerName) != payload.MarkerName
-                || !payload.MarkerName.StartsWith(".Voidstrap.cleanup.", StringComparison.Ordinal)
+                || !payload.MarkerName.StartsWith(".Featherstrap.cleanup.", StringComparison.Ordinal)
             )
                 return;
             if (!payload.DeleteDirectory)
             {
                 string fileName = Path.GetFileName(fullTarget);
                 if (
-                    !string.Equals(fileName, "Voidstrap.exe", StringComparison.OrdinalIgnoreCase)
-                    && !string.Equals(fileName, "Voidstrap", StringComparison.OrdinalIgnoreCase)
+                    !string.Equals(fileName, "Featherstrap.exe", StringComparison.OrdinalIgnoreCase)
+                    && !string.Equals(fileName, "Featherstrap", StringComparison.OrdinalIgnoreCase)
                 )
                     return;
             }
@@ -1152,7 +1148,7 @@ internal sealed partial class Installer
     }
 
     private static string LauncherBinDirectory =>
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Voidstrap", "Bin");
+        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Featherstrap", "Bin");
 
     private static bool IsOwnedInstallRoot(string root)
     {
@@ -1167,10 +1163,10 @@ internal sealed partial class Installer
             )
         )
             return false;
-        return File.Exists(Path.Combine(fullRoot, "Voidstrap.exe")) || File.Exists(Path.Combine(fullRoot, "Voidstrap"));
+        return File.Exists(Path.Combine(fullRoot, "Featherstrap.exe")) || File.Exists(Path.Combine(fullRoot, "Featherstrap"));
     }
 
-    private static string CleanupHelperRoot => Path.Combine(Path.GetTempPath(), "VoidstrapCleanup");
+    private static string CleanupHelperRoot => Path.Combine(Path.GetTempPath(), "FeatherstrapCleanup");
 
     internal static void CleanupOldHelpers()
     {
@@ -1201,16 +1197,16 @@ internal sealed partial class Installer
             return;
         List<string> inUse = CurrentBundleDirectories();
         int removed = 0;
-        foreach (string directory in Directory.EnumerateDirectories(root, "Voidstrap*"))
+        foreach (string directory in Directory.EnumerateDirectories(root, "Featherstrap*"))
         {
             string name = Path.GetFileName(directory);
-            if (name.StartsWith("VoidstrapCleanup.", StringComparison.OrdinalIgnoreCase))
+            if (name.StartsWith("FeatherstrapCleanup.", StringComparison.OrdinalIgnoreCase))
             {
                 removed += TryDeleteExtraction(directory, inUse);
             }
             else if (
-                name.Equals("Voidstrap", StringComparison.OrdinalIgnoreCase)
-                || name.StartsWith("Voidstrap (", StringComparison.OrdinalIgnoreCase)
+                name.Equals("Featherstrap", StringComparison.OrdinalIgnoreCase)
+                || name.StartsWith("Featherstrap (", StringComparison.OrdinalIgnoreCase)
             )
             {
                 foreach (string version in Directory.EnumerateDirectories(directory))
@@ -1254,7 +1250,7 @@ internal sealed partial class Installer
         {
             try
             {
-                found |= process.Id != self && process.ProcessName.StartsWith("Voidstrap", StringComparison.OrdinalIgnoreCase);
+                found |= process.Id != self && process.ProcessName.StartsWith("Featherstrap", StringComparison.OrdinalIgnoreCase);
             }
             catch { }
             process.Dispose();
@@ -1397,10 +1393,10 @@ internal sealed partial class Installer
         if (Voidstrap.Utility.Platform.SupportsRegistry)
         {
             using RegistryKey registryKey = Registry.CurrentUser.CreateSubKey(
-                "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap"
+                "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Featherstrap"
             );
             registryKey.SetValueSafe("DisplayVersion", App.Version);
-            registryKey.SetValueSafe("Publisher", "Voidstrap");
+            registryKey.SetValueSafe("Publisher", "Featherstrap");
             registryKey.SetValueSafe("HelpLink", App.ProjectHelpLink);
             registryKey.SetValueSafe("URLInfoAbout", Voidstrap.Utility.GitHubCache.PreferredRepository + "/issues/new");
             registryKey.SetValueSafe("URLUpdateInfo", Voidstrap.Utility.GitHubCache.PreferredRepository + "/releases");
@@ -1426,8 +1422,8 @@ internal sealed partial class Installer
         {
             Voidstrap.Utility.AppNotifications.RecordInfo(
                 "upgrade:" + newVersion,
-                "Voidstrap updated",
-                "Voidstrap was updated to version " + newVersion + "."
+                "Featherstrap updated",
+                "Featherstrap was updated to version " + newVersion + "."
             );
         }
         if (productVersion2 != null && !flag)
@@ -1534,8 +1530,8 @@ internal sealed partial class Installer
         if (linuxVersion != null && linuxVersion != ReleaseVersion(installedVersion))
             Voidstrap.Utility.AppNotifications.RecordInfo(
                 "upgrade:" + linuxVersion,
-                "Voidstrap updated",
-                "Voidstrap was updated to version " + linuxVersion + "."
+                "Featherstrap updated",
+                "Featherstrap was updated to version " + linuxVersion + "."
             );
         if (!flag)
         {
@@ -1643,7 +1639,7 @@ internal sealed partial class Installer
             "legacy start menu folder",
             delegate
             {
-                string legacyFolder = Path.Combine(Paths.WindowsStartMenu, "Voidstrap");
+                string legacyFolder = Path.Combine(Paths.WindowsStartMenu, "Featherstrap");
                 if (!Directory.Exists(legacyFolder))
                 {
                     return;
@@ -1666,12 +1662,11 @@ internal sealed partial class Installer
                 "legacy registry cleanup",
                 delegate
                 {
-                    Registry.CurrentUser.DeleteSubKeyTree("Software\\Voidstrap", throwOnMissingSubKey: false);
+                    Registry.CurrentUser.DeleteSubKeyTree("Software\\Featherstrap", throwOnMissingSubKey: false);
                 }
             );
         }
 
-        TrySafe("player registration", WindowsRegistry.RegisterPlayer);
         App.FastFlags.SetValue("FFlagDisableNewIGMinDUA", null);
         App.FastFlags.SetValue("FFlagFixGraphicsQuality", null);
     }
@@ -1680,7 +1675,7 @@ internal sealed partial class Installer
     {
         string directory =
             Path.GetDirectoryName(Paths.Application) ?? throw new InvalidOperationException("The install directory is unavailable");
-        string stagedPath = Path.Combine(directory, ".Voidstrap.update." + Guid.NewGuid().ToString("N"));
+        string stagedPath = Path.Combine(directory, ".Featherstrap.update." + Guid.NewGuid().ToString("N"));
         try
         {
             File.Copy(Paths.Process, stagedPath, overwrite: false);
@@ -1873,13 +1868,13 @@ internal sealed partial class Installer
         }
         string text = Paths.Base;
         string text2 = newLocation.TrimEnd([Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar]);
-        if (!text2.EndsWith("Voidstrap", StringComparison.InvariantCultureIgnoreCase))
+        if (!text2.EndsWith("Featherstrap", StringComparison.InvariantCultureIgnoreCase))
         {
-            text2 = Path.Combine(text2, "Voidstrap");
+            text2 = Path.Combine(text2, "Featherstrap");
         }
         if (string.Equals(text2, text, StringComparison.OrdinalIgnoreCase))
         {
-            Frontend.ShowMessageBox("Voidstrap is already installed at that location.", MessageBoxImage.Asterisk);
+            Frontend.ShowMessageBox("Featherstrap is already installed at that location.", MessageBoxImage.Asterisk);
             return false;
         }
         if (
@@ -1913,7 +1908,7 @@ internal sealed partial class Installer
         try
         {
             Directory.CreateDirectory(targetParent);
-            string path = Path.Combine(targetParent, ".Voidstrap.write." + Guid.NewGuid().ToString("N"));
+            string path = Path.Combine(targetParent, ".Featherstrap.write." + Guid.NewGuid().ToString("N"));
             File.WriteAllText(path, "");
             File.Delete(path);
         }
@@ -1923,7 +1918,7 @@ internal sealed partial class Installer
             Frontend.ShowMessageBox(Strings.Menu_InstallLocation_NoWritePerms, MessageBoxImage.Hand);
             return false;
         }
-        string stagingPath = Path.Combine(targetParent, ".Voidstrap.staging." + Guid.NewGuid().ToString("N"));
+        string stagingPath = Path.Combine(targetParent, ".Featherstrap.staging." + Guid.NewGuid().ToString("N"));
         string? replacedTarget = null;
         try
         {
@@ -1940,7 +1935,7 @@ internal sealed partial class Installer
             }
             if (Directory.Exists(text2))
             {
-                replacedTarget = Path.Combine(targetParent, ".Voidstrap.previous." + Guid.NewGuid().ToString("N"));
+                replacedTarget = Path.Combine(targetParent, ".Featherstrap.previous." + Guid.NewGuid().ToString("N"));
                 Directory.Move(text2, replacedTarget);
             }
             try
@@ -1960,23 +1955,13 @@ internal sealed partial class Installer
         {
             TryDeleteRelocationDirectory(stagingPath, targetParent);
             App.Logger.WriteException("Installer::RelocateInstall", ex2);
-            Frontend.ShowMessageBox("Failed to move Voidstrap to the new location.", MessageBoxImage.Hand);
+            Frontend.ShowMessageBox("Failed to move Featherstrap to the new location.", MessageBoxImage.Hand);
             return false;
         }
         Paths.Initialize(text2);
         Paths.EnsureDirectories();
         InstallLocationResolver.Repair(Paths.Base);
-        try
-        {
-            if (App.IsStudioVisible)
-            {
-                WindowsRegistry.RegisterStudio();
-            }
-        }
-        catch (Exception ex3)
-        {
-            App.Logger.WriteException("Installer::RelocateInstall", ex3);
-        }
+
         try
         {
             using Process? process = Process.Start(
@@ -1995,7 +1980,7 @@ internal sealed partial class Installer
         catch (Exception ex4)
         {
             App.Logger.WriteException("Installer::RelocateInstall", ex4);
-            Frontend.ShowMessageBox("Failed to start Voidstrap from the new location.", MessageBoxImage.Hand);
+            Frontend.ShowMessageBox("Failed to start Featherstrap from the new location.", MessageBoxImage.Hand);
             Paths.Initialize(text);
             InstallLocationResolver.Repair(Paths.Base);
             return false;
@@ -2035,7 +2020,7 @@ internal sealed partial class Installer
             if (
                 Directory.Exists(fullPath)
                 && string.Equals(parent, Path.GetFullPath(expectedParent), StringComparison.OrdinalIgnoreCase)
-                && Path.GetFileName(fullPath).StartsWith(".Voidstrap.", StringComparison.Ordinal)
+                && Path.GetFileName(fullPath).StartsWith(".Featherstrap.", StringComparison.Ordinal)
             )
             {
                 Directory.Delete(fullPath, recursive: true);

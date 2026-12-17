@@ -191,15 +191,15 @@ public class CompletionViewModel : ObservableObject, IDisposable
             using System.Diagnostics.Process? successor = System.Diagnostics.Process.Start(startInfo);
             if (successor == null)
             {
-                throw new InvalidOperationException("The installed Voidstrap executable did not start");
+                throw new InvalidOperationException("The installed Featherstrap executable did not start");
             }
-            App.Logger.WriteLine("CompletionViewModel", "Restarting Voidstrap with " + flags);
+            App.Logger.WriteLine("CompletionViewModel", "Restarting Featherstrap with " + flags);
             App.Terminate();
             return true;
         }
         catch (Exception ex)
         {
-            App.Logger.WriteLine("CompletionViewModel", "Could not restart Voidstrap: " + ex.Message);
+            App.Logger.WriteLine("CompletionViewModel", "Could not restart Featherstrap: " + ex.Message);
             return false;
         }
     }
@@ -226,24 +226,9 @@ public class CompletionViewModel : ObservableObject, IDisposable
         {
             ShowLoadingError = false;
             ChannelDeployInfo = null;
-            ChannelInfoLoadingText = "Fetching latest deploy info, please wait...";
-            OnPropertyChanged(nameof(ShowLoadingError));
-            OnPropertyChanged(nameof(ChannelDeployInfo));
-            OnPropertyChanged(nameof(ChannelInfoLoadingText));
-            ClientVersion clientVersion = await Deployment.GetInfo(channel);
-            if (_disposed || generation != _loadGeneration)
-            {
-                return;
-            }
-            ShowChannelWarning = clientVersion.IsBehindDefaultChannel;
-            ChannelDeployInfo = new DeployInfo
-            {
-                Version = clientVersion.Version,
-                VersionGuid = clientVersion.VersionGuid
-            };
+            ChannelInfoLoadingText = string.Empty;
             App.State.Prop.IgnoreOutdatedChannel = true;
-            OnPropertyChanged(nameof(ShowChannelWarning));
-            OnPropertyChanged(nameof(ChannelDeployInfo));
+            await Task.CompletedTask;
         }
         catch (HttpRequestException)
         {

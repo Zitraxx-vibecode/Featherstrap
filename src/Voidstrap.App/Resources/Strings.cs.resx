@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap nemohl odstranit zbývající směrování AssetWarp ze souboru hosts systému Windows. Roblox nebude moci načítat textury ani jiné prostředky, dokud nebude odstraněno. Spusťte Voidstrap jako správce, abyste ho odstranili.</value>
+    <value>Featherstrap nemohl odstranit zbývající směrování AssetWarp ze souboru hosts systému Windows. Roblox nebude moci načítat textury ani jiné prostředky, dokud nebude odstraněno. Spusťte Featherstrap jako správce, abyste ho odstranili.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox opravil Fleasion a AssetWarp, takže již nefungují. Voidstrap nyní odstraňuje vše, co AssetWarp ve Vašem systému zanechal, včetně jeho konfigurací, mezipaměti a bezpečnostního certifikátu.
+    <value>Roblox opravil Fleasion a AssetWarp, takže již nefungují. Featherstrap nyní odstraňuje vše, co AssetWarp ve Vašem systému zanechal, včetně jeho konfigurací, mezipaměti a bezpečnostního certifikátu.
 
 Windows Vás dále požádá o potvrzení odstranění certifikátu. Klikněte na Yes, abyste dokončili čištění a Roblox nadále fungoval normálně.</value>
   </data>
@@ -129,10 +129,10 @@ Windows Vás dále požádá o potvrzení odstranění certifikátu. Klikněte n
     <value>Roblox už běží, a spouštění další objektů se roblox zavře. Opravdu chcete pokračovat se spuštění?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>První si musíš nainstalovat Voidstrap než odinstaluješ.</value>
+    <value>První si musíš nainstalovat Featherstrap než odinstaluješ.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap nemá dostatek volného místa na disku aby instaloval Roblox. Prosím uvolněte nějaké místo na disku a zkuste to znovu.</value>
+    <value>Featherstrap nemá dostatek volného místa na disku aby instaloval Roblox. Prosím uvolněte nějaké místo na disku a zkuste to znovu.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
     <value>Aplikování Roblox modifikací...</value>
@@ -319,10 +319,10 @@ Windows Vás dále požádá o potvrzení odstranění certifikátu. Klikněte n
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap byl úspěšně odinstalován</value>
+    <value>Featherstrap byl úspěšně odinstalován</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox právě běží, ale před odinstalací Voidstrapu musí být zavřený. Chcete Roblox zavřít nyní?</value>
+    <value>Roblox právě běží, ale před odinstalací Featherstrapu musí být zavřený. Chcete Roblox zavřít nyní?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox potřebuje použití komponentů Windows Media Foundation. Vypadá, že vam chybí, nejspíše protože používáte Windows edici N. Prosíme nejdříve je nainstalujte, až po té pusťte Roblox.</value>
@@ -461,7 +461,7 @@ Windows Vás dále požádá o potvrzení odstranění certifikátu. Klikněte n
     <value>K tomuto serveru se nepodařilo připojit</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Přihlaste se v Nastavení &gt; Server Matchmaker, aby Voidstrap mohl zjistit, kde se jednotlivé servery nachází</value>
+    <value>Přihlaste se v Nastavení &gt; Server Matchmaker, aby Featherstrap mohl zjistit, kde se jednotlivé servery nachází</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Vaši polohu se nepodařilo zjistit, takže servery nelze seřadit podle pingu</value>
@@ -530,22 +530,22 @@ Windows Vás dále požádá o potvrzení odstranění certifikátu. Klikněte n
     <value>Chyba připojení</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap není schopen se připojit k {0}</value>
+    <value>Featherstrap není schopen se připojit k {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Kopírovat log obsah</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Došlo k výjimce při běžení Voidstrapu</value>
+    <value>Došlo k výjimce při běžení Featherstrapu</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Nejprve zkontrolujte [Voidstrap Wiki]({0}), zda byl tento problém již vyřešen opravou.
+    <value>Nejprve zkontrolujte [Featherstrap Wiki]({0}), zda byl tento problém již vyřešen opravou.
 
 Pokud ne, prosím nahlaste tuto výjimku prostřednictvím [GitHub issue]({1}) spolu s kopií log souboru, který byl vytvořen.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap výjimka</value>
+    <value>Featherstrap výjimka</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Vlastní</value>
@@ -560,10 +560,10 @@ Pokud ne, prosím nahlaste tuto výjimku prostřednictvím [GitHub issue]({1}) s
     <value>Falešný Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klasický)</value>
+    <value>Featherstrap (Klasický)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Sklo)</value>
+    <value>Featherstrap (Sklo)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Starší (2008 - 2011)</value>
@@ -638,10 +638,10 @@ Pokud ne, prosím nahlaste tuto výjimku prostřednictvím [GitHub issue]({1}) s
     <value>Světlý</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap byl aktualizován na novou verzi</value>
+    <value>Featherstrap byl aktualizován na novou verzi</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Spuštěná verze Voidstrapu se liší od verze, kterou máte právě nainstalovanou.
+    <value>Spuštěná verze Featherstrapu se liší od verze, kterou máte právě nainstalovanou.
 Chcete nainstalovanou verzi aktualizovat?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -697,7 +697,7 @@ Chcete nainstalovanou verzi aktualizovat?</value>
     <value>Prosíme poznamenejte si, že všechny vaše změny se aplikují ihned až zavřete všechny otevřené instance Roblox.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap již běží</value>
+    <value>Featherstrap již běží</value>
   </data>
   <data name="Menu.Appearance.Customisation.Description" xml:space="preserve">
     <value>Konfigurovat jiné různé nastavení.</value>
@@ -715,7 +715,7 @@ Chcete nainstalovanou verzi aktualizovat?</value>
     <value>Název</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Konfigurovat vzhled Voidstrapu.</value>
+    <value>Konfigurovat vzhled Featherstrapu.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Globální Téma</value>
@@ -733,10 +733,10 @@ Chcete nainstalovanou verzi aktualizovat?</value>
     <value>Vzhled</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap automaticky kontroluje a aktualizuje se když se spouští Roblox.</value>
+    <value>Featherstrap automaticky kontroluje a aktualizuje se když se spouští Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Automaticky aktualizovat Voidstrap</value>
+    <value>Automaticky aktualizovat Featherstrap</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Prevence proti uzavření vaší existující hry při omylnému spuštění další.</value>
@@ -745,7 +745,7 @@ Chcete nainstalovanou verzi aktualizovat?</value>
     <value>Zeptat se k potvrzení při spouštění další instance Roblox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Konfigurovat co by měl Voidstrap udělat při spuštění Robloxu.</value>
+    <value>Konfigurovat co by měl Featherstrap udělat při spuštění Robloxu.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox se přeinstaluje při dalším spuštení.</value>
@@ -824,10 +824,10 @@ NEPOUŽÍVEJTE tohle aby jste importovali velké "Fast flags" listy udělané os
     <value>Ikonové soubory</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap zde nelze nainstalovat. Zvolte prosím jiné umístění nebo se uchylte k použití výchozího umístění kliknutím na tlačítko reset.</value>
+    <value>Featherstrap zde nelze nainstalovat. Zvolte prosím jiné umístění nebo se uchylte k použití výchozího umístění kliknutím na tlačítko reset.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Složka do které jste se rozhodli nainstalovat Voidstrap již existuje a NENÍ prázdná. Je důrazně doporučeno aby byl Voidstrap nainstalován do své vlastní nezávislé složky.
+    <value>Složka do které jste se rozhodli nainstalovat Featherstrap již existuje a NENÍ prázdná. Je důrazně doporučeno aby byl Featherstrap nainstalován do své vlastní nezávislé složky.
 
 Je navrhováno změnit umístění do následujícího umístění:
 {0}
@@ -840,7 +840,7 @@ Při výběru 'Ne' bude toto varování ignorováno a bude pokračovat v instala
     <value>Musíš si nastavit lokaci pro instalaci</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap nemá přístup k zápisu do umístění instalace kterou jste vybrali. Vyberte prosím jiné umístění.</value>
+    <value>Featherstrap nemá přístup k zápisu do umístění instalace kterou jste vybrali. Vyberte prosím jiné umístění.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Trackování aktivity</value>
@@ -891,7 +891,7 @@ Při výběru 'Ne' bude toto varování ignorováno a bude pokračovat v instala
     <value>Nevypínejte na desktopovou aplikaci</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Povoluje Voidstrap, aby detektoval, jaké hry na Robloxu hraješ. Určité funkce mohou vyžadovat toto.</value>
+    <value>Povoluje Featherstrap, aby detektoval, jaké hry na Robloxu hraješ. Určité funkce mohou vyžadovat toto.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Povolit trackování aktivity</value>
@@ -973,7 +973,7 @@ Při výběru 'Ne' bude toto varování ignorováno a bude pokračovat v instala
     <value>Nastavení bylo uloženo!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Nastavení Voidstrapu</value>
+    <value>Nastavení Featherstrapu</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Použít preferovaný jazyk</value>
@@ -998,7 +998,7 @@ Některé texty nemusí být přeloženy do zvoleného jazyka.</value>
     <value>Jazyk automatického překladu</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Přeložte celé rozhraní Voidstrap do libovolného jazyka. Nejdříve se použijí vestavěné překlady a zbývající text se překládá průběžně.</value>
+    <value>Přeložte celé rozhraní Featherstrap do libovolného jazyka. Nejdříve se použijí vestavěné překlady a zbývající text se překládá průběžně.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (Verze 4 + Nové Uživatelské rozhrání)</value>
@@ -1007,7 +1007,7 @@ Některé texty nemusí být přeloženy do zvoleného jazyka.</value>
     <value>Vykreslování a Grafika</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Dovolit Voidstrap spravovat Fast Flags</value>
+    <value>Dovolit Featherstrap spravovat Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Vypnutí tohoto nastavení zakáže použití vlastní konfigurace v Robloxu.</value>
@@ -1038,7 +1038,7 @@ Některé texty nemusí být přeloženy do zvoleného jazyka.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Žádný log soubor nebude zapsán pro toto spuštění, protože Voidstrap nemůže zapisovat do složky v '{0}'</value>
+    <value>Žádný log soubor nebude zapsán pro toto spuštění, protože Featherstrap nemůže zapisovat do složky v '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Výchozí</value>
@@ -1050,7 +1050,7 @@ Některé texty nemusí být přeloženy do zvoleného jazyka.</value>
     <value>Dle nastavení systému</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Instalátor Voidstrapu</value>
+    <value>Instalátor Featherstrapu</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Vítejte</value>
@@ -1069,9 +1069,9 @@ Některé texty nemusí být přeloženy do zvoleného jazyka.</value>
     <value>Další</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Děkujeme, že jste si stáhli Voidstrap.
+    <value>Děkujeme, že jste si stáhli Featherstrap.
 
-Instalace bude rychlá a jednoduchá a po ní si můžete upravit libovolné nastavení Voidstrapu.</value>
+Instalace bude rychlá a jednoduchá a po ní si můžete upravit libovolné nastavení Featherstrapu.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1093,19 +1093,19 @@ Instalace bude rychlá a jednoduchá a po ní si můžete upravit libovolné nas
     <value>Ikona v Start menu</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Voidstrap byl úspěšně nainstalován.
+    <value>Featherstrap byl úspěšně nainstalován.
 
-Roblox ještě nebyl nainstalován, k čemuž dojde při prvním spuštění Voidstrapu. Než to uděláte, možná budete chtít nejdříve nakonfigurovat Voidstrap.
+Roblox ještě nebyl nainstalován, k čemuž dojde při prvním spuštění Featherstrapu. Než to uděláte, možná budete chtít nejdříve nakonfigurovat Featherstrap.
 
-Nepoužívejte také zkratku "Roblox Player" pro spuštění Robloxu, protože Voidstrap nebude spuštěn s Robloxem. Pokud se nespustí Voidstrap při spuštění z webové stránky, jednoduše spusťte Voidstrap jednou z plochy, abyste to opravili.
+Nepoužívejte také zkratku "Roblox Player" pro spuštění Robloxu, protože Featherstrap nebude spuštěn s Robloxem. Pokud se nespustí Featherstrap při spuštění z webové stránky, jednoduše spusťte Featherstrap jednou z plochy, abyste to opravili.
 
 Co chcete udělat?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Nakonfigurovat nastavení Voidstrapu</value>
+    <value>Nakonfigurovat nastavení Featherstrapu</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
-    <value>Pohrajte si se všemi funkcemi Voidstrapu</value>
+    <value>Pohrajte si se všemi funkcemi Featherstrapu</value>
   </data>
   <data name="Installer.Completion.Launch.Title" xml:space="preserve">
     <value>Instalovat a spustit Roblox</value>
@@ -1114,10 +1114,10 @@ Co chcete udělat?</value>
     <value>Hodí vás do desktopové aplikace Robloxu po dokončení</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Odinstalovat Voidstrap</value>
+    <value>Odinstalovat Featherstrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Odinstalováním Voidstrapu ho odeberete ze systému a obnovíte výchozí spouštěč Roblox, pokud je stále nainstalovaný.
+    <value>Odinstalováním Featherstrapu ho odeberete ze systému a obnovíte výchozí spouštěč Roblox, pokud je stále nainstalovaný.
 
 Vše, co je zamčené nebo používané, se automaticky vyčistí, jakmile se uvolní.</value>
   </data>
@@ -1125,7 +1125,7 @@ Vše, co je zamčené nebo používané, se automaticky vyčistí, jakmile se uv
     <value>Uložit moje nastavení a módy</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Zůstanou uchovány na instalačním místě Voidstrapu, a budou automaticky obnoveny při přeinstalaci.</value>
+    <value>Zůstanou uchovány na instalačním místě Featherstrapu, a budou automaticky obnoveny při přeinstalaci.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Odinstalovat</value>
@@ -1134,16 +1134,16 @@ Vše, co je zamčené nebo používané, se automaticky vyčistí, jakmile se uv
     <value>Spustit Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap nebyl schopen vytvořit zkratky na ploše a v menu Start. Zkuste je vytvořit později v nastavení.</value>
+    <value>Featherstrap nebyl schopen vytvořit zkratky na ploše a v menu Start. Zkuste je vytvořit později v nastavení.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Nejprve zkontrolujte [Voidstrapovou Wiki]({0}), jestli náhodou váš problém nebyl již vyřešen.
+    <value>Nejprve zkontrolujte [Featherstrapovou Wiki]({0}), jestli náhodou váš problém nebyl již vyřešen.
 
-Pokud ne, pak prosím nahlaste tento error správcům tohoto forku. NENAHLAŠUJTE tuto chybu do GitHub repozitáře Voidstrapu, protože toto je neoficiální build.</value>
+Pokud ne, pak prosím nahlaste tento error správcům tohoto forku. NENAHLAŠUJTE tuto chybu do GitHub repozitáře Featherstrapu, protože toto je neoficiální build.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Nakonfigurujte, jak může být Voidstrap snadno spuštěn.</value>
+    <value>Nakonfigurujte, jak může být Featherstrap snadno spuštěn.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Obecný</value>
@@ -1183,7 +1183,7 @@ Pokud ne, pak prosím nahlaste tento error správcům tohoto forku. NENAHLAŠUJT
     <value>Překladatelé</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Verze Voidstrapu, kterou jste spustili, je starší než ta, kterou máte právě nainstalovanou.
+    <value>Verze Featherstrapu, kterou jste spustili, je starší než ta, kterou máte právě nainstalovanou.
 Mohou nastat problémy a vaše nastavení mohou být změněny. Doporučuje se přeinstalovat.
 Opravdu chcete pokračovat?</value>
   </data>
@@ -1212,9 +1212,9 @@ Opravdu chcete pokračovat?</value>
     <value>Zkuste to prosím později.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap byl nainstalován na toto místo a je stále přítomen, ale instalátor nemůže přepsat starý.exe soubor. 
+    <value>Featherstrap byl nainstalován na toto místo a je stále přítomen, ale instalátor nemůže přepsat starý.exe soubor. 
 
-Prosím manuálně smažte Voidstrap.exe z instalačního místa nebo zkuste restartovat systém a poté zkuste instalaci znovu.</value>
+Prosím manuálně smažte Featherstrap.exe z instalačního místa nebo zkuste restartovat systém a poté zkuste instalaci znovu.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Není k dispozici</value>
@@ -1229,7 +1229,7 @@ Prosím manuálně smažte Voidstrap.exe z instalačního místa nebo zkuste res
     <value>Konfigurace parametrů aplikace, jako je škálování DPI a [optimizace pro rozlišení celé obrazovky]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox již nebyl nainstalován. Před použitím této možnosti spusťte Voidstrap alespoň jednou.</value>
+    <value>Roblox již nebyl nainstalován. Před použitím této možnosti spusťte Featherstrap alespoň jednou.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Opravdu chcete zrušit instalaci?</value>
@@ -1247,10 +1247,10 @@ Prosím manuálně smažte Voidstrap.exe z instalačního místa nebo zkuste res
     <value>Extrahovat ikony Robloxu do složky</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Umožňuje používat rozsah Roblox ikon Voidstrapu pro zástupce. [Podívej se jak na to.]({0})</value>
+    <value>Umožňuje používat rozsah Roblox ikon Featherstrapu pro zástupce. [Podívej se jak na to.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap není schopen zapisovat do registru Windows. Antivirus pravděpodobně zasahuje a způsobuje problémy. Prosím zkontrolujte, zda nemáte nic, co by omezilo funkci Voidstrapu.</value>
+    <value>Featherstrap není schopen zapisovat do registru Windows. Antivirus pravděpodobně zasahuje a způsobuje problémy. Prosím zkontrolujte, zda nemáte nic, co by omezilo funkci Featherstrapu.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Obnovit vše na výchozí</value>
@@ -1304,10 +1304,10 @@ Chcete zapnout testovací režim?</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Exportovat</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Změňte nastavení nasazení a instalace pro Roblox a Voidstrap.</value>
+    <value>Změňte nastavení nasazení a instalace pro Roblox a Featherstrap.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Verze</value>
@@ -1349,7 +1349,7 @@ Chcete zapnout testovací režim?</value>
     <value>Zpráva</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Děkujeme, že používáte Bloxshade s Voidstrap</value>
+    <value>Děkujeme, že používáte Bloxshade s Featherstrap</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Podpora Bloxshade byla zapnuta</value>
@@ -1367,16 +1367,16 @@ Chcete zapnout testovací režim?</value>
     <value>Kopírovat text</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Hardwarová akcelerace bude vypnuta při příštím spuštění Voidstrap.</value>
+    <value>Hardwarová akcelerace bude vypnuta při příštím spuštění Featherstrap.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Hardwarová akcelerace bude znovu zapnuta při příštím spuštění Voidstrap.</value>
+    <value>Hardwarová akcelerace bude znovu zapnuta při příštím spuštění Featherstrap.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Nejnovější aktualizace a oznámení</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Nastavte linuxová prostředí, se kterými Voidstrap spouští Roblox. Sober spouští přehrávač, Vinegar spouští Studio. Voidstrap mění pouze možnosti, které výslovně přepíšete.</value>
+    <value>Nastavte linuxová prostředí, se kterými Featherstrap spouští Roblox. Sober spouští přehrávač, Vinegar spouští Studio. Featherstrap mění pouze možnosti, které výslovně přepíšete.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Použít výchozí hodnotu Sober</value>
@@ -1502,7 +1502,7 @@ Chcete zapnout testovací režim?</value>
     <value>Ostré písmo</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Po restartu Voidstrap použije ostřejší vykreslování textu.</value>
+    <value>Po restartu Featherstrap použije ostřejší vykreslování textu.</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Vlastní pozadí</value>
@@ -1529,7 +1529,7 @@ Chcete zapnout testovací režim?</value>
     <value>Pozadí okna</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Vyberte materiál zobrazený za okny Voidstrap.</value>
+    <value>Vyberte materiál zobrazený za okny Featherstrap.</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Přiblížení stránky</value>
@@ -1545,7 +1545,7 @@ Chcete zapnout testovací režim?</value>
 
 První přihlášení do Roblox VNG převede váš účet do VNG. Roblox uvádí, že tento účet poté už nebudete moci používat v globální aplikaci Roblox.
 
-Považujte tento převod účtu za trvalý. Voidstrap ho nemůže vrátit. Odinstalování VNG ani vypnutí této možnosti globální přístup k účtu neobnoví. Budou platit omezení účtu a regionální omezení VNG.
+Považujte tento převod účtu za trvalý. Featherstrap ho nemůže vrátit. Odinstalování VNG ani vypnutí této možnosti globální přístup k účtu neobnoví. Budou platit omezení účtu a regionální omezení VNG.
 
 Samotné stažení souborů účet nepřevede. Přihlášení nebo spuštění s existujícím účtem může tento účet vystavit převodu.
 
@@ -1555,7 +1555,7 @@ Pokračujte, jen pokud souhlasíte se ztrátou přístupu ke globální aplikaci
     <value>Jste si jisti?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Poslední varování: přihlášení do Roblox VNG může trvale převést váš účet a odebrat přístup ke globální aplikaci Roblox. Voidstrap to nemůže vrátit.
+    <value>Poslední varování: přihlášení do Roblox VNG může trvale převést váš účet a odebrat přístup ke globální aplikaci Roblox. Featherstrap to nemůže vrátit.
 
 Přesně opište frázi zobrazenou níže, abyste tato omezení přijali a pokračovali.</value>
   </data>
@@ -1737,7 +1737,7 @@ Přesně opište frázi zobrazenou níže, abyste tato omezení přijali a pokra
     <value>Zaměřovač je nastaven, ale v tomto procesu nebylo nalezeno okno zaměřovače ani aktivní zaměřovač kompozitoru.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Statistiky jsou nastaveny, ale v tomto procesu nebylo nalezeno okno statistik. To neprokazuje selhání vytvoření ani nevylučuje jiný proces Voidstrap.</value>
+    <value>Statistiky jsou nastaveny, ale v tomto procesu nebylo nalezeno okno statistik. To neprokazuje selhání vytvoření ani nevylučuje jiný proces Featherstrap.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Klient bez okrajů pokrývá svůj monitor</value>
@@ -1782,7 +1782,7 @@ Přesně opište frázi zobrazenou níže, abyste tato omezení přijali a pokra
     <value>Vzorek z {0:HH:mm:ss.fff zzz}, obnovuje se každou sekundu a při změnách oken</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Tyto údaje popisují tento proces Voidstrap. Okna jiného procesu nemusí být uvedena.</value>
+    <value>Tyto údaje popisují tento proces Featherstrap. Okna jiného procesu nemusí být uvedena.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Překryv statistik</value>
@@ -2198,7 +2198,7 @@ Přesně opište frázi zobrazenou níže, abyste tato omezení přijali a pokra
     <value>Tento soukromý server není v seznamu serverů, který váš účet vidí, takže počet hráčů nelze přečíst.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox sdílí počet hráčů soukromých serverů pouze s přihlášeným účtem. Přihlaste se do Robloxu ve Voidstrapu, abyste ho viděli.</value>
+    <value>Roblox sdílí počet hráčů soukromých serverů pouze s přihlášeným účtem. Přihlaste se do Robloxu ve Featherstrapu, abyste ho viděli.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox nezobrazuje rezervované servery používané pro teleporty a party, takže jejich počet hráčů nelze přečíst.</value>
@@ -2270,7 +2270,7 @@ Přesně opište frázi zobrazenou níže, abyste tato omezení přijali a pokra
     <value>Název profilu</value>
   </data>
   <data name="SettingsProfiles.NameHint" xml:space="preserve">
-    <value>Příklad: VoidstrapProfile</value>
+    <value>Příklad: FeatherstrapProfile</value>
   </data>
   <data name="SettingsProfiles.Save" xml:space="preserve">
     <value>Uložit profil</value>
@@ -2306,10 +2306,10 @@ Přesně opište frázi zobrazenou níže, abyste tato omezení přijali a pokra
     <value>Uloženo "{0}"</value>
   </data>
   <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve">
-    <value>Použít "{0}"? Tím se nahradí vaše aktuální nastavení Voidstrap a FastFlags a nastavení Voidstrap se znovu otevře.</value>
+    <value>Použít "{0}"? Tím se nahradí vaše aktuální nastavení Featherstrap a FastFlags a nastavení Featherstrap se znovu otevře.</value>
   </data>
   <data name="SettingsProfiles.RestartFailed" xml:space="preserve">
-    <value>Profil byl použit. Restartujte Voidstrap, aby se obnovily všechny stránky nastavení.</value>
+    <value>Profil byl použit. Restartujte Featherstrap, aby se obnovily všechny stránky nastavení.</value>
   </data>
   <data name="SettingsProfiles.Restart" xml:space="preserve">
     <value>Restartovat nyní</value>
@@ -2402,15 +2402,15 @@ Přesně opište frázi zobrazenou níže, abyste tato omezení přijali a pokra
     <value>Nejnovější verze SwiftTunnel nemá pro tento počítač ověřený instalátor Windows</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Vyberte, kam ukládat data Voidstrap</value>
+    <value>Vyberte, kam ukládat data Featherstrap</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap zde uchovává svá nastavení a mody. Aplikace zůstává na současném místě. Roblox se instaluje zvlášť do složky Aplikace.</value>
+    <value>Featherstrap zde uchovává svá nastavení a mody. Aplikace zůstává na současném místě. Roblox se instaluje zvlášť do složky Aplikace.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap je připraven.
+    <value>Featherstrap je připraven.
 
-Roblox se stáhne při prvním spuštění přes Voidstrap. Před spuštěním můžete upravit nastavení.
+Roblox se stáhne při prvním spuštění přes Featherstrap. Před spuštěním můžete upravit nastavení.
 
 Co chcete udělat?</value>
   </data>
@@ -2418,7 +2418,7 @@ Co chcete udělat?</value>
     <value>Roblox pro macOS</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>Voidstrap stáhne oficiální aplikaci Roblox do složky Aplikace při prvním kliknutí na Spustit a poté ji udržuje aktuální. Samostatná instalace není potřeba.</value>
+    <value>Featherstrap stáhne oficiální aplikaci Roblox do složky Aplikace při prvním kliknutí na Spustit a poté ji udržuje aktuální. Samostatná instalace není potřeba.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>Vybraný mediální soubor nebyl nalezen.</value>
@@ -2466,10 +2466,10 @@ Co chcete udělat?</value>
     <value>Zavřít</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Restartujte Voidstrap, aby se tato změna projevila.</value>
+    <value>Restartujte Featherstrap, aby se tato změna projevila.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap uložil nastavení a spustil Roblox!</value>
+    <value>Featherstrap uložil nastavení a spustil Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Změny byly uloženy.</value>
@@ -2490,7 +2490,7 @@ Co chcete udělat?</value>
     <value>Žádná nová oznámení</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Zde se zobrazují pády, chyby a důležité aktualizace Voidstrap.</value>
+    <value>Zde se zobrazují pády, chyby a důležité aktualizace Featherstrap.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Vpřed</value>
@@ -2504,8 +2504,8 @@ Co chcete udělat?</value>
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Otevřít složku protokolů</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Protokoly Voidstrap</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Protokoly Featherstrap</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Protokoly Roblox</value>
@@ -2516,11 +2516,11 @@ Co chcete udělat?</value>
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Podpora</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Podpořit Voidstrap</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Podpořit Featherstrap</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Restartovat Voidstrap</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Restartovat Featherstrap</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Základní tutoriál</value>
@@ -2532,7 +2532,7 @@ Co chcete udělat?</value>
     <value>Domov ukazuje doporučené a doporučené hry Roblox. Chcete-li hru spustit, vyberte možnost Hrát ve hře.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Pomocí postranního panelu můžete přepínat mezi stránkami hlavních nastavení. Nasazení řídí, jak se Roblox spouští, a vzhled mění vzhled Voidstrapu.</value>
+    <value>Pomocí postranního panelu můžete přepínat mezi stránkami hlavních nastavení. Nasazení řídí, jak se Roblox spouští, a vzhled mění vzhled Featherstrapu.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Pomocí tohoto tlačítka můžete postranní panel sbalit na ikony nebo jej rozbalit a zobrazit názvy stránek.</value>
@@ -2541,7 +2541,7 @@ Co chcete udělat?</value>
     <value>Knihovna seskupuje vaše uložené a nedávno hrané hry Roblox. Otevřete ji z nabídky Stránky v horní liště.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods vám umožní procházet komunitní mody. Pro návrat sem použijte nabídku Stránky v horní liště.</value>
+    <value>Featherstrap Mods vám umožní procházet komunitní mody. Pro návrat sem použijte nabídku Stránky v horní liště.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>V části „Modifikace“ zvolte „Přizpůsobit“ a poté otevřete „Překryvy“, kde můžete tyto prvky upravit. Panel relace, pozadí domovské stránky, barvy obrazovky a nástroje ve hře.</value>
@@ -2646,7 +2646,7 @@ Co chcete udělat?</value>
     <value>Obrázek na pozadí</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Importujte obrázek, video nebo GIF jako pozadí Voidstrap.</value>
+    <value>Importujte obrázek, video nebo GIF jako pozadí Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Nastaví se při importu podle osvětlení obrázku. Později ji můžete změnit.</value>
@@ -2658,7 +2658,7 @@ Co chcete udělat?</value>
     <value>Zobrazit pozadí všude</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Použije pozadí za každým oknem Voidstrap, nejen za hlavním.</value>
+    <value>Použije pozadí za každým oknem Featherstrap, nejen za hlavním.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Sníh</value>
@@ -2676,7 +2676,7 @@ Co chcete udělat?</value>
     <value>Rohy oken</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Jak zaoblené jsou rohy každého okna Voidstrap.</value>
+    <value>Jak zaoblené jsou rohy každého okna Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Zaoblení rohů</value>
@@ -2700,13 +2700,13 @@ Co chcete udělat?</value>
     <value>Pozadí oken</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Vyberte materiál za okny Voidstrap.</value>
+    <value>Vyberte materiál za okny Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Písmo aplikace</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Změňte písmo používané v celém Voidstrap.</value>
+    <value>Změňte písmo používané v celém Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Vybrat písmo...</value>
@@ -2948,8 +2948,8 @@ Co chcete udělat?</value>
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Správce skyboxů</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Vyberte skybox jednou. Voidstrap ho stáhne a bezpečně použije při spuštění Robloxu.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Vyberte skybox jednou. Featherstrap ho stáhne a bezpečně použije při spuštění Robloxu.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Vlastní skybox</value>
@@ -3471,7 +3471,7 @@ Co chcete udělat?</value>
     <value>NVIDIA FFlags jsou jen pro pokročilé uživatele</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Tato nastavení mění profil ovladače NVIDIA, se kterým Roblox běží. Špatná hodnota může snížit FPS, přidat zpoždění vstupu, záseky, grafické chyby nebo pády, a dokonce zabránit spuštění Robloxu. Změny se ukládají do ovladače NVIDIA, takže zůstanou i po zavření nebo odinstalování Voidstrap.</value>
+    <value>Tato nastavení mění profil ovladače NVIDIA, se kterým Roblox běží. Špatná hodnota může snížit FPS, přidat zpoždění vstupu, záseky, grafické chyby nebo pády, a dokonce zabránit spuštění Robloxu. Změny se ukládají do ovladače NVIDIA, takže zůstanou i po zavření nebo odinstalování Featherstrap.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Pro vrácení otevřete pokročilý editor a použijte Reset NIP, který vrátí každé nastavení NVIDIA pro Roblox na výchozí hodnotu ovladače. Jen pokud je zde obnovit nelze, aktualizujte nebo přeinstalujte ovladače NVIDIA a obnovte výchozí hodnoty.</value>
@@ -3503,8 +3503,8 @@ Co chcete udělat?</value>
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Čištění</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap bude odstraňovat stará data kvůli úspoře místa</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>Featherstrap bude odstraňovat stará data kvůli úspoře místa</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Kdy mají být soubory smazány</value>
@@ -3524,11 +3524,11 @@ Co chcete udělat?</value>
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>Staré soubory protokolů budou smazány.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Protokoly Voidstrap</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Protokoly Featherstrap</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Protokoly Voidstrap budou smazány.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Protokoly Featherstrap budou smazány.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Vyčistit mezipaměť Robloxu</value>
@@ -3554,8 +3554,8 @@ Co chcete udělat?</value>
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Omezit prostředky, když Roblox není aktivní</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Featherstrap Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Zapnout</value>
@@ -3566,8 +3566,8 @@ Co chcete udělat?</value>
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Kam se připojit</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Jak Voidstrap vybírá mezi nalezenými servery</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Jak Featherstrap vybírá mezi nalezenými servery</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Zeptat se před změnou serveru</value>
@@ -3584,8 +3584,8 @@ Co chcete udělat?</value>
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Preferované datové centrum</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap vždy nejdříve zkusí toto a jiné použije, jen když v něm není místo</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap vždy nejdříve zkusí toto a jiné použije, jen když v něm není místo</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Datová centra</value>
@@ -3606,7 +3606,7 @@ Co chcete udělat?</value>
     <value>Když se připojíte k příteli, zůstanete na jeho serveru, místo přesunu na bližší</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Vypněte některé, abyste do něj nikdy nebyli umístěni. Pokud vás Roblox umístí do blokovaného centra, Voidstrap vás přesune.</value>
+    <value>Vypněte některé, abyste do něj nikdy nebyli umístěni. Pokud vás Roblox umístí do blokovaného centra, Featherstrap vás přesune.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Hledat podle města, regionu nebo země</value>
@@ -3623,8 +3623,8 @@ Co chcete udělat?</value>
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Vynechané hry</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Přidejte je sem a Voidstrap se připojí normálně a nikdy vás nepřesune.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Přidejte je sem a Featherstrap se připojí normálně a nikdy vás nepřesune.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Vyhledejte hru podle názvu nebo vložte place id</value>
@@ -3632,14 +3632,14 @@ Co chcete udělat?</value>
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Vynechat</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Nikdy nenechat Voidstrap vybírat server pro tuto hru</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Nikdy nenechat Featherstrap vybírat server pro tuto hru</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>ID místa</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Znovu nechat Voidstrap vybírat servery pro tuto hru</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Znovu nechat Featherstrap vybírat servery pro tuto hru</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Pokročilé</value>
@@ -3656,14 +3656,14 @@ Co chcete udělat?</value>
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Limit opětovných připojení</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap přestane zkoušet po tomto počtu opětovných připojení, aby se nikdy nezacyklil.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>Featherstrap přestane zkoušet po tomto počtu opětovných připojení, aby se nikdy nezacyklil.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Připojte se k API</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Který koncový bod připojení Roblox se Voidstrap ptá na umístění serverů. Měňte jen tehdy, když připojování přestane fungovat.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Který koncový bod připojení Roblox se Featherstrap ptá na umístění serverů. Měňte jen tehdy, když připojování přestane fungovat.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Režim celé obrazovky</value>
@@ -3807,10 +3807,10 @@ Co chcete udělat?</value>
     <value>Skupiny oddělujte čárkami a klávesy mezerami.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>V Linuxu Snap Tap převezme klávesnici jen tehdy, když je Sober aktivní, a vrátí ji po přepnutí jinam. Sober se při zapnutém Snap Tap spouští na X11, aby Voidstrap poznal, kdy je aktivní.</value>
+    <value>V Linuxu Snap Tap převezme klávesnici jen tehdy, když je Sober aktivní, a vrátí ji po přepnutí jinam. Sober se při zapnutém Snap Tap spouští na X11, aby Featherstrap poznal, kdy je aktivní.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>V macOS povolte pro Voidstrap přístup Zpřístupnění. Snap Tap sleduje rozložení klávesnice, mění spárované klávesy jen tehdy, když je Roblox aktivní, a obnoví běžný vstup po přepnutí nebo vypnutí.</value>
+    <value>V macOS povolte pro Featherstrap přístup Zpřístupnění. Snap Tap sleduje rozložení klávesnice, mění spárované klávesy jen tehdy, když je Roblox aktivní, a obnoví běžný vstup po přepnutí nebo vypnutí.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Spouštění a oznamovací oblast</value>
@@ -3869,8 +3869,8 @@ Co chcete udělat?</value>
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Umístění instalace</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Přesune umístění instalace Voidstrap. Aplikace se po dokončení automaticky restartuje.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Přesune umístění instalace Featherstrap. Aplikace se po dokončení automaticky restartuje.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Procházet...</value>
@@ -3881,11 +3881,11 @@ Co chcete udělat?</value>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Aktualizuje na testovací sestavení hned po jejich vydání. Jsou méně otestovaná než běžná vydání a mohou selhávat, proto nechte vypnuté, pokud nechcete rané verze.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Spouštět Roblox bez Voidstrap</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Spouštět Roblox bez Featherstrap</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Připojení ke hře z prohlížeče otevře Roblox přímo a při spuštění z Voidstrap se zavře, jakmile Roblox naběhne. Překryvy a všechny ostatní funkce Voidstrap ve hře přestanou fungovat.</value>
+    <value>Připojení ke hře z prohlížeče otevře Roblox přímo a při spuštění z Featherstrap se zavře, jakmile Roblox naběhne. Překryvy a všechny ostatní funkce Featherstrap ve hře přestanou fungovat.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Identifikovat</value>
@@ -3911,14 +3911,14 @@ Co chcete udělat?</value>
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Hardwarová akcelerace</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Používá GPU k vykreslování Voidstrap. Vypněte kvůli kompatibilitě nebo nižšímu využití videopaměti.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Používá GPU k vykreslování Featherstrap. Vypněte kvůli kompatibilitě nebo nižšímu využití videopaměti.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Zobrazuje Discord RPC od Voidstrap.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Zobrazuje Discord RPC od Featherstrap.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Obnovit tovární nastavení</value>
@@ -4001,8 +4001,8 @@ Co chcete udělat?</value>
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Vykreslovací backend</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Vybere grafický backend, kterým se Voidstrap vykresluje. Automaticky vybere nejrychlejší, který váš systém podporuje. Změna se projeví při příštím spuštění Voidstrap.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Vybere grafický backend, kterým se Featherstrap vykresluje. Automaticky vybere nejrychlejší, který váš systém podporuje. Změna se projeví při příštím spuštění Featherstrap.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Překryv</value>
@@ -4025,8 +4025,8 @@ Co chcete udělat?</value>
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Testovací oznámení</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Takto vypadají oznámení Voidstrap.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Takto vypadají oznámení Featherstrap.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Odeslat testovací oznámení</value>
@@ -4094,8 +4094,8 @@ Co chcete udělat?</value>
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Rychlost odchodu</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Záhlaví Voidstrap</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Záhlaví Featherstrap</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Odznaky a připomínka zkratky se řídí volbou Server</value>
@@ -4529,8 +4529,8 @@ Co chcete udělat?</value>
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Hledat karty</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Relace Voidstrap</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Relace Featherstrap</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Přátelé na tomto serveru</value>
@@ -4691,8 +4691,8 @@ Co chcete udělat?</value>
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Otevřít v jiném editoru</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Uložení tam hned aktualizuje Voidstrap.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Uložení tam hned aktualizuje Featherstrap.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Možnosti hledání</value>
@@ -4775,8 +4775,8 @@ Co chcete udělat?</value>
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Relace Studia</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Použít FastFlags Voidstrap</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Použít FastFlags Featherstrap</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Zapíše FastFlags z editoru do konfigurace Studia ve Vinegaru.</value>
@@ -4860,7 +4860,7 @@ Co chcete udělat?</value>
     <value>Přidat tuto hru do knihovny</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Vaše knihovna je prázdná. Zahrajte si hru přes Voidstrap nebo ji přidejte pomocí PlaceId z postranního panelu.</value>
+    <value>Vaše knihovna je prázdná. Zahrajte si hru přes Featherstrap nebo ji přidejte pomocí PlaceId z postranního panelu.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Události</value>
@@ -5069,14 +5069,14 @@ Co chcete udělat?</value>
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Ovládá intenzitu vyhlazování snímků NVIDIA SILK.</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Procházejte a spravujte rozšíření pro Voidstrap a jeho komunitu.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Procházejte a spravujte rozšíření pro Featherstrap a jeho komunitu.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Hledat rozšíření</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Prostředky Voidstrap</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Prostředky Featherstrap</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Zpět na rozšíření</value>
@@ -5222,8 +5222,8 @@ Co chcete udělat?</value>
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, otevřít v Rozšířeních</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Plugin Studia od Voidstrap, otevřít v Rozšířeních</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Plugin Studia od Featherstrap, otevřít v Rozšířeních</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Změnit umístění instalace</value>
@@ -5237,8 +5237,8 @@ Co chcete udělat?</value>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Hlavní přispěvatelé</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Lidé, díky kterým Voidstrap vznikl.</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Lidé, díky kterým Featherstrap vznikl.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Miluj všechny s cílem.</value>
@@ -5265,7 +5265,7 @@ Co chcete udělat?</value>
     <value>Tento software obsahuje zdrojový kód poskytnutý společností NVIDIA Corporation. Generování snímků používá knihovnu FRUC z NVIDIA Optical Flow SDK na podporovaných GPU NVIDIA.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Možnost klasické horní lišty znovu vytváří dva komunitní mody. Grafika a chování horní lišty a herní nabídky z let 2014 až 2015 pocházejí z "2014 2015 Topbar and Menu (Improvised GUI)" od HockuTM. Skrytí moderní lišty používá "NoGuiRBX, Hide TopBar!" od Einshine. Oba se používají s poděkováním podle podmínek Creative Commons BY NC ND 4.0, jejich soubory se stahují přímo z GameBanana místo přibalení a žádný z autorů není s Voidstrapem spojen.</value>
+    <value>Možnost klasické horní lišty znovu vytváří dva komunitní mody. Grafika a chování horní lišty a herní nabídky z let 2014 až 2015 pocházejí z "2014 2015 Topbar and Menu (Improvised GUI)" od HockuTM. Skrytí moderní lišty používá "NoGuiRBX, Hide TopBar!" od Einshine. Oba se používají s poděkováním podle podmínek Creative Commons BY NC ND 4.0, jejich soubory se stahují přímo z GameBanana místo přibalení a žádný z autorů není s Featherstrapem spojen.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>Horní lišta a nabídka z let 2014 2015 od HockuTM</value>
@@ -5274,7 +5274,7 @@ Co chcete udělat?</value>
     <value>Komunitní mody</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Komunitní mody zobrazují příspěvky pro Roblox z GameBanana a Kliko's Mods, spravované TheKliko pro modloader od Kliko. Voidstrap není s žádným z nich spojen ani jimi podporován. Všechny mody, obrázky a popisy patří jejich autorům, kteří jsou uvedeni u každé položky. Voidstrap jen čte jejich veřejná data a nikdy nic nenahrává vaším jménem.</value>
+    <value>Komunitní mody zobrazují příspěvky pro Roblox z GameBanana a Kliko's Mods, spravované TheKliko pro modloader od Kliko. Featherstrap není s žádným z nich spojen ani jimi podporován. Všechny mody, obrázky a popisy patří jejich autorům, kteří jsou uvedeni u každé položky. Featherstrap jen čte jejich veřejná data a nikdy nic nenahrává vaším jménem.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5283,7 +5283,7 @@ Co chcete udělat?</value>
     <value>Generátor modů</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Generátor modů pro Voidstrap, vytvořil Meddsam a SquireDot.</value>
+    <value>Generátor modů pro Featherstrap, vytvořil Meddsam a SquireDot.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Nevidíte překryvy?</value>
@@ -5465,8 +5465,8 @@ Co chcete udělat?</value>
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Zatím žádné zprávy</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Zde se zobrazí nové aktualizace a oznámení Voidstrap</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Zde se zobrazí nové aktualizace a oznámení Featherstrap</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Dříve</value>
@@ -5655,7 +5655,7 @@ Co chcete udělat?</value>
     <value>Načítání upozornění</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Děkujeme všem, kdo pomáhají udržet Voidstrap v chodu.</value>
+    <value>Děkujeme všem, kdo pomáhají udržet Featherstrap v chodu.</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Zvláštní lidé</value>
@@ -5705,8 +5705,8 @@ Co chcete udělat?</value>
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Integrace s plochou Linuxu</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap bude přidán do nabídky aplikací a zaregistrován pro odkazy Roblox. Můžete také vytvořit spouštěč na ploše.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap bude přidán do nabídky aplikací a zaregistrován pro odkazy Roblox. Můžete také vytvořit spouštěč na ploše.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Vytvořit spouštěč na ploše</value>
@@ -5897,7 +5897,7 @@ Zkusit odebrání znovu?</value>
     <value>Čeká se na dokončení modu, který se už vytváří</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Pozadí domovské stránky potřebuje v macOS přístup k nahrávání obrazovky, aby vidělo domovskou obrazovku Roblox. Povolte Voidstrap v Nastavení systému, Soukromí a zabezpečení, Nahrávání obrazovky, a poté Voidstrap restartujte. Pouze čte okno Roblox a nic nenahrává ani neukládá.</value>
+    <value>Pozadí domovské stránky potřebuje v macOS přístup k nahrávání obrazovky, aby vidělo domovskou obrazovku Roblox. Povolte Featherstrap v Nastavení systému, Soukromí a zabezpečení, Nahrávání obrazovky, a poté Featherstrap restartujte. Pouze čte okno Roblox a nic nenahrává ani neukládá.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Stránky módů</value>
@@ -5954,7 +5954,7 @@ Chyba: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Zástupce se nepodařilo vytvořit.
 
-Voidstrap nemohl zapisovat do složky plochy.</value>
+Featherstrap nemohl zapisovat do složky plochy.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Zástupce byl vytvořen:
@@ -6571,8 +6571,8 @@ Chyba: {0}</value>
   <data name="Enums.Theme.UltraGray" xml:space="preserve">
     <value>UltraGray</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
+    <value>Featherstrap</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -6836,7 +6836,7 @@ Chyba: {0}</value>
     <value>Rosemary {0} je nainstalován</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Zatím není nainstalován, Voidstrap nainstaluje Rosemary při spuštění</value>
+    <value>Zatím není nainstalován, Featherstrap nainstaluje Rosemary při spuštění</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>Roblox pro macOS {0} je připraven</value>
@@ -6926,7 +6926,7 @@ Chyba: {0}</value>
     <value>Zobrazit oblíbené z Roblox v knihovně</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Přidá hry, které máte v Roblox označené jako oblíbené, do vaší knihovny Voidstrap.</value>
+    <value>Přidá hry, které máte v Roblox označené jako oblíbené, do vaší knihovny Featherstrap.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Upozornění na aktualizace oblíbených her</value>
@@ -6964,7 +6964,7 @@ Pošlete tento soubor tomu, kdo vám pomáhá. Osobní údaje, jako je uživatel
     <value>Načítání vašich soukromých serverů</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Přihlaste se do Roblox ve Voidstrap, abyste viděli své soukromé servery.</value>
+    <value>Přihlaste se do Roblox ve Featherstrap, abyste viděli své soukromé servery.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox neposlal vaše soukromé servery. Zkuste to znovu za chvíli.</value>
@@ -7210,7 +7210,7 @@ Pošlete tento soubor tomu, kdo vám pomáhá. Osobní údaje, jako je uživatel
     <value>Přihlášení do Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Přihlaste se nebo vytvořte účet. Voidstrap jej uloží, jakmile budete přihlášeni.</value>
+    <value>Přihlaste se nebo vytvořte účet. Featherstrap jej uloží, jakmile budete přihlášeni.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Přihlásit se</value>
@@ -7357,7 +7357,7 @@ Pošlete tento soubor tomu, kdo vám pomáhá. Osobní údaje, jako je uživatel
     <value>Roblox se nepodařilo zavřít. Zavřete jej sami a zkuste to znovu.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Odebrat {0} z Voidstrap? Váš účet Roblox tím nebude ovlivněn.</value>
+    <value>Odebrat {0} z Featherstrap? Váš účet Roblox tím nebude ovlivněn.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Odhlášeno z Roblox</value>
@@ -7375,7 +7375,7 @@ Pošlete tento soubor tomu, kdo vám pomáhá. Osobní údaje, jako je uživatel
     <value>Žádné</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Přihlaste se nebo se zaregistrujte v okně Roblox. Voidstrap účet uloží, jakmile budete přihlášeni.</value>
+    <value>Přihlaste se nebo se zaregistrujte v okně Roblox. Featherstrap účet uloží, jakmile budete přihlášeni.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Stiskněte klávesu, Esc zruší</value>
@@ -7420,7 +7420,7 @@ Pošlete tento soubor tomu, kdo vám pomáhá. Osobní údaje, jako je uživatel
     <value>Recenze se nyní nepodařilo načíst.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Přihlaste se k Robloxu ve Voidstrapu, abyste mohli hodnotit, recenzovat a publikovat pluginy.</value>
+    <value>Přihlaste se k Robloxu ve Featherstrapu, abyste mohli hodnotit, recenzovat a publikovat pluginy.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Vaše recenze byla zveřejněna.</value>
@@ -7549,7 +7549,7 @@ Pošlete tento soubor tomu, kdo vám pomáhá. Osobní údaje, jako je uživatel
     <value>Umožněte libovolné aplikaci AI s podporou MCP číst a upravovat tento obsah v reálném čase</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Vyberte aplikaci AI, kterou chcete připojit k Voidstrapu</value>
+    <value>Vyberte aplikaci AI, kterou chcete připojit k Featherstrapu</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Připojeno</value>
@@ -7570,10 +7570,10 @@ Pošlete tento soubor tomu, kdo vám pomáhá. Osobní údaje, jako je uživatel
     <value>Připojování...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Připojeno k {0}. Restartujte {0}, aby načetl Voidstrap.</value>
+    <value>Připojeno k {0}. Restartujte {0}, aby načetl Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>K {0} se nepodařilo připojit. Jeho konfigurační soubor může být poškozený, podívejte se do protokolu Voidstrapu.</value>
+    <value>K {0} se nepodařilo připojit. Jeho konfigurační soubor může být poškozený, podívejte se do protokolu Featherstrapu.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Nastavení zkopírováno. Vložte ho do nastavení MCP své aplikace AI.</value>
@@ -7582,7 +7582,7 @@ Pošlete tento soubor tomu, kdo vám pomáhá. Osobní údaje, jako je uživatel
     <value>Kopírování do schránky se nezdařilo, zkuste to znovu.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} používá Voidstrap</value>
+    <value>{0} používá Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Čte: {0}</value>
@@ -7612,7 +7612,7 @@ Pošlete tento soubor tomu, kdo vám pomáhá. Osobní údaje, jako je uživatel
     <value>Vrací poslední změnu</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>aktuální stav Voidstrapu</value>
+    <value>aktuální stav Featherstrapu</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>nastavení</value>
@@ -7633,10 +7633,10 @@ Pošlete tento soubor tomu, kdo vám pomáhá. Osobní údaje, jako je uživatel
     <value>uložené účty</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>problémy Voidstrapu</value>
+    <value>problémy Featherstrapu</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>vzhled Voidstrapu</value>
+    <value>vzhled Featherstrapu</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>protokoly</value>
@@ -7738,345 +7738,345 @@ Pošlete tento soubor tomu, kdo vám pomáhá. Osobní údaje, jako je uživatel
     <value>Nepodařilo se importovat ikonu: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Zapnout mód Voidstrap „{0}“?
+    <value>Zapnout mód Featherstrap „{0}“?
 
 {1}
 
-Módy Voidstrap mohou měnit fungování aplikace Voidstrap i její nastavení. Zapínejte pouze módy, kterým důvěřujete.</value>
+Módy Featherstrap mohou měnit fungování aplikace Featherstrap i její nastavení. Zapínejte pouze módy, kterým důvěřujete.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Módy Voidstrap</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Módy Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Zatím žádný mód Voidstrap neotevřel panel. Vložte módy do složky s módy a načtou se automaticky.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Zatím žádný mód Featherstrap neotevřel panel. Vložte módy do složky s módy a načtou se automaticky.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Otevřít složku s módy</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Znovu načíst módy</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Nainstalované módy</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Nedávné problémy</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Nový mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Vytvořit mod Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Vytvořit mod Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Vyberte šablonu, zadejte název a začněte ihned přizpůsobovat Voidstrap.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Vyberte šablonu, zadejte název a začněte ihned přizpůsobovat Featherstrap.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Výchozí šablona</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Interaktivní panel přehledu</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Vlastní stránka postranního panelu</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Úplné přizpůsobení motivu a rozhraní aplikace</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Správce rozvržení a ikon postranního panelu</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>Ovladač FastFlag a nastavení</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Herní relace a háček spuštění</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Prázdný mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Název složky modu</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>malá písmena a číslice</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Vytvořit a upravit</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Upravit</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Spustit testy</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Smazat mod Voidstrap &quot;{0}&quot; a všechny jeho soubory?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Smazat mod Featherstrap &quot;{0}&quot; a všechny jeho soubory?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Editor modů: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Uložit a znovu načíst</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Nový soubor</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>hooks/helper.ts nebo pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Smazat soubor</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>Uloženo {0}/{1} a mody byly znovu načteny.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Aktivní panely modů</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Načteno</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Vyp.</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Zadejte název modu pomocí malých písmen a číslic.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>Mod s názvem &quot;{0}&quot; již existuje.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Importovat</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Nainstalujte mod ze souboru .vsmod nebo .zip. Soubor můžete také přetáhnout na tuto stránku.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Exportujte tento mod jako soubor .vsmod a sdílejte ho</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Změnit ikonu</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Ikona</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>Vybrat .ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Soubory ikon (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Mody pro Voidstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Mody pro Featherstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Tento soubor není platná ikona .ico.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>{0} nelze importovat:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>Mod s názvem &quot;{0}&quot; je již nainstalován. Chcete ho nahradit importovaným?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>Mod nelze exportovat:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Jeden prázdný panel pro začátek od nuly.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Panel s počítadlem a tlačítky pro rychlou navigaci.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Přidá vlastní stránku do postranního panelu Voidstrap.</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Přidá vlastní stránku do postranního panelu Featherstrap.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Živě přebarví celou aplikaci a změní přiblížení a bannery.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Přejmenuje, skryje a změní ikony položek postranního panelu.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Upravuje FastFlags a nastavení Voidstrap z panelu.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Upravuje FastFlags a nastavení Featherstrap z panelu.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Reaguje na připojení ke hrám v Roblox a spouští místa.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Vytvořit</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Knihovna</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Obnovit</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Otevřít na GitHubu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Načítání knihovny</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>Knihovnu nelze načíst: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Hledání neodpovídají žádné mody.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Instalovat</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Aktualizovat</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Nainstalováno</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Název je obsazen</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Kontaktuje: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Funguje offline</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Nainstalovat &quot;{0}&quot; {1} od @{2}?
 
 {3}
 
-Voidstrap před instalací ověří každý soubor podle knihovny a před zapnutím modu se zeptá.</value>
+Featherstrap před instalací ověří každý soubor podle knihovny a před zapnutím modu se zeptá.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>&quot;{0}&quot; nelze nainstalovat:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Přihlásit se přes GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Odhlásit se</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Chystáte se odhlásit z Voidstrap (@{0}). Opravdu chcete pokračovat?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Chystáte se odhlásit z Featherstrap (@{0}). Opravdu chcete pokračovat?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Přihlaste se přes GitHub, abyste mohli publikovat vlastní mody. Instalace modů účet nevyžaduje.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>Publikování v tomto sestavení zatím není nastaveno. Mody z knihovny můžete stále instalovat.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Přihlášení přes GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Otevřete GitHub, zadejte tento kód a schvalte Voidstrap. Voidstrap žádá pouze o přístup k Vašim veřejným repozitářům, aby za Vás mohl otevírat pull requesty.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Otevřete GitHub, zadejte tento kód a schvalte Featherstrap. Featherstrap žádá pouze o přístup k Vašim veřejným repozitářům, aby za Vás mohl otevírat pull requesty.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Kopírovat kód</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>Otevřít GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Čeká se na Vaše schválení na GitHubu</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>Přihlášení se nezdařilo: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publikovat tento mod do knihovny modů Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Publikovat tento mod do knihovny modů Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>Publikovat {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap nahraje tento mod z Vašeho účtu GitHub @{0} a otevře pull request. Správce ho zkontroluje dříve, než ho kdokoli může nainstalovat, a později ho může aktualizovat jen Váš účet.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap nahraje tento mod z Vašeho účtu GitHub @{0} a otevře pull request. Správce ho zkontroluje dříve, než ho kdokoli může nainstalovat, a později ho může aktualizovat jen Váš účet.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Kontrola modu</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Publikování</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Nový mod, verze {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Aktualizace z {0} na {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Soubory k nahrání ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Před publikováním opravte</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>Kontrolor se podrobně podívá na</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Co se změnilo (volitelné)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Odeslat ke kontrole</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>Váš mod byl odeslán ke kontrole. Můžete ho sledovat v pull requestu.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Otevřít pull request</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>Publikování se nezdařilo: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Doporučeno</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Hledejte, nebo zkuste tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Nejdříve doporučené</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Nejlepší shoda</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>Nejnovější</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Nedávno aktualizované</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Název</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Tyto mody pro Voidstrap byly z knihovny staženy a byly vypnuty:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Tyto mody pro Featherstrap byly z knihovny staženy a byly vypnuty:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Ověřeno</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>Správce osobně zkontroloval přesně tuto verzi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Důvěryhodný autor</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Od autora, kterému správce důvěřuje</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Neověřeno</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Tento mod prošel jen automatickými kontrolami. Nainstalujte ho, jen pokud autorovi důvěřujete.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>&quot;{0}&quot; {1} od @{2} není ověřen.
 
 NEINSTALUJTE ho, pokud @{2} nedůvěřujete. Tento mod prošel jen automatickými kontrolami a nikdo osobně nepotvrdil, že je bezpečný.
@@ -8085,25 +8085,25 @@ NEINSTALUJTE ho, pokud @{2} nedůvěřujete. Tento mod prošel jen automatickým
 
 Přesto nainstalovat?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Zpět do knihovny</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Weby, které kontaktuje</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Zapnout</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Vypnout</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Odinstalovat</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Tento mod chce používat Váš účet Roblox. Voidstrap za něj posílá požadavky do Roblox, takže mod nikdy neuvidí Váš přihlašovací soubor cookie a nemůže ho nikam odeslat. Může jen číst informace, ne nakupovat, obchodovat nebo měnit nastavení. Povolte to jen tehdy, pokud modu důvěřujete.</value>
+    <value>Tento mod chce používat Váš účet Roblox. Featherstrap za něj posílá požadavky do Roblox, takže mod nikdy neuvidí Váš přihlašovací soubor cookie a nemůže ho nikam odeslat. Může jen číst informace, ne nakupovat, obchodovat nebo měnit nastavení. Povolte to jen tehdy, pokud modu důvěřujete.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Používá Váš účet Roblox (jen čtení, nikdy nevidí Vaše přihlášení)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -8114,25 +8114,25 @@ Přesto nainstalovat?</value>
 
 {0}
 
-Prekryvajici se mody mohou zpusobit zvlastni vzhled nebo chovani Robloxu, ale nemohou zpusobit pad Voidstrapu. Vypnete jeden z nich, pokud neco vypada spatne.</value>
+Prekryvajici se mody mohou zpusobit zvlastni vzhled nebo chovani Robloxu, ale nemohou zpusobit pad Featherstrapu. Vypnete jeden z nich, pokud neco vypada spatne.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Nastavení modu</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Vyžaduje opravu</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Vymazat problémy</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Kód modů Voidstrap</value>
+    <value>Kód modů Featherstrap</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Kód modů</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Procházejte a upravujte kód svých modů Voidstrap</value>
+    <value>Procházejte a upravujte kód svých modů Featherstrap</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Soubor</value>
@@ -8222,13 +8222,13 @@ Prekryvajici se mody mohou zpusobit zvlastni vzhled nebo chovani Robloxu, ale ne
     <value>Obrázky|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Tento mod žádá o další oprávnění. Může spouštět svůj kód ve Voidstrap, ukládat soubory do vlastní složky nebo otevírat webová okna.
+    <value>Tento mod žádá o další oprávnění. Může spouštět svůj kód ve Featherstrap, ukládat soubory do vlastní složky nebo otevírat webová okna.
 
-Voidstrap blokuje programy, ostatní složky a Vaše přihlášení k Roblox, ale žádná ochrana není dokonalá. Pokračujte pouze tehdy, pokud autorovi modu plně důvěřujete. Při každé změně modu budete dotázáni znovu.
+Featherstrap blokuje programy, ostatní složky a Vaše přihlášení k Roblox, ale žádná ochrana není dokonalá. Pokračujte pouze tehdy, pokud autorovi modu plně důvěřujete. Při každé změně modu budete dotázáni znovu.
 
 Povolit?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Výkonný mod</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8412,7 +8412,7 @@ Povolit?</value>
     <value>Fronta</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit je alfa rozšíření pro Voidstrap a stále se na něm pracuje.</value>
+    <value>Void Edit je alfa rozšíření pro Featherstrap a stále se na něm pracuje.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Otevírat záznamy ve Void Edit</value>
@@ -8664,7 +8664,7 @@ Povolit?</value>
     <value>Nelíbí se mi</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Pro hlasování se přihlaste ke svému účtu Roblox ve Voidstrapu</value>
+    <value>Pro hlasování se přihlaste ke svému účtu Roblox ve Featherstrapu</value>
   </data>
   <data name="Library.Vote.PlayFirst" xml:space="preserve">
     <value>Před hodnocením si tuto hru zahrajte</value>
@@ -8772,10 +8772,10 @@ Povolit?</value>
     <value>Vyberte nastavení {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Importováno {0} nastavení a {1} FastFlags z {2}. {3} nastavení nemělo odpovídající nastavení ve Voidstrap.</value>
+    <value>Importováno {0} nastavení a {1} FastFlags z {2}. {3} nastavení nemělo odpovídající nastavení ve Featherstrap.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Tato nastavení budou použita při instalaci Voidstrap.</value>
+    <value>Tato nastavení budou použita při instalaci Featherstrap.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Nastavení nelze importovat: {0}</value>
@@ -8804,7 +8804,7 @@ Hráči: {2}</value>
     <value>Další informace</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Sledujte Voidstrap, získejte pomoc a podpořte projekt.</value>
+    <value>Sledujte Featherstrap, získejte pomoc a podpořte projekt.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Přátelé</value>
@@ -8882,7 +8882,7 @@ Hráči: {2}</value>
     <value>Žádní přátelé k zobrazení</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Chcete-li vidět své přátele, přihlaste se do Roblox v Voidstrap</value>
+    <value>Chcete-li vidět své přátele, přihlaste se do Roblox v Featherstrap</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox neodpověděl, zkuste to znovu za chvíli</value>
@@ -9025,22 +9025,22 @@ Hráči: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Nepodařilo se načíst vyrovnávací paměť záznamu</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Váš hlas se nepodařilo ověřit. Hlasy ze sítí VPN, proxy nebo hostingu nejsou přijímány.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Právě je příliš mnoho hlasů, zkuste to znovu za několik minut.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Seznam změn</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Informace o modu</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Důvěryhodnost</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>od {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -9050,7 +9050,7 @@ Hráči: {2}</value>
     <value>Použít ikonu hry při připojování</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Zobrazí v okně spuštění ikonu hry, ke které se připojujete, místo ikony Voidstrap.</value>
+    <value>Zobrazí v okně spuštění ikonu hry, ke které se připojujete, místo ikony Featherstrap.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Skrýt záhlaví v režimu celé obrazovky</value>
@@ -9074,14 +9074,14 @@ Hráči: {2}</value>
     <value>Vaše FastFlags dává Roblox přednost Vulkan, ale Roblox VR funguje pouze s DirectX 11. Přesto spustit ve VR?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap nainstaluje SteamVR až Steam a spustí Roblox ve vaší náhlavní soupravě, ale některé funkce Voidstrap nemohou dosáhnout SteamVR:
+    <value>Featherstrap nainstaluje SteamVR až Steam a spustí Roblox ve vaší náhlavní soupravě, ale některé funkce Featherstrap nemohou dosáhnout SteamVR:
 
 • Překryvné vrstvy, jako je počítadlo FPS, zaměřovací kříž, stisknutí kláves a informace o serveru se uvnitř náhlavní soupravy nezobrazují
 • RiShade a další shadery ve VR neplatí
 • Dvojitý pohyb, Snap Tap a virtuální ovladač nefungují s ovladači VR
 • Ochrana titulního pruhu, úpravy oken a možnosti celé obrazovky ovlivňují pouze zrcadlení plochy
 • Odemknutí FPS se nepoužije, obnovovací kmitočet nastaví vaše sluchátka
-• Nastavení SteamVR, aktualizace a vlastní překryvy spravuje Steam, nikoli Voidstrap
+• Nastavení SteamVR, aktualizace a vlastní překryvy spravuje Steam, nikoli Featherstrap
 
 Nainstalovat SteamVR nyní?</value>
   </data>
@@ -9329,13 +9329,13 @@ Nainstalovat SteamVR nyní?</value>
     <value>Vynucení úrovně kvality FRM může v některých hrách způsobit vizuální problémy. Používejte jej opatrně.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Chování okna Voidstrap</value>
+    <value>Chování okna Featherstrap</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Po spuštění Robloxu ponechat Voidstrap otevřený</value>
+    <value>Po spuštění Robloxu ponechat Featherstrap otevřený</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Znovu otevřít Voidstrap po zavření Roblox</value>
+    <value>Znovu otevřít Featherstrap po zavření Roblox</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Licence GNU GPL 3.0</value>
@@ -9473,7 +9473,7 @@ Nainstalovat SteamVR nyní?</value>
     <value>Povolit hmatovou zpětnou vazbu Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox a Voidstrap si mohou vzájemně přepsat zpětnou vazbu ovladače, když jsou oba povoleny.</value>
+    <value>Roblox a Featherstrap si mohou vzájemně přepsat zpětnou vazbu ovladače, když jsou oba povoleny.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Nakonfigurujte vibrace ovladače a adaptivní spouštěče.</value>
@@ -9491,7 +9491,7 @@ Nainstalovat SteamVR nyní?</value>
     <value>Načítání může trvat dlouho</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Mějte Voidstrap otevřený, když se Roblox spustí, znovu ho otevřete na domovské stránce, když se Roblox zavře, nebo proveďte obojí.</value>
+    <value>Mějte Featherstrap otevřený, když se Roblox spustí, znovu ho otevřete na domovské stránce, když se Roblox zavře, nebo proveďte obojí.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Generál</value>
@@ -9710,7 +9710,7 @@ Nainstalovat SteamVR nyní?</value>
     <value>Neomezený</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Vysoce výkonný motor Voidstrap (nulová ztráta kvality)</value>
+    <value>Vysoce výkonný motor Featherstrap (nulová ztráta kvality)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Povolit vysoce výkonný motor</value>
@@ -9737,7 +9737,7 @@ Nainstalovat SteamVR nyní?</value>
     <value>Využívá trojité ukládání do vyrovnávací paměti poštovní schránky bez zastavení VSync a omezuje NVIDIA předvykreslení snímků ve frontě na 1 snímek.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux relace a zobrazení</value>
+    <value>Featherstrap Linux relace a zobrazení</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Volitelná předpona příkazu, jako je mangohud nebo gamemoderun umístěná před Mocktail při spuštění.</value>
@@ -9767,7 +9767,7 @@ Nainstalovat SteamVR nyní?</value>
     <value>Bezprostřední</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap nemohl dokončit instalaci do tohoto umístění.{0}
+    <value>Featherstrap nemohl dokončit instalaci do tohoto umístění.{0}
 
 Vyberte jinou složku a zkuste to znovu.</value>
   </data>
@@ -9856,16 +9856,16 @@ Vyberte jinou složku a zkuste to znovu.</value>
     <value>Sober nelze odebrat</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Přepněte do režimu Desktop a přidejte Roblox a Voidstrap do své knihovny Steam, Steam se musí na chvíli zavřít, dokud se jeho knihovna aktualizuje.</value>
+    <value>Přepněte do režimu Desktop a přidejte Roblox a Featherstrap do své knihovny Steam, Steam se musí na chvíli zavřít, dokud se jeho knihovna aktualizuje.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Přidá Roblox a Voidstrap do vaší knihovny Steam s uměleckými díly, takže se otevírají z herního režimu na SteamOS a Steam Deck.</value>
+    <value>Přidá Roblox a Featherstrap do vaší knihovny Steam s uměleckými díly, takže se otevírají z herního režimu na SteamOS a Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Přístup k usnadnění je připraven. Snap Tap změní pouze spárované klávesy, když je Roblox zaostřeno.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Povolte Voidstrap v nastavení systému, soukromí a zabezpečení, usnadnění. Po udělení přístupu se vraťte sem a povolte Snap Tap.</value>
+    <value>Povolte Featherstrap v nastavení systému, soukromí a zabezpečení, usnadnění. Po udělení přístupu se vraťte sem a povolte Snap Tap.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Udělte přístup jednou, aby Snap Tap mohl ovládat klávesnici, zatímco je Roblox zaměřen.</value>
@@ -10310,7 +10310,7 @@ Zapnout RiShade?</value>
     <value>Vyberte obrázek pozadí</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Vyberte nové umístění instalace Voidstrapu</value>
+    <value>Vyberte nové umístění instalace Featherstrapu</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Načítání modů z {0}</value>
@@ -10364,7 +10364,7 @@ Zapnout RiShade?</value>
     <value>Přesouvání</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Najděte svou složku VoidstrapClient</value>
+    <value>Najděte svou složku FeatherstrapClient</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Vyberte složku projektu Rojo</value>
@@ -10372,8 +10372,8 @@ Zapnout RiShade?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Vyberte obrázky animace vody</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Spouštění Voidstrapu</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Spouštění Featherstrapu</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Vyberte vlastní zvuk smrti</value>
@@ -10544,7 +10544,7 @@ Zapnout RiShade?</value>
     <value>ReShade se napojí na vykreslovací průchody Vulkan v Robloxu a bere hloubkový buffer spolu s obrázky swapchainu, takže hloubkové efekty fungují bez zásahu do shaderů Robloxu.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap při prvním zapnutí stáhne oficiální balík shaderů ReShade. Vyberte efekty níže, použijí se při dalším spuštění Robloxu. Ve hře otevřete nabídku ReShade klávesou Home a efekty přepnete klávesou Scroll Lock.</value>
+    <value>Featherstrap při prvním zapnutí stáhne oficiální balík shaderů ReShade. Vyberte efekty níže, použijí se při dalším spuštění Robloxu. Ve hře otevřete nabídku ReShade klávesou Home a efekty přepnete klávesou Scroll Lock.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Zachycení hloubky</value>
@@ -10667,10 +10667,10 @@ Zapnout RiShade?</value>
     <value>Celá obrazovka</value>
   </data>
   <data name="Ui.Home.Wrapped2026" xml:space="preserve">
-    <value>Voidstrap zabalený {0}</value>
+    <value>Featherstrap zabalený {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap zabalený {0}</value>
+    <value>Featherstrap zabalený {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Přihlaste se do Roblox nebo zadejte uživatelské jméno a vygenerujte svůj {0} Wrapped.</value>
@@ -10709,10 +10709,10 @@ Zapnout RiShade?</value>
     <value>Přehrát znovu</value>
   </data>
   <data name="Ui.Wrapped.Brand" xml:space="preserve">
-    <value>VOIDSTRAP ZABALENÝ</value>
+    <value>Featherstrap ZABALENÝ</value>
   </data>
   <data name="Ui.Wrapped.BrandWithYear" xml:space="preserve">
-    <value>VOIDSTRAP ZABALENÝ {0}</value>
+    <value>Featherstrap ZABALENÝ {0}</value>
   </data>
   <data name="Ui.Wrapped.ConnectTitle" xml:space="preserve">
     <value>Připojte účet Roblox</value>
@@ -11015,7 +11015,7 @@ Zapnout RiShade?</value>
     <value>VAŠE {0}</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>Váš snímek {0} Voidstrap a Roblox.</value>
+    <value>Váš snímek {0} Featherstrap a Roblox.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>ZABALENO</value>
@@ -11039,10 +11039,10 @@ Zapnout RiShade?</value>
     <value>Akce účtu</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Odstraňte z Voidstrapu</value>
+    <value>Odstraňte z Featherstrapu</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Tím se smaže uložené přihlášení z Voidstrapu. Váš účet Roblox se nezměnil.</value>
+    <value>Tím se smaže uložené přihlášení z Featherstrapu. Váš účet Roblox se nezměnil.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Transakce</value>

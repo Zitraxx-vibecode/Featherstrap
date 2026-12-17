@@ -10,17 +10,17 @@ namespace Voidstrap.Utility;
 
 internal static class InstallLocationResolver
 {
-    private const string UninstallKey = "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap";
+    private const string UninstallKey = "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Featherstrap";
 
-    private const string ApiKey = "Software\\Voidstrap";
+    private const string ApiKey = "Software\\Featherstrap";
 
-    private static string DefaultLocation => Path.Combine(Paths.LocalAppData, "Voidstrap");
+    private static string DefaultLocation => Path.Combine(Paths.LocalAppData, "Featherstrap");
 
-    private static string DesktopShortcut => Path.Combine(Paths.Desktop, "Voidstrap.lnk");
+    private static string DesktopShortcut => Path.Combine(Paths.Desktop, "Featherstrap.lnk");
 
-    private static string StartMenuShortcut => Path.Combine(Paths.WindowsStartMenu, "Voidstrap.lnk");
+    private static string StartMenuShortcut => Path.Combine(Paths.WindowsStartMenu, "Featherstrap.lnk");
 
-    private static string ApplicationFileName => Platform.IsWindows ? "Voidstrap.exe" : "Voidstrap";
+    private static string ApplicationFileName => Platform.IsWindows ? "Featherstrap.exe" : "Featherstrap";
 
     public static string? Resolve()
     {
@@ -66,8 +66,6 @@ internal static class InstallLocationResolver
             App.Logger?.WriteLine("InstallLocationResolver::Repair", "Registry repair failed: " + ex.Message);
         }
 
-        WindowsRegistry.RegisterPlayerFor(executable);
-        WindowsRegistry.RegisterStudioProtocol(executable, "-studio \"%1\"");
         RepairShortcut(DesktopShortcut, executable);
         RepairShortcut(StartMenuShortcut, executable);
     }

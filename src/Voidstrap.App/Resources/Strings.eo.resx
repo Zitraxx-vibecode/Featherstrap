@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap ne povis forigi restintajn AssetWarp-vojigon de la Windows-gastigdosiero. Roblox ne povos ŝargi teksturojn aŭ aliajn aktivaĵojn ĝis ĝi estas forigita. RuluVoidstrap kiel administranto por forigi ĝin.</value>
+    <value>Featherstrap ne povis forigi restintajn AssetWarp-vojigon de la Windows-gastigdosiero. Roblox ne povos ŝargi teksturojn aŭ aliajn aktivaĵojn ĝis ĝi estas forigita. RuluFeatherstrap kiel administranto por forigi ĝin.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox flikis Fleasion kaj AssetWarp, do ili ne plu funkcias. Voidstrap nun forigas ĉion AssetWarp lasita en via sistemo, inkluzive de ĝiaj agordoj, kaŝmemoro kaj sekureca atestilo.
+    <value>Roblox flikis Fleasion kaj AssetWarp, do ili ne plu funkcias. Featherstrap nun forigas ĉion AssetWarp lasita en via sistemo, inkluzive de ĝiaj agordoj, kaŝmemoro kaj sekureca atestilo.
 
 Windows petos vin konfirmi la forigon de la atestilo poste. Alklaku Jes por fini la purigadon tielRoblox daŭre funkcias normale.</value>
   </data>
@@ -129,13 +129,13 @@ Windows petos vin konfirmi la forigon de la atestilo poste. Alklaku Jes por fini
     <value>Roblox nuntempe funkcias, kaj lanĉi alian petskribon fermos ĝin. Ĉu vi certas, ke vi volas daŭrigi lanĉon?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Vi unue devas instali Voidstrap antaŭ ol malinstali.</value>
+    <value>Vi unue devas instali Featherstrap antaŭ ol malinstali.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap ne havas sufiĉan diskspacon por elŝuti kaj instali Roblox. Bonvolu liberigi iom da diskospaco kaj provi denove.</value>
+    <value>Featherstrap ne havas sufiĉan diskspacon por elŝuti kaj instali Roblox. Bonvolu liberigi iom da diskospaco kaj provi denove.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Aplikante modifojn de Voidstrap ...</value>
+    <value>Aplikante modifojn de Featherstrap ...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Agordante {product}...</value>
@@ -328,10 +328,10 @@ Windows petos vin konfirmi la forigon de la atestilo poste. Alklaku Jes por fini
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap sukcese malinstaliĝis</value>
+    <value>Featherstrap sukcese malinstaliĝis</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox nuntempe funkcias, sed devas esti fermita antaŭ malinstali Voidstrap. Ĉu vi ŝatus fermiRoblox nun?</value>
+    <value>Roblox nuntempe funkcias, sed devas esti fermita antaŭ malinstali Featherstrap. Ĉu vi ŝatus fermiRoblox nun?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox postulas la uzon de Windows Media Foundation-komponentoj. Vi ŝajnas manki ilin, verŝajne ĉar vi uzas N-eldonon de Windows . Bonvolu unue instali ilin, kaj poste lanĉiRoblox .</value>
@@ -479,7 +479,7 @@ Windows petos vin konfirmi la forigon de la atestilo poste. Alklaku Jes por fini
     <value>Ne eblis aliĝi al tiu servilo</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Ensalutu per Agordoj &gt; Servilo Matchmaker por ke Voidstrap povu trovi kie estas ĉiu servilo</value>
+    <value>Ensalutu per Agordoj &gt; Servilo Matchmaker por ke Featherstrap povu trovi kie estas ĉiu servilo</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Via loko ne estis trovita, do serviloj ne povas esti vicigitaj per ping</value>
@@ -548,22 +548,22 @@ Windows petos vin konfirmi la forigon de la atestilo poste. Alklaku Jes por fini
     <value>Konekteca eraro</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap ne povas konektiĝi al {0}</value>
+    <value>Featherstrap ne povas konektiĝi al {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Kopiu protokolo enhavon</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Escepto okazis dum rulado de Corestrap/Voidstrap</value>
+    <value>Escepto okazis dum rulado de Corestrap/Featherstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Kontrolu la [Voidstrap Vikio]({0}) unue por vidi ĉu ĉi tiu problemo jam estis traktita per solvo.
+    <value>Kontrolu la [Featherstrap Vikio]({0}) unue por vidi ĉu ĉi tiu problemo jam estis traktita per solvo.
 
 Se ne, tiam bonvolu raporti ĉi tiun escepton per [GitHub -afero]({1}) kune kun kopio de la protokolo kiu estis kreita.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap Escepto</value>
+    <value>Featherstrap Escepto</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Kutimo</value>
@@ -578,10 +578,10 @@ Se ne, tiam bonvolu raporti ĉi tiun escepton per [GitHub -afero]({1}) kune kun 
     <value>Falsa Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (klasika)</value>
+    <value>Featherstrap (klasika)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Vitro)</value>
+    <value>Featherstrap (Vitro)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Heredaĵo (2008-2011)</value>
@@ -700,14 +700,14 @@ Se ne, tiam bonvolu raporti ĉi tiun escepton per [GitHub -afero]({1}) kune kun 
   <data name="Enums.Theme.Blue" xml:space="preserve">
     <value>Blua</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
+    <value>Featherstrap</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap estis ĝisdatigita al nova versio</value>
+    <value>Featherstrap estis ĝisdatigita al nova versio</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>La versio de Voidstrap , kiun vi lanĉis, estas malsama al la versio, kiun vi nuntempe instalis.
+    <value>La versio de Featherstrap , kiun vi lanĉis, estas malsama al la versio, kiun vi nuntempe instalis.
 Ĉu vi ŝatus ĝisdatigi vian nuntempe instalitan version?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -763,7 +763,7 @@ Se ne, tiam bonvolu raporti ĉi tiun escepton per [GitHub -afero]({1}) kune kun 
     <value>Bonvolu noti, ke ne ĉiuj viaj ŝanĝoj tuj aplikiĝos ĝis vi fermos ĉiujn nuntempe malfermitajn Roblox-instancojn.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap jam funkcias</value>
+    <value>Featherstrap jam funkcias</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -784,7 +784,7 @@ Se ne, tiam bonvolu raporti ĉi tiun escepton per [GitHub -afero]({1}) kune kun 
     <value>Titolo</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Agordu kiel Voidstrap devus aspekti.</value>
+    <value>Agordu kiel Featherstrap devus aspekti.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Tutmonda Temo</value>
@@ -802,10 +802,10 @@ Se ne, tiam bonvolu raporti ĉi tiun escepton per [GitHub -afero]({1}) kune kun 
     <value>Aspekto</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap aŭtomate kontrolos kaj ĝisdatigos sin dum lanĉo de Roblox.</value>
+    <value>Featherstrap aŭtomate kontrolos kaj ĝisdatigos sin dum lanĉo de Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Aŭtomate ĝisdatigi Voidstrap</value>
+    <value>Aŭtomate ĝisdatigi Featherstrap</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Malhelpu kontraŭ fermoj de via ekzistanta ludo hazarde lanĉi alian.</value>
@@ -814,7 +814,7 @@ Se ne, tiam bonvolu raporti ĉi tiun escepton per [GitHub -afero]({1}) kune kun 
     <value>Petu konfirmi kiam oni lanĉas alian petskribon de Roblox</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Agordu kion Voidstrap devas fari dum lanĉo de Roblox.</value>
+    <value>Agordu kion Featherstrap devas fari dum lanĉo de Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox estos instalita freŝa ĉe la venonta lanĉo.</value>
@@ -893,10 +893,10 @@ NE uzu ĉi tion por importi grandajn "flaglistojn" faritajn de aliaj homoj, kiuj
     <value>Ikono dosieroj</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap ne povas esti instalita ĉi tie. Bonvolu elekti alian lokon, aŭ uzi la defaŭltan lokon alklakante la butonon de restarigi.</value>
+    <value>Featherstrap ne povas esti instalita ĉi tie. Bonvolu elekti alian lokon, aŭ uzi la defaŭltan lokon alklakante la butonon de restarigi.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>La dosierujo, al kiu vi elektis instali Voidstrap , jam ekzistas kaj NE estas malplena. Estas forte rekomendite ke Voidstrap estu instalita al sia propra sendependa dosierujo.
+    <value>La dosierujo, al kiu vi elektis instali Featherstrap , jam ekzistas kaj NE estas malplena. Estas forte rekomendite ke Featherstrap estu instalita al sia propra sendependa dosierujo.
 
 Ŝanĝi al la sekva loko estas sugestita:
 {0}
@@ -909,7 +909,7 @@ Elektante 'Ne' ignoros ĉi tiun averton kaj daŭrigos instaladon.</value>
     <value>Vi devas agordi instal-lokon</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap ne havas skriban aliron al la installoko, kiun vi elektis. Bonvolu elekti alian lokon.</value>
+    <value>Featherstrap ne havas skriban aliron al la installoko, kiun vi elektis. Bonvolu elekti alian lokon.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Spurado de aktiveco</value>
@@ -960,7 +960,7 @@ Elektante 'Ne' ignoros ĉi tiun averton kaj daŭrigos instaladon.</value>
     <value>Ne eliru al labortabla aplikaĵo</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Ebligas al Voidstrap detekti kian Roblox-ludon vi ludas. Iuj funkcioj povas postuli tion.</value>
+    <value>Ebligas al Featherstrap detekti kian Roblox-ludon vi ludas. Iuj funkcioj povas postuli tion.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Ebligu spuradon de agado</value>
@@ -1039,10 +1039,10 @@ Elektante 'Ne' ignoros ĉi tiun averton kaj daŭrigos instaladon.</value>
     <value>Ŝanĝoj efektiviĝos la venontan fojon kiam vi lanĉos Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Voidstrap Agordoj Konservitaj!</value>
+    <value>Featherstrap Agordoj Konservitaj!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrap Agordoj</value>
+    <value>Featherstrap Agordoj</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Elektu preferatan lingvon</value>
@@ -1067,7 +1067,7 @@ Iu teksto eble ne estas tradukita al preferata lingvo.</value>
     <value>Aŭtotraduka Lingvo</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Traduku la tutan interfacon Voidstrap al iu ajn lingvo. Denaskaj tradukoj estas uzataj unue, kaj restanta teksto estas tradukita viva.</value>
+    <value>Traduku la tutan interfacon Featherstrap al iu ajn lingvo. Denaskaj tradukoj estas uzataj unue, kaj restanta teksto estas tradukita viva.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + Nova UI)</value>
@@ -1076,7 +1076,7 @@ Iu teksto eble ne estas tradukita al preferata lingvo.</value>
     <value>Bildo kaj Grafiko</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Permesu al Voidstrap administri Fast Flags</value>
+    <value>Permesu al Featherstrap administri Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Malebligi ĉi tion evitos, ke io ajn agordita ĉi tie estu aplikata al Roblox.</value>
@@ -1107,7 +1107,7 @@ Iu teksto eble ne estas tradukita al preferata lingvo.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Neniu protokoldosiero estos skribita por ĉi tiu lanĉo ĉar Voidstrap ne povas skribi al la dosierujo ĉe '{0}'</value>
+    <value>Neniu protokoldosiero estos skribita por ĉi tiu lanĉo ĉar Featherstrap ne povas skribi al la dosierujo ĉe '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Defaŭlte</value>
@@ -1119,7 +1119,7 @@ Iu teksto eble ne estas tradukita al preferata lingvo.</value>
     <value>Sistemo Defaŭlto</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap Instalilo</value>
+    <value>Featherstrap Instalilo</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Bonvenon</value>
@@ -1138,9 +1138,9 @@ Iu teksto eble ne estas tradukita al preferata lingvo.</value>
     <value>Poste</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Dankon pro elŝuto de Voidstrap.
+    <value>Dankon pro elŝuto de Featherstrap.
 
-Ĉi tiu instala procezo estos rapida kaj simpla, kaj vi povos agordi iun ajn el la agordoj de Voidstrappost instalado.</value>
+Ĉi tiu instala procezo estos rapida kaj simpla, kaj vi povos agordi iun ajn el la agordoj de Featherstrappost instalado.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1162,16 +1162,16 @@ Iu teksto eble ne estas tradukita al preferata lingvo.</value>
     <value>Ikono de Komenca Menuo</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Voidstrap estis instalita! 
+    <value>Featherstrap estis instalita! 
  
-Roblox instalos kiam vi lanĉos ĝin kunVoidstrap por la unua fojo. Antaŭ tio, vi eble volas ĝustigi la agordojn deVoidstrap . 
+Roblox instalos kiam vi lanĉos ĝin kunFeatherstrap por la unua fojo. Antaŭ tio, vi eble volas ĝustigi la agordojn deFeatherstrap . 
  
-Ne uzu la ŝparvojon "Roblox Player"Voidstrap ne funkcios kun ĝi. SeVoidstrap ne aperas dum lanĉo de la retejo, malfermuRoblox kunVoidstrap unufoje de la labortablo por ripari ĝin. 
+Ne uzu la ŝparvojon "Roblox Player"Featherstrap ne funkcios kun ĝi. SeFeatherstrap ne aperas dum lanĉo de la retejo, malfermuRoblox kunFeatherstrap unufoje de la labortablo por ripari ĝin. 
  
 Kion vi ŝatus fari?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Agordu la agordojn de Voidstrap</value>
+    <value>Agordu la agordojn de Featherstrap</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Ŝanĝu kun ĉiuj funkcioj kiujn ĝi havas por oferti</value>
@@ -1183,10 +1183,10 @@ Kion vi ŝatus fari?</value>
     <value>Faligos vin en la labortablon post kiam ĉio estos farita</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Malinstalu Voidstrap</value>
+    <value>Malinstalu Featherstrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Malinstali Voidstrap forigos ĝin de via sistemo kaj restarigos la defaŭltan lanĉilon Roblox se ĝi ankoraŭ estas instalita. 
+    <value>Malinstali Featherstrap forigos ĝin de via sistemo kaj restarigos la defaŭltan lanĉilon Roblox se ĝi ankoraŭ estas instalita. 
  
 Ĉio, kio estas ŝlosita aŭ uzata, estos aŭtomate purigita post kiam ĝi estas liberigita.</value>
   </data>
@@ -1194,7 +1194,7 @@ Kion vi ŝatus fari?</value>
     <value>Konservu miajn agordojn kaj modifojn</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Ili estos konservitaj kie Voidstrap estis instalita, kaj aŭtomate restaŭros post reinstalo.</value>
+    <value>Ili estos konservitaj kie Featherstrap estis instalita, kaj aŭtomate restaŭros post reinstalo.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Malinstali</value>
@@ -1203,16 +1203,16 @@ Kion vi ŝatus fari?</value>
     <value>Lanĉu Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap ne povis krei ŝparvojojn por la Labortablo kaj Komenca menuo. Provu krei ilin poste per la agordoj.</value>
+    <value>Featherstrap ne povis krei ŝparvojojn por la Labortablo kaj Komenca menuo. Provu krei ilin poste per la agordoj.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Kontrolu la [Voidstrap Vikio]({0}) unue por vidi ĉu ĉi tiu problemo jam estis traktita per solvo.
+    <value>Kontrolu la [Featherstrap Vikio]({0}) unue por vidi ĉu ĉi tiu problemo jam estis traktita per solvo.
 
-Se ne, tiam bonvolu raporti ĉi tiun escepton al la prizorgantoj de ĉi tiu forko. NE raportu ĉi tion al la GitHub -problemoj deVoidstrap , ĉar ĉi tio estas neoficiala konstruo.</value>
+Se ne, tiam bonvolu raporti ĉi tiun escepton al la prizorgantoj de ĉi tiu forko. NE raportu ĉi tion al la GitHub -problemoj deFeatherstrap , ĉar ĉi tio estas neoficiala konstruo.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Agordu kiel Voidstrap povas esti facile lanĉita.</value>
+    <value>Agordu kiel Featherstrap povas esti facile lanĉita.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Generalo</value>
@@ -1252,7 +1252,7 @@ Se ne, tiam bonvolu raporti ĉi tiun escepton al la prizorgantoj de ĉi tiu fork
     <value>Tradukistoj</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>La versio de Voidstrap , kiun vi lanĉis, estas pli malnova ol la versio, kiun vi nun instalis.
+    <value>La versio de Featherstrap , kiun vi lanĉis, estas pli malnova ol la versio, kiun vi nun instalis.
 Problemoj povas okazi kaj viaj agordoj povas esti ŝanĝitaj. Reinstalo estas rekomendita.
 Ĉu vi certas, ke vi volas daŭrigi?</value>
   </data>
@@ -1281,9 +1281,9 @@ Problemoj povas okazi kaj viaj agordoj povas esti ŝanĝitaj. Reinstalo estas re
     <value>Bonvolu provi denove poste.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap estis instalita al ĉi tiu loko antaŭe kaj ankoraŭ ĉeestas, tamen la instalilo ne povas anstataŭigi la malnovan ruleblan. 
+    <value>Featherstrap estis instalita al ĉi tiu loko antaŭe kaj ankoraŭ ĉeestas, tamen la instalilo ne povas anstataŭigi la malnovan ruleblan. 
  
-Bonvolu mane forigi Voidstrap.exe de la instalilo aŭ provu rekomenci vian sistemon, kaj poste reprovi instalon.</value>
+Bonvolu mane forigi Featherstrap.exe de la instalilo aŭ provu rekomenci vian sistemon, kaj poste reprovi instalon.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Ne disponebla</value>
@@ -1298,7 +1298,7 @@ Bonvolu mane forigi Voidstrap.exe de la instalilo aŭ provu rekomenci vian siste
     <value>Agordu aplikaĵajn parametrojn kiel DPI -skalan konduton kaj [plenekranajn optimumojn]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox ankoraŭ ne estis instalita. Bonvolu lanĉiRoblox per Voidstrap almenaŭ unufoje antaŭ provi uzi ĉi tiun opcion.</value>
+    <value>Roblox ankoraŭ ne estis instalita. Bonvolu lanĉiRoblox per Featherstrap almenaŭ unufoje antaŭ provi uzi ĉi tiun opcion.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Ĉu vi certas, ke vi volas nuligi la instaladon?</value>
@@ -1316,10 +1316,10 @@ Bonvolu mane forigi Voidstrap.exe de la instalilo aŭ provu rekomenci vian siste
     <value>Eltiru Roblox ikonojn al dosierujo</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Ebligas al vi uzi la gamon de Roblox-ikonoj de Voidstrappor viaj ŝparvojoj. [Vidu kiel.]({0})</value>
+    <value>Ebligas al vi uzi la gamon de Roblox-ikonoj de Featherstrappor viaj ŝparvojoj. [Vidu kiel.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap ne povas skribi al la Windows Registro. Antiviruso verŝajne malhelpas kaj kaŭzas problemojn. Bonvolu kontroli por certigi, ke ne ekzistas io, kio limigus la funkciadon deVoidstrap .</value>
+    <value>Featherstrap ne povas skribi al la Windows Registro. Antiviruso verŝajne malhelpas kaj kaŭzas problemojn. Bonvolu kontroli por certigi, ke ne ekzistas io, kio limigus la funkciadon deFeatherstrap .</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Restarigu ĉion al defaŭltoj</value>
@@ -1379,10 +1379,10 @@ Dum ĝi estas ebligita, ĝi aŭtomate lanĉos Robloxpost fermo de Agordoj, kaj r
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Eksporto</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Ŝanĝu disfaldajn kaj instalajn agordojn por Roblox &amp; Voidstrap.</value>
+    <value>Ŝanĝu disfaldajn kaj instalajn agordojn por Roblox &amp; Featherstrap.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Versio</value>
@@ -1433,7 +1433,7 @@ Dum ĝi estas ebligita, ĝi aŭtomate lanĉos Robloxpost fermo de Agordoj, kaj r
     <value>Mesaĝo</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Dankon pro uzi Bloxshade kun Voidstrap</value>
+    <value>Dankon pro uzi Bloxshade kun Featherstrap</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Bloxshade-subteno estis ebligita</value>
@@ -1451,10 +1451,10 @@ Dum ĝi estas ebligita, ĝi aŭtomate lanĉos Robloxpost fermo de Agordoj, kaj r
     <value>Kopiu tekston</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Aparataro akcelado estos malŝaltita la venontan fojon kiam Voidstrap komenciĝos.</value>
+    <value>Aparataro akcelado estos malŝaltita la venontan fojon kiam Featherstrap komenciĝos.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Aparataro akcelado estos reebligita la venontan fojon kiam Voidstrap komenciĝos.</value>
+    <value>Aparataro akcelado estos reebligita la venontan fojon kiam Featherstrap komenciĝos.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Plej novaj ĝisdatigoj kaj anoncoj</value>
@@ -1463,7 +1463,7 @@ Dum ĝi estas ebligita, ĝi aŭtomate lanĉos Robloxpost fermo de Agordoj, kaj r
     <value>Sobra</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Agordi la rultempojn de Linux kun Voidstrap lanĉas Roblox . Sober prizorgas la ludanton, Vinegar prizorgas Studion. Voidstrap ŝanĝas nur opciojn, kiujn vi eksplicite superregas.</value>
+    <value>Agordi la rultempojn de Linux kun Featherstrap lanĉas Roblox . Sober prizorgas la ludanton, Vinegar prizorgas Studion. Featherstrap ŝanĝas nur opciojn, kiujn vi eksplicite superregas.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Uzu Sober defaŭltan</value>
@@ -1589,7 +1589,7 @@ Dum ĝi estas ebligita, ĝi aŭtomate lanĉos Robloxpost fermo de Agordoj, kaj r
     <value>Klara tiparo</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Uzas pli akran tekstbildigon post rekomenco de Voidstrap .</value>
+    <value>Uzas pli akran tekstbildigon post rekomenco de Featherstrap .</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Propra fono</value>
@@ -1616,7 +1616,7 @@ Dum ĝi estas ebligita, ĝi aŭtomate lanĉos Robloxpost fermo de Agordoj, kaj r
     <value>Fenestra fono</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Elektu la materialon montritan malantaŭ Voidstrap-fenestroj.</value>
+    <value>Elektu la materialon montritan malantaŭ Featherstrap-fenestroj.</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Paĝa zomo</value>
@@ -1632,7 +1632,7 @@ Dum ĝi estas ebligita, ĝi aŭtomate lanĉos Robloxpost fermo de Agordoj, kaj r
 
 Ensaluti en Roblox VNG unuafoje migras vian konton al VNG . Roblox deklaras, ke vi ne plu povos uzi tiun konton en la tutmonda Roblox-aplikaĵo.
 
-Traktu ĉi tiun kontan migradon kiel konstantan. Voidstrap ne povas inversigi ĝin. Malinstali VNG aŭ malŝalti ĉi tiun opcion ne restarigas tutmondan kontan aliron. VNG konto kaj regionaj limigoj aplikiĝos.
+Traktu ĉi tiun kontan migradon kiel konstantan. Featherstrap ne povas inversigi ĝin. Malinstali VNG aŭ malŝalti ĉi tiun opcion ne restarigas tutmondan kontan aliron. VNG konto kaj regionaj limigoj aplikiĝos.
 
 Elŝuti la dosierojn sole ne migras vian konton. Ensaluti aŭ lanĉi kun ekzistanta konto povas elmontri tiun konton al migrado.
 
@@ -1642,7 +1642,7 @@ Daŭrigu nur se vi akceptas perdi tutmondan aliron al aplikaĵo por iu konto, ki
     <value>Ĉu vi certas?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Fina averto: ensaluti en Roblox VNG povas konstante migri vian konton kaj forigi aliron al la tutmonda Roblox-aplikaĵo. Voidstrap ne povas inversigi ĉi tion.
+    <value>Fina averto: ensaluti en Roblox VNG povas konstante migri vian konton kaj forigi aliron al la tutmonda Roblox-aplikaĵo. Featherstrap ne povas inversigi ĉi tion.
 
 Tajpu la precizan frazon montritan sube por akcepti ĉi tiujn limigojn kaj daŭrigi.</value>
   </data>
@@ -1830,7 +1830,7 @@ Tajpu la precizan frazon montritan sube por akcepti ĉi tiujn limigojn kaj daŭr
     <value>Kruckruco estas agordita, sed nek retkrucfenestro nek aktiva kompostistokruco estis trovitaj en ĉi tiu procezo.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Statistiko estas agordita, sed neniu statistika fenestro estis trovita en ĉi tiu procezo. Ĉi tio ne establas kreadfiaskon aŭ ekskludas alian Voidstrap-procezon.</value>
+    <value>Statistiko estas agordita, sed neniu statistika fenestro estis trovita en ĉi tiu procezo. Ĉi tio ne establas kreadfiaskon aŭ ekskludas alian Featherstrap-procezon.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Senlima kliento kovras sian monitoron</value>
@@ -1875,7 +1875,7 @@ Tajpu la precizan frazon montritan sube por akcepti ĉi tiujn limigojn kaj daŭr
     <value>Provigita {0:HH:mm:ss.fff zzz}, refreŝigita ĉiun sekundon kaj ĉe fenestroŝanĝoj</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Ĉi tiuj legaĵoj priskribas ĉi tiun Voidstrap-procezon. Windows posedata de alia procezo eble ne estas listigita.</value>
+    <value>Ĉi tiuj legaĵoj priskribas ĉi tiun Featherstrap-procezon. Windows posedata de alia procezo eble ne estas listigita.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Statoj superkovras</value>
@@ -2117,7 +2117,7 @@ Tajpu la precizan frazon montritan sube por akcepti ĉi tiujn limigojn kaj daŭr
     <value>Ĉi tiu privata servilo ne estas en la servillisto kiun via konto povas vidi, do ĝia ludantkalkulo ne povas esti legita.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox nur dividas privatajn servilajn ludkalkulojn kun ensalutinta konto. Ensalutu alRoblox en Voidstrap por vidi ĝin.</value>
+    <value>Roblox nur dividas privatajn servilajn ludkalkulojn kun ensalutinta konto. Ensalutu alRoblox en Featherstrap por vidi ĝin.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox ne listigas rezervitajn servilojn, uzatajn por teletransportoj kaj festoj, do ilia ludantkalkulo ne legeblas.</value>
@@ -2150,7 +2150,7 @@ Tajpu la precizan frazon montritan sube por akcepti ĉi tiujn limigojn kaj daŭr
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Privataj Serviloj</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Agordaj profiloj</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Profila nomo</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Ekzemplo: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Ekzemplo: FeatherstrapProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Konservu profilon</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Konservitaj profiloj</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Apliki profilon</value></data>
@@ -2162,8 +2162,8 @@ Tajpu la precizan frazon montritan sube por akcepti ĉi tiujn limigojn kaj daŭr
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>La profilo ne povis esti aplikata kaj la antaŭaj agordoj ne povis esti restarigitaj.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Ĉu anstataŭigi la konservitan profilon "{0}" per viaj nunaj agordoj?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Konservite "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Ĉu apliki "{0}"? Ĉi tio anstataŭigas viajn nunajn agordojn de Voidstrap kaj FastFlags, poste remalfermas agordojn de Voidstrap .</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>La profilo estis aplikita. Rekomencu Voidstrap por refreŝigi ĉiujn agordajn paĝojn.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Ĉu apliki "{0}"? Ĉi tio anstataŭigas viajn nunajn agordojn de Featherstrap kaj FastFlags, poste remalfermas agordojn de Featherstrap .</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>La profilo estis aplikita. Rekomencu Featherstrap por refreŝigi ĉiujn agordajn paĝojn.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Rekomencu nun</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Ĉu forigi la konservitan profilon "{0}"? Viaj nunaj agordoj restos kiel ili estas.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Forigita "{0}".</value></data>
@@ -2195,15 +2195,15 @@ Tajpu la precizan frazon montritan sube por akcepti ĉi tiujn limigojn kaj daŭr
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel estas registrita sed ĝiaj aplikaj dosieroj mankas. Malinstalu kaj instalu ĝin denove por ripari ĝin</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>La plej nova eldono de SwiftTunnel havas neniun kontrolitan instalilon de Windows por ĉi tiu komputilo</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Elektu kie stoki Voidstrap-datumojn</value>
+    <value>Elektu kie stoki Featherstrap-datumojn</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap konservas siajn agordojn kaj modifojn ĉi tie. La aplikaĵo restas en sia nuna loko. Roblox estas instalita aparte en Aplikoj.</value>
+    <value>Featherstrap konservas siajn agordojn kaj modifojn ĉi tie. La aplikaĵo restas en sia nuna loko. Roblox estas instalita aparte en Aplikoj.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap estas preta.
+    <value>Featherstrap estas preta.
 
-Roblox estos elŝutita kiam vi lanĉos ĝin perVoidstrap unuafoje. Vi povas ĝustigi viajn agordojn antaŭ lanĉo.
+Roblox estos elŝutita kiam vi lanĉos ĝin perFeatherstrap unuafoje. Vi povas ĝustigi viajn agordojn antaŭ lanĉo.
 
 Kion vi ŝatus fari?</value>
   </data>
@@ -2211,7 +2211,7 @@ Kion vi ŝatus fari?</value>
     <value>Roblox por macOS</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>Voidstrap elŝutas la oficialan Roblox-aplikaĵon en Aplikojn la unuan fojon kiam vi alklakas Lanĉi, kaj tenas ĝin ĝisdatigita post tio. Ne necesas aparta instalado.</value>
+    <value>Featherstrap elŝutas la oficialan Roblox-aplikaĵon en Aplikojn la unuan fojon kiam vi alklakas Lanĉi, kaj tenas ĝin ĝisdatigita post tio. Ne necesas aparta instalado.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>La elektita amaskomunikila dosiero ne estis trovita.</value>
@@ -2259,10 +2259,10 @@ Kion vi ŝatus fari?</value>
     <value>Forĵeti</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Rekomencu Voidstrap por apliki ĉi tiun ŝanĝon.</value>
+    <value>Rekomencu Featherstrap por apliki ĉi tiun ŝanĝon.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap Savita Kaj Lanĉita Roblox!</value>
+    <value>Featherstrap Savita Kaj Lanĉita Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Ŝanĝoj estas konservitaj.</value>
@@ -2283,7 +2283,7 @@ Kion vi ŝatus fari?</value>
     <value>Vi ĉiuj estas kaptitaj</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Kraŝoj, eraroj kaj gravaj ĝisdatigoj de Voidstrap aperas ĉi tie.</value>
+    <value>Kraŝoj, eraroj kaj gravaj ĝisdatigoj de Featherstrap aperas ĉi tie.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Antaŭen</value>
@@ -2297,8 +2297,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Malfermu Dosierujon de Registroj</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap Protokoloj</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap Protokoloj</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox Protokoloj</value>
@@ -2309,11 +2309,11 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Subteno</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Subtenu Voidstrap</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Subtenu Featherstrap</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Rekomencu Voidstrap</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Rekomencu Featherstrap</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Baza lernilo</value>
@@ -2325,7 +2325,7 @@ Kion vi ŝatus fari?</value>
     <value>Hejmaj spektakloj prezentitaj kaj rekomenditaj Roblox-ludoj. Elektu Ludi en ludo por lanĉi ĝin.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Uzu la flankbreton por ŝanĝi inter la ĉefaj agordaj paĝoj. Deplojo kontrolas kiel Roblox lanĉas, kaj Aspekto ŝanĝas kiel Voidstrap aspektas.</value>
+    <value>Uzu la flankbreton por ŝanĝi inter la ĉefaj agordaj paĝoj. Deplojo kontrolas kiel Roblox lanĉas, kaj Aspekto ŝanĝas kiel Featherstrap aspektas.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Uzu ĉi tiun butonon por kolapsigi la flankan kolon al ikonoj aŭ pligrandigi ĝin por montri paĝnomojn.</value>
@@ -2334,7 +2334,7 @@ Kion vi ŝatus fari?</value>
     <value>Biblioteko grupigas viajn konservitajn kaj lastatempe luditajn Roblox-ludojn. Malfermu ĝin el la menuo Paĝoj en la supra trinkejo.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods ebligas al vi foliumi komunumajn modifojn. Uzu la Paĝojn-menuon en la supra trinkejo por reveni ĉi tien.</value>
+    <value>Featherstrap Mods ebligas al vi foliumi komunumajn modifojn. Uzu la Paĝojn-menuon en la supra trinkejo por reveni ĉi tien.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>En «Mods», elektu «Agordu» kaj poste malfermu «Supermetaĵoj» por agordi ĉi tiujn elementojn. Sesiodoko, hejmpaĝo fono, ekrankoloro kaj en ludiloj.</value>
@@ -2439,7 +2439,7 @@ Kion vi ŝatus fari?</value>
     <value>Fona bildo</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Importu bildon, filmeton aŭ GIF kiel la Voidstrap-fonon.</value>
+    <value>Importu bildon, filmeton aŭ GIF kiel la Featherstrap-fonon.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Agordu de la bildo lumigado ĉe importo. Vi povas ŝanĝi ĝin poste.</value>
@@ -2451,7 +2451,7 @@ Kion vi ŝatus fari?</value>
     <value>Montru fonon ĉie</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Uzas la fonon malantaŭ ĉiu fenestro Voidstrap , ne nur la ĉefan.</value>
+    <value>Uzas la fonon malantaŭ ĉiu fenestro Featherstrap , ne nur la ĉefan.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Neĝo</value>
@@ -2469,7 +2469,7 @@ Kion vi ŝatus fari?</value>
     <value>Fenestraj anguloj</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Kiel rondaj estas la anguloj de ĉiu fenestro Voidstrap .</value>
+    <value>Kiel rondaj estas la anguloj de ĉiu fenestro Featherstrap .</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Angula rondeco</value>
@@ -2493,13 +2493,13 @@ Kion vi ŝatus fari?</value>
     <value>Fenestra Fono</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Elektu la materialon malantaŭ Voidstrap-fenestroj.</value>
+    <value>Elektu la materialon malantaŭ Featherstrap-fenestroj.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Tiparo de aplikaĵo</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Ŝanĝu la tiparon uzatan en la tuta Voidstrap.</value>
+    <value>Ŝanĝu la tiparon uzatan en la tuta Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Elektu tiparon...</value>
@@ -2741,8 +2741,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Skybox Manager</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Elektu ĉielkeston unufoje. Voidstrap elŝutas kaj aplikas ĝin sekure kiam Roblox komenciĝas.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Elektu ĉielkeston unufoje. Featherstrap elŝutas kaj aplikas ĝin sekure kiam Roblox komenciĝas.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Propra ĉielkesto</value>
@@ -3264,7 +3264,7 @@ Kion vi ŝatus fari?</value>
     <value>NVIDIA FFlags estas nur por progresintaj uzantoj</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Ĉi tiuj agordoj ŝanĝas la NVIDIA -ŝoforprofilon kun kiu funkcias Roblox . Malĝusta valoro povas malaltigi vian FPS, aldoni enigprokraston, kaŭzi balbutojn, vidajn misfunkciojn aŭ kraŝojn, kaj eĉ povas malhelpi Roblox komenci. La ŝanĝoj estas konservitaj en via NVIDIA -ŝoforo, do ili restas post kiam vi fermas aŭ malinstalas Voidstrap.</value>
+    <value>Ĉi tiuj agordoj ŝanĝas la NVIDIA -ŝoforprofilon kun kiu funkcias Roblox . Malĝusta valoro povas malaltigi vian FPS, aldoni enigprokraston, kaŭzi balbutojn, vidajn misfunkciojn aŭ kraŝojn, kaj eĉ povas malhelpi Roblox komenci. La ŝanĝoj estas konservitaj en via NVIDIA -ŝoforo, do ili restas post kiam vi fermas aŭ malinstalas Featherstrap.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Por malfari ilin, malfermu la Altnivelan Redaktilon kaj uzu Restarigi NIP, kiu remetas ĉiun agordon de NVIDIA por Roblox al la defaŭlta ŝoforo. Nur se vi ne povas restarigi ilin ĉi tie, ĝisdatigu aŭ reinstalu viajn NVIDIA -ŝoforojn por restarigi la defaŭltojn.</value>
@@ -3296,8 +3296,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Purigisto</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap forigos malnovajn datumojn por ŝpari spacon</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>Featherstrap forigos malnovajn datumojn por ŝpari spacon</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Kiam la dosieroj devus esti forigitaj</value>
@@ -3317,11 +3317,11 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>Malnovaj protokolaj dosieroj estos forigitaj.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap protokoloj</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap protokoloj</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Voidstrap protokoloj estos forigitaj.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Featherstrap protokoloj estos forigitaj.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Purigu Roblox kaŝmemoron</value>
@@ -3347,8 +3347,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Redukti rimedojn kiam Roblox estas nefokusita</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Featherstrap Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Ebligu</value>
@@ -3359,8 +3359,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Kion aliĝi</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Kiel Voidstrap elektas inter la serviloj kiujn ĝi trovas</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Kiel Featherstrap elektas inter la serviloj kiujn ĝi trovas</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Demandu antaŭ ol movi servilojn</value>
@@ -3377,8 +3377,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Preferata datencentro</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap ĉiam provos ĉi tiun unue kaj nur refalos kiam ĝi ne havas lokon</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap ĉiam provos ĉi tiun unue kaj nur refalos kiam ĝi ne havas lokon</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Datumcentroj</value>
@@ -3399,7 +3399,7 @@ Kion vi ŝatus fari?</value>
     <value>Kiam vi aliĝas al amiko, konservu ĝian servilon anstataŭ movi vin al pli proksima</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Malŝaltu unu por neniam esti metita tie. Se Roblox metas vin en blokitan datumcentron, Voidstrap movas vin eksteren.</value>
+    <value>Malŝaltu unu por neniam esti metita tie. Se Roblox metas vin en blokitan datumcentron, Featherstrap movas vin eksteren.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Serĉu laŭ urbo, regiono aŭ lando</value>
@@ -3416,8 +3416,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Saltitaj ludoj</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Aldonu tiujn ĉi tie kaj Voidstrap aliĝas normale kaj neniam movas vin.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Aldonu tiujn ĉi tie kaj Featherstrap aliĝas normale kaj neniam movas vin.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Serĉu ludon laŭ nomo, aŭ algluu lokon-identigilon</value>
@@ -3425,14 +3425,14 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Saltu</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Neniam lasu Voidstrap elekti servilon por ĉi tiu ludo</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Neniam lasu Featherstrap elekti servilon por ĉi tiu ludo</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Loki id</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Lasu Voidstrap elekti servilojn por ĉi tiu ludo denove</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Lasu Featherstrap elekti servilojn por ĉi tiu ludo denove</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Altnivela</value>
@@ -3449,14 +3449,14 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Rekonekti limon</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap ĉesas provi post ĉi tiuj multaj rekonektiĝoj, por ke ĝi neniam povu cirkuli.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>Featherstrap ĉesas provi post ĉi tiuj multaj rekonektiĝoj, por ke ĝi neniam povu cirkuli.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Aliĝu al API</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Kiu Roblox aliĝas al finpunkto Voidstrap petas servilokojn. Ŝanĝu nur se kuniĝoj ĉesos funkcii.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Kiu Roblox aliĝas al finpunkto Featherstrap petas servilokojn. Ŝanĝu nur se kuniĝoj ĉesos funkcii.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Plenekrana reĝimo</value>
@@ -3600,10 +3600,10 @@ Kion vi ŝatus fari?</value>
     <value>Apartigu grupojn per komoj kaj klavojn per spacoj.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Sur Linux, Snap Tap transprenas la klavaron nur dum Sober estas fokusita kaj redonas ĝin kiam vi forŝanĝas. Sober komenciĝas sur X11 dum Snap Tap estas ŝaltita tiel Voidstrap povas scii kiam ĝi estas fokusita.</value>
+    <value>Sur Linux, Snap Tap transprenas la klavaron nur dum Sober estas fokusita kaj redonas ĝin kiam vi forŝanĝas. Sober komenciĝas sur X11 dum Snap Tap estas ŝaltita tiel Featherstrap povas scii kiam ĝi estas fokusita.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Sur macOS, permesu alireblecon por Voidstrap. Snap Tap sekvas vian klavaran aranĝon, ŝanĝas parigitajn klavojn nur dum Roblox estas fokusita, kaj restarigas normalan enigon kiam vi malŝaltas aŭ malŝaltas ĝin.</value>
+    <value>Sur macOS, permesu alireblecon por Featherstrap. Snap Tap sekvas vian klavaran aranĝon, ŝanĝas parigitajn klavojn nur dum Roblox estas fokusita, kaj restarigas normalan enigon kiam vi malŝaltas aŭ malŝaltas ĝin.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Ekfunkciigo kaj pleto</value>
@@ -3662,8 +3662,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Instalu Lokon</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Movu kie Voidstrap estas instalita. La programo rekomencas aŭtomate kiam finite.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Movu kie Featherstrap estas instalita. La programo rekomencas aŭtomate kiam finite.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Foliumi...</value>
@@ -3674,11 +3674,11 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Ĝisdatigoj por testi konstruaĵojn tuj kiam ili estas publikigitaj. Ĉi tiuj estas malpli testitaj ol normalaj eldonoj kaj povas rompiĝi, do forlasu ĉi tion krom se vi volas fruajn konstruojn.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Lanĉu Roblox sen Voidstrap</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Lanĉu Roblox sen Featherstrap</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Aliĝi al ludo de via retumilo malfermas Roblox rekte, kaj lanĉo de Voidstrap fermas ĝin post kiam Roblox komenciĝas. Supermetaĵoj kaj ĉiuj aliaj funkcioj de la ludo Voidstrap ĉesas funkcii.</value>
+    <value>Aliĝi al ludo de via retumilo malfermas Roblox rekte, kaj lanĉo de Featherstrap fermas ĝin post kiam Roblox komenciĝas. Supermetaĵoj kaj ĉiuj aliaj funkcioj de la ludo Featherstrap ĉesas funkcii.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Identigi</value>
@@ -3704,14 +3704,14 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Akcelado de aparataro</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Uzas la GPU por bildigi Voidstrap. Malŝaltu ĉi tion por kongruo aŭ pli malalta uzado de videomemoro.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Uzas la GPU por bildigi Featherstrap. Malŝaltu ĉi tion por kongruo aŭ pli malalta uzado de videomemoro.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Montras Voidstraps malkonkordon RPC.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Montras Featherstraps malkonkordon RPC.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Fabriko rekomencigita</value>
@@ -3794,8 +3794,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Rendulo malantaŭa</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Elektas la grafikan backend per kiu Voidstrap desegnas sin. Aŭtomata elektas la plej rapidan, kiun via sistemo subtenas. Ŝanĝi ĉi tion efektiviĝas la venontan fojon kiam Voidstrap komenciĝas.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Elektas la grafikan backend per kiu Featherstrap desegnas sin. Aŭtomata elektas la plej rapidan, kiun via sistemo subtenas. Ŝanĝi ĉi tion efektiviĝas la venontan fojon kiam Featherstrap komenciĝas.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Overlay</value>
@@ -3818,8 +3818,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Testa sciigo</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Jen kiel aspektas Voidstrap sciigoj.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Jen kiel aspektas Featherstrap sciigoj.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Sendu testan sciigon</value>
@@ -3887,8 +3887,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Elira rapido</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap kaplinio</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Featherstrap kaplinio</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Insignoj kaj la ŝparvojmemorigilo sekvas Servilon</value>
@@ -4322,8 +4322,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Serĉu langetojn</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap Sesio</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Featherstrap Sesio</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Amikoj en ĉi tiu servilo</value>
@@ -4532,8 +4532,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Malfermu en alia redaktilo</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Konservante tie ĝisdatigojn Voidstrap tuj.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Konservante tie ĝisdatigojn Featherstrap tuj.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Serĉaj opcioj</value>
@@ -4616,8 +4616,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Studio-sesio</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Apliki Voidstrap FastFlags</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Apliki Featherstrap FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Skribas la FastFlags de la redaktilo en la Vinegar Studio-agordon.</value>
@@ -4701,7 +4701,7 @@ Kion vi ŝatus fari?</value>
     <value>Aldonu ĉi tiun ludon al via biblioteko</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Via biblioteko estas malplena. Ludu ludon per Voidstrap aŭ aldonu unu per PlaceId de la flanka kolumno.</value>
+    <value>Via biblioteko estas malplena. Ludu ludon per Featherstrap aŭ aldonu unu per PlaceId de la flanka kolumno.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Eventoj</value>
@@ -4910,14 +4910,14 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Kontrolas la intensecon de glatiga kadro de NVIDIA SILK.</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Foliumu kaj administru etendaĵojn por Voidstrap kaj ĝia komunumo.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Foliumu kaj administru etendaĵojn por Featherstrap kaj ĝia komunumo.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Serĉu etendaĵojn</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap Aktivoj</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Featherstrap Aktivoj</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Reen al etendoj</value>
@@ -5063,8 +5063,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, malfermita en Etendaĵoj</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio kromaĵo, malfermita en Etendaĵoj</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Featherstrap Studio kromaĵo, malfermita en Etendaĵoj</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Ŝanĝu installokon</value>
@@ -5078,8 +5078,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Ĉefaj Kontribuantoj</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>La homoj, kiuj ebligis Voidstrap .</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>La homoj, kiuj ebligis Featherstrap .</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Amu Ĉiujn Kun Celo.</value>
@@ -5106,7 +5106,7 @@ Kion vi ŝatus fari?</value>
     <value>Ĉi tiu programaro enhavas fontkodon provizitan de NVIDIA Corporation. Framgeneracio uzas la NVIDIA Optical Flow SDK FRUC-bibliotekon sur subtenataj NVIDIA GPUoj.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>La klasika opcio de supra trinkejo rekonstruas du komunumajn modifojn. La 2014 ĝis 2015 supra trinkejo kaj ludmenuarto kaj konduto venas de "2014 2015 Topbar and Menu (Improvised GUI)" de HockuTM. Kaŝi la modernan supran trinkejon uzas "NoGuiRBX, Hide TopBar!" de Einshine. Ambaŭ estas uzataj kun danko laŭ siaj terminoj Krea Komunaĵo BY NC ND 4.0, iliaj dosieroj estas elŝutitaj rekte de GameBanana prefere ol pakigitaj, kaj neniu aŭtoro estas aligita kun Voidstrap.</value>
+    <value>La klasika opcio de supra trinkejo rekonstruas du komunumajn modifojn. La 2014 ĝis 2015 supra trinkejo kaj ludmenuarto kaj konduto venas de "2014 2015 Topbar and Menu (Improvised GUI)" de HockuTM. Kaŝi la modernan supran trinkejon uzas "NoGuiRBX, Hide TopBar!" de Einshine. Ambaŭ estas uzataj kun danko laŭ siaj terminoj Krea Komunaĵo BY NC ND 4.0, iliaj dosieroj estas elŝutitaj rekte de GameBanana prefere ol pakigitaj, kaj neniu aŭtoro estas aligita kun Featherstrap.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar kaj Menuo de HockuTM</value>
@@ -5115,7 +5115,7 @@ Kion vi ŝatus fari?</value>
     <value>Komunumaj Modoj</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Community Mods listigas Roblox-submetadojn de GameBanana kaj Kliko's Mods, konservitajn de TheKliko por la modloader de Kliko. Voidstrap ne estas aligita aŭ aprobita de ambaŭ. Ĉiuj modoj, bildoj kaj priskriboj apartenas al siaj aŭtoroj, kiuj estas kredititaj en ĉiu listo. Voidstrap nur legas iliajn publikajn datumojn kaj neniam alŝutas ion ajn en via nomo.</value>
+    <value>Community Mods listigas Roblox-submetadojn de GameBanana kaj Kliko's Mods, konservitajn de TheKliko por la modloader de Kliko. Featherstrap ne estas aligita aŭ aprobita de ambaŭ. Ĉiuj modoj, bildoj kaj priskriboj apartenas al siaj aŭtoroj, kiuj estas kredititaj en ĉiu listo. Featherstrap nur legas iliajn publikajn datumojn kaj neniam alŝutas ion ajn en via nomo.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5124,7 +5124,7 @@ Kion vi ŝatus fari?</value>
     <value>Mod Generatoro</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Modgeneratoro por Voidstrap kreita de Meddsam kaj SquireDot.</value>
+    <value>Modgeneratoro por Featherstrap kreita de Meddsam kaj SquireDot.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Ĉu vi ne povas vidi superkovraĵojn?</value>
@@ -5306,8 +5306,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Ankoraŭ neniu novaĵo</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Novaj ĝisdatigoj kaj anoncoj de Voidstrap aperos ĉi tie</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Novaj ĝisdatigoj kaj anoncoj de Featherstrap aperos ĉi tie</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Pli frue</value>
@@ -5496,7 +5496,7 @@ Kion vi ŝatus fari?</value>
     <value>Ŝarĝante avizojn</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Dankon al ĉiuj, kiuj helpas daŭrigi Voidstrap .</value>
+    <value>Dankon al ĉiuj, kiuj helpas daŭrigi Featherstrap .</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Specialaj Homoj</value>
@@ -5546,8 +5546,8 @@ Kion vi ŝatus fari?</value>
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Linux labortabla integriĝo</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap estos aldonita al la aplika menuo kaj registrita por Roblox-ligiloj. Vi ankaŭ povas krei lanĉilon sur la labortablo.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap estos aldonita al la aplika menuo kaj registrita por Roblox-ligiloj. Vi ankaŭ povas krei lanĉilon sur la labortablo.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Kreu labortablan lanĉilon</value>
@@ -5738,7 +5738,7 @@ Kion vi ŝatus fari?</value>
     <value>Atendante la finon de la modo, kiu jam estas generita</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>La hejmpaĝa fono bezonas aliron al Ekranregistrado ĉe macOS por vidi la hejman ekranon de Roblox . Permesu Voidstrap en Sistemaj Agordoj, Privateco kaj Sekureco, Ekranregistrado, tiam rekomencu Voidstrap . Ĝi nur legas la fenestron Roblox kaj neniam registras aŭ konservas ion ajn.</value>
+    <value>La hejmpaĝa fono bezonas aliron al Ekranregistrado ĉe macOS por vidi la hejman ekranon de Roblox . Permesu Featherstrap en Sistemaj Agordoj, Privateco kaj Sekureco, Ekranregistrado, tiam rekomencu Featherstrap . Ĝi nur legas la fenestron Roblox kaj neniam registras aŭ konservas ion ajn.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Modpaĝoj</value>
@@ -5795,7 +5795,7 @@ Eraro: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Malsukcesis krei ŝparvojon.
 
-Voidstrap ne povis skribi al la labortabla dosierujo.</value>
+Featherstrap ne povis skribi al la labortabla dosierujo.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Kreita ŝparvojo:
@@ -6530,7 +6530,7 @@ Eraro: {0}</value>
     <value>Rosemary {0} estas instalita</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Ankoraŭ ne instalita, Voidstrap instalas Rosemary kiam vi lanĉas</value>
+    <value>Ankoraŭ ne instalita, Featherstrap instalas Rosemary kiam vi lanĉas</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} estas preta</value>
@@ -6620,7 +6620,7 @@ Eraro: {0}</value>
     <value>Montru Roblox-favoratojn en la Biblioteko</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Aldonas la ludojn, kiujn vi ŝatis sur Roblox al via Voidstrap Biblioteko.</value>
+    <value>Aldonas la ludojn, kiujn vi ŝatis sur Roblox al via Featherstrap Biblioteko.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Atentigoj pri ŝatataj ludaj ĝisdatigoj</value>
@@ -6658,7 +6658,7 @@ Sendu tiun dosieron al kiu ajn helpas vin. Personaj detaloj kiel via komputila u
     <value>Ŝargante viajn privatajn servilojn</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Ensalutu al Roblox en Voidstrap por vidi viajn privatajn servilojn.</value>
+    <value>Ensalutu al Roblox en Featherstrap por vidi viajn privatajn servilojn.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox ne sendis viajn privatajn servilojn. Provu denove post momento.</value>
@@ -6904,7 +6904,7 @@ Sendu tiun dosieron al kiu ajn helpas vin. Personaj detaloj kiel via komputila u
     <value>Ensalutu al Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Ensalutu aŭ kreu konton. Voidstrap konservas ĝin tuj kiam vi estas ensalutinta.</value>
+    <value>Ensalutu aŭ kreu konton. Featherstrap konservas ĝin tuj kiam vi estas ensalutinta.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Ensalutu</value>
@@ -7051,7 +7051,7 @@ Sendu tiun dosieron al kiu ajn helpas vin. Personaj detaloj kiel via komputila u
     <value>Roblox ne povis esti fermita. Fermu ĝin mem kaj provu denove.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Forigi {0} de Voidstrap? Via Roblox-konto ne estas tuŝita.</value>
+    <value>Forigi {0} de Featherstrap? Via Roblox-konto ne estas tuŝita.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Elsalutite de Roblox</value>
@@ -7069,7 +7069,7 @@ Sendu tiun dosieron al kiu ajn helpas vin. Personaj detaloj kiel via komputila u
     <value>Neniu</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Ensalutu aŭ aliĝu en la fenestro Roblox . Voidstrap konservas la konton tuj kiam vi estas ensalutinta.</value>
+    <value>Ensalutu aŭ aliĝu en la fenestro Roblox . Featherstrap konservas la konton tuj kiam vi estas ensalutinta.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Premu klavon, Esc nuligas</value>
@@ -7114,7 +7114,7 @@ Sendu tiun dosieron al kiu ajn helpas vin. Personaj detaloj kiel via komputila u
     <value>Recenzoj ne povus esti ŝarĝitaj nun.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Ensalutu al Roblox en Voidstrap por ŝati, revizii kaj publikigi kromaĵojn.</value>
+    <value>Ensalutu al Roblox en Featherstrap por ŝati, revizii kaj publikigi kromaĵojn.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Via recenzo estis afiŝita.</value>
@@ -7243,7 +7243,7 @@ Sendu tiun dosieron al kiu ajn helpas vin. Personaj detaloj kiel via komputila u
     <value>Lasu ajnan AI-apon kiu subtenas MCP legi kaj redakti ĉi tion en reala tempo</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Elektu kiun AI-apon por konekti al Voidstrap</value>
+    <value>Elektu kiun AI-apon por konekti al Featherstrap</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Konektita</value>
@@ -7264,10 +7264,10 @@ Sendu tiun dosieron al kiu ajn helpas vin. Personaj detaloj kiel via komputila u
     <value>Konektante...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Konektita al {0}. Rekomencu {0}tiel ke ĝi ŝarĝas Voidstrap.</value>
+    <value>Konektita al {0}. Rekomencu {0}tiel ke ĝi ŝarĝas Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Ne eblis konekti al {0}. Ĝia agorda dosiero povas esti difektita, vidu la protokolon de Voidstrap .</value>
+    <value>Ne eblis konekti al {0}. Ĝia agorda dosiero povas esti difektita, vidu la protokolon de Featherstrap .</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Kopiis la aranĝon. Algluu ĝin en la MCP-agordojn de via AI-aplikaĵo.</value>
@@ -7276,7 +7276,7 @@ Sendu tiun dosieron al kiu ajn helpas vin. Personaj detaloj kiel via komputila u
     <value>Ne eblis kopii al la tondujo, provu denove.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} uzas Voidstrap</value>
+    <value>{0} uzas Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Legante {0}</value>
@@ -7306,7 +7306,7 @@ Sendu tiun dosieron al kiu ajn helpas vin. Personaj detaloj kiel via komputila u
     <value>Malfarante ĝian lastan ŝanĝon</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>La nuna stato deVoidstrap</value>
+    <value>La nuna stato deFeatherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>agordojn</value>
@@ -7327,10 +7327,10 @@ Sendu tiun dosieron al kiu ajn helpas vin. Personaj detaloj kiel via komputila u
     <value>konservitaj kontoj</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrap problemoj</value>
+    <value>Featherstrap problemoj</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>la aspekto Voidstrap</value>
+    <value>la aspekto Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>la ŝtipoj</value>
@@ -7432,345 +7432,345 @@ Sendu tiun dosieron al kiu ajn helpas vin. Personaj detaloj kiel via komputila u
     <value>Ne eblis importi la ikonon: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Ĉu ŝalti la Voidstrap-modon "{0}"?
+    <value>Ĉu ŝalti la Featherstrap-modon "{0}"?
 
 {1}
 
- Voidstrap-modoj povas ŝanĝi kiel Voidstrap funkcias kaj ŝanĝi ĝiajn agordojn. Nur ŝaltu modojn, kiujn vi fidas.</value>
+ Featherstrap-modoj povas ŝanĝi kiel Featherstrap funkcias kaj ŝanĝi ĝiajn agordojn. Nur ŝaltu modojn, kiujn vi fidas.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap-modoj</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Featherstrap-modoj</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Neniu Voidstrap-modo ankoraŭ malfermis panelon. Metu modifojn en la dosierujon de mods kaj ili ŝargas aŭtomate.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Neniu Featherstrap-modo ankoraŭ malfermis panelon. Metu modifojn en la dosierujon de mods kaj ili ŝargas aŭtomate.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Malfermu la mods-dosierujon</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Reŝargi mods</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Instalitaj modoj</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Lastatempaj problemoj</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Nova mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Kreu Voidstrap-modon</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Kreu Featherstrap-modon</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Elektu ŝablonon, enigu nomon kaj komencu personecigi Voidstrap tuj.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Elektu ŝablonon, enigu nomon kaj komencu personecigi Featherstrap tuj.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Komenca ŝablono</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Interaga panela panelo</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Propra flankbreto paĝo</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Plena aplika temo kaj UI-agordilo</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Flankmenuo aranĝo kaj ikona administranto</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>FastFlag kaj agorda regilo</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Ludsesio kaj lanĉhoko</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Blanka mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Mod dosierujo nomo</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>minuskloj kaj ciferoj</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Kreu kaj redaktu</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Redakti</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Kuru provojn</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Ĉu forigi la Voidstrap-modon "{0}" kaj ĉiujn ĝiajn dosierojn?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Ĉu forigi la Featherstrap-modon "{0}" kaj ĉiujn ĝiajn dosierojn?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Modredaktilo: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Konservu kaj reŝargi</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Nova dosiero</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>hooks/helper.ts aŭ pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Forigi dosieron</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>Savita {0}/{1} kaj reŝargitaj modoj.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Aktivaj modiffenestroj</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Ŝarĝita</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Malŝaltita</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Enigu modnomon uzante minusklojn kaj ciferojn.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>Mod nomita "{0}" jam ekzistas.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Importi</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Instalu mod el .vsmod aŭ .zip dosiero. Vi ankaŭ povas faligi la dosieron sur ĉi tiun paĝon.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Eksportu ĉi tiun modon kiel .vsmod-dosieron por dividi ĝin</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Ŝanĝi ikonon</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Ikono</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>Elektu .ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Ikondosieroj (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap-modoj (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Featherstrap-modoj (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Tiu dosiero ne estas valida .ico-ikono.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>{0} ne povus esti importita:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>Mod nomita "{0}" jam estas instalita. Ĉu anstataŭigi ĝin per la importita?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>La modo ne povis esti eksportita:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Unu malplena fenestro por komenci de nulo.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Fenestro kun nombrilo kaj rapidaj navigaj butonoj.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Aldonas sian propran paĝon al la flanka kolumno Voidstrap .</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Aldonas sian propran paĝon al la flanka kolumno Featherstrap .</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Rekolorigas la tutan apon kaj ŝanĝas zomon kaj standardojn en vivo.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Alinomigas, kaŝas kaj ŝanĝas ikonojn de flankmenuaj eroj.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Redaktas FastFlags kaj Voidstrap agordojn de panelo.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Redaktas FastFlags kaj Featherstrap agordojn de panelo.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Reagas al Roblox-ludaj kuniĝoj kaj lanĉas lokojn.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Krei</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Biblioteko</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Refreŝigi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Malfermu sur GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Ŝargante la bibliotekon</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>La biblioteko ne povus esti ŝargita: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Neniuj modoj kongruas kun via serĉo.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Instali</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Ĝisdatigo</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Instalita</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Nomo uzata</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Kontaktoj: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Funkcias eksterrete</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Instali "{0}" {1} de @{2}?
 
 {3}
 
-Voidstrap kontrolas ĉiun dosieron kontraŭ la biblioteko antaŭ ol instali ĝin, kaj demandas antaŭ ŝalti la mod.</value>
+Featherstrap kontrolas ĉiun dosieron kontraŭ la biblioteko antaŭ ol instali ĝin, kaj demandas antaŭ ŝalti la mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" ne povis esti instalita:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Ensalutu per GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Elsaluti</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Vi estas elironta el Voidstrap (@{0}). Ĉu vi certas, ke vi volas daŭrigi?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Vi estas elironta el Featherstrap (@{0}). Ĉu vi certas, ke vi volas daŭrigi?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Ensalutu per GitHub por publikigi viajn proprajn modifojn. Instali modifojn ne bezonas konton.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>Eldonado ankoraŭ ne estas agordita en ĉi tiu konstruo. Vi ankoraŭ povas instali modifojn el la biblioteko.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Ensalutu per GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Malfermu GitHub, enigu ĉi tiun kodon kaj aprobu Voidstrap. Voidstrapnur petas aliron al viaj publikaj deponejoj, do ĝi povas malfermi tirpetojn por vi.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Malfermu GitHub, enigu ĉi tiun kodon kaj aprobu Featherstrap. Featherstrapnur petas aliron al viaj publikaj deponejoj, do ĝi povas malfermi tirpetojn por vi.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Kopiu kodon</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>Malfermu GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Atendante ke vi aprobos sur GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>La ensaluto ne funkciis: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Eldonu ĉi tiun modon al la biblioteko de mods Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Eldonu ĉi tiun modon al la biblioteko de mods Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>Eldoni {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap alŝutas ĉi tiun modon el via GitHub -konto @{0} kaj malfermas tirpeton. La prizorganto revizias ĝin antaŭ ol iu ajn povas instali ĝin, kaj nur via konto povas ĝisdatigi ĝin poste.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap alŝutas ĉi tiun modon el via GitHub -konto @{0} kaj malfermas tirpeton. La prizorganto revizias ĝin antaŭ ol iu ajn povas instali ĝin, kaj nur via konto povas ĝisdatigi ĝin poste.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Kontrolante la mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Eldonado</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Nova mod, versio {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Ĝisdatigo de {0} al {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Alŝutendaj dosieroj ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Riparu ĉi tiujn antaŭ ol publikigi</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>La recenzisto atente rigardos</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Kio ŝanĝiĝis (laŭvola)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Eldoni por revizio</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>Via modo estis sendita por revizio. Vi povas sekvi ĝin laŭ la tira peto.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Malfermu tirpeton</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>Eldonado ne funkciis: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Prezentita</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Serĉu aŭ provu tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Prezentita unue</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Plej bona matĉo</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>Plej nova</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Lastatempe ĝisdatigita</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Nomo</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Ĉi tiuj Voidstrap-modoj estis forigitaj el la biblioteko kaj estis malŝaltitaj:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Ĉi tiuj Featherstrap-modoj estis forigitaj el la biblioteko kaj estis malŝaltitaj:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Kontrolita</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>La prizorganto persone kontrolis ĉi tiun ĝustan version</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Fidinda aŭtoro</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Farita de aŭtoro, kiun la prizorganto fidas</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Ne kontrolita</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Nur aŭtomataj kontroloj rigardis ĉi tiun modon. Instalu ĝin nur se vi fidas la aŭtoron.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>"{0}" {1} de @{2} ne estas kontrolita.
 
 NE instalu ĝin krom se vi fidas @{2} . Nur aŭtomataj kontroloj rigardis ĉi tiun modon, neniu persone konfirmis, ke ĝi estas sekura.
@@ -7779,25 +7779,25 @@ NE instalu ĝin krom se vi fidas @{2} . Nur aŭtomataj kontroloj rigardis ĉi ti
 
 Ĉu instali ĉiuokaze?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Reen al la biblioteko</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Retejoj kiujn ĝi kontaktas</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Ŝaltu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Malŝaltu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Malinstali</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Ĉi tiu modo petas uzi vian konton Roblox . Voidstrap sendas siajn petojn al Roblox por ĝi, do la mod neniam vidas vian ensalutan kuketon kaj ne povas sendi ĝin ie ajn. Ĝi povas nur legi informojn, ne aĉeti, komerci aŭ ŝanĝi agordojn. Permesu ĉi tion nur se vi fidas la mod.</value>
+    <value>Ĉi tiu modo petas uzi vian konton Roblox . Featherstrap sendas siajn petojn al Roblox por ĝi, do la mod neniam vidas vian ensalutan kuketon kaj ne povas sendi ĝin ie ajn. Ĝi povas nur legi informojn, ne aĉeti, komerci aŭ ŝanĝi agordojn. Permesu ĉi tion nur se vi fidas la mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Uzas vian konton Roblox (nurlega, neniam vidas vian ensaluton)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -7808,25 +7808,25 @@ NE instalu ĝin krom se vi fidas @{2} . Nur aŭtomataj kontroloj rigardis ĉi ti
 
 {0}
 
-Interkovritaj modoj povas fari Roblox aspekti aŭ konduti strange, sed ĉi tio ne povas kraŝi Voidstrap. Malŝaltu unu el ili se io aspektas malbone.</value>
+Interkovritaj modoj povas fari Roblox aspekti aŭ konduti strange, sed ĉi tio ne povas kraŝi Featherstrap. Malŝaltu unu el ili se io aspektas malbone.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Mod-agordoj</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Bezonas ripari</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Klaraj problemoj</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap Modkodo</value>
+    <value>Featherstrap Modkodo</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Modkodo</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Foliumu kaj redaktu la kodon de viaj Voidstrap-modoj</value>
+    <value>Foliumu kaj redaktu la kodon de viaj Featherstrap-modoj</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Dosiero</value>
@@ -7916,13 +7916,13 @@ Interkovritaj modoj povas fari Roblox aspekti aŭ konduti strange, sed ĉi tio n
     <value>Bildoj|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Ĉi tiu modo petas ekstran potencon. Ĝi povas ruli sian propran kodon ene de Voidstrap, konservi dosierojn en sia propra dosierujo aŭ malfermi retajn fenestrojn.
+    <value>Ĉi tiu modo petas ekstran potencon. Ĝi povas ruli sian propran kodon ene de Featherstrap, konservi dosierojn en sia propra dosierujo aŭ malfermi retajn fenestrojn.
 
- Voidstrapblokas programojn, aliajn dosierujojn kaj vian ensaluton de Roblox , sed neniu protekto estas perfekta. Daŭru nur se vi plene fidas, kiu faris ĉi tiun modon. Oni demandos vin denove kiam ajn la mod ŝanĝiĝas.
+ Featherstrapblokas programojn, aliajn dosierujojn kaj vian ensaluton de Roblox , sed neniu protekto estas perfekta. Daŭru nur se vi plene fidas, kiu faris ĉi tiun modon. Oni demandos vin denove kiam ajn la mod ŝanĝiĝas.
 
 Ĉu permesi ĝin?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Potenca mod</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8106,7 +8106,7 @@ Interkovritaj modoj povas fari Roblox aspekti aŭ konduti strange, sed ĉi tio n
     <value>Vico</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit estas alfa etendaĵo por Voidstrap, kaj oni ankoraŭ laboras pri ĝi.</value>
+    <value>Void Edit estas alfa etendaĵo por Featherstrap, kaj oni ankoraŭ laboras pri ĝi.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Malfermi registraĵojn en Void Edit</value>
@@ -8328,7 +8328,7 @@ Interkovritaj modoj povas fari Roblox aspekti aŭ konduti strange, sed ĉi tio n
     <value>Ludu ĉi tiun ludon antaŭ ol taksi ĝin</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Ensalutu al via Roblox konto en Voidstrap por voĉdoni</value>
+    <value>Ensalutu al via Roblox konto en Featherstrap por voĉdoni</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Movi al la fundo</value>
@@ -8466,10 +8466,10 @@ Interkovritaj modoj povas fari Roblox aspekti aŭ konduti strange, sed ĉi tio n
     <value>Elektu la agordojn de {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Importiĝis {0} agordoj kaj {1} FastFlags el {2}. {3} agordoj ne havis kongruan Voidstrap agordon.</value>
+    <value>Importiĝis {0} agordoj kaj {1} FastFlags el {2}. {3} agordoj ne havis kongruan Featherstrap agordon.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Ĉi tiuj agordoj aplikiĝos kiam vi instalos Voidstrap.</value>
+    <value>Ĉi tiuj agordoj aplikiĝos kiam vi instalos Featherstrap.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>La agordoj ne povis esti importitaj: {0}</value>
@@ -8498,7 +8498,7 @@ Ludantoj: {2}</value>
     <value>Lerni pli</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Sekvu Voidstrap, ricevu helpon kaj subtenu la projekton.</value>
+    <value>Sekvu Featherstrap, ricevu helpon kaj subtenu la projekton.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Amikoj</value>
@@ -8576,7 +8576,7 @@ Ludantoj: {2}</value>
     <value>Neniuj amikoj por montri</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Ensalutu al Roblox en Voidstrap por vidi viajn amikojn</value>
+    <value>Ensalutu al Roblox en Featherstrap por vidi viajn amikojn</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox ne respondis, provu denove post momento</value>
@@ -8719,22 +8719,22 @@ Ludantoj: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Ne eblis ŝargi la reludan bufron</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Via voĉdono ne povis esti kontrolita. Voĉdonoj el VPN, prokura aŭ gastiga reto ne estas akceptataj.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Tro da voĉdonoj nun, reprovu post kelkaj minutoj.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Ŝanĝoprotokolo</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Informoj pri la modifo</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Fido</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>de {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -8744,7 +8744,7 @@ Ludantoj: {2}</value>
     <value>Uzi la bildsimbolon de la ludo dum aliĝo</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Montri la bildsimbolon de la ludo, al kiu vi aliĝas, en la lanĉa fenestro anstataŭ la bildsimbolo de Voidstrap.</value>
+    <value>Montri la bildsimbolon de la ludo, al kiu vi aliĝas, en la lanĉa fenestro anstataŭ la bildsimbolo de Featherstrap.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Kaŝi la titolbreton en plenekrana reĝimo</value>
@@ -8768,14 +8768,14 @@ Ludantoj: {2}</value>
     <value>Via FastFlags igas Roblox preferi Vulkan, sed Roblox VR nur funkcias kun DirectX 11. Ĉu ĉiuokaze lanĉi en VR?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap instalas SteamVR tra Steam kaj lanĉas Roblox en via aŭdilo, sed iuj funkcioj de Voidstrap ne povas atingi SteamVR:
+    <value>Featherstrap instalas SteamVR tra Steam kaj lanĉas Roblox en via aŭdilo, sed iuj funkcioj de Featherstrap ne povas atingi SteamVR:
 
 • Supermetaĵoj kiel la FPS nombrilo, kruchalo, klavopremoj kaj servilaj informoj ne aperas ene de la aŭdilo.
 • RiShade kaj aliaj ombriloj ne validas en VR
 • Duobla movado, Snap Tap kaj la virtuala regilo ne funkcias kun VR-regiloj
 • La titolbreto-gardisto, fenestraj agordoj kaj plenekranaj opcioj nur influas la labortablan spegulon
 • La malŝloso FPS ne validas, via aŭdilo fiksas la framfrekvencon
-• SteamVR-agordoj, ĝisdatigoj kaj ĝiaj propraj kovraĵoj estas administritaj de Steam, ne de Voidstrap
+• SteamVR-agordoj, ĝisdatigoj kaj ĝiaj propraj kovraĵoj estas administritaj de Steam, ne de Featherstrap
 
 Ĉu instali SteamVR nun?</value>
   </data>
@@ -9023,13 +9023,13 @@ Ludantoj: {2}</value>
     <value>Devigi la FRM kvalitnivelon povas kaŭzi vidajn problemojn en iuj ludoj. Uzu ĝin singarde.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Konduto de la fenestro de Voidstrap</value>
+    <value>Konduto de la fenestro de Featherstrap</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Teni Voidstrap malfermita post lanĉo de Roblox</value>
+    <value>Teni Featherstrap malfermita post lanĉo de Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Remalfermi Voidstrap post kiam Roblox fermiĝas</value>
+    <value>Remalfermi Featherstrap post kiam Roblox fermiĝas</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU-GPL-Licenco 3.0</value>
@@ -9167,7 +9167,7 @@ Ludantoj: {2}</value>
     <value>Ebligu Roblox-haptikan retrosciigon</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox kaj Voidstrap povas anstataŭigi reciproke la regilo-reagojn kiam ambaŭ estas ebligitaj.</value>
+    <value>Roblox kaj Featherstrap povas anstataŭigi reciproke la regilo-reagojn kiam ambaŭ estas ebligitaj.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Agordi regilon-vibradon kaj adaptajn ellasilon.</value>
@@ -9185,7 +9185,7 @@ Ludantoj: {2}</value>
     <value>Ŝargado povas daŭri longe</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Tenu Voidstrap malfermita kiam Roblox lanĉas, remalfermu ĝin sur la Hejmpaĝo kiam Roblox fermiĝas, aŭ faru ambaŭ.</value>
+    <value>Tenu Featherstrap malfermita kiam Roblox lanĉas, remalfermu ĝin sur la Hejmpaĝo kiam Roblox fermiĝas, aŭ faru ambaŭ.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Generalo</value>
@@ -9404,7 +9404,7 @@ Ludantoj: {2}</value>
     <value>Senlima</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Motoro de Alta Efikeco Voidstrap (Nul Kvalita Perdo)</value>
+    <value>Motoro de Alta Efikeco Featherstrap (Nul Kvalita Perdo)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Ebligu High Performance Engine</value>
@@ -9431,7 +9431,7 @@ Ludantoj: {2}</value>
     <value>Uzas Trioblan bufradon de Poŝtkesto sen VSync-halto kaj limigas NVIDIA antaŭ-prezentitan kadran vicudon al 1 kadro.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux Sesio kaj Ekrano</value>
+    <value>Featherstrap Linux Sesio kaj Ekrano</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Laŭvola komanda prefikso kiel mangohud aŭ gamemoderun metita antaŭ Mocktail dum lanĉo.</value>
@@ -9461,7 +9461,7 @@ Ludantoj: {2}</value>
     <value>Tuj</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap ne povis fin instali en ĉi tiu loko.{0}
+    <value>Featherstrap ne povis fin instali en ĉi tiu loko.{0}
 
 Elektu alian dosierujon kaj provu denove.</value>
   </data>
@@ -9550,16 +9550,16 @@ Elektu alian dosierujon kaj provu denove.</value>
     <value>Sober ne povus esti forigita</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Ŝanĝu al Labortabla Reĝimo por aldoni Roblox kaj Voidstrap al via Steam-biblioteko, Steam devas fermi momenton dum ĝia biblioteko estas ĝisdatigita.</value>
+    <value>Ŝanĝu al Labortabla Reĝimo por aldoni Roblox kaj Featherstrap al via Steam-biblioteko, Steam devas fermi momenton dum ĝia biblioteko estas ĝisdatigita.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Aldonas Roblox kaj Voidstrap al via Steam biblioteko kun artaĵoj, do ili malfermiĝas de Luda Reĝimo sur SteamOS kaj la Steam Deck.</value>
+    <value>Aldonas Roblox kaj Featherstrap al via Steam biblioteko kun artaĵoj, do ili malfermiĝas de Luda Reĝimo sur SteamOS kaj la Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Alirebleco estas preta. Snap Tap nur ŝanĝas parigitajn klavojn dum Roblox estas fokusita.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Ebligu Voidstrap en Sistemaj Agordoj, Privateco kaj Sekureco, Alirebleco. Revenu ĉi tien kaj ebligu Snap Tap post doni aliron.</value>
+    <value>Ebligu Featherstrap en Sistemaj Agordoj, Privateco kaj Sekureco, Alirebleco. Revenu ĉi tien kaj ebligu Snap Tap post doni aliron.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Donu aliron unufoje, por ke Snap Tap povu transpreni la klavaron dum Roblox estas fokusita.</value>
@@ -10004,7 +10004,7 @@ Ekzemplo:
     <value>Elektu fonan bildon</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Elektu novan instaladan lokon por Voidstrap</value>
+    <value>Elektu novan instaladan lokon por Featherstrap</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Ŝargado de modoj el {0}</value>
@@ -10058,7 +10058,7 @@ Ekzemplo:
     <value>Movado</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Trovu vian VoidstrapClient dosierujon</value>
+    <value>Trovu vian FeatherstrapClient dosierujon</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Elektu Rojo projektan dosierujon</value>
@@ -10066,8 +10066,8 @@ Ekzemplo:
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Elektu bildojn por akva animacio</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Startigado de Voidstrap</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Startigado de Featherstrap</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Elektu propran mortosonon</value>
@@ -10238,7 +10238,7 @@ Ekzemplo:
     <value>ReShade hokas en la Vulkan-bildigajn paŝojn de Roblox kaj prenas la profundan bufron kun la swapchain-bildoj, do profundaj efikoj funkcias sen tuŝi la ombrumilojn de Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap elŝutas la oficialan ReShade-ombrumilan pakon la unuan fojon kiam vi ŝaltas ĝin. Elektu efikojn sube, ili aplikiĝas je la sekva lanĉo de Roblox. En la ludo premu Home por malfermi la menuon de ReShade kaj Scroll Lock por ŝalti aŭ malŝalti la efektojn.</value>
+    <value>Featherstrap elŝutas la oficialan ReShade-ombrumilan pakon la unuan fojon kiam vi ŝaltas ĝin. Elektu efikojn sube, ili aplikiĝas je la sekva lanĉo de Roblox. En la ludo premu Home por malfermi la menuon de ReShade kaj Scroll Lock por ŝalti aŭ malŝalti la efektojn.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Profunda kaptado</value>
@@ -10361,10 +10361,10 @@ Ekzemplo:
     <value>Plenekrana</value>
   </data>
   <data name="Ui.Home.Wrapped2026" xml:space="preserve">
-    <value>Voidstrap Envolvita {0}</value>
+    <value>Featherstrap Envolvita {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap Envolvita {0}</value>
+    <value>Featherstrap Envolvita {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Ensalutu al Roblox aŭ enigu uzantnomon por generi vian {0} Wrapped.</value>
@@ -10406,7 +10406,7 @@ Ekzemplo:
     <value>VOIDRIMENO VENDITA</value>
   </data>
   <data name="Ui.Wrapped.BrandWithYear" xml:space="preserve">
-    <value>VOIDSTRAP VENDITA {0}</value>
+    <value>Featherstrap VENDITA {0}</value>
   </data>
   <data name="Ui.Wrapped.ConnectTitle" xml:space="preserve">
     <value>Konekti Roblox-konton</value>
@@ -10709,7 +10709,7 @@ Ekzemplo:
     <value>VIA {0}</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>Via {0} Voidstrap kaj Roblox-fotografaĵo.</value>
+    <value>Via {0} Featherstrap kaj Roblox-fotografaĵo.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>VOLVITA</value>
@@ -10733,10 +10733,10 @@ Ekzemplo:
     <value>Kontaj agoj</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Forigi el Voidstrap</value>
+    <value>Forigi el Featherstrap</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Ĉi tio forigas la konservitan ensaluton de Voidstrap. Via Roblox-konto ne estas ŝanĝita.</value>
+    <value>Ĉi tio forigas la konservitan ensaluton de Featherstrap. Via Roblox-konto ne estas ŝanĝita.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Transakcioj</value>

@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap ei voinut poistaa jäljelle jäänyttä AssetWarp-reititystä Windowsin hosts-tiedostosta. Roblox ei voi ladata tekstuureja tai muita resursseja ennen kuin se poistetaan. Suorita Voidstrap järjestelmänvalvojana poistaaksesi sen.</value>
+    <value>Featherstrap ei voinut poistaa jäljelle jäänyttä AssetWarp-reititystä Windowsin hosts-tiedostosta. Roblox ei voi ladata tekstuureja tai muita resursseja ennen kuin se poistetaan. Suorita Featherstrap järjestelmänvalvojana poistaaksesi sen.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox on korjannut Fleasionin ja AssetWarpin, joten ne eivät enää toimi. Voidstrap poistaa nyt kaiken, mitä AssetWarp jätti järjestelmääsi, mukaan lukien sen asetukset, välimuistin ja suojausvarmenteen.
+    <value>Roblox on korjannut Fleasionin ja AssetWarpin, joten ne eivät enää toimi. Featherstrap poistaa nyt kaiken, mitä AssetWarp jätti järjestelmääsi, mukaan lukien sen asetukset, välimuistin ja suojausvarmenteen.
 
 Seuraavaksi Windows pyytää sinua vahvistamaan varmenteen poistamisen. Valitse Yes, jotta siivous valmistuu ja Roblox toimii edelleen normaalisti.</value>
   </data>
@@ -129,10 +129,10 @@ Seuraavaksi Windows pyytää sinua vahvistamaan varmenteen poistamisen. Valitse 
     <value>Roblox on tällä hetkellä käynnissä, ja toisen instanssin käynnistäminen tulee sulkemaan aiemman. Oletko varma, että haluat jatkaa?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Sinun pitää asentaa Voidstrap ennen poistamista.</value>
+    <value>Sinun pitää asentaa Featherstrap ennen poistamista.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrapilla ei ole tarpeeksi levytilaa ladatakseen ja asentaakseen Robloxin. Vapauta levytilaa ja yritä uudelleen.</value>
+    <value>Featherstrapilla ei ole tarpeeksi levytilaa ladatakseen ja asentaakseen Robloxin. Vapauta levytilaa ja yritä uudelleen.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
     <value>Asetetaan Roblox-muunnoksia...</value>
@@ -319,10 +319,10 @@ Seuraavaksi Windows pyytää sinua vahvistamaan varmenteen poistamisen. Valitse 
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap poistettiin onnistuneesti</value>
+    <value>Featherstrap poistettiin onnistuneesti</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox on tällä hetkellä käynnissä, mutta se pitää sulkea ennen Voidstrapin poistamista. Haluatko sulkea Robloxin nyt?</value>
+    <value>Roblox on tällä hetkellä käynnissä, mutta se pitää sulkea ennen Featherstrapin poistamista. Haluatko sulkea Robloxin nyt?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox vaatii Windows Media Foundation -komponentit. Sinulla ei näytä olevan niitä, todennäköisesti koska käytät N-versiota Windowsista. Asenna ne ensin, ja sitten käynnistä Roblox.</value>
@@ -461,7 +461,7 @@ Seuraavaksi Windows pyytää sinua vahvistamaan varmenteen poistamisen. Valitse 
     <value>Palvelimeen ei voitu liittyä</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Kirjaudu sisään kohdassa Asetukset &gt; Server Matchmaker, jotta Voidstrap voi selvittää jokaisen palvelimen sijainnin</value>
+    <value>Kirjaudu sisään kohdassa Asetukset &gt; Server Matchmaker, jotta Featherstrap voi selvittää jokaisen palvelimen sijainnin</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Sijaintiasi ei löytynyt, joten palvelimia ei voi järjestää pingin mukaan</value>
@@ -530,22 +530,22 @@ Seuraavaksi Windows pyytää sinua vahvistamaan varmenteen poistamisen. Valitse 
     <value>Yhteysvirhe</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap ei voi yhdistää kohteeseen {0}</value>
+    <value>Featherstrap ei voi yhdistää kohteeseen {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Kopioi lokin sisältö</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Ilmestyi poikkeus Voidstrapin suorittaessa</value>
+    <value>Ilmestyi poikkeus Featherstrapin suorittaessa</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Tarkista ensin [Voidstrapin Wiki]({0}) nähdäksesi, onko tämä ongelma jo korjattu.
+    <value>Tarkista ensin [Featherstrapin Wiki]({0}) nähdäksesi, onko tämä ongelma jo korjattu.
 
 Jos se ei ole korjattu, ole hyvä ja raportoi tämä poikkeus [GitHub-issuen]({1}) kautta ja liitä mukana kopio luodusta lokitiedostosta.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap-poikkeus</value>
+    <value>Featherstrap-poikkeus</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Mukautettu</value>
@@ -560,10 +560,10 @@ Jos se ei ole korjattu, ole hyvä ja raportoi tämä poikkeus [GitHub-issuen]({1
     <value>Feikki Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klassinen)</value>
+    <value>Featherstrap (Klassinen)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Lasi)</value>
+    <value>Featherstrap (Lasi)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Vanha (2008 - 2011)</value>
@@ -638,10 +638,10 @@ Jos se ei ole korjattu, ole hyvä ja raportoi tämä poikkeus [GitHub-issuen]({1
     <value>Vaalea</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap on päivitetty uuteen versioon</value>
+    <value>Featherstrap on päivitetty uuteen versioon</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Voidstrapin versio, jonka käynnistit, eroaa asennetusta versiosta.
+    <value>Featherstrapin versio, jonka käynnistit, eroaa asennetusta versiosta.
 Haluatko päivittää tällä hetkellä asennetun version?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -697,7 +697,7 @@ Haluatko päivittää tällä hetkellä asennetun version?</value>
     <value>Huomioi, etteivät kaikki muutoksesi astu voimaan, kunnes suljet kaikki käynnissä olevat Roblox-instanssit.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap on jo käynnissä</value>
+    <value>Featherstrap on jo käynnissä</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Käynnistysohjelma</value>
@@ -718,7 +718,7 @@ Haluatko päivittää tällä hetkellä asennetun version?</value>
     <value>Otsikko</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Määritä, miltä Voidstrapin pitäisi näyttää.</value>
+    <value>Määritä, miltä Featherstrapin pitäisi näyttää.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Yleinen teema</value>
@@ -736,10 +736,10 @@ Haluatko päivittää tällä hetkellä asennetun version?</value>
     <value>Ulkonäkö</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap automaattisesti tarkistaa ja päivittää itsensä, kun Roblox avataan.</value>
+    <value>Featherstrap automaattisesti tarkistaa ja päivittää itsensä, kun Roblox avataan.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Päivitä Voidstrap automaattisesti</value>
+    <value>Päivitä Featherstrap automaattisesti</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Estä valmiiksi käynnissä olevan pelin sulkemisen sen takia, että vahingossa käynnistit toisen.</value>
@@ -748,7 +748,7 @@ Haluatko päivittää tällä hetkellä asennetun version?</value>
     <value>Kysy varmistusta ennen kuin käynnistät toisen Roblox-instanssin</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Määritä, mitä Voidstrapin pitäisi tehdä käynnistäessään Robloxin.</value>
+    <value>Määritä, mitä Featherstrapin pitäisi tehdä käynnistäessään Robloxin.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox asennetaan uudelleen seuraavan käynnistyksen yhteydessä.</value>
@@ -827,10 +827,10 @@ Lisätietoa:
     <value>Kuvaketiedostot</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrapia ei voi asentaa tänne. Valitse toinen kansio, tai käytä oletuskansiota painamalla 'nollaa' nappia.</value>
+    <value>Featherstrapia ei voi asentaa tänne. Valitse toinen kansio, tai käytä oletuskansiota painamalla 'nollaa' nappia.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Kansio jonka valitsit asentaaksesi Voidstrapin on jo olemassa ja EI ole tyhjä. On hyvin suositeltua Voidstrapin olla asennettuna omaan kansioonsa
+    <value>Kansio jonka valitsit asentaaksesi Featherstrapin on jo olemassa ja EI ole tyhjä. On hyvin suositeltua Featherstrapin olla asennettuna omaan kansioonsa
 
 Vaihtaminen tähän kansioon on suositeltua:
 {0}
@@ -843,7 +843,7 @@ Vastaus 'Ei' ohittaa tämän varoituksen ja jatkaa asentamista.</value>
     <value>Sinun täytyy asettaa asennussijainti</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrapilla ei ole kirjoituslupaa valitsemaasi asennussijaintiin. Ole hyvä ja valitse toinen kansio.</value>
+    <value>Featherstrapilla ei ole kirjoituslupaa valitsemaasi asennussijaintiin. Ole hyvä ja valitse toinen kansio.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Aktiivisuusseuranta</value>
@@ -894,7 +894,7 @@ Vastaus 'Ei' ohittaa tämän varoituksen ja jatkaa asentamista.</value>
     <value>Älä poistu työpöytäsovellukseen</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Antaa Voidstrapin tunnistaa, missä Roblox pelissä olet. Tietyt ominaisuudet voivat vaatia tämän.</value>
+    <value>Antaa Featherstrapin tunnistaa, missä Roblox pelissä olet. Tietyt ominaisuudet voivat vaatia tämän.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Ota käyttöön toiminnan seuranta</value>
@@ -976,7 +976,7 @@ Vastaus 'Ei' ohittaa tämän varoituksen ja jatkaa asentamista.</value>
     <value>Asetukset tallennettu!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrapin asetukset</value>
+    <value>Featherstrapin asetukset</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Valitse tahdottu kieli</value>
@@ -1001,7 +1001,7 @@ Osaa tekstistä ei ehkä ole käännetty valitsemallesi kielelle.</value>
     <value>Automaattisen käännöksen kieli</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Käännä koko Voidstrapin käyttöliittymä mille tahansa kielelle. Valmiita käännöksiä käytetään ensin, ja loput tekstistä käännetään reaaliajassa.</value>
+    <value>Käännä koko Featherstrapin käyttöliittymä mille tahansa kielelle. Valmiita käännöksiä käytetään ensin, ja loput tekstistä käännetään reaaliajassa.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + uusi käyttöliittymä)</value>
@@ -1010,7 +1010,7 @@ Osaa tekstistä ei ehkä ole käännetty valitsemallesi kielelle.</value>
     <value>Renderönti ja grafiikat</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Salli Voidstrapin hallita Fast Flageja</value>
+    <value>Salli Featherstrapin hallita Fast Flageja</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Tämän käytöstä poistaminen estää minkään täällä konfiguroidun vaikuttamasta Robloxiin.</value>
@@ -1041,7 +1041,7 @@ Osaa tekstistä ei ehkä ole käännetty valitsemallesi kielelle.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Lokitiedostoa ei tulla kirjoittamaan tälle käynnistykselle, koska Voidstrap ei voi kirjoittaa kansioon '{0}'</value>
+    <value>Lokitiedostoa ei tulla kirjoittamaan tälle käynnistykselle, koska Featherstrap ei voi kirjoittaa kansioon '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Oletus</value>
@@ -1053,7 +1053,7 @@ Osaa tekstistä ei ehkä ole käännetty valitsemallesi kielelle.</value>
     <value>Järjestelmän oletus</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrapin asennusohjelma</value>
+    <value>Featherstrapin asennusohjelma</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Tervetuloa</value>
@@ -1072,9 +1072,9 @@ Osaa tekstistä ei ehkä ole käännetty valitsemallesi kielelle.</value>
     <value>Seuraava</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Kiitos, että latasit Voidstrapin.
+    <value>Kiitos, että latasit Featherstrapin.
 
-Asennus on nopea ja yksinkertainen, ja voit muuttaa mitä tahansa Voidstrapin asetuksia asennuksen jälkeen.</value>
+Asennus on nopea ja yksinkertainen, ja voit muuttaa mitä tahansa Featherstrapin asetuksia asennuksen jälkeen.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1096,16 +1096,16 @@ Asennus on nopea ja yksinkertainen, ja voit muuttaa mitä tahansa Voidstrapin as
     <value>Käynnistysvalikon kuvake</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Voidstrap asennettiin onnistuneesti.
+    <value>Featherstrap asennettiin onnistuneesti.
 
-Roblox ei ole vielä asennettu, se tapahtuu vasta, kun käynnistät sen Voidstrapin avulla ensimmäisen kerran. Kuitenkin ennen kuin teet näin, saattaisit tahtoa määrittää Voidstrapin asetukset ensin.
+Roblox ei ole vielä asennettu, se tapahtuu vasta, kun käynnistät sen Featherstrapin avulla ensimmäisen kerran. Kuitenkin ennen kuin teet näin, saattaisit tahtoa määrittää Featherstrapin asetukset ensin.
 
-Muuten, vältä käyttämästä "Roblox Player" -pikakuvaketta käynnistääksesi Robloxin, koska Voidstrap ei silloin käynnisty Robloxin mukana. Jos et näe Voidstrapin ilmestyvän käynnistäessä pelin verkkosivustolta, käynnistä Roblox Voidstrapin avulla työpöydältä kerran korjataksesi sen.
+Muuten, vältä käyttämästä "Roblox Player" -pikakuvaketta käynnistääksesi Robloxin, koska Featherstrap ei silloin käynnisty Robloxin mukana. Jos et näe Featherstrapin ilmestyvän käynnistäessä pelin verkkosivustolta, käynnistä Roblox Featherstrapin avulla työpöydältä kerran korjataksesi sen.
 
 Mitä tahtoisit tehdä?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Määritä Voidstrapin asetukset</value>
+    <value>Määritä Featherstrapin asetukset</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Säädä sen tarjoamia ominaisuuksia</value>
@@ -1117,10 +1117,10 @@ Mitä tahtoisit tehdä?</value>
     <value>Pudottaa sinut työpöytäsovellukseen, kun kaikki on valmista</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Poista Voidstrapin asennus</value>
+    <value>Poista Featherstrapin asennus</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Voidstrapin asennuksen poistaminen poistaa sen järjestelmästäsi ja palauttaa Robloxin oletuskäynnistimen, jos se on yhä asennettuna.
+    <value>Featherstrapin asennuksen poistaminen poistaa sen järjestelmästäsi ja palauttaa Robloxin oletuskäynnistimen, jos se on yhä asennettuna.
 
 Kaikki lukitut tai käytössä olevat tiedostot siivotaan automaattisesti, kun ne vapautuvat.</value>
   </data>
@@ -1128,7 +1128,7 @@ Kaikki lukitut tai käytössä olevat tiedostot siivotaan automaattisesti, kun n
     <value>Säilytä asetukseni ja modini</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Ne pidetään siellä, missä Voidstrap asennettiin ja palautetaan uudelleenasennuksen yhteydessä.</value>
+    <value>Ne pidetään siellä, missä Featherstrap asennettiin ja palautetaan uudelleenasennuksen yhteydessä.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Poista asennus</value>
@@ -1137,16 +1137,16 @@ Kaikki lukitut tai käytössä olevat tiedostot siivotaan automaattisesti, kun n
     <value>Käynnistä Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap ei pystynyt luomaan pikakuvakkeita työpöydälle ja aloitusvalikkoon. Yritä luoda ne myöhemmin asetuksista.</value>
+    <value>Featherstrap ei pystynyt luomaan pikakuvakkeita työpöydälle ja aloitusvalikkoon. Yritä luoda ne myöhemmin asetuksista.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Tarkista [Voidstrapin wiki]({0}) ensin nähdäksesi, onko tämä ongelma jo ratkaistu korjauksella.
+    <value>Tarkista [Featherstrapin wiki]({0}) ensin nähdäksesi, onko tämä ongelma jo ratkaistu korjauksella.
 
-Jos ei, ole hyvä ja raportoi tämä poikkeus tämän forkin ylläpitäjille. ÄLÄ raportoi tätä Voidstrapin GitHub-issueihin, koska tämä on epävirallinen koontiversio.</value>
+Jos ei, ole hyvä ja raportoi tämä poikkeus tämän forkin ylläpitäjille. ÄLÄ raportoi tätä Featherstrapin GitHub-issueihin, koska tämä on epävirallinen koontiversio.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Määritä, miten Voidstrap voidaan käynnistää helposti.</value>
+    <value>Määritä, miten Featherstrap voidaan käynnistää helposti.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Yleinen</value>
@@ -1186,7 +1186,7 @@ Jos ei, ole hyvä ja raportoi tämä poikkeus tämän forkin ylläpitäjille. Ä
     <value>Kääntäjät</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Käynnistämäsi Voidstrap-versio on vanhempi kuin versio, joka sinulla on tällä hetkenä asennettuna.
+    <value>Käynnistämäsi Featherstrap-versio on vanhempi kuin versio, joka sinulla on tällä hetkenä asennettuna.
 Ongelmia voi esiintyä ja asetuksesi saattavat muuttua. Uudelleenasennus on suositeltavaa.
 Oletko varma, että tahdot jatkaa?</value>
   </data>
@@ -1215,9 +1215,9 @@ Oletko varma, että tahdot jatkaa?</value>
     <value>Yritä myöhemmin uudelleen.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap on asennettu tähän sijaintiin ennen ja on edelleen läsnä, mutta asennusohjelma ei voi korvata vanhaa ohjelmaa.
+    <value>Featherstrap on asennettu tähän sijaintiin ennen ja on edelleen läsnä, mutta asennusohjelma ei voi korvata vanhaa ohjelmaa.
 
-Ole hyvä ja poista Voidstrap.exe manuaalisesti asennussijainnista tai käynnistä järjestelmäsi uudelleen ja yritä sitten asentaa uudelleen.</value>
+Ole hyvä ja poista Featherstrap.exe manuaalisesti asennussijainnista tai käynnistä järjestelmäsi uudelleen ja yritä sitten asentaa uudelleen.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Ei saatavilla</value>
@@ -1232,7 +1232,7 @@ Ole hyvä ja poista Voidstrap.exe manuaalisesti asennussijainnista tai käynnist
     <value>Määritä sovellusparametreja, kuten DPI-skaalauksen käyttäytymistä ja [koko näytön tilan optimointeja]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Robloxia ei ole vielä asennettu. Käynnistä Roblox Voidstrapilla ainakin kerran ennen kuin yrität käyttää tätä asetusta.</value>
+    <value>Robloxia ei ole vielä asennettu. Käynnistä Roblox Featherstrapilla ainakin kerran ennen kuin yrität käyttää tätä asetusta.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Oletko varma, että haluat peruuttaa asennuksen?</value>
@@ -1250,10 +1250,10 @@ Ole hyvä ja poista Voidstrap.exe manuaalisesti asennussijainnista tai käynnist
     <value>Vie Roblox-kuvakkeet kansioon</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Antaa sinun käyttää Voidstrapin Roblox-ikonien valikoimaa pikakuvakkeissasi. [Katso, miten.]({0})</value>
+    <value>Antaa sinun käyttää Featherstrapin Roblox-ikonien valikoimaa pikakuvakkeissasi. [Katso, miten.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap ei pysty kirjoittamaan Windowsin rekisteriin. Antivirusohjelma todennäköisesti häiritsee ja aiheuttaa ongelmia. Ole hyvä ja tarkista, ettei ole mitään, joka rajoittaisi Voidstrapin toimintaa.</value>
+    <value>Featherstrap ei pysty kirjoittamaan Windowsin rekisteriin. Antivirusohjelma todennäköisesti häiritsee ja aiheuttaa ongelmia. Ole hyvä ja tarkista, ettei ole mitään, joka rajoittaisi Featherstrapin toimintaa.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Palauta kaikki oletuksiin</value>
@@ -1307,10 +1307,10 @@ Haluaisitko ottaa testaustilan käyttöön?</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Vie</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Muuta Robloxin ja Voidstrapin jakelu- ja asennusasetuksia.</value>
+    <value>Muuta Robloxin ja Featherstrapin jakelu- ja asennusasetuksia.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Versio</value>
@@ -1352,7 +1352,7 @@ Haluaisitko ottaa testaustilan käyttöön?</value>
     <value>Viesti</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Kiitos, että käytät Bloxshadea Voidstrapin kanssa</value>
+    <value>Kiitos, että käytät Bloxshadea Featherstrapin kanssa</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Bloxshade-tuki on otettu käyttöön</value>
@@ -1370,16 +1370,16 @@ Haluaisitko ottaa testaustilan käyttöön?</value>
     <value>Kopioi teksti</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Laitteistokiihdytys poistetaan käytöstä, kun Voidstrap käynnistyy seuraavan kerran.</value>
+    <value>Laitteistokiihdytys poistetaan käytöstä, kun Featherstrap käynnistyy seuraavan kerran.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Laitteistokiihdytys otetaan uudelleen käyttöön, kun Voidstrap käynnistyy seuraavan kerran.</value>
+    <value>Laitteistokiihdytys otetaan uudelleen käyttöön, kun Featherstrap käynnistyy seuraavan kerran.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Uusimmat päivitykset ja ilmoitukset</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Määritä Linux-ympäristöt, joilla Voidstrap käynnistää Robloxin. Sober suorittaa pelaajan, Vinegar suorittaa Studion. Voidstrap muuttaa vain asetuksia, jotka ohitat nimenomaisesti.</value>
+    <value>Määritä Linux-ympäristöt, joilla Featherstrap käynnistää Robloxin. Sober suorittaa pelaajan, Vinegar suorittaa Studion. Featherstrap muuttaa vain asetuksia, jotka ohitat nimenomaisesti.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Käytä Soberin oletusta</value>
@@ -1505,7 +1505,7 @@ Haluaisitko ottaa testaustilan käyttöön?</value>
     <value>Selkeä fontti</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Käyttää terävämpää tekstin renderöintiä Voidstrapin uudelleenkäynnistyksen jälkeen.</value>
+    <value>Käyttää terävämpää tekstin renderöintiä Featherstrapin uudelleenkäynnistyksen jälkeen.</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Mukautettu tausta</value>
@@ -1532,7 +1532,7 @@ Haluaisitko ottaa testaustilan käyttöön?</value>
     <value>Ikkunan tausta</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Valitse materiaali, joka näytetään Voidstrapin ikkunoiden takana.</value>
+    <value>Valitse materiaali, joka näytetään Featherstrapin ikkunoiden takana.</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Sivun zoomaus</value>
@@ -1548,7 +1548,7 @@ Haluaisitko ottaa testaustilan käyttöön?</value>
 
 Kun kirjaudut Roblox VNG:hen ensimmäistä kertaa, tilisi siirretään VNG:hen. Robloxin mukaan et voi sen jälkeen enää käyttää tiliä maailmanlaajuisessa Roblox-sovelluksessa.
 
-Pidä tätä tilin siirtoa pysyvänä. Voidstrap ei voi perua sitä. VNG:n asennuksen poistaminen tai tämän asetuksen poistaminen käytöstä ei palauta maailmanlaajuista pääsyä tiliin. VNG:n tili- ja aluerajoitukset ovat voimassa.
+Pidä tätä tilin siirtoa pysyvänä. Featherstrap ei voi perua sitä. VNG:n asennuksen poistaminen tai tämän asetuksen poistaminen käytöstä ei palauta maailmanlaajuista pääsyä tiliin. VNG:n tili- ja aluerajoitukset ovat voimassa.
 
 Pelkkä tiedostojen lataaminen ei siirrä tiliäsi. Kirjautuminen tai käynnistäminen olemassa olevalla tilillä voi altistaa tilin siirrolle.
 
@@ -1558,7 +1558,7 @@ Jatka vain, jos hyväksyt menettäväsi pääsyn maailmanlaajuiseen sovellukseen
     <value>Oletko varma?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Viimeinen varoitus: kirjautuminen Roblox VNG:hen voi siirtää tilisi pysyvästi ja poistaa pääsyn maailmanlaajuiseen Roblox-sovellukseen. Voidstrap ei voi perua tätä.
+    <value>Viimeinen varoitus: kirjautuminen Roblox VNG:hen voi siirtää tilisi pysyvästi ja poistaa pääsyn maailmanlaajuiseen Roblox-sovellukseen. Featherstrap ei voi perua tätä.
 
 Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaaksesi.</value>
   </data>
@@ -1740,7 +1740,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Tähtäin on määritetty, mutta tästä prosessista ei löytynyt tähtäinikkunaa eikä aktiivista kompositorin tähtäintä.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Tilastot on määritetty, mutta tästä prosessista ei löytynyt tilastoikkunaa. Tämä ei todista luonnin epäonnistumista eikä sulje pois toista Voidstrap-prosessia.</value>
+    <value>Tilastot on määritetty, mutta tästä prosessista ei löytynyt tilastoikkunaa. Tämä ei todista luonnin epäonnistumista eikä sulje pois toista Featherstrap-prosessia.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Reunaton asiakas peittää näyttönsä</value>
@@ -1785,7 +1785,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Näyte {0:HH:mm:ss.fff zzz}, päivitetään sekunnin välein ja ikkunamuutosten yhteydessä</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Nämä lukemat kuvaavat tätä Voidstrap-prosessia. Toisen prosessin ikkunoita ei välttämättä näytetä.</value>
+    <value>Nämä lukemat kuvaavat tätä Featherstrap-prosessia. Toisen prosessin ikkunoita ei välttämättä näytetä.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Tilastojen peittokuva</value>
@@ -2201,7 +2201,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Tämä yksityinen palvelin ei ole tilisi näkemässä palvelinluettelossa, joten pelaajamäärää ei voi lukea.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox jakaa yksityisten palvelimien pelaajamäärät vain kirjautuneelle tilille. Kirjaudu Robloxiin Voidstrapissa nähdäksesi sen.</value>
+    <value>Roblox jakaa yksityisten palvelimien pelaajamäärät vain kirjautuneelle tilille. Kirjaudu Robloxiin Featherstrapissa nähdäksesi sen.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox ei listaa varattuja palvelimia, joita käytetään teleportteihin ja ryhmiin, joten niiden pelaajamäärää ei voi lukea.</value>
@@ -2273,7 +2273,7 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Profiilin nimi</value>
   </data>
   <data name="SettingsProfiles.NameHint" xml:space="preserve">
-    <value>Esimerkki: VoidstrapProfile</value>
+    <value>Esimerkki: FeatherstrapProfile</value>
   </data>
   <data name="SettingsProfiles.Save" xml:space="preserve">
     <value>Tallenna profiili</value>
@@ -2309,10 +2309,10 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>"{0}" tallennettu</value>
   </data>
   <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve">
-    <value>Otetaanko "{0}" käyttöön? Tämä korvaa nykyiset Voidstrap-asetuksesi ja FastFlagisi ja avaa sitten Voidstrapin asetukset uudelleen.</value>
+    <value>Otetaanko "{0}" käyttöön? Tämä korvaa nykyiset Featherstrap-asetuksesi ja FastFlagisi ja avaa sitten Featherstrapin asetukset uudelleen.</value>
   </data>
   <data name="SettingsProfiles.RestartFailed" xml:space="preserve">
-    <value>Profiili otettiin käyttöön. Käynnistä Voidstrap uudelleen päivittääksesi kaikki asetussivut.</value>
+    <value>Profiili otettiin käyttöön. Käynnistä Featherstrap uudelleen päivittääksesi kaikki asetussivut.</value>
   </data>
   <data name="SettingsProfiles.Restart" xml:space="preserve">
     <value>Käynnistä uudelleen nyt</value>
@@ -2405,15 +2405,15 @@ Kirjoita alla näkyvä lause täsmälleen hyväksyäksesi rajoitukset ja jatkaak
     <value>Uusimmassa SwiftTunnel-julkaisussa ei ole tarkistettua Windows-asennusohjelmaa tälle tietokoneelle</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Valitse, minne Voidstrapin tiedot tallennetaan</value>
+    <value>Valitse, minne Featherstrapin tiedot tallennetaan</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap säilyttää asetuksensa ja modinsa täällä. Sovellus pysyy nykyisessä sijainnissaan. Roblox asennetaan erikseen Ohjelmat-kansioon.</value>
+    <value>Featherstrap säilyttää asetuksensa ja modinsa täällä. Sovellus pysyy nykyisessä sijainnissaan. Roblox asennetaan erikseen Ohjelmat-kansioon.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap on valmis.
+    <value>Featherstrap on valmis.
 
-Roblox ladataan, kun käynnistät sen ensimmäisen kerran Voidstrapin kautta. Voit säätää asetuksia ennen käynnistystä.
+Roblox ladataan, kun käynnistät sen ensimmäisen kerran Featherstrapin kautta. Voit säätää asetuksia ennen käynnistystä.
 
 Mitä haluat tehdä?</value>
   </data>
@@ -2421,7 +2421,7 @@ Mitä haluat tehdä?</value>
     <value>Roblox macOS:lle</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>Voidstrap lataa virallisen Roblox-sovelluksen Ohjelmat-kansioon, kun napsautat Käynnistä ensimmäisen kerran, ja pitää sen sen jälkeen ajan tasalla. Erillistä asennusta ei tarvita.</value>
+    <value>Featherstrap lataa virallisen Roblox-sovelluksen Ohjelmat-kansioon, kun napsautat Käynnistä ensimmäisen kerran, ja pitää sen sen jälkeen ajan tasalla. Erillistä asennusta ei tarvita.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>Valittua mediatiedostoa ei löytynyt.</value>
@@ -2469,10 +2469,10 @@ Mitä haluat tehdä?</value>
     <value>Hylkää</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Käynnistä Voidstrap uudelleen, jotta muutos tulee voimaan.</value>
+    <value>Käynnistä Featherstrap uudelleen, jotta muutos tulee voimaan.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap tallensi asetukset ja käynnisti Robloxin!</value>
+    <value>Featherstrap tallensi asetukset ja käynnisti Robloxin!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Muutokset on tallennettu.</value>
@@ -2493,7 +2493,7 @@ Mitä haluat tehdä?</value>
     <value>Olet ajan tasalla</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Voidstrapin kaatumiset, virheet ja tärkeät päivitykset näkyvät täällä.</value>
+    <value>Featherstrapin kaatumiset, virheet ja tärkeät päivitykset näkyvät täällä.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Eteenpäin</value>
@@ -2507,8 +2507,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Avaa lokikansio</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrapin lokit</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrapin lokit</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Robloxin lokit</value>
@@ -2519,11 +2519,11 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Tuki</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Tue Voidstrapia</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Tue Featherstrapia</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Käynnistä Voidstrap uudelleen</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Käynnistä Featherstrap uudelleen</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Perusopetusohjelma</value>
@@ -2535,7 +2535,7 @@ Mitä haluat tehdä?</value>
     <value>Kotiohjelmassa esiteltiin ja suositeltiin Roblox-pelejä. Käynnistä peli valitsemalla Pelaa pelissä.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Käytä sivupalkkia vaihtaaksesi pääasetussivujen välillä. Käyttöönotto ohjaa Robloxin käynnistymistä ja Ulkoasu muuttaa Voidstrapin ulkonäköä.</value>
+    <value>Käytä sivupalkkia vaihtaaksesi pääasetussivujen välillä. Käyttöönotto ohjaa Robloxin käynnistymistä ja Ulkoasu muuttaa Featherstrapin ulkonäköä.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Tällä painikkeella voit tiivistää sivupalkin kuvakkeiksi tai laajentaa sen näyttämään sivujen nimet.</value>
@@ -2544,7 +2544,7 @@ Mitä haluat tehdä?</value>
     <value>Kirjasto ryhmittelee tallennetut ja äskettäin pelatut Roblox-pelit. Avaa se yläpalkin Sivut-valikosta.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Modsin avulla voit selata yhteisön modeja. Palaa tänne käyttämällä yläpalkin Sivut-valikkoa.</value>
+    <value>Featherstrap Modsin avulla voit selata yhteisön modeja. Palaa tänne käyttämällä yläpalkin Sivut-valikkoa.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Valitse kohdassa ”Modit” välilehti ”Mukauta” ja avaa ”Peittokuvat”, niin voit mukauttaa näitä kohteita. Istuntopalkki, aloitussivun tausta, näytön värit ja pelinsisäiset työkalut.</value>
@@ -2649,7 +2649,7 @@ Mitä haluat tehdä?</value>
     <value>Taustakuva</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Tuo kuva, video tai GIF Voidstrapin taustaksi.</value>
+    <value>Tuo kuva, video tai GIF Featherstrapin taustaksi.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Asetetaan tuonnin yhteydessä kuvan valaistuksen mukaan. Voit muuttaa sitä myöhemmin.</value>
@@ -2661,7 +2661,7 @@ Mitä haluat tehdä?</value>
     <value>Näytä tausta kaikkialla</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Käyttää taustaa kaikkien Voidstrapin ikkunoiden takana, ei vain pääikkunan.</value>
+    <value>Käyttää taustaa kaikkien Featherstrapin ikkunoiden takana, ei vain pääikkunan.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Lumi</value>
@@ -2679,7 +2679,7 @@ Mitä haluat tehdä?</value>
     <value>Ikkunoiden kulmat</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Kuinka pyöristetyt Voidstrapin ikkunoiden kulmat ovat.</value>
+    <value>Kuinka pyöristetyt Featherstrapin ikkunoiden kulmat ovat.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Kulmien pyöristys</value>
@@ -2703,13 +2703,13 @@ Mitä haluat tehdä?</value>
     <value>Ikkunoiden tausta</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Valitse materiaali Voidstrapin ikkunoiden taakse.</value>
+    <value>Valitse materiaali Featherstrapin ikkunoiden taakse.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Sovelluksen fontti</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Vaihda koko Voidstrapissa käytettävä fontti.</value>
+    <value>Vaihda koko Featherstrapissa käytettävä fontti.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Valitse fontti...</value>
@@ -2951,8 +2951,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Skyboxien hallinta</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Valitse skybox kerran. Voidstrap lataa sen ja ottaa sen turvallisesti käyttöön Robloxin käynnistyessä.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Valitse skybox kerran. Featherstrap lataa sen ja ottaa sen turvallisesti käyttöön Robloxin käynnistyessä.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Oma skybox</value>
@@ -3474,7 +3474,7 @@ Mitä haluat tehdä?</value>
     <value>NVIDIA FFlagit ovat vain kokeneille käyttäjille</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Nämä asetukset muuttavat NVIDIA-ajurin profiilia, jolla Roblox toimii. Väärä arvo voi laskea FPS:ää, lisätä syöteviivettä, nykimistä, grafiikkavirheitä tai kaatumisia ja jopa estää Robloxia käynnistymästä. Muutokset tallennetaan NVIDIA-ajuriisi, joten ne säilyvät myös Voidstrapin sulkemisen tai poistamisen jälkeen.</value>
+    <value>Nämä asetukset muuttavat NVIDIA-ajurin profiilia, jolla Roblox toimii. Väärä arvo voi laskea FPS:ää, lisätä syöteviivettä, nykimistä, grafiikkavirheitä tai kaatumisia ja jopa estää Robloxia käynnistymästä. Muutokset tallennetaan NVIDIA-ajuriisi, joten ne säilyvät myös Featherstrapin sulkemisen tai poistamisen jälkeen.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Kumoa ne avaamalla lisäeditori ja käyttämällä Reset NIP -toimintoa, joka palauttaa jokaisen Robloxin NVIDIA-asetuksen ajurin oletukseen. Vain jos et voi palauttaa niitä täällä, päivitä tai asenna NVIDIA-ajurit uudelleen oletusten palauttamiseksi.</value>
@@ -3506,8 +3506,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Siivous</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap poistaa vanhat tiedot säästääkseen tilaa</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>Featherstrap poistaa vanhat tiedot säästääkseen tilaa</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Milloin tiedostot poistetaan</value>
@@ -3527,11 +3527,11 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>Vanhat lokitiedostot poistetaan.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap-lokit</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap-lokit</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Voidstrap-lokit poistetaan.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Featherstrap-lokit poistetaan.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Tyhjennä Robloxin välimuisti</value>
@@ -3557,8 +3557,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Vähennä resursseja, kun Roblox ei ole aktiivinen</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Featherstrap Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Ota käyttöön</value>
@@ -3569,8 +3569,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Mihin liitytään</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Miten Voidstrap valitsee löytämiensä palvelinten välillä</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Miten Featherstrap valitsee löytämiensä palvelinten välillä</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Kysy ennen palvelimen vaihtoa</value>
@@ -3587,8 +3587,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Ensisijainen datakeskus</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap kokeilee aina ensin tätä ja vaihtaa vain, kun siinä ei ole tilaa</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap kokeilee aina ensin tätä ja vaihtaa vain, kun siinä ei ole tilaa</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Datakeskukset</value>
@@ -3609,7 +3609,7 @@ Mitä haluat tehdä?</value>
     <value>Kun liityt kaverin peliin, pysyt hänen palvelimellaan sen sijaan, että sinut siirretään lähemmälle</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Poista yksi käytöstä, jotta et koskaan päädy sinne. Jos Roblox sijoittaa sinut estettyyn datakeskukseen, Voidstrap siirtää sinut pois.</value>
+    <value>Poista yksi käytöstä, jotta et koskaan päädy sinne. Jos Roblox sijoittaa sinut estettyyn datakeskukseen, Featherstrap siirtää sinut pois.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Hae kaupungin, alueen tai maan mukaan</value>
@@ -3626,8 +3626,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Ohitetut pelit</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Lisää ne tähän, niin Voidstrap liittyy normaalisti eikä koskaan siirrä sinua.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Lisää ne tähän, niin Featherstrap liittyy normaalisti eikä koskaan siirrä sinua.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Hae peliä nimellä tai liitä place id</value>
@@ -3635,14 +3635,14 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Ohita</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Älä koskaan anna Voidstrapin valita palvelinta tälle pelille</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Älä koskaan anna Featherstrapin valita palvelinta tälle pelille</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Paikka id</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Anna Voidstrapin taas valita palvelimet tälle pelille</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Anna Featherstrapin taas valita palvelimet tälle pelille</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Lisäasetukset</value>
@@ -3659,14 +3659,14 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Uudelleenyhdistysten raja</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap lopettaa yrittämisen näin monen uudelleenyhdistyksen jälkeen, jotta se ei koskaan jää silmukkaan.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>Featherstrap lopettaa yrittämisen näin monen uudelleenyhdistyksen jälkeen, jotta se ei koskaan jää silmukkaan.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Liity APIin</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Mitä Robloxin liittymisrajapintaa Voidstrap käyttää palvelinten sijaintien selvittämiseen. Muuta vain, jos liittyminen lakkaa toimimasta.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Mitä Robloxin liittymisrajapintaa Featherstrap käyttää palvelinten sijaintien selvittämiseen. Muuta vain, jos liittyminen lakkaa toimimasta.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Koko näytön tila</value>
@@ -3810,10 +3810,10 @@ Mitä haluat tehdä?</value>
     <value>Erota ryhmät pilkuilla ja näppäimet välilyönneillä.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Linuxissa Snap Tap ottaa näppäimistön haltuunsa vain, kun Sober on aktiivinen, ja palauttaa sen, kun vaihdat muualle. Sober käynnistyy X11:ssä Snap Tapin ollessa käytössä, jotta Voidstrap tietää, milloin se on aktiivinen.</value>
+    <value>Linuxissa Snap Tap ottaa näppäimistön haltuunsa vain, kun Sober on aktiivinen, ja palauttaa sen, kun vaihdat muualle. Sober käynnistyy X11:ssä Snap Tapin ollessa käytössä, jotta Featherstrap tietää, milloin se on aktiivinen.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Salli macOS:ssä Voidstrapille esteettömyyskäyttöoikeus. Snap Tap noudattaa näppäimistöasetteluasi, muuttaa paritettuja näppäimiä vain, kun Roblox on aktiivinen, ja palauttaa normaalin syötteen, kun vaihdat muualle tai poistat sen käytöstä.</value>
+    <value>Salli macOS:ssä Featherstrapille esteettömyyskäyttöoikeus. Snap Tap noudattaa näppäimistöasetteluasi, muuttaa paritettuja näppäimiä vain, kun Roblox on aktiivinen, ja palauttaa normaalin syötteen, kun vaihdat muualle tai poistat sen käytöstä.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Käynnistys ja ilmoitusalue</value>
@@ -3872,8 +3872,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Asennuspaikka</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Siirtää Voidstrapin asennuspaikan. Sovellus käynnistyy lopuksi automaattisesti uudelleen.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Siirtää Featherstrapin asennuspaikan. Sovellus käynnistyy lopuksi automaattisesti uudelleen.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Selaa...</value>
@@ -3884,11 +3884,11 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Päivittää testiversioihin heti niiden julkaisun jälkeen. Niitä on testattu tavallisia julkaisuja vähemmän ja ne voivat rikkoutua, joten pidä tämä pois päältä, ellet halua varhaisia versioita.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Käynnistä Roblox ilman Voidstrapia</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Käynnistä Roblox ilman Featherstrapia</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Peliin liittyminen selaimesta avaa Robloxin suoraan, ja Voidstrapista käynnistettäessä se sulkeutuu heti, kun Roblox käynnistyy. Peittokuvat ja kaikki muut Voidstrapin pelinsisäiset toiminnot lakkaavat toimimasta.</value>
+    <value>Peliin liittyminen selaimesta avaa Robloxin suoraan, ja Featherstrapista käynnistettäessä se sulkeutuu heti, kun Roblox käynnistyy. Peittokuvat ja kaikki muut Featherstrapin pelinsisäiset toiminnot lakkaavat toimimasta.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Tunnista</value>
@@ -3914,14 +3914,14 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Laitteistokiihdytys</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Käyttää näytönohjainta Voidstrapin piirtämiseen. Poista käytöstä yhteensopivuuden tai pienemmän videomuistin käytön vuoksi.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Käyttää näytönohjainta Featherstrapin piirtämiseen. Poista käytöstä yhteensopivuuden tai pienemmän videomuistin käytön vuoksi.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Näyttää Voidstrapin Discord RPC:n.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Näyttää Featherstrapin Discord RPC:n.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Palauta tehdasasetukset</value>
@@ -4004,8 +4004,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Piirtotausta</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Valitsee grafiikkataustan, jolla Voidstrap piirtää itsensä. Automaattinen valitsee nopeimman järjestelmäsi tukeman. Muutos tulee voimaan, kun Voidstrap käynnistetään seuraavan kerran.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Valitsee grafiikkataustan, jolla Featherstrap piirtää itsensä. Automaattinen valitsee nopeimman järjestelmäsi tukeman. Muutos tulee voimaan, kun Featherstrap käynnistetään seuraavan kerran.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Peittokuva</value>
@@ -4028,8 +4028,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Testi-ilmoitus</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Tältä Voidstrap-ilmoitukset näyttävät.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Tältä Featherstrap-ilmoitukset näyttävät.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Lähetä testi-ilmoitus</value>
@@ -4097,8 +4097,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Poistumisen nopeus</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap-otsikko</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Featherstrap-otsikko</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Merkit ja pikanäppäinmuistutus noudattavat Palvelin-valintaa</value>
@@ -4532,8 +4532,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Hae välilehdistä</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap-istunto</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Featherstrap-istunto</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Kaverit tällä palvelimella</value>
@@ -4694,8 +4694,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Avaa toisessa editorissa</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Siellä tallentaminen päivittää Voidstrapin heti.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Siellä tallentaminen päivittää Featherstrapin heti.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Hakuasetukset</value>
@@ -4778,8 +4778,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Studio-istunto</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Käytä Voidstrapin FastFlageja</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Käytä Featherstrapin FastFlageja</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Kirjoittaa editorin FastFlagit Vinegarin Studio-määritykseen.</value>
@@ -4863,7 +4863,7 @@ Mitä haluat tehdä?</value>
     <value>Lisää tämä peli kirjastoosi</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Kirjastosi on tyhjä. Pelaa peliä Voidstrapin kautta tai lisää peli PlaceId:llä sivupalkista.</value>
+    <value>Kirjastosi on tyhjä. Pelaa peliä Featherstrapin kautta tai lisää peli PlaceId:llä sivupalkista.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Tapahtumat</value>
@@ -5072,14 +5072,14 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Säätää NVIDIA SILK -kuvien pehmennyksen voimakkuutta.</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Selaa ja hallitse Voidstrapin ja sen yhteisön laajennuksia.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Selaa ja hallitse Featherstrapin ja sen yhteisön laajennuksia.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Hae laajennuksia</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap-resurssit</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Featherstrap-resurssit</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Takaisin laajennuksiin</value>
@@ -5225,8 +5225,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, avaa laajennuksissa</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrapin Studio-liitännäinen, avaa laajennuksissa</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Featherstrapin Studio-liitännäinen, avaa laajennuksissa</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Vaihda asennuspaikkaa</value>
@@ -5240,8 +5240,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Tärkeimmät tekijät</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Ihmiset, jotka tekivät Voidstrapista mahdollisen.</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Ihmiset, jotka tekivät Featherstrapista mahdollisen.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Rakasta kaikkia tarkoituksella.</value>
@@ -5268,7 +5268,7 @@ Mitä haluat tehdä?</value>
     <value>Tämä ohjelmisto sisältää NVIDIA Corporationin toimittamaa lähdekoodia. Kuvien luonti käyttää NVIDIA Optical Flow SDK:n FRUC-kirjastoa tuetuissa NVIDIA-näytönohjaimissa.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Klassisen yläpalkin asetus rakentaa uudelleen kaksi yhteisön modia. Vuosien 2014 ja 2015 yläpalkin ja pelivalikon ulkoasu ja toiminta tulevat modista "2014 2015 Topbar and Menu (Improvised GUI)", tekijä HockuTM. Modernin yläpalkin piilotus käyttää modia "NoGuiRBX, Hide TopBar!", tekijä Einshine. Molempia käytetään kiitollisina niiden Creative Commons BY NC ND 4.0 -ehtojen mukaisesti, tiedostot ladataan suoraan GameBananasta eikä niitä toimiteta mukana, eikä kumpikaan tekijä liity Voidstrapiin.</value>
+    <value>Klassisen yläpalkin asetus rakentaa uudelleen kaksi yhteisön modia. Vuosien 2014 ja 2015 yläpalkin ja pelivalikon ulkoasu ja toiminta tulevat modista "2014 2015 Topbar and Menu (Improvised GUI)", tekijä HockuTM. Modernin yläpalkin piilotus käyttää modia "NoGuiRBX, Hide TopBar!", tekijä Einshine. Molempia käytetään kiitollisina niiden Creative Commons BY NC ND 4.0 -ehtojen mukaisesti, tiedostot ladataan suoraan GameBananasta eikä niitä toimiteta mukana, eikä kumpikaan tekijä liity Featherstrapiin.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>Vuosien 2014 2015 yläpalkki ja valikko, tekijä HockuTM</value>
@@ -5277,7 +5277,7 @@ Mitä haluat tehdä?</value>
     <value>Yhteisön modit</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Yhteisön modit listaa Roblox-julkaisuja GameBananasta ja Kliko's Modsista, jota TheKliko ylläpitää Klikon modilataajalle. Voidstrap ei liity kumpaankaan eikä kumpikaan tue sitä. Kaikki modit, kuvat ja kuvaukset kuuluvat tekijöilleen, jotka mainitaan jokaisessa kohteessa. Voidstrap vain lukee niiden julkiset tiedot eikä koskaan lataa mitään puolestasi.</value>
+    <value>Yhteisön modit listaa Roblox-julkaisuja GameBananasta ja Kliko's Modsista, jota TheKliko ylläpitää Klikon modilataajalle. Featherstrap ei liity kumpaankaan eikä kumpikaan tue sitä. Kaikki modit, kuvat ja kuvaukset kuuluvat tekijöilleen, jotka mainitaan jokaisessa kohteessa. Featherstrap vain lukee niiden julkiset tiedot eikä koskaan lataa mitään puolestasi.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5286,7 +5286,7 @@ Mitä haluat tehdä?</value>
     <value>Modigeneraattori</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Modigeneraattori Voidstrapille, tekijät Meddsam ja SquireDot.</value>
+    <value>Modigeneraattori Featherstrapille, tekijät Meddsam ja SquireDot.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Etkö näe peittokuvia?</value>
@@ -5468,8 +5468,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Ei vielä uutisia</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Uudet Voidstrap-päivitykset ja tiedotteet näkyvät täällä</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Uudet Featherstrap-päivitykset ja tiedotteet näkyvät täällä</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Aiemmin</value>
@@ -5658,7 +5658,7 @@ Mitä haluat tehdä?</value>
     <value>Ladataan ilmoituksia</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Kiitos kaikille, jotka auttavat pitämään Voidstrapin käynnissä.</value>
+    <value>Kiitos kaikille, jotka auttavat pitämään Featherstrapin käynnissä.</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Erityiset ihmiset</value>
@@ -5708,8 +5708,8 @@ Mitä haluat tehdä?</value>
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Linux-työpöytäintegraatio</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap lisätään sovellusvalikkoon ja rekisteröidään Roblox-linkeille. Voit myös luoda käynnistimen työpöydälle.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap lisätään sovellusvalikkoon ja rekisteröidään Roblox-linkeille. Voit myös luoda käynnistimen työpöydälle.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Luo käynnistin työpöydälle</value>
@@ -5900,7 +5900,7 @@ Yritetäänkö poistoa uudelleen?</value>
     <value>Odotetaan jo luotavan modin valmistumista</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Aloitussivun tausta tarvitsee macOS:ssä näytön tallennuksen käyttöoikeuden nähdäkseen Robloxin aloitusnäytön. Salli Voidstrap kohdassa Järjestelmäasetukset, Tietosuoja ja turvallisuus, Näytön tallennus, ja käynnistä Voidstrap sitten uudelleen. Se vain lukee Roblox ikkunaa eikä koskaan tallenna mitään.</value>
+    <value>Aloitussivun tausta tarvitsee macOS:ssä näytön tallennuksen käyttöoikeuden nähdäkseen Robloxin aloitusnäytön. Salli Featherstrap kohdassa Järjestelmäasetukset, Tietosuoja ja turvallisuus, Näytön tallennus, ja käynnistä Featherstrap sitten uudelleen. Se vain lukee Roblox ikkunaa eikä koskaan tallenna mitään.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Modisivut</value>
@@ -5957,7 +5957,7 @@ Virhe: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Pikakuvakkeen luonti epäonnistui.
 
-Voidstrap ei voinut kirjoittaa työpöytäkansioon.</value>
+Featherstrap ei voinut kirjoittaa työpöytäkansioon.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Pikakuvake luotu:
@@ -6574,8 +6574,8 @@ Virhe: {0}</value>
   <data name="Enums.Theme.UltraGray" xml:space="preserve">
     <value>UltraGray</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
+    <value>Featherstrap</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
     <value>OpenGL</value>
@@ -6836,7 +6836,7 @@ Virhe: {0}</value>
     <value>Rosemary {0} on asennettu</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Ei vielä asennettu, Voidstrap asentaa Rosemaryn käynnistettäessä</value>
+    <value>Ei vielä asennettu, Featherstrap asentaa Rosemaryn käynnistettäessä</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>Robloxin macOS-versio {0} on valmis</value>
@@ -6926,7 +6926,7 @@ Virhe: {0}</value>
     <value>Näytä Roblox suosikit kirjastossa</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Lisää Robloxissa suosikiksi merkitsemäsi pelit Voidstrap kirjastoosi.</value>
+    <value>Lisää Robloxissa suosikiksi merkitsemäsi pelit Featherstrap kirjastoosi.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Suosikkipelien päivitysilmoitukset</value>
@@ -6964,7 +6964,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Ladataan yksityisiä palvelimiasi</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Kirjaudu Robloxiin Voidstrapissa nähdäksesi yksityiset palvelimesi.</value>
+    <value>Kirjaudu Robloxiin Featherstrapissa nähdäksesi yksityiset palvelimesi.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox ei lähettänyt yksityisiä palvelimiasi. Yritä hetken päästä uudelleen.</value>
@@ -7210,7 +7210,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Kirjaudu Robloxiin</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Kirjaudu sisään tai luo tili. Voidstrap tallentaa sen heti, kun olet kirjautunut.</value>
+    <value>Kirjaudu sisään tai luo tili. Featherstrap tallentaa sen heti, kun olet kirjautunut.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Kirjaudu</value>
@@ -7357,7 +7357,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Robloxia ei voitu sulkea. Sulje se itse ja yritä uudelleen.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Poistetaanko {0} Voidstrapista? Roblox-tiliisi tämä ei vaikuta.</value>
+    <value>Poistetaanko {0} Featherstrapista? Roblox-tiliisi tämä ei vaikuta.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Kirjauduttu ulos Robloxista</value>
@@ -7375,7 +7375,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Ei mitään</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Kirjaudu sisään tai rekisteröidy Roblox-ikkunassa. Voidstrap tallentaa tilin heti, kun olet kirjautunut.</value>
+    <value>Kirjaudu sisään tai rekisteröidy Roblox-ikkunassa. Featherstrap tallentaa tilin heti, kun olet kirjautunut.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Paina näppäintä, Esc peruuttaa</value>
@@ -7420,7 +7420,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Arvosteluja ei voitu ladata juuri nyt.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Kirjaudu Robloxiin Voidstrapissa, niin voit tykätä, arvostella ja julkaista lisäosia.</value>
+    <value>Kirjaudu Robloxiin Featherstrapissa, niin voit tykätä, arvostella ja julkaista lisäosia.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Arvostelusi julkaistiin.</value>
@@ -7549,7 +7549,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Anna minkä tahansa MCP-tukea käyttävän tekoälysovelluksen lukea ja muokata tätä reaaliajassa</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Valitse tekoälysovellus, jonka yhdistät Voidstrapiin</value>
+    <value>Valitse tekoälysovellus, jonka yhdistät Featherstrapiin</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Yhdistetty</value>
@@ -7570,10 +7570,10 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Yhdistetään...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Yhdistetty sovellukseen {0}. Käynnistä {0} uudelleen, jotta se lataa Voidstrapin.</value>
+    <value>Yhdistetty sovellukseen {0}. Käynnistä {0} uudelleen, jotta se lataa Featherstrapin.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Yhdistäminen sovellukseen {0} epäonnistui. Sen asetustiedosto voi olla vioittunut, katso Voidstrapin loki.</value>
+    <value>Yhdistäminen sovellukseen {0} epäonnistui. Sen asetustiedosto voi olla vioittunut, katso Featherstrapin loki.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Asetukset kopioitu. Liitä ne tekoälysovelluksesi MCP-asetuksiin.</value>
@@ -7582,7 +7582,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Leikepöydälle kopiointi epäonnistui, yritä uudelleen.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} käyttää Voidstrapia</value>
+    <value>{0} käyttää Featherstrapia</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Lukee: {0}</value>
@@ -7612,7 +7612,7 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Peruu viimeisimmän muutoksensa</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Voidstrapin nykyinen tila</value>
+    <value>Featherstrapin nykyinen tila</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>asetukset</value>
@@ -7633,10 +7633,10 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>tallennetut tilit</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrapin ongelmat</value>
+    <value>Featherstrapin ongelmat</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>Voidstrapin ulkoasu</value>
+    <value>Featherstrapin ulkoasu</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>lokit</value>
@@ -7738,345 +7738,345 @@ Lähetä tiedosto sille, joka auttaa sinua. Henkilötiedot, kuten tietokoneesi k
     <value>Kuvakkeen tuonti epäonnistui: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Otetaanko Voidstrap-modi "{0}" käyttöön?
+    <value>Otetaanko Featherstrap-modi "{0}" käyttöön?
 
 {1}
 
-Voidstrap-modit voivat muuttaa Voidstrapin toimintaa ja sen asetuksia. Ota käyttöön vain modeja, joihin luotat.</value>
+Featherstrap-modit voivat muuttaa Featherstrapin toimintaa ja sen asetuksia. Ota käyttöön vain modeja, joihin luotat.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap-modit</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Featherstrap-modit</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Mikään Voidstrap-modi ei ole vielä avannut paneelia. Laita modit modikansioon, niin ne latautuvat automaattisesti.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Mikään Featherstrap-modi ei ole vielä avannut paneelia. Laita modit modikansioon, niin ne latautuvat automaattisesti.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Avaa modikansio</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Lataa modit uudelleen</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Asennetut modit</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Viimeaikaiset ongelmat</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Uusi modi</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Luo Voidstrap modi</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Luo Featherstrap modi</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Valitse malli, anna nimi ja aloita Voidstrapin mukauttaminen heti.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Valitse malli, anna nimi ja aloita Featherstrapin mukauttaminen heti.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Aloitusmalli</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Vuorovaikutteinen hallintapaneeli</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Mukautettu sivupalkkisivu</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Koko sovelluksen teeman ja käyttöliittymän mukautin</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Sivupalkin asettelun ja kuvakkeiden hallinta</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>FastFlag ja asetussäädin</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Peliistunnon ja käynnistyksen koukku</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Tyhjä modi</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Modin kansion nimi</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>pienet kirjaimet ja numerot</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Luo ja muokkaa</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Muokkaa</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Suorita testit</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Poistetaanko Voidstrap modi &quot;{0}&quot; ja kaikki sen tiedostot?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Poistetaanko Featherstrap modi &quot;{0}&quot; ja kaikki sen tiedostot?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Modieditori: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Tallenna ja lataa uudelleen</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Uusi tiedosto</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>hooks/helper.ts tai pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Poista tiedosto</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>Tallennettiin {0}/{1} ja ladattiin modit uudelleen.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Aktiiviset modipaneelit</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Ladattu</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Pois</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Anna modin nimi pienillä kirjaimilla ja numeroilla.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>Modi nimeltä &quot;{0}&quot; on jo olemassa.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Tuo</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Asenna modi .vsmod- tai .zip-tiedostosta. Voit myös pudottaa tiedoston tälle sivulle.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Vie tämä modi .vsmod-tiedostoksi jakaaksesi sen</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Vaihda kuvake</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Kuvake</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>Valitse .ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Kuvaketiedostot (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap-modit (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Featherstrap-modit (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Tiedosto ei ole kelvollinen .ico-kuvake.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>Kohdetta {0} ei voitu tuoda:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>Modi nimeltä &quot;{0}&quot; on jo asennettu. Korvataanko se tuodulla?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>Modia ei voitu viedä:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Yksi tyhjä paneeli, josta voit aloittaa alusta.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Paneeli, jossa on laskuri ja pikasiirtymäpainikkeet.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Lisää oman sivun Voidstrapin sivupalkkiin.</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Lisää oman sivun Featherstrapin sivupalkkiin.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Värittää koko sovelluksen uudelleen ja muuttaa zoomia ja bannereita reaaliajassa.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Nimeää uudelleen, piilottaa ja vaihtaa sivupalkin kohteiden kuvakkeita.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Muokkaa FastFlags- ja Voidstrap-asetuksia paneelista.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Muokkaa FastFlags- ja Featherstrap-asetuksia paneelista.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Reagoi Roblox-peleihin liittymiseen ja käynnistää paikkoja.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Luo</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Kirjasto</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Päivitä</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Avaa GitHubissa</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Ladataan kirjastoa</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>Kirjastoa ei voitu ladata: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Hakuasi vastaavia modeja ei ole.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Asenna</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Päivitä</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Asennettu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Nimi on käytössä</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Ottaa yhteyttä: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Toimii ilman verkkoa</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Asennetaanko &quot;{0}&quot; {1}, tekijä @{2}?
 
 {3}
 
-Voidstrap tarkistaa jokaisen tiedoston kirjastoa vasten ennen asennusta ja kysyy ennen kuin modi otetaan käyttöön.</value>
+Featherstrap tarkistaa jokaisen tiedoston kirjastoa vasten ennen asennusta ja kysyy ennen kuin modi otetaan käyttöön.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>Kohdetta &quot;{0}&quot; ei voitu asentaa:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Kirjaudu GitHubilla</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Kirjaudu ulos</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Olet kirjautumassa ulos Voidstrapista (@{0}). Haluatko varmasti jatkaa?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Olet kirjautumassa ulos Featherstrapista (@{0}). Haluatko varmasti jatkaa?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Kirjaudu GitHubilla julkaistaksesi omia modeja. Modien asentaminen ei vaadi tiliä.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>Julkaisua ei ole vielä otettu käyttöön tässä versiossa. Voit silti asentaa modeja kirjastosta.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Kirjaudu GitHubilla</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Avaa GitHub, syötä tämä koodi ja hyväksy Voidstrap. Voidstrap pyytää pääsyä vain julkisiin repositorioihisi, jotta se voi avata pull requesteja puolestasi.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Avaa GitHub, syötä tämä koodi ja hyväksy Featherstrap. Featherstrap pyytää pääsyä vain julkisiin repositorioihisi, jotta se voi avata pull requesteja puolestasi.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Kopioi koodi</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>Avaa GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Odotetaan hyväksyntääsi GitHubissa</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>Kirjautuminen ei onnistunut: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Julkaise tämä modi Voidstrapin modikirjastoon</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Julkaise tämä modi Featherstrapin modikirjastoon</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>Julkaise {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap lataa tämän modin GitHub-tililtäsi @{0} ja avaa pull requestin. Ylläpitäjä tarkistaa sen ennen kuin kukaan voi asentaa sen, ja vain tilisi voi päivittää sitä myöhemmin.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap lataa tämän modin GitHub-tililtäsi @{0} ja avaa pull requestin. Ylläpitäjä tarkistaa sen ennen kuin kukaan voi asentaa sen, ja vain tilisi voi päivittää sitä myöhemmin.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Tarkistetaan modia</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Julkaistaan</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Uusi modi, versio {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Päivitys versiosta {0} versioon {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Ladattavat tiedostot ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Korjaa nämä ennen julkaisua</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>Tarkistaja katsoo tarkasti</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Mitä muuttui (valinnainen)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Lähetä tarkistettavaksi</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>Modisi lähetettiin tarkistettavaksi. Voit seurata sitä pull requestissa.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Avaa pull request</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>Julkaisu ei onnistunut: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Suositeltu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Hae tai kokeile tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Suositellut ensin</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Paras osuma</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>Uusimmat</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Äskettäin päivitetyt</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Nimi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Nämä Voidstrap-modit poistettiin kirjastosta ja ne on poistettu käytöstä:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Nämä Featherstrap-modit poistettiin kirjastosta ja ne on poistettu käytöstä:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Vahvistettu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>Ylläpitäjä tarkisti tämän version itse</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Luotettu tekijä</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Tekijältä, johon ylläpitäjä luottaa</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Vahvistamaton</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Vain automaattiset tarkistukset ovat käyneet tämän modin läpi. Asenna se vain, jos luotat tekijään.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>&quot;{0}&quot; {1}, tekijä @{2}, ei ole vahvistettu.
 
 ÄLÄ asenna sitä, ellet luota tekijään @{2}. Vain automaattiset tarkistukset ovat käyneet modin läpi, eikä kukaan ole itse vahvistanut sen turvallisuutta.
@@ -8085,25 +8085,25 @@ Voidstrap tarkistaa jokaisen tiedoston kirjastoa vasten ennen asennusta ja kysyy
 
 Asennetaanko silti?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Takaisin kirjastoon</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Sivustot, joihin se ottaa yhteyttä</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Ota käyttöön</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Poista käytöstä</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Poista asennus</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Tämä modi pyytää lupaa käyttää Roblox-tiliäsi. Voidstrap lähettää sen pyynnöt Robloxiin sen puolesta, joten modi ei koskaan näe kirjautumisevästettäsi eikä voi lähettää sitä minnekään. Se voi vain lukea tietoja, ei ostaa, vaihtaa tai muuttaa asetuksia. Salli tämä vain, jos luotat modiin.</value>
+    <value>Tämä modi pyytää lupaa käyttää Roblox-tiliäsi. Featherstrap lähettää sen pyynnöt Robloxiin sen puolesta, joten modi ei koskaan näe kirjautumisevästettäsi eikä voi lähettää sitä minnekään. Se voi vain lukea tietoja, ei ostaa, vaihtaa tai muuttaa asetuksia. Salli tämä vain, jos luotat modiin.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Käyttää Roblox-tiliäsi (vain luku, ei koskaan näe kirjautumistasi)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -8114,25 +8114,25 @@ Asennetaanko silti?</value>
 
 {0}
 
-Paallekkaiset modit voivat saada Robloxiin outoa ulkoasua tai toimintaa, mutta tama ei voi kaataa Voidstrapia. Ota toinen niista pois kaytosta, jos jokin nayttaa vialliselta.</value>
+Paallekkaiset modit voivat saada Robloxiin outoa ulkoasua tai toimintaa, mutta tama ei voi kaataa Featherstrapia. Ota toinen niista pois kaytosta, jos jokin nayttaa vialliselta.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Modin asetukset</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Vaatii korjausta</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Tyhjennä ongelmat</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap-modien koodi</value>
+    <value>Featherstrap-modien koodi</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Modien koodi</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Selaa ja muokkaa Voidstrap-modiesi koodia</value>
+    <value>Selaa ja muokkaa Featherstrap-modiesi koodia</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Tiedosto</value>
@@ -8222,13 +8222,13 @@ Paallekkaiset modit voivat saada Robloxiin outoa ulkoasua tai toimintaa, mutta t
     <value>Kuvat|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Tämä modi pyytää lisäoikeuksia. Se voi suorittaa omaa koodiaan Voidstrapissa, säilyttää tiedostoja omassa kansiossaan tai avata verkkoikkunoita.
+    <value>Tämä modi pyytää lisäoikeuksia. Se voi suorittaa omaa koodiaan Featherstrapissa, säilyttää tiedostoja omassa kansiossaan tai avata verkkoikkunoita.
 
-Voidstrap estää ohjelmat, muut kansiot ja Roblox-kirjautumisesi, mutta mikään suojaus ei ole täydellinen. Jatka vain, jos luotat täysin modin tekijään. Sinulta kysytään uudelleen aina, kun modi muuttuu.
+Featherstrap estää ohjelmat, muut kansiot ja Roblox-kirjautumisesi, mutta mikään suojaus ei ole täydellinen. Jatka vain, jos luotat täysin modin tekijään. Sinulta kysytään uudelleen aina, kun modi muuttuu.
 
 Sallitaanko?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Tehokas modi</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8412,7 +8412,7 @@ Sallitaanko?</value>
     <value>Jono</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit on Voidstrapin alfavaiheen laajennus, ja sen parissa työskennellään yhä.</value>
+    <value>Void Edit on Featherstrapin alfavaiheen laajennus, ja sen parissa työskennellään yhä.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Avaa tallenteet Void Editissä</value>
@@ -8664,7 +8664,7 @@ Sallitaanko?</value>
     <value>En tykkää</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Kirjaudu Roblox-tilillesi Voidstrapissa äänestääksesi</value>
+    <value>Kirjaudu Roblox-tilillesi Featherstrapissa äänestääksesi</value>
   </data>
   <data name="Library.Vote.PlayFirst" xml:space="preserve">
     <value>Pelaa tätä peliä ennen kuin arvioit sen</value>
@@ -8772,10 +8772,10 @@ Sallitaanko?</value>
     <value>Valitse sovelluksen {0} asetukset</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Tuotiin {0} asetusta ja {1} FastFlags sovelluksesta {2}. {3} asetuksella ei ollut vastaavaa Voidstrap asetusta.</value>
+    <value>Tuotiin {0} asetusta ja {1} FastFlags sovelluksesta {2}. {3} asetuksella ei ollut vastaavaa Featherstrap asetusta.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Nämä asetukset otetaan käyttöön, kun asennat Voidstrapin.</value>
+    <value>Nämä asetukset otetaan käyttöön, kun asennat Featherstrapin.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Asetuksia ei voitu tuoda: {0}</value>
@@ -8804,7 +8804,7 @@ Pelaajat: {2}</value>
     <value>Lue lisää</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Seuraa Voidstrapia, saa apua ja tue projektia.</value>
+    <value>Seuraa Featherstrapia, saa apua ja tue projektia.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Ystävät</value>
@@ -8882,7 +8882,7 @@ Pelaajat: {2}</value>
     <value>Ei ystäviä näytettävänä</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Kirjaudu sisään Roblox sisään Voidstrap nähdäksesi ystäväsi</value>
+    <value>Kirjaudu sisään Roblox sisään Featherstrap nähdäksesi ystäväsi</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox ei vastannut, yritä hetken kuluttua uudelleen</value>
@@ -9025,22 +9025,22 @@ Pelaajat: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Uusintapuskuria ei voitu ladata</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Ääntäsi ei voitu vahvistaa. VPN-, välityspalvelin- tai hosting-verkoista annettuja ääniä ei hyväksytä.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Ääniä on juuri nyt liikaa, yritä uudelleen muutaman minuutin kuluttua.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Muutosloki</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Modin tiedot</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Luotettavuus</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>tekijä {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -9050,7 +9050,7 @@ Pelaajat: {2}</value>
     <value>Käytä pelin kuvaketta liittyessä</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Näytä käynnistysikkunassa sen pelin kuvake, johon liityt, Voidstrapin kuvakkeen sijaan.</value>
+    <value>Näytä käynnistysikkunassa sen pelin kuvake, johon liityt, Featherstrapin kuvakkeen sijaan.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Piilota koko näytön otsikkopalkki</value>
@@ -9074,14 +9074,14 @@ Pelaajat: {2}</value>
     <value>FastFlags tekee Roblox:sta suosivan Vulkan:ta, mutta Roblox VR toimii vain DirectX 11:n kanssa. Käynnistetäänkö VR:ssä kuitenkin?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap asentaa SteamVR:n Steam:hen ja käynnistää Roblox:n kuulokemikrofonissasi, mutta jotkin Voidstrap:n ominaisuudet eivät voi saavuttaa SteamVR:ta:
+    <value>Featherstrap asentaa SteamVR:n Steam:hen ja käynnistää Roblox:n kuulokemikrofonissasi, mutta jotkin Featherstrap:n ominaisuudet eivät voi saavuttaa SteamVR:ta:
 
 • Peittokuvat, kuten FPS-laskuri, hiusristikko, näppäinpainallukset ja palvelintiedot, eivät näy kuulokkeiden sisällä
 • RiShade ja muut varjostimet eivät toimi VR:ssä
 • Kaksoisliike, Snap Tap ja virtuaaliohjain eivät toimi VR-ohjaimien kanssa
 • Otsikkopalkin suojaus, ikkunan säädöt ja koko näytön asetukset vaikuttavat vain työpöydän peiliin
 • FPS-lukituksen avaus ei ole käytössä, kuulokemikrofoni määrittää kuvanopeuden
-• SteamVR:n asetuksia, päivityksiä ja omia peittokuvia hallitsee Steam, ei Voidstrap
+• SteamVR:n asetuksia, päivityksiä ja omia peittokuvia hallitsee Steam, ei Featherstrap
 
 Asennetaan SteamVR nyt?</value>
   </data>
@@ -9329,13 +9329,13 @@ Asennetaan SteamVR nyt?</value>
     <value>FRM laatutason pakottaminen voi aiheuttaa visuaalisia ongelmia joissakin peleissä. Käytä sitä varoen.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Voidstrapin ikkunan toiminta</value>
+    <value>Featherstrapin ikkunan toiminta</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Pidä Voidstrap auki Robloxin käynnistyttyä</value>
+    <value>Pidä Featherstrap auki Robloxin käynnistyttyä</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Avaa Voidstrap uudelleen, kun Roblox suljetaan</value>
+    <value>Avaa Featherstrap uudelleen, kun Roblox suljetaan</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU-GPL-lisenssi 3.0</value>
@@ -9473,7 +9473,7 @@ Asennetaan SteamVR nyt?</value>
     <value>Ota Roblox-haptinen palaute käyttöön</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox ja Voidstrap voivat ylikirjoittaa toistensa ohjainpalautteen, kun molemmat ovat käytössä.</value>
+    <value>Roblox ja Featherstrap voivat ylikirjoittaa toistensa ohjainpalautteen, kun molemmat ovat käytössä.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Määritä ohjaimen tärinä ja mukautuvat liipaisimet.</value>
@@ -9491,7 +9491,7 @@ Asennetaan SteamVR nyt?</value>
     <value>Lataaminen voi kestää pitkään</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Pidä Voidstrap auki, kun Roblox käynnistyy, avaa se uudelleen kotisivulla, kun Roblox sulkeutuu, tai tee molemmat.</value>
+    <value>Pidä Featherstrap auki, kun Roblox käynnistyy, avaa se uudelleen kotisivulla, kun Roblox sulkeutuu, tai tee molemmat.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Kenraali</value>
@@ -9710,7 +9710,7 @@ Asennetaan SteamVR nyt?</value>
     <value>Rajoittamaton</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap High Performance Engine (nolla laatuhäviö)</value>
+    <value>Featherstrap High Performance Engine (nolla laatuhäviö)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Ota High Performance Engine käyttöön</value>
@@ -9737,7 +9737,7 @@ Asennetaan SteamVR nyt?</value>
     <value>Käyttää postilaatikon kolminkertaista puskurointia ilman VSync-juoksua ja rajoittaa NVIDIA:n esihahmonnetun kehyksen jonotuksen yhteen kehykseen.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux istunto ja näyttö</value>
+    <value>Featherstrap Linux istunto ja näyttö</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Valinnainen komennon etuliite, kuten mangohud tai gamemoderun, sijoitetaan Mocktail:n eteen käynnistettäessä.</value>
@@ -9767,7 +9767,7 @@ Asennetaan SteamVR nyt?</value>
     <value>Välitön</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap ei voinut viimeistellä asennusta tähän paikkaan.{0}
+    <value>Featherstrap ei voinut viimeistellä asennusta tähän paikkaan.{0}
 
 Valitse toinen kansio ja yritä uudelleen.</value>
   </data>
@@ -9856,16 +9856,16 @@ Valitse toinen kansio ja yritä uudelleen.</value>
     <value>Sober:ää ei voitu poistaa</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Vaihda työpöytätilaan lisätäksesi Roblox:n ja Voidstrap:n Steam-kirjastoosi. Steam:n on suljettava hetkeksi, kun sen kirjasto päivitetään.</value>
+    <value>Vaihda työpöytätilaan lisätäksesi Roblox:n ja Featherstrap:n Steam-kirjastoosi. Steam:n on suljettava hetkeksi, kun sen kirjasto päivitetään.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Lisää Roblox:n ja Voidstrap:n Steam-kirjastoosi kuvituksen avulla, joten ne avautuvat pelitilasta SteamOS:ssä ja Steam Deck:ssä.</value>
+    <value>Lisää Roblox:n ja Featherstrap:n Steam-kirjastoosi kuvituksen avulla, joten ne avautuvat pelitilasta SteamOS:ssä ja Steam Deck:ssä.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Esteettömyys on valmis. Snap Tap muuttaa vain näppäimiä, kun Roblox on tarkennettu.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Ota Voidstrap käyttöön kohdassa Järjestelmäasetukset, Tietosuoja ja suojaus, Helppokäyttöisyys. Palaa tähän ja ota Snap Tap käyttöön käyttöoikeuden myöntämisen jälkeen.</value>
+    <value>Ota Featherstrap käyttöön kohdassa Järjestelmäasetukset, Tietosuoja ja suojaus, Helppokäyttöisyys. Palaa tähän ja ota Snap Tap käyttöön käyttöoikeuden myöntämisen jälkeen.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Myönnä käyttöoikeus kerran, jotta Snap Tap voi ottaa näppäimistön hallintaansa Roblox:n ollessa tarkentunut.</value>
@@ -10310,7 +10310,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>Valitse taustakuva</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Valitse uusi Voidstrapin asennussijainti</value>
+    <value>Valitse uusi Featherstrapin asennussijainti</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Ladataan modeja sijainnista {0}</value>
@@ -10364,7 +10364,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>Siirretään</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Etsi VoidstrapClient-kansiosi</value>
+    <value>Etsi FeatherstrapClient-kansiosi</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Valitse Rojo-projektin kansio</value>
@@ -10372,8 +10372,8 @@ Otetaanko RiShade käyttöön?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Valitse veden animaatiokuvat</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Käynnistetään Voidstrap</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Käynnistetään Featherstrap</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Valitse mukautettu kuolinääni</value>
@@ -10544,7 +10544,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>ReShade kytkeytyy Robloxin Vulkan-renderöintivaiheisiin ja ottaa syvyyspuskurin swapchain-kuvien rinnalla, joten syvyystehosteet toimivat koskematta Robloxin varjostimiin.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap lataa virallisen ReShade-varjostinpaketin, kun otat sen ensimmäisen kerran käyttöön. Valitse tehosteet alta, ne tulevat käyttöön Robloxin seuraavalla käynnistyksellä. Paina pelissä Home avataksesi ReShade-valikon ja Scroll Lock kytkeäksesi efektit päälle tai pois.</value>
+    <value>Featherstrap lataa virallisen ReShade-varjostinpaketin, kun otat sen ensimmäisen kerran käyttöön. Valitse tehosteet alta, ne tulevat käyttöön Robloxin seuraavalla käynnistyksellä. Paina pelissä Home avataksesi ReShade-valikon ja Scroll Lock kytkeäksesi efektit päälle tai pois.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Syvyyden kaappaus</value>
@@ -10667,10 +10667,10 @@ Otetaanko RiShade käyttöön?</value>
     <value>Koko näyttö</value>
   </data>
   <data name="Ui.Home.Wrapped2026" xml:space="preserve">
-    <value>Voidstrap-kääretty {0}</value>
+    <value>Featherstrap-kääretty {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap-kääretty {0}</value>
+    <value>Featherstrap-kääretty {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Kirjaudu sisään osoitteeseen Roblox tai anna käyttäjätunnus luodaksesi {0} Wrapped.</value>
@@ -11015,7 +11015,7 @@ Otetaanko RiShade käyttöön?</value>
     <value>SINUN {0}</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>{0} Voidstrap- ja Roblox-tilannekuvasi.</value>
+    <value>{0} Featherstrap- ja Roblox-tilannekuvasi.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>KÄÄRITTY</value>
@@ -11039,10 +11039,10 @@ Otetaanko RiShade käyttöön?</value>
     <value>Tilitoiminnot</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Poista Voidstrapista</value>
+    <value>Poista Featherstrapista</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Tämä poistaa tallennetun kirjautumisen Voidstrapista. Roblox-tilisi ei ole muuttunut.</value>
+    <value>Tämä poistaa tallennetun kirjautumisen Featherstrapista. Roblox-tilisi ei ole muuttunut.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Tapahtumat</value>

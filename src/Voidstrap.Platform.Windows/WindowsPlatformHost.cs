@@ -246,8 +246,8 @@ public sealed class WindowsPaths : PlatformPathsBase
 
 	private static PlatformStoragePaths CreateStorage()
 	{
-		string baseDirectory = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Voidstrap");
-		string temp = Path.Combine(Path.GetTempPath(), "Voidstrap");
+		string baseDirectory = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Featherstrap");
+		string temp = Path.Combine(Path.GetTempPath(), "Featherstrap");
 
 		return new PlatformStoragePaths(
 			baseDirectory,

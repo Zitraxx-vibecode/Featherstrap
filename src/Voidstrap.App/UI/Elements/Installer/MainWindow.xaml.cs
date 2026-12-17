@@ -66,8 +66,6 @@ public partial class MainWindow : WpfUiWindow, INavigationWindow
         {
             pages.Add(typeof(InstallerModsPage));
             pages.Add(typeof(InstallerAppearancePage));
-            pages.Add(typeof(Voidstrap.UI.Elements.Settings.Pages.DownloadsPage));
-            pages.Add(typeof(Voidstrap.UI.Elements.Settings.Pages.ExtensionPage));
         }
 
         pages.Add(typeof(CompletionPage));
@@ -132,6 +130,7 @@ public partial class MainWindow : WpfUiWindow, INavigationWindow
         catch (Exception ex)
         {
             App.Logger.WriteException("MainWindow::OnPageRequest", ex);
+            Frontend.ShowExceptionDialog(ex);
         }
     }
 
@@ -178,6 +177,7 @@ public partial class MainWindow : WpfUiWindow, INavigationWindow
         finally
         {
             _navigating = false;
+            SetButtonEnabled("next", _currentPage != _pages.Last());
             SetButtonEnabled("back", _currentPage != _pages.First() && _currentPage != _pages.Last());
         }
     }
@@ -245,7 +245,13 @@ public partial class MainWindow : WpfUiWindow, INavigationWindow
         _viewModel.SetStep(index, HeadingFor(pageType));
         PaintSteps(index);
         ApplyChrome(pageType);
-        return RootNavigation.Navigate(pageType);
+        if (RootNavigation.Navigate(pageType))
+            return true;
+        if (Activator.CreateInstance(pageType) is Page page)
+        {
+            return RootFrame.Navigate(page);
+        }
+        return false;
     }
 
     private void PaintSteps(int active)

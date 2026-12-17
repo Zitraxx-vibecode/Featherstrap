@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>A Voidstrap nem tudta eltávolítani a megmaradt AssetWarp-átirányítást a Windows hosts fájljából. A Roblox nem tud textúrákat és más elemeket betölteni, amíg ez el nem tűnik. Futtasd a Voidstrapot rendszergazdaként a törléséhez.</value>
+    <value>A Featherstrap nem tudta eltávolítani a megmaradt AssetWarp-átirányítást a Windows hosts fájljából. A Roblox nem tud textúrákat és más elemeket betölteni, amíg ez el nem tűnik. Futtasd a Featherstrapot rendszergazdaként a törléséhez.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>A Roblox javította a Fleasiont és az AssetWarpot, ezért ezek már nem működnek. A Voidstrap most eltávolít mindent, amit az AssetWarp a rendszereden hagyott, beleértve a beállításait, a gyorsítótárát és a biztonsági tanúsítványát.
+    <value>A Roblox javította a Fleasiont és az AssetWarpot, ezért ezek már nem működnek. A Featherstrap most eltávolít mindent, amit az AssetWarp a rendszereden hagyott, beleértve a beállításait, a gyorsítótárát és a biztonsági tanúsítványát.
 
 Ezután a Windows megkér, hogy erősítsd meg a tanúsítvány törlését. Kattints a Yes gombra a tisztítás befejezéséhez, hogy a Roblox továbbra is normálisan működjön.</value>
   </data>
@@ -129,10 +129,10 @@ Ezután a Windows megkér, hogy erősítsd meg a tanúsítvány törlését. Kat
     <value>A Roblox jelenleg fut, és egy másik példány elindítása bezárja azt. Biztos, hogy folytatni akarod az indítást?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Először telepítenie kell Voidstrap-et az eltávolítás előtt.</value>
+    <value>Először telepítenie kell Featherstrap-et az eltávolítás előtt.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>A Voidstrap-nek nincsen elég tárhelye a Roblox telepítéséhez. Kérjük, szabadítson fel lemezterületet, és próbálja újra.</value>
+    <value>A Featherstrap-nek nincsen elég tárhelye a Roblox telepítéséhez. Kérjük, szabadítson fel lemezterületet, és próbálja újra.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
     <value>Roblox módosítások alkalmazása...</value>
@@ -319,10 +319,10 @@ Ezután a Windows megkér, hogy erősítsd meg a tanúsítvány törlését. Kat
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>A Voidstrap sikeresen eltávolításra került</value>
+    <value>A Featherstrap sikeresen eltávolításra került</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>A Roblox jelenleg fut, de a Voidstrap eltávolítása előtt be kell zárni. Szeretné bezárni a Robloxot most?</value>
+    <value>A Roblox jelenleg fut, de a Featherstrap eltávolítása előtt be kell zárni. Szeretné bezárni a Robloxot most?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>A Roblox megköveteli a Windows Media Foundation komponensek használatát. Úgy tűnik, ezek hiányoznak, valószínűleg azért, mert a Windows N kiadását használja. Kérjük, először telepítse őket, majd indítsa el a Robloxot.</value>
@@ -464,7 +464,7 @@ Ezután a Windows megkér, hogy erősítsd meg a tanúsítvány törlését. Kat
     <value>Nem sikerült csatlakozni a szerverhez</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Jelentkezz be a Beállítások &gt; Server Matchmaker menüben, hogy a Voidstrap megtalálja az egyes szerverek helyét</value>
+    <value>Jelentkezz be a Beállítások &gt; Server Matchmaker menüben, hogy a Featherstrap megtalálja az egyes szerverek helyét</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Nem sikerült megállapítani a helyzetedet, így a szerverek nem rendezhetők ping szerint</value>
@@ -533,22 +533,22 @@ Ezután a Windows megkér, hogy erősítsd meg a tanúsítvány törlését. Kat
     <value>Csatlakozási hiba</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>A Voidstrap nem tudott kapcsolódni a {0}-hoz/hez/höz</value>
+    <value>A Featherstrap nem tudott kapcsolódni a {0}-hoz/hez/höz</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Napló tartalmának másolása</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Kivétel lépett fel a Voidstrap futtatása közben</value>
+    <value>Kivétel lépett fel a Featherstrap futtatása közben</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Először nézze át a [Voidstrap Wikit]({0}), mert lehet, hogy a problémáját már megválaszoltuk.
+    <value>Először nézze át a [Featherstrap Wikit]({0}), mert lehet, hogy a problémáját már megválaszoltuk.
 
-Ha nem, kérjük, hogy jelentse ezt egy [GitHub problémaként]({1}) a Voidstrap által készített naplófájllal együtt.</value>
+Ha nem, kérjük, hogy jelentse ezt egy [GitHub problémaként]({1}) a Featherstrap által készített naplófájllal együtt.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap kivétel</value>
+    <value>Featherstrap kivétel</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Saját</value>
@@ -563,10 +563,10 @@ Ha nem, kérjük, hogy jelentse ezt egy [GitHub problémaként]({1}) a Voidstrap
     <value>Kamu Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klasszikus)</value>
+    <value>Featherstrap (Klasszikus)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Üveg)</value>
+    <value>Featherstrap (Üveg)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Régi (2008 - 2011)</value>
@@ -650,10 +650,10 @@ Ha nem, kérjük, hogy jelentse ezt egy [GitHub problémaként]({1}) a Voidstrap
     <value>Világos</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>A Voidstrap frissült egy új verzióra</value>
+    <value>A Featherstrap frissült egy új verzióra</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>A Voidstrap elindított verziója eltér a jelenleg telepített verziótól.
+    <value>A Featherstrap elindított verziója eltér a jelenleg telepített verziótól.
 Szeretné frissíteni a jelenleg telepített verzióját?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -709,7 +709,7 @@ Szeretné frissíteni a jelenleg telepített verzióját?</value>
     <value>Vegye figyelembe, hogy nem minden módosítása fog érvényesülni, amíg nem zárja be Roblox összes feladatát.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>A Voidstrap már fut</value>
+    <value>A Featherstrap már fut</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Indító</value>
@@ -730,7 +730,7 @@ Szeretné frissíteni a jelenleg telepített verzióját?</value>
     <value>Név</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Állítsa be a Voidstrap kinézetét.</value>
+    <value>Állítsa be a Featherstrap kinézetét.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Globális Téma</value>
@@ -748,10 +748,10 @@ Szeretné frissíteni a jelenleg telepített verzióját?</value>
     <value>Kinézet</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>A Voidstrap automatikusan ellenőrzi és frissíti magát a Roblox indításakor.</value>
+    <value>A Featherstrap automatikusan ellenőrzi és frissíti magát a Roblox indításakor.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Voidstrap automatikus frissítése</value>
+    <value>Featherstrap automatikus frissítése</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Megakadályozza, hogy a meglévő játéka bezárjódjon, amikor véletlenül egy újat indít el.</value>
@@ -760,7 +760,7 @@ Szeretné frissíteni a jelenleg telepített verzióját?</value>
     <value>Kérdezzen rá, amikor egy másik Roblox feladatot indítok el</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Annak beállítása, hogy a Voidstrap mit tegyen a Roblox indításakor.</value>
+    <value>Annak beállítása, hogy a Featherstrap mit tegyen a Roblox indításakor.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>A Roblox a következő induláskor frissen lesz telepítve.</value>
@@ -839,10 +839,10 @@ NE importálj vele mások által készített nagy „flag listákat”, amelyek 
     <value>Ikon fájlok</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>A Voidstrap nem telepíthető ide. Kérjük, válasszon másik helyet, vagy térjen vissza az alapértelmezett helyre a visszaállítás gombra kattintva.</value>
+    <value>A Featherstrap nem telepíthető ide. Kérjük, válasszon másik helyet, vagy térjen vissza az alapértelmezett helyre a visszaállítás gombra kattintva.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>A mappa, amelybe a Voidstrap telepítését választotta, már létezik, és NEM üres. Erősen ajánlott a Voidstrap-et saját, független mappába telepíteni.
+    <value>A mappa, amelybe a Featherstrap telepítését választotta, már létezik, és NEM üres. Erősen ajánlott a Featherstrap-et saját, független mappába telepíteni.
 
 A következő helyre történő váltás javasolt:
 {0}
@@ -855,7 +855,7 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
     <value>Először be kell állítania egy telepítési helyet</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>A Voidstrap nem rendelkezik írási hozzáféréssel a kiválasztott telepítési helyhez. Kérjük, válasszon másik helyet.</value>
+    <value>A Featherstrap nem rendelkezik írási hozzáféréssel a kiválasztott telepítési helyhez. Kérjük, válasszon másik helyet.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Tevékenység nyomon követése</value>
@@ -906,7 +906,7 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
     <value>Ne lépjen ki az asztali alkalmazásba</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Lehetővé teszi a Voidstrap számára, hogy felismerje, milyen Roblox játékkal játszol. Bizonyos funkciók megkövetelhetik ezt.</value>
+    <value>Lehetővé teszi a Featherstrap számára, hogy felismerje, milyen Roblox játékkal játszol. Bizonyos funkciók megkövetelhetik ezt.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Aktivitáskövetés engedélyezése</value>
@@ -988,7 +988,7 @@ A 'Nem' választása figyelmen kívül hagyja ezt a figyelmeztetést, és folyta
     <value>Beállítások mentve!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrap beállítások</value>
+    <value>Featherstrap beállítások</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Kívánt nyelv kiválasztása</value>
@@ -1013,7 +1013,7 @@ Előfordulhat, hogy egyes szövegek nincsenek lefordítva a választott nyelvre.
     <value>Automatikus fordítás nyelve</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Fordítsd le a teljes Voidstrap-felületet bármilyen nyelvre. Először a beépített fordítások kerülnek felhasználásra, a maradék szöveg élőben fordítódik.</value>
+    <value>Fordítsd le a teljes Featherstrap-felületet bármilyen nyelvre. Először a beépített fordítások kerülnek felhasználásra, a maradék szöveg élőben fordítódik.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (4. verzió + új felület)</value>
@@ -1022,7 +1022,7 @@ Előfordulhat, hogy egyes szövegek nincsenek lefordítva a választott nyelvre.
     <value>Renderelés és Grafika</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Fast Flag kezelés engedélyezése a Voidstrap-nek</value>
+    <value>Fast Flag kezelés engedélyezése a Featherstrap-nek</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Ha ezt kikapcsolja, bármi, amit itt beállít, nem fog a Roblox-ra hatni.</value>
@@ -1053,7 +1053,7 @@ Előfordulhat, hogy egyes szövegek nincsenek lefordítva a választott nyelvre.
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Ehhez az indításhoz nem fog naplófájl íródni, mert a Voidstrap nem tud írni a '{0}' mappába</value>
+    <value>Ehhez az indításhoz nem fog naplófájl íródni, mert a Featherstrap nem tud írni a '{0}' mappába</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Alapértelmezett</value>
@@ -1065,7 +1065,7 @@ Előfordulhat, hogy egyes szövegek nincsenek lefordítva a választott nyelvre.
     <value>Rendszer alapértelmezett</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap telepítő</value>
+    <value>Featherstrap telepítő</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Üdvözöljük</value>
@@ -1084,9 +1084,9 @@ Előfordulhat, hogy egyes szövegek nincsenek lefordítva a választott nyelvre.
     <value>Következő</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Köszönjük, hogy letöltötted a Voidstrapet.
+    <value>Köszönjük, hogy letöltötted a Featherstrapet.
 
-A telepítés gyors és egyszerű lesz, utána pedig bármelyik Voidstrap beállítást módosíthatod.</value>
+A telepítés gyors és egyszerű lesz, utána pedig bármelyik Featherstrap beállítást módosíthatod.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1108,16 +1108,16 @@ A telepítés gyors és egyszerű lesz, utána pedig bármelyik Voidstrap beáll
     <value>Start menü ikon</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>A Voidstrap sikeresen telepítve.
+    <value>A Featherstrap sikeresen telepítve.
 
-A Roblox még nem lett telepítve, ez akkor fog megtörténni, amikor először indítod el a Voidstrap segítségével. Mielőtt azonban ezt megtennéd, érdemes először a Voidstrap beállításait konfigurálni.
+A Roblox még nem lett telepítve, ez akkor fog megtörténni, amikor először indítod el a Featherstrap segítségével. Mielőtt azonban ezt megtennéd, érdemes először a Featherstrap beállításait konfigurálni.
 
-Továbbá kerülje a „Roblox Player” parancsikon használatát a Roblox elindításához, mivel a Voidstrap nem fog elindulni a Roblox-szal együtt. Ha a weboldalról való indításkor nem jelenik meg a Voidstrap, egyszerűen indítsd el a Robloxot a Voidstrap segítségével egyszer az asztalról, hogy a probléma megoldódjon.
+Továbbá kerülje a „Roblox Player” parancsikon használatát a Roblox elindításához, mivel a Featherstrap nem fog elindulni a Roblox-szal együtt. Ha a weboldalról való indításkor nem jelenik meg a Featherstrap, egyszerűen indítsd el a Robloxot a Featherstrap segítségével egyszer az asztalról, hogy a probléma megoldódjon.
 
 Mit szeretnél tenni?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>A Voidstrap beállításainak konfigurálása</value>
+    <value>A Featherstrap beállításainak konfigurálása</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Trükközzön az összes funkcióval, amit kínál</value>
@@ -1129,10 +1129,10 @@ Mit szeretnél tenni?</value>
     <value>Az asztali alkalmazásba kerülsz, amint minden készen van</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Voidstrap eltávolítása</value>
+    <value>Featherstrap eltávolítása</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>A Voidstrap eltávolítása törli azt a rendszeredről, és visszaállítja az alapértelmezett Roblox indítót, ha az még telepítve van.
+    <value>A Featherstrap eltávolítása törli azt a rendszeredről, és visszaállítja az alapértelmezett Roblox indítót, ha az még telepítve van.
 
 Minden zárolt vagy használatban lévő elem automatikusan törlődik, amint felszabadul.</value>
   </data>
@@ -1140,7 +1140,7 @@ Minden zárolt vagy használatban lévő elem automatikusan törlődik, amint fe
     <value>Tartsa meg a beállításaimat és modjaimat</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Ezek ott maradnak, ahová a Voidstrap telepítve volt, és automatikusan visszaállnak egy újratelepítéskor.</value>
+    <value>Ezek ott maradnak, ahová a Featherstrap telepítve volt, és automatikusan visszaállnak egy újratelepítéskor.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Eltávolítás</value>
@@ -1149,16 +1149,16 @@ Minden zárolt vagy használatban lévő elem automatikusan törlődik, amint fe
     <value>Roblox elindítása</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>A Voidstrap nem tudott parancsikonokat létrehozni az Asztal és a Start menü számára. Próbálja meg később létrehozni őket a beállításokon keresztül.</value>
+    <value>A Featherstrap nem tudott parancsikonokat létrehozni az Asztal és a Start menü számára. Próbálja meg később létrehozni őket a beállításokon keresztül.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Nézd meg először a [Voidstrap Wiki]({0}) oldalát, hátha már találtak megoldást erre a problémára.
+    <value>Nézd meg először a [Featherstrap Wiki]({0}) oldalát, hátha már találtak megoldást erre a problémára.
 
-Ha nem, akkor kérjük, jelentse ezt a kivételt a fork karbantartóinak. NE jelentse ezt a Voidstrap GitHub issue-jeiben, mivel ez egy nem hivatalos build.</value>
+Ha nem, akkor kérjük, jelentse ezt a kivételt a fork karbantartóinak. NE jelentse ezt a Featherstrap GitHub issue-jeiben, mivel ez egy nem hivatalos build.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Annak beállítása, hogy a Voidstrap könnyen elindítható legyen.</value>
+    <value>Annak beállítása, hogy a Featherstrap könnyen elindítható legyen.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Általános</value>
@@ -1198,7 +1198,7 @@ Ha nem, akkor kérjük, jelentse ezt a kivételt a fork karbantartóinak. NE jel
     <value>Fordítók</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>A Voidstrap elindított verziója régebbi, mint a jelenleg telepített verzió.
+    <value>A Featherstrap elindított verziója régebbi, mint a jelenleg telepített verzió.
 Problémák léphetnek fel, és a beállításai megváltozhatnak. Ajánlott az újratelepítés.
 Biztos, hogy folytatni szeretné?</value>
   </data>
@@ -1227,9 +1227,9 @@ Biztos, hogy folytatni szeretné?</value>
     <value>Kérjük, próbálja meg később újra.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>A Voidstrap már korábban is települt erre a helyre, és még mindig jelen van, azonban a telepítő nem tudja felülírni a régi futtatható fájlt. 
+    <value>A Featherstrap már korábban is települt erre a helyre, és még mindig jelen van, azonban a telepítő nem tudja felülírni a régi futtatható fájlt. 
 
-Kérjük, manuálisan törölje a Voidstrap.exe fájlt a telepítési helyről, vagy próbálja meg újraindítani a rendszert, majd ezt követően próbálja meg újra a telepítést.</value>
+Kérjük, manuálisan törölje a Featherstrap.exe fájlt a telepítési helyről, vagy próbálja meg újraindítani a rendszert, majd ezt követően próbálja meg újra a telepítést.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Nem elérhető</value>
@@ -1244,7 +1244,7 @@ Kérjük, manuálisan törölje a Voidstrap.exe fájlt a telepítési helyről, 
     <value>Az alkalmazás paramétereinek konfigurálása, például a DPI-skálázási viselkedés és a [teljes képernyős optimalizálás]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>A Roblox még nem lett telepítve. Kérjük, legalább egyszer indítsa el a Robloxot a Voidstrap segítségével, mielőtt megpróbálná használni ezt az opciót.</value>
+    <value>A Roblox még nem lett telepítve. Kérjük, legalább egyszer indítsa el a Robloxot a Featherstrap segítségével, mielőtt megpróbálná használni ezt az opciót.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Biztos, hogy le akarja állítani a telepítést?</value>
@@ -1262,10 +1262,10 @@ Kérjük, manuálisan törölje a Voidstrap.exe fájlt a telepítési helyről, 
     <value>Roblox ikonok átmásolása mappába</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Lehetővé teszi, hogy a Voidstrap Roblox ikonok választékát használd a parancsikonokhoz. [Lásd hogyan.]({0})</value>
+    <value>Lehetővé teszi, hogy a Featherstrap Roblox ikonok választékát használd a parancsikonokhoz. [Lásd hogyan.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>A Voidstrap nem tud írni a Windows Registry-be. Valószínűleg egy vírusirtó zavarja és problémákat okoz. Kérjük, ellenőrizze, hogy nincs-e valami, ami korlátozná a Voidstrap működését.</value>
+    <value>A Featherstrap nem tud írni a Windows Registry-be. Valószínűleg egy vírusirtó zavarja és problémákat okoz. Kérjük, ellenőrizze, hogy nincs-e valami, ami korlátozná a Featherstrap működését.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Minden visszaállítása alapértelmezettbe</value>
@@ -1319,10 +1319,10 @@ Szeretné engedélyezni a teszt üzemmódot?</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Exportálás</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>A Roblox és a Voidstrap telepítési és kiadási beállításainak módosítása.</value>
+    <value>A Roblox és a Featherstrap telepítési és kiadási beállításainak módosítása.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Verzió</value>
@@ -1364,7 +1364,7 @@ Szeretné engedélyezni a teszt üzemmódot?</value>
     <value>Üzenet</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Köszönjük, hogy Bloxshade-et használsz a Voidstrap-pel</value>
+    <value>Köszönjük, hogy Bloxshade-et használsz a Featherstrap-pel</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>A Bloxshade támogatás engedélyezve lett</value>
@@ -1382,16 +1382,16 @@ Szeretné engedélyezni a teszt üzemmódot?</value>
     <value>Szöveg másolása</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>A hardveres gyorsítás a Voidstrap következő indításakor le lesz tiltva.</value>
+    <value>A hardveres gyorsítás a Featherstrap következő indításakor le lesz tiltva.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>A hardveres gyorsítás a Voidstrap következő indításakor újra engedélyezve lesz.</value>
+    <value>A hardveres gyorsítás a Featherstrap következő indításakor újra engedélyezve lesz.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Legújabb frissítések és bejelentések</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Állítsd be azokat a Linux-környezeteket, amelyekkel a Voidstrap a Robloxot indítja. A Sober futtatja a lejátszót, a Vinegar a Studiót. A Voidstrap csak azokat a beállításokat módosítja, amelyeket kifejezetten felülírsz.</value>
+    <value>Állítsd be azokat a Linux-környezeteket, amelyekkel a Featherstrap a Robloxot indítja. A Sober futtatja a lejátszót, a Vinegar a Studiót. A Featherstrap csak azokat a beállításokat módosítja, amelyeket kifejezetten felülírsz.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>A Sober alapértelmezésének használata</value>
@@ -1517,7 +1517,7 @@ Szeretné engedélyezni a teszt üzemmódot?</value>
     <value>Tiszta betűtípus</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>A Voidstrap újraindítása után élesebb szövegmegjelenítést használ.</value>
+    <value>A Featherstrap újraindítása után élesebb szövegmegjelenítést használ.</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Egyéni háttér</value>
@@ -1544,7 +1544,7 @@ Szeretné engedélyezni a teszt üzemmódot?</value>
     <value>Ablak háttere</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Válaszd ki a Voidstrap ablakai mögött megjelenő anyagot.</value>
+    <value>Válaszd ki a Featherstrap ablakai mögött megjelenő anyagot.</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Oldal nagyítása</value>
@@ -1560,7 +1560,7 @@ Szeretné engedélyezni a teszt üzemmódot?</value>
 
 Az első bejelentkezés a Roblox VNG-be átköltözteti a fiókodat a VNG-be. A Roblox szerint ezután már nem használhatod azt a fiókot a globális Roblox alkalmazásban.
 
-Tekintsd ezt a fiókköltöztetést véglegesnek. A Voidstrap nem tudja visszavonni. A VNG eltávolítása vagy ennek a beállításnak a kikapcsolása nem állítja vissza a globális fiókhozzáférést. A VNG fiók- és regionális korlátozásai érvényesek lesznek.
+Tekintsd ezt a fiókköltöztetést véglegesnek. A Featherstrap nem tudja visszavonni. A VNG eltávolítása vagy ennek a beállításnak a kikapcsolása nem állítja vissza a globális fiókhozzáférést. A VNG fiók- és regionális korlátozásai érvényesek lesznek.
 
 A fájlok puszta letöltése nem költözteti át a fiókodat. A bejelentkezés vagy egy meglévő fiókkal történő indítás kiteheti azt a fiókot az átköltöztetésnek.
 
@@ -1570,7 +1570,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Biztos vagy benne?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Utolsó figyelmeztetés: a Roblox VNG-be való bejelentkezés véglegesen átköltöztetheti a fiókodat, és megszüntetheti a hozzáférést a globális Roblox alkalmazáshoz. A Voidstrap ezt nem tudja visszavonni.
+    <value>Utolsó figyelmeztetés: a Roblox VNG-be való bejelentkezés véglegesen átköltöztetheti a fiókodat, és megszüntetheti a hozzáférést a globális Roblox alkalmazáshoz. A Featherstrap ezt nem tudja visszavonni.
 
 Írd be pontosan az alább látható mondatot a korlátozások elfogadásához és a folytatáshoz.</value>
   </data>
@@ -1752,7 +1752,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>A célkereszt be van állítva, de ebben a folyamatban sem célkereszt-ablak, sem aktív kompozitor-célkereszt nem található.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>A statisztikák be vannak állítva, de ebben a folyamatban nem található statisztikaablak. Ez nem bizonyítja a létrehozás sikertelenségét, és nem zár ki egy másik Voidstrap-folyamatot.</value>
+    <value>A statisztikák be vannak állítva, de ebben a folyamatban nem található statisztikaablak. Ez nem bizonyítja a létrehozás sikertelenségét, és nem zár ki egy másik Featherstrap-folyamatot.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>A keret nélküli kliens kitölti a monitorát</value>
@@ -1797,7 +1797,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Mintavétel: {0:HH:mm:ss.fff zzz}, másodpercenként és ablakváltozáskor frissül</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Ezek az értékek erre a Voidstrap-folyamatra vonatkoznak. Egy másik folyamathoz tartozó ablakok nem feltétlenül jelennek meg.</value>
+    <value>Ezek az értékek erre a Featherstrap-folyamatra vonatkoznak. Egy másik folyamathoz tartozó ablakok nem feltétlenül jelennek meg.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Statisztika-overlay</value>
@@ -2213,7 +2213,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Ez a privát szerver nincs benne a fiókod által látható szerverlistában, ezért a játékosszám nem olvasható ki.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>A Roblox csak bejelentkezett fiókkal osztja meg a privát szerverek játékosszámát. Jelentkezz be a Robloxba a Voidstrapban a megtekintéséhez.</value>
+    <value>A Roblox csak bejelentkezett fiókkal osztja meg a privát szerverek játékosszámát. Jelentkezz be a Robloxba a Featherstrapban a megtekintéséhez.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>A Roblox nem listázza a teleportokhoz és partikhoz használt fenntartott szervereket, ezért azok játékosszáma nem olvasható ki.</value>
@@ -2285,7 +2285,7 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>Profil neve</value>
   </data>
   <data name="SettingsProfiles.NameHint" xml:space="preserve">
-    <value>Példa: VoidstrapProfile</value>
+    <value>Példa: FeatherstrapProfile</value>
   </data>
   <data name="SettingsProfiles.Save" xml:space="preserve">
     <value>Profil mentése</value>
@@ -2321,10 +2321,10 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>"{0}" mentve</value>
   </data>
   <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve">
-    <value>Alkalmazod ezt: "{0}"? Ez lecseréli a jelenlegi Voidstrap-beállításaidat és FastFlagjeidet, majd újra megnyitja a Voidstrap beállításait.</value>
+    <value>Alkalmazod ezt: "{0}"? Ez lecseréli a jelenlegi Featherstrap-beállításaidat és FastFlagjeidet, majd újra megnyitja a Featherstrap beállításait.</value>
   </data>
   <data name="SettingsProfiles.RestartFailed" xml:space="preserve">
-    <value>A profil alkalmazva. Indítsd újra a Voidstrapot az összes beállítási oldal frissítéséhez.</value>
+    <value>A profil alkalmazva. Indítsd újra a Featherstrapot az összes beállítási oldal frissítéséhez.</value>
   </data>
   <data name="SettingsProfiles.Restart" xml:space="preserve">
     <value>Újraindítás most</value>
@@ -2417,15 +2417,15 @@ Csak akkor folytasd, ha elfogadod, hogy minden VNG-vel használt fiókodnál elv
     <value>A SwiftTunnel legújabb kiadása nem tartalmaz ellenőrzött Windows-telepítőt ehhez a számítógéphez</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Válaszd ki, hová kerüljenek a Voidstrap adatai</value>
+    <value>Válaszd ki, hová kerüljenek a Featherstrap adatai</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>A Voidstrap itt tárolja a beállításait és modjait. Maga az alkalmazás a jelenlegi helyén marad. A Roblox külön települ az Alkalmazások mappába.</value>
+    <value>A Featherstrap itt tárolja a beállításait és modjait. Maga az alkalmazás a jelenlegi helyén marad. A Roblox külön települ az Alkalmazások mappába.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>A Voidstrap készen áll.
+    <value>A Featherstrap készen áll.
 
-A Roblox letöltődik, amikor először indítod el a Voidstrapon keresztül. Az indítás előtt módosíthatod a beállításaidat.
+A Roblox letöltődik, amikor először indítod el a Featherstrapon keresztül. Az indítás előtt módosíthatod a beállításaidat.
 
 Mit szeretnél tenni?</value>
   </data>
@@ -2433,7 +2433,7 @@ Mit szeretnél tenni?</value>
     <value>Roblox macOS-re</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>A Voidstrap az Indítás gomb első megnyomásakor letölti a hivatalos Roblox alkalmazást az Alkalmazások mappába, és ezután naprakészen tartja. Nincs szükség külön telepítésre.</value>
+    <value>A Featherstrap az Indítás gomb első megnyomásakor letölti a hivatalos Roblox alkalmazást az Alkalmazások mappába, és ezután naprakészen tartja. Nincs szükség külön telepítésre.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>A kiválasztott médiafájl nem található.</value>
@@ -2481,10 +2481,10 @@ Mit szeretnél tenni?</value>
     <value>Elvetés</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Indítsd újra a Voidstrapot a módosítás alkalmazásához.</value>
+    <value>Indítsd újra a Featherstrapot a módosítás alkalmazásához.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>A Voidstrap mentett és elindította a Robloxot!</value>
+    <value>A Featherstrap mentett és elindította a Robloxot!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>A módosítások mentve.</value>
@@ -2505,7 +2505,7 @@ Mit szeretnél tenni?</value>
     <value>Nincs új értesítés</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Itt jelennek meg a Voidstrap összeomlásai, hibái és fontos frissítései.</value>
+    <value>Itt jelennek meg a Featherstrap összeomlásai, hibái és fontos frissítései.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Előre</value>
@@ -2519,8 +2519,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Naplómappa megnyitása</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap-naplók</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap-naplók</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox-naplók</value>
@@ -2531,11 +2531,11 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Támogatás</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>A Voidstrap támogatása</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>A Featherstrap támogatása</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Voidstrap újraindítása</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Featherstrap újraindítása</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Alapvető oktatóanyag</value>
@@ -2547,7 +2547,7 @@ Mit szeretnél tenni?</value>
     <value>Otthoni műsorok kiemelt és ajánlott Roblox-játékokat mutatnak be. A játék elindításához válassza a Play on a game lehetőséget.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Az oldalsáv segítségével válthat a fő beállítási oldalak között. A telepítés szabályozza a Roblox elindítását, a megjelenés pedig megváltoztatja a Voidstrap megjelenését.</value>
+    <value>Az oldalsáv segítségével válthat a fő beállítási oldalak között. A telepítés szabályozza a Roblox elindítását, a megjelenés pedig megváltoztatja a Featherstrap megjelenését.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Ezzel a gombbal összecsukhatja az oldalsávot ikonokká, vagy kibonthatja az oldalnevek megjelenítéséhez.</value>
@@ -2556,7 +2556,7 @@ Mit szeretnél tenni?</value>
     <value>A könyvtár csoportosítja a mentett és nemrég játszott Roblox-játékait. Nyissa meg a felső sáv Oldalak menüjéből.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>A Voidstrap Mods segítségével böngészhet a közösségi modok között. Használja a felső sáv Oldalak menüjét, hogy visszatérjen ide.</value>
+    <value>A Featherstrap Mods segítségével böngészhet a közösségi modok között. Használja a felső sáv Oldalak menüjét, hogy visszatérjen ide.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>A(z) „Modok” részen válaszd a(z) „Testreszabás” lapot, majd nyisd meg a(z) „Átfedések” menüt az alábbi elemek testreszabásához. Munkamenetsáv, kezdőlap háttér, képernyőszínek és játékon belüli eszközök.</value>
@@ -2661,7 +2661,7 @@ Mit szeretnél tenni?</value>
     <value>Háttérkép</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Importálj egy képet, videót vagy GIF-et a Voidstrap hátteréül.</value>
+    <value>Importálj egy képet, videót vagy GIF-et a Featherstrap hátteréül.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Importáláskor a kép megvilágítása alapján állítódik be. Később módosíthatod.</value>
@@ -2673,7 +2673,7 @@ Mit szeretnél tenni?</value>
     <value>Háttér megjelenítése mindenhol</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>A hátteret minden Voidstrap-ablak mögött használja, nem csak a főablakban.</value>
+    <value>A hátteret minden Featherstrap-ablak mögött használja, nem csak a főablakban.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Hó</value>
@@ -2691,7 +2691,7 @@ Mit szeretnél tenni?</value>
     <value>Ablakok sarkai</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Mennyire kerekek a Voidstrap-ablakainak sarkai.</value>
+    <value>Mennyire kerekek a Featherstrap-ablakainak sarkai.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Sarkok lekerekítése</value>
@@ -2715,13 +2715,13 @@ Mit szeretnél tenni?</value>
     <value>Ablakok háttere</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Válaszd ki a Voidstrap-ablakai mögötti anyagot.</value>
+    <value>Válaszd ki a Featherstrap-ablakai mögötti anyagot.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Alkalmazás betűtípusa</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Módosítsd a Voidstrap egészében használt betűtípust.</value>
+    <value>Módosítsd a Featherstrap egészében használt betűtípust.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Betűtípus kiválasztása...</value>
@@ -2963,8 +2963,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Skybox-kezelő</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Válassz egyszer skyboxot. A Voidstrap letölti, és a Roblox indulásakor biztonságosan alkalmazza.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Válassz egyszer skyboxot. A Featherstrap letölti, és a Roblox indulásakor biztonságosan alkalmazza.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Egyéni skybox</value>
@@ -3486,7 +3486,7 @@ Mit szeretnél tenni?</value>
     <value>Az NVIDIA FFlagek csak haladó felhasználóknak valók</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Ezek a beállítások azt az NVIDIA illesztőprogram-profilt módosítják, amellyel a Roblox fut. Egy rossz érték csökkentheti az FPS-t, bemeneti késést, akadozást, grafikai hibákat vagy összeomlást okozhat, sőt megakadályozhatja a Roblox indulását. A módosítások az NVIDIA illesztőprogramban tárolódnak, így a Voidstrap bezárása vagy eltávolítása után is megmaradnak.</value>
+    <value>Ezek a beállítások azt az NVIDIA illesztőprogram-profilt módosítják, amellyel a Roblox fut. Egy rossz érték csökkentheti az FPS-t, bemeneti késést, akadozást, grafikai hibákat vagy összeomlást okozhat, sőt megakadályozhatja a Roblox indulását. A módosítások az NVIDIA illesztőprogramban tárolódnak, így a Featherstrap bezárása vagy eltávolítása után is megmaradnak.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Visszavonásukhoz nyisd meg a speciális szerkesztőt, és használd a Reset NIP lehetőséget, amely minden Roblox NVIDIA beállítást visszaállít az illesztőprogram alapértékére. Csak ha itt nem tudod visszaállítani őket, frissítsd vagy telepítsd újra az NVIDIA illesztőprogramokat az alapértékek helyreállításához.</value>
@@ -3518,8 +3518,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Tisztítás</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>A Voidstrap eltávolítja a régi adatokat, hogy helyet takarítson meg</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>A Featherstrap eltávolítja a régi adatokat, hogy helyet takarítson meg</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Mikor törlődjenek a fájlok</value>
@@ -3539,11 +3539,11 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>A régi naplófájlok törlődnek.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap naplók</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap naplók</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>A Voidstrap naplók törlődnek.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>A Featherstrap naplók törlődnek.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Roblox gyorsítótár törlése</value>
@@ -3569,8 +3569,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Erőforrások csökkentése, ha a Roblox nincs fókuszban</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Featherstrap Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Bekapcsolás</value>
@@ -3581,8 +3581,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Mihez csatlakozzon</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Hogyan választ a Voidstrap a talált szerverek között</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Hogyan választ a Featherstrap a talált szerverek között</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Kérdezzen szerverváltás előtt</value>
@@ -3599,8 +3599,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Előnyben részesített adatközpont</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>A Voidstrap mindig ezt próbálja először, és csak akkor vált, ha nincs hely</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>A Featherstrap mindig ezt próbálja először, és csak akkor vált, ha nincs hely</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Adatközpontok</value>
@@ -3621,7 +3621,7 @@ Mit szeretnél tenni?</value>
     <value>Ha egy barátodhoz csatlakozol, az ő szerverén maradsz, ahelyett hogy egy közelebbire kerülnél</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Kapcsolj ki egyet, hogy soha ne kerülj oda. Ha a Roblox letiltott adatközpontba tesz, a Voidstrap áthelyez.</value>
+    <value>Kapcsolj ki egyet, hogy soha ne kerülj oda. Ha a Roblox letiltott adatközpontba tesz, a Featherstrap áthelyez.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Keresés város, régió vagy ország szerint</value>
@@ -3638,8 +3638,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Kihagyott játékok</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Add hozzá őket itt, és a Voidstrap normálisan csatlakozik, soha nem helyez át.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Add hozzá őket itt, és a Featherstrap normálisan csatlakozik, soha nem helyez át.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Keress játékot név szerint, vagy illessz be egy place id-t</value>
@@ -3647,14 +3647,14 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Kihagyás</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Soha ne válasszon szervert a Voidstrap ehhez a játékhoz</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Soha ne válasszon szervert a Featherstrap ehhez a játékhoz</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Hely id</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>A Voidstrap újra választhat szervert ehhez a játékhoz</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>A Featherstrap újra választhat szervert ehhez a játékhoz</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Speciális</value>
@@ -3671,14 +3671,14 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Újracsatlakozási korlát</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>A Voidstrap ennyi újracsatlakozás után abbahagyja, így soha nem kerül végtelen ciklusba.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>A Featherstrap ennyi újracsatlakozás után abbahagyja, így soha nem kerül végtelen ciklusba.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Csatlakozz az API-hoz</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Melyik Roblox csatlakozási végpontot kérdezi a Voidstrap a szerverek helyéről. Csak akkor módosítsd, ha a csatlakozás nem működik.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Melyik Roblox csatlakozási végpontot kérdezi a Featherstrap a szerverek helyéről. Csak akkor módosítsd, ha a csatlakozás nem működik.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Teljes képernyős mód</value>
@@ -3822,10 +3822,10 @@ Mit szeretnél tenni?</value>
     <value>A csoportokat vesszővel, a billentyűket szóközzel válaszd el.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Linuxon a Snap Tap csak akkor veszi át a billentyűzetet, ha a Sober fókuszban van, és visszaadja, amikor máshová váltasz. A Sober X11-en indul, amíg a Snap Tap be van kapcsolva, hogy a Voidstrap tudja, mikor van fókuszban.</value>
+    <value>Linuxon a Snap Tap csak akkor veszi át a billentyűzetet, ha a Sober fókuszban van, és visszaadja, amikor máshová váltasz. A Sober X11-en indul, amíg a Snap Tap be van kapcsolva, hogy a Featherstrap tudja, mikor van fókuszban.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>macOS-en engedélyezd a Kisegítő hozzáférést a Voidstrap számára. A Snap Tap követi a billentyűzetkiosztásodat, csak akkor módosítja a párosított billentyűket, ha a Roblox fókuszban van, és visszaállítja a normál bevitelt, amikor máshová váltasz vagy kikapcsolod.</value>
+    <value>macOS-en engedélyezd a Kisegítő hozzáférést a Featherstrap számára. A Snap Tap követi a billentyűzetkiosztásodat, csak akkor módosítja a párosított billentyűket, ha a Roblox fókuszban van, és visszaállítja a normál bevitelt, amikor máshová váltasz vagy kikapcsolod.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Indítás és tálca</value>
@@ -3884,8 +3884,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Telepítési hely</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Áthelyezi a Voidstrap telepítési helyét. Az alkalmazás a végén automatikusan újraindul.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Áthelyezi a Featherstrap telepítési helyét. Az alkalmazás a végén automatikusan újraindul.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Tallózás...</value>
@@ -3896,11 +3896,11 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Teszt buildekre frissít, amint megjelennek. Ezek kevésbé teszteltek a normál kiadásoknál és hibásak lehetnek, ezért hagyd kikapcsolva, hacsak nem akarsz korai buildeket.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Roblox indítása Voidstrap nélkül</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Roblox indítása Featherstrap nélkül</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>A böngészőből való csatlakozás közvetlenül a Robloxot nyitja meg, a Voidstrapból indítva pedig bezárul, amint a Roblox elindul. Az átfedések és minden más játékbeli Voidstrap funkció nem működik.</value>
+    <value>A böngészőből való csatlakozás közvetlenül a Robloxot nyitja meg, a Featherstrapból indítva pedig bezárul, amint a Roblox elindul. Az átfedések és minden más játékbeli Featherstrap funkció nem működik.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Azonosítás</value>
@@ -3926,14 +3926,14 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Hardveres gyorsítás</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>A GPU-t használja a Voidstrap megjelenítéséhez. Kapcsold ki a kompatibilitás vagy kevesebb videomemória érdekében.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>A GPU-t használja a Featherstrap megjelenítéséhez. Kapcsold ki a kompatibilitás vagy kevesebb videomemória érdekében.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Megjeleníti a Voidstrap Discord RPC-jét.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Megjeleníti a Featherstrap Discord RPC-jét.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Gyári visszaállítás</value>
@@ -4016,8 +4016,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Megjelenítő háttérrendszer</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Kiválasztja a grafikus háttérrendszert, amellyel a Voidstrap rajzol. Az Automatikus a rendszered által támogatott leggyorsabbat választja. A változás a Voidstrap következő indításakor érvényes.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Kiválasztja a grafikus háttérrendszert, amellyel a Featherstrap rajzol. Az Automatikus a rendszered által támogatott leggyorsabbat választja. A változás a Featherstrap következő indításakor érvényes.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Átfedés</value>
@@ -4040,8 +4040,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Tesztértesítés</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Így néznek ki a Voidstrap értesítések.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Így néznek ki a Featherstrap értesítések.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Tesztértesítés küldése</value>
@@ -4109,8 +4109,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Kilépési sebesség</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap fejléc</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Featherstrap fejléc</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>A jelvények és a billentyűparancs emlékeztető a Szerver beállítást követik</value>
@@ -4544,8 +4544,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Lapok keresése</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap munkamenet</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Featherstrap munkamenet</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Barátok ezen a szerveren</value>
@@ -4706,8 +4706,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Megnyitás másik szerkesztőben</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Az ottani mentés azonnal frissíti a Voidstrapot.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Az ottani mentés azonnal frissíti a Featherstrapot.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Keresési beállítások</value>
@@ -4790,8 +4790,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Studio munkamenet</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Voidstrap FastFlagek alkalmazása</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Featherstrap FastFlagek alkalmazása</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>A szerkesztő FastFlagjeit a Vinegar Studio konfigurációjába írja.</value>
@@ -4875,7 +4875,7 @@ Mit szeretnél tenni?</value>
     <value>A játék hozzáadása a könyvtáradhoz</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>A könyvtárad üres. Játssz egy játékot a Voidstrapon keresztül, vagy adj hozzá egyet PlaceId alapján az oldalsávból.</value>
+    <value>A könyvtárad üres. Játssz egy játékot a Featherstrapon keresztül, vagy adj hozzá egyet PlaceId alapján az oldalsávból.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Események</value>
@@ -5084,14 +5084,14 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Az NVIDIA SILK képkockasimítás erősségét szabályozza.</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Böngészd és kezeld a Voidstrap és közössége bővítményeit.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Böngészd és kezeld a Featherstrap és közössége bővítményeit.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Bővítmények keresése</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap erőforrások</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Featherstrap erőforrások</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Vissza a bővítményekhez</value>
@@ -5237,8 +5237,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, megnyitás a Bővítményekben</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio bővítmény, megnyitás a Bővítményekben</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Featherstrap Studio bővítmény, megnyitás a Bővítményekben</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Telepítési hely módosítása</value>
@@ -5252,8 +5252,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Fő közreműködők</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Az emberek, akik lehetővé tették a Voidstrapot.</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Az emberek, akik lehetővé tették a Featherstrapot.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Szeress mindenkit céllal.</value>
@@ -5280,7 +5280,7 @@ Mit szeretnél tenni?</value>
     <value>Ez a szoftver az NVIDIA Corporation által biztosított forráskódot tartalmaz. A képkockagenerálás támogatott NVIDIA GPU-kon az NVIDIA Optical Flow SDK FRUC könyvtárát használja.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>A klasszikus felső sáv beállítás két közösségi modot épít újra. A 2014 és 2015 közötti felső sáv és játékmenü kinézete és működése a HockuTM által készített "2014 2015 Topbar and Menu (Improvised GUI)" modból származik. A modern felső sáv elrejtése az Einshine által készített "NoGuiRBX, Hide TopBar!" modot használja. Mindkettőt köszönettel használjuk a Creative Commons BY NC ND 4.0 feltételeik szerint, a fájlok közvetlenül a GameBananáról töltődnek le, nincsenek mellékelve, és egyik szerző sem áll kapcsolatban a Voidstrappal.</value>
+    <value>A klasszikus felső sáv beállítás két közösségi modot épít újra. A 2014 és 2015 közötti felső sáv és játékmenü kinézete és működése a HockuTM által készített "2014 2015 Topbar and Menu (Improvised GUI)" modból származik. A modern felső sáv elrejtése az Einshine által készített "NoGuiRBX, Hide TopBar!" modot használja. Mindkettőt köszönettel használjuk a Creative Commons BY NC ND 4.0 feltételeik szerint, a fájlok közvetlenül a GameBananáról töltődnek le, nincsenek mellékelve, és egyik szerző sem áll kapcsolatban a Featherstrappal.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 felső sáv és menü, készítette HockuTM</value>
@@ -5289,7 +5289,7 @@ Mit szeretnél tenni?</value>
     <value>Közösségi modok</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>A Közösségi modok a GameBanana és a Kliko's Mods Roblox beküldéseit listázza, amelyet TheKliko tart fenn Kliko modbetöltőjéhez. A Voidstrap egyikkel sem áll kapcsolatban, és egyik sem támogatja. Minden mod, kép és leírás a szerzőiké, akik minden bejegyzésnél fel vannak tüntetve. A Voidstrap csak a nyilvános adataikat olvassa, és soha nem tölt fel semmit a nevedben.</value>
+    <value>A Közösségi modok a GameBanana és a Kliko's Mods Roblox beküldéseit listázza, amelyet TheKliko tart fenn Kliko modbetöltőjéhez. A Featherstrap egyikkel sem áll kapcsolatban, és egyik sem támogatja. Minden mod, kép és leírás a szerzőiké, akik minden bejegyzésnél fel vannak tüntetve. A Featherstrap csak a nyilvános adataikat olvassa, és soha nem tölt fel semmit a nevedben.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5298,7 +5298,7 @@ Mit szeretnél tenni?</value>
     <value>Mod generátor</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Mod generátor a Voidstraphez, készítette Meddsam és SquireDot.</value>
+    <value>Mod generátor a Featherstraphez, készítette Meddsam és SquireDot.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Nem látod az átfedéseket?</value>
@@ -5480,8 +5480,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Még nincs hír</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Itt jelennek meg az új Voidstrap frissítések és bejelentések</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Itt jelennek meg az új Featherstrap frissítések és bejelentések</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Korábban</value>
@@ -5670,7 +5670,7 @@ Mit szeretnél tenni?</value>
     <value>Közlemények betöltése</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Köszönjük mindenkinek, aki segít a Voidstrap fenntartásában.</value>
+    <value>Köszönjük mindenkinek, aki segít a Featherstrap fenntartásában.</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Különleges emberek</value>
@@ -5720,8 +5720,8 @@ Mit szeretnél tenni?</value>
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Linux asztali integráció</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>A Voidstrap bekerül az alkalmazásmenübe, és regisztrálva lesz a Roblox hivatkozásokhoz. Indítót is létrehozhatsz az asztalon.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>A Featherstrap bekerül az alkalmazásmenübe, és regisztrálva lesz a Roblox hivatkozásokhoz. Indítót is létrehozhatsz az asztalon.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Asztali indító létrehozása</value>
@@ -5912,7 +5912,7 @@ Mit szeretnél tenni?</value>
     <value>Várakozás a már készülő mod befejezésére</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>A kezdőlap háttérnek macOS rendszeren képernyőfelvételi hozzáférés kell, hogy lássa a Roblox kezdőképernyőt. Engedélyezd a Voidstrapet a Rendszerbeállítások, Adatvédelem és biztonság, Képernyőfelvétel részben, majd indítsd újra a Voidstrapet. Csak a Roblox ablakot olvassa, és soha nem rögzít vagy ment semmit.</value>
+    <value>A kezdőlap háttérnek macOS rendszeren képernyőfelvételi hozzáférés kell, hogy lássa a Roblox kezdőképernyőt. Engedélyezd a Featherstrapet a Rendszerbeállítások, Adatvédelem és biztonság, Képernyőfelvétel részben, majd indítsd újra a Featherstrapet. Csak a Roblox ablakot olvassa, és soha nem rögzít vagy ment semmit.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Modoldalak</value>
@@ -5969,7 +5969,7 @@ Hiba: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>A parancsikont nem sikerült létrehozni.
 
-A Voidstrap nem tudott írni az asztal mappájába.</value>
+A Featherstrap nem tudott írni az asztal mappájába.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Parancsikon létrehozva:
@@ -6574,8 +6574,8 @@ Hiba: {0}</value>
   <data name="Enums.Theme.UltraGray" xml:space="preserve">
     <value>UltraGray</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
+    <value>Featherstrap</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
     <value>OpenGL</value>
@@ -6836,7 +6836,7 @@ Hiba: {0}</value>
     <value>A Rosemary {0} telepítve van</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Még nincs telepítve, a Voidstrap indításkor telepíti a Rosemaryt</value>
+    <value>Még nincs telepítve, a Featherstrap indításkor telepíti a Rosemaryt</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>A macOS Roblox {0} készen áll</value>
@@ -6926,7 +6926,7 @@ Hiba: {0}</value>
     <value>Roblox kedvencek megjelenítése a könyvtárban</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Hozzáadja a Voidstrap könyvtáradhoz azokat a játékokat, amelyeket a Robloxon kedvencnek jelöltél.</value>
+    <value>Hozzáadja a Featherstrap könyvtáradhoz azokat a játékokat, amelyeket a Robloxon kedvencnek jelöltél.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Értesítések kedvenc játékok frissítéseiről</value>
@@ -6964,7 +6964,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>A privát szervereid betöltése</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Jelentkezz be a Robloxba a Voidstrapben a privát szervereid megtekintéséhez.</value>
+    <value>Jelentkezz be a Robloxba a Featherstrapben a privát szervereid megtekintéséhez.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>A Roblox nem küldte el a privát szervereidet. Próbáld újra egy pillanat múlva.</value>
@@ -7210,7 +7210,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Bejelentkezés a Robloxba</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Jelentkezz be vagy hozz létre fiókot. A Voidstrap elmenti, amint bejelentkeztél.</value>
+    <value>Jelentkezz be vagy hozz létre fiókot. A Featherstrap elmenti, amint bejelentkeztél.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Bejelentkezés</value>
@@ -7357,7 +7357,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>A Robloxot nem sikerült bezárni. Zárd be magad, és próbáld újra.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Eltávolítod a(z) {0} fiókot a Voidstrapból? A Roblox fiókodat ez nem érinti.</value>
+    <value>Eltávolítod a(z) {0} fiókot a Featherstrapból? A Roblox fiókodat ez nem érinti.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Kijelentkeztél a Robloxból</value>
@@ -7375,7 +7375,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Nincs</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Jelentkezz be vagy regisztrálj a Roblox ablakában. A Voidstrap elmenti a fiókot, amint bejelentkeztél.</value>
+    <value>Jelentkezz be vagy regisztrálj a Roblox ablakában. A Featherstrap elmenti a fiókot, amint bejelentkeztél.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Nyomj meg egy billentyűt, az Esc megszakítja</value>
@@ -7420,7 +7420,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Az értékeléseket most nem sikerült betölteni.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Jelentkezz be a Robloxba a Voidstrapban a bővítmények kedveléséhez, értékeléséhez és közzétételéhez.</value>
+    <value>Jelentkezz be a Robloxba a Featherstrapban a bővítmények kedveléséhez, értékeléséhez és közzétételéhez.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Az értékelésed megjelent.</value>
@@ -7549,7 +7549,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Engedélyezd bármely MCP-támogatású MI-alkalmazásnak, hogy valós időben olvassa és szerkessze ezt</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Válaszd ki, melyik MI-alkalmazást csatlakoztatod a Voidstraphez</value>
+    <value>Válaszd ki, melyik MI-alkalmazást csatlakoztatod a Featherstraphez</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Csatlakoztatva</value>
@@ -7570,10 +7570,10 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Csatlakozás...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Csatlakoztatva: {0}. Indítsd újra a(z) {0} alkalmazást, hogy betöltse a Voidstrapet.</value>
+    <value>Csatlakoztatva: {0}. Indítsd újra a(z) {0} alkalmazást, hogy betöltse a Featherstrapet.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Nem sikerült csatlakozni ehhez: {0}. A konfigurációs fájlja sérült lehet, nézd meg a Voidstrap naplóját.</value>
+    <value>Nem sikerült csatlakozni ehhez: {0}. A konfigurációs fájlja sérült lehet, nézd meg a Featherstrap naplóját.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>A beállítás kimásolva. Illeszd be az MI-alkalmazásod MCP-beállításaiba.</value>
@@ -7582,7 +7582,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Nem sikerült a vágólapra másolni, próbáld újra.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} a Voidstrapet használja</value>
+    <value>{0} a Featherstrapet használja</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Olvassa: {0}</value>
@@ -7612,7 +7612,7 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Visszavonja az utolsó módosítását</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>a Voidstrap jelenlegi állapotát</value>
+    <value>a Featherstrap jelenlegi állapotát</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>a beállításokat</value>
@@ -7633,10 +7633,10 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>a mentett fiókokat</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>a Voidstrap hibáit</value>
+    <value>a Featherstrap hibáit</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>a Voidstrap megjelenését</value>
+    <value>a Featherstrap megjelenését</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>a naplókat</value>
@@ -7738,345 +7738,345 @@ Küldd el ezt a fájlt annak, aki segít neked. A személyes adatokat, például
     <value>Nem sikerült importálni az ikont: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Bekapcsolod a(z) „{0}” Voidstrap modot?
+    <value>Bekapcsolod a(z) „{0}” Featherstrap modot?
 
 {1}
 
-A Voidstrap modok megváltoztathatják a Voidstrap működését és a beállításait. Csak olyan modot kapcsolj be, amelyben megbízol.</value>
+A Featherstrap modok megváltoztathatják a Featherstrap működését és a beállításait. Csak olyan modot kapcsolj be, amelyben megbízol.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap modok</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Featherstrap modok</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Még egy Voidstrap mod sem nyitott panelt. Tedd a modokat a modok mappájába, és automatikusan betöltődnek.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Még egy Featherstrap mod sem nyitott panelt. Tedd a modokat a modok mappájába, és automatikusan betöltődnek.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Modok mappájának megnyitása</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Modok újratöltése</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Telepített modok</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Legutóbbi problémák</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Új mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Voidstrap mod létrehozása</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Featherstrap mod létrehozása</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Válassz sablont, adj meg egy nevet, és kezdd el azonnal testreszabni a Voidstrapet.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Válassz sablont, adj meg egy nevet, és kezdd el azonnal testreszabni a Featherstrapet.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Kezdő sablon</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Interaktív vezérlőpult panel</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Egyéni oldalsáv oldal</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Teljes alkalmazástéma és felület testreszabó</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Oldalsáv elrendezés és ikonkezelő</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>FastFlag és beállításvezérlő</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Játékmenet és indítási horog</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Üres mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Mod mappaneve</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>kisbetűk és számjegyek</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Létrehozás és szerkesztés</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Szerkesztés</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Tesztek futtatása</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Törlöd a(z) &quot;{0}&quot; Voidstrap modot és az összes fájlját?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Törlöd a(z) &quot;{0}&quot; Featherstrap modot és az összes fájlját?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Modszerkesztő: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Mentés és újratöltés</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Új fájl</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>hooks/helper.ts vagy pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Fájl törlése</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>{0}/{1} mentve, a modok újratöltve.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Aktív modpanelek</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Betöltve</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Ki</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Adj meg egy modnevet kisbetűk és számjegyek használatával.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>Már létezik &quot;{0}&quot; nevű mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Importálás</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Telepíts egy modot .vsmod vagy .zip fájlból. A fájlt erre az oldalra is ráhúzhatod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Exportáld ezt a modot .vsmod fájlként a megosztáshoz</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Ikon módosítása</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Ikon</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>.ico kiválasztása</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Ikonfájlok (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap modok (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Featherstrap modok (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Ez a fájl nem érvényes .ico ikon.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>{0} importálása nem sikerült:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>Már telepítve van egy &quot;{0}&quot; nevű mod. Lecseréled az importáltra?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>A mod exportálása nem sikerült:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Egy üres panel, hogy a nulláról kezdhess.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Egy panel számlálóval és gyors navigációs gombokkal.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Saját oldalt ad a Voidstrap oldalsávjához.</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Saját oldalt ad a Featherstrap oldalsávjához.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Élőben átszínezi az egész alkalmazást, és módosítja a nagyítást és a bannereket.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Átnevezi, elrejti és lecseréli az oldalsáv elemeinek ikonjait.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Egy panelről szerkeszti a FastFlags és a Voidstrap beállításait.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Egy panelről szerkeszti a FastFlags és a Featherstrap beállításait.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Reagál a Roblox játékokba való belépésre, és helyeket indít.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Létrehozás</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Könyvtár</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Frissítés</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Megnyitás a GitHubon</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>A könyvtár betöltése</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>A könyvtárat nem sikerült betölteni: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Egy mod sem felel meg a keresésnek.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Telepítés</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Frissítés</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Telepítve</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>A név foglalt</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Kapcsolódik: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Offline is működik</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Telepíted a(z) &quot;{0}&quot; {1} modot (@{2})?
 
 {3}
 
-A Voidstrap telepítés előtt minden fájlt összevet a könyvtárral, és bekapcsolás előtt rákérdez.</value>
+A Featherstrap telepítés előtt minden fájlt összevet a könyvtárral, és bekapcsolás előtt rákérdez.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>A(z) &quot;{0}&quot; telepítése nem sikerült:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Bejelentkezés GitHubbal</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Kijelentkezés</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Kijelentkezni készülsz a Voidstrapből (@{0}). Biztosan folytatni szeretnéd?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Kijelentkezni készülsz a Featherstrapből (@{0}). Biztosan folytatni szeretnéd?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Jelentkezz be GitHubbal a saját modjaid közzétételéhez. A telepítéshez nem kell fiók.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>A közzététel ebben a verzióban még nincs beállítva. A könyvtárból továbbra is telepíthetsz modokat.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Bejelentkezés GitHubbal</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Nyisd meg a GitHubot, írd be ezt a kódot, és hagyd jóvá a Voidstrapot. A Voidstrap csak a nyilvános tárolóidhoz kér hozzáférést, hogy pull requesteket nyithasson helyetted.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Nyisd meg a GitHubot, írd be ezt a kódot, és hagyd jóvá a Featherstrapot. A Featherstrap csak a nyilvános tárolóidhoz kér hozzáférést, hogy pull requesteket nyithasson helyetted.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Kód másolása</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>GitHub megnyitása</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Várakozás a jóváhagyásodra a GitHubon</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>A bejelentkezés nem sikerült: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>A mod közzététele a Voidstrap modkönyvtárban</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>A mod közzététele a Featherstrap modkönyvtárban</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>{0} közzététele</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>A Voidstrap feltölti ezt a modot a(z) @{0} GitHub fiókodból, és pull requestet nyit. A karbantartó ellenőrzi, mielőtt bárki telepíthetné, és később csak a fiókod frissítheti.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>A Featherstrap feltölti ezt a modot a(z) @{0} GitHub fiókodból, és pull requestet nyit. A karbantartó ellenőrzi, mielőtt bárki telepíthetné, és később csak a fiókod frissítheti.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>A mod ellenőrzése</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Közzététel</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Új mod, {0} verzió</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Frissítés: {0} → {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Feltöltendő fájlok ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Javítsd ezeket a közzététel előtt</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>Az ellenőrző alaposan megnézi</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Mi változott (nem kötelező)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Beküldés ellenőrzésre</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>A modod ellenőrzésre került. A pull requestben követheted.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Pull request megnyitása</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>A közzététel nem sikerült: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Kiemelt</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Keress, vagy próbáld: tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Kiemeltek elöl</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Legjobb találat</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>Legújabb</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Nemrég frissített</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Név</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Ezeket a Voidstrap modokat eltávolították a könyvtárból, ezért ki lettek kapcsolva:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Ezeket a Featherstrap modokat eltávolították a könyvtárból, ezért ki lettek kapcsolva:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Ellenőrzött</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>A karbantartó személyesen ellenőrizte pontosan ezt a verziót</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Megbízható szerző</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Olyan szerzőtől, akiben a karbantartó megbízik</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Nem ellenőrzött</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Ezt a modot csak automatikus ellenőrzések vizsgálták. Csak akkor telepítsd, ha megbízol a szerzőben.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>A(z) &quot;{0}&quot; {1} (@{2}) nincs ellenőrizve.
 
 NE telepítsd, hacsak nem bízol meg @{2} felhasználóban. Ezt a modot csak automatikus ellenőrzések vizsgálták, senki sem erősítette meg személyesen, hogy biztonságos.
@@ -8085,25 +8085,25 @@ NE telepítsd, hacsak nem bízol meg @{2} felhasználóban. Ezt a modot csak aut
 
 Mégis telepíted?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Vissza a könyvtárba</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Weboldalak, amelyekhez kapcsolódik</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Bekapcsolás</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Kikapcsolás</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Eltávolítás</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Ez a mod a Roblox fiókodat szeretné használni. A Voidstrap küldi el helyette a kéréseit a Robloxnak, így a mod sosem látja a bejelentkezési sütidet, és nem tudja sehova elküldeni. Csak adatokat olvashat, vásárolni, cserélni vagy beállításokat módosítani nem. Csak akkor engedélyezd, ha megbízol a modban.</value>
+    <value>Ez a mod a Roblox fiókodat szeretné használni. A Featherstrap küldi el helyette a kéréseit a Robloxnak, így a mod sosem látja a bejelentkezési sütidet, és nem tudja sehova elküldeni. Csak adatokat olvashat, vásárolni, cserélni vagy beállításokat módosítani nem. Csak akkor engedélyezd, ha megbízol a modban.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>A Roblox fiókodat használja (csak olvasás, sosem látja a bejelentkezésed)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -8114,25 +8114,25 @@ Mégis telepíted?</value>
 
 {0}
 
-Az egymasra epulo modok miatt a Roblox furcsan nezhet ki vagy viselkedhet, de a Voidstrap emiatt sosem omlik ossze. Kapcsold ki az egyiket, ha barmi rendellenesnek tunik.</value>
+Az egymasra epulo modok miatt a Roblox furcsan nezhet ki vagy viselkedhet, de a Featherstrap emiatt sosem omlik ossze. Kapcsold ki az egyiket, ha barmi rendellenesnek tunik.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Mod beállításai</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Javításra szorul</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Problémák törlése</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap modok kódja</value>
+    <value>Featherstrap modok kódja</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Mod kód</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Böngészd és szerkeszd a Voidstrap modjaid kódját</value>
+    <value>Böngészd és szerkeszd a Featherstrap modjaid kódját</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Fájl</value>
@@ -8222,13 +8222,13 @@ Az egymasra epulo modok miatt a Roblox furcsan nezhet ki vagy viselkedhet, de a 
     <value>Képek|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Ez a mod további jogosultságokat kér. Saját kódot futtathat a Voidstrapen belül, fájlokat tárolhat a saját mappájában, vagy webablakokat nyithat.
+    <value>Ez a mod további jogosultságokat kér. Saját kódot futtathat a Featherstrapen belül, fájlokat tárolhat a saját mappájában, vagy webablakokat nyithat.
 
-A Voidstrap letiltja a programokat, a többi mappát és a Roblox bejelentkezésedet, de egyetlen védelem sem tökéletes. Csak akkor folytasd, ha teljesen megbízol a mod készítőjében. A mod minden változásakor újra rákérdezünk.
+A Featherstrap letiltja a programokat, a többi mappát és a Roblox bejelentkezésedet, de egyetlen védelem sem tökéletes. Csak akkor folytasd, ha teljesen megbízol a mod készítőjében. A mod minden változásakor újra rákérdezünk.
 
 Engedélyezed?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Erős mod</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8413,7 +8413,7 @@ Engedélyezed?</value>
     <value>Várólista</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>A Void Edit a Voidstrap alfa állapotú bővítménye, és még folyamatosan dolgozunk rajta.</value>
+    <value>A Void Edit a Featherstrap alfa állapotú bővítménye, és még folyamatosan dolgozunk rajta.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Felvételek megnyitása a Void Editben</value>
@@ -8665,7 +8665,7 @@ Engedélyezed?</value>
     <value>Nem tetszik</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>A szavazáshoz jelentkezz be a Roblox fiókodba a Voidstrapban</value>
+    <value>A szavazáshoz jelentkezz be a Roblox fiókodba a Featherstrapban</value>
   </data>
   <data name="Library.Vote.PlayFirst" xml:space="preserve">
     <value>Játssz ezzel a játékkal, mielőtt értékeled</value>
@@ -8773,10 +8773,10 @@ Engedélyezed?</value>
     <value>Válaszd ki a(z) {0} beállításait</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>{0} beállítás és {1} FastFlags importálva innen: {2}. {3} beállításnak nem volt megfelelője a Voidstrapben.</value>
+    <value>{0} beállítás és {1} FastFlags importálva innen: {2}. {3} beállításnak nem volt megfelelője a Featherstrapben.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Ezek a beállítások a Voidstrap telepítésekor lépnek életbe.</value>
+    <value>Ezek a beállítások a Featherstrap telepítésekor lépnek életbe.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>A beállításokat nem sikerült importálni: {0}</value>
@@ -8805,7 +8805,7 @@ Játékosok: {2}</value>
     <value>Tudj meg többet</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Kövesd a Voidstrapet, kérj segítséget és támogasd a projektet.</value>
+    <value>Kövesd a Featherstrapet, kérj segítséget és támogasd a projektet.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Barátok</value>
@@ -8883,7 +8883,7 @@ Játékosok: {2}</value>
     <value>Nincsenek megmutatható barátok</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Jelentkezzen be a Roblox Voidstrap-ban, hogy láthassa ismerőseit</value>
+    <value>Jelentkezzen be a Roblox Featherstrap-ban, hogy láthassa ismerőseit</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox nem válaszolt, próbálja újra egy pillanat múlva</value>
@@ -9026,22 +9026,22 @@ Játékosok: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Nem sikerült betölteni a visszajátszási puffert</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Nem sikerült ellenőrizni a szavazatodat. VPN, proxy vagy tárhelyszolgáltatói hálózatokról érkező szavazatokat nem fogadunk el.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Most túl sok a szavazat, próbáld újra néhány perc múlva.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Változásnapló</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Mod adatai</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Megbízhatóság</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>készítette: {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -9051,7 +9051,7 @@ Játékosok: {2}</value>
     <value>A játék ikonjának használata csatlakozáskor</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Az indítóablakban a Voidstrap ikonja helyett annak a játéknak az ikonját mutatja, amelyhez csatlakozol.</value>
+    <value>Az indítóablakban a Featherstrap ikonja helyett annak a játéknak az ikonját mutatja, amelyhez csatlakozol.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Teljes képernyős címsor elrejtése</value>
@@ -9075,14 +9075,14 @@ Játékosok: {2}</value>
     <value>Az FastFlags-nál az Roblox inkább az Vulkan-t részesíti előnyben, de az Roblox VR csak az DirectX 11-val működik. Amúgy VR-ben indul?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Az Voidstrap telepíti az SteamVR-t az Steam-ig, és elindítja az Roblox-t a headsetben, de egyes Voidstrap funkciók nem érik el az SteamVR-t:
+    <value>Az Featherstrap telepíti az SteamVR-t az Steam-ig, és elindítja az Roblox-t a headsetben, de egyes Featherstrap funkciók nem érik el az SteamVR-t:
 
 • Az olyan fedvények, mint az FPS számláló, a szálkereszt, a billentyűleütések és a szerverinformációk nem jelennek meg a headset belsejében
 • Az RiShade és a többi shader nem használható VR-ben
 • A kettős mozgás, az Snap Tap és a virtuális vezérlő nem működik VR-vezérlőkkel
 • A címsor védelme, az ablakok módosításai és a teljes képernyős beállítások csak az asztali tükröt érintik
 • Az FPS feloldás nem működik, a headset beállítja a képkockasebességet
-• Az SteamVR beállításait, frissítéseit és saját átfedéseit az Steam kezeli, nem az Voidstrap
+• Az SteamVR beállításait, frissítéseit és saját átfedéseit az Steam kezeli, nem az Featherstrap
 
 Telepítse most az SteamVR-t?</value>
   </data>
@@ -9330,13 +9330,13 @@ Telepítse most az SteamVR-t?</value>
     <value>Az FRM minőségi szint kikényszerítése egyes játékokban vizuális hibákat okozhat. Óvatosan használd.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>A Voidstrap ablak viselkedése</value>
+    <value>A Featherstrap ablak viselkedése</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>A Roblox indítása után maradjon nyitva a Voidstrap</value>
+    <value>A Roblox indítása után maradjon nyitva a Featherstrap</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Voidstrap újranyitása a Roblox bezárása után</value>
+    <value>Featherstrap újranyitása a Roblox bezárása után</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU GPL licenc 3.0</value>
@@ -9474,7 +9474,7 @@ Telepítse most az SteamVR-t?</value>
     <value>Roblox haptikus visszajelzés engedélyezése</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>A Roblox és a Voidstrap felülírhatja egymás vezérlő visszajelzéseit, ha mindkettő engedélyezve van.</value>
+    <value>A Roblox és a Featherstrap felülírhatja egymás vezérlő visszajelzéseit, ha mindkettő engedélyezve van.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Konfigurálja a vezérlő rezgését és az adaptív triggereket.</value>
@@ -9492,7 +9492,7 @@ Telepítse most az SteamVR-t?</value>
     <value>A betöltés hosszabb ideig is eltarthat</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Tartsd nyitva a Voidstrapet, amikor a Roblox elindul, nyisd meg újra a kezdőlapon, amikor a Roblox bezárul, vagy válaszd mindkettőt.</value>
+    <value>Tartsd nyitva a Featherstrapet, amikor a Roblox elindul, nyisd meg újra a kezdőlapon, amikor a Roblox bezárul, vagy válaszd mindkettőt.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Általános</value>
@@ -9711,7 +9711,7 @@ Telepítse most az SteamVR-t?</value>
     <value>Korlátlan</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap nagy teljesítményű motor (nulla minőségromlás)</value>
+    <value>Featherstrap nagy teljesítményű motor (nulla minőségromlás)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Nagy teljesítményű motor engedélyezése</value>
@@ -9738,7 +9738,7 @@ Telepítse most az SteamVR-t?</value>
     <value>Háromszoros postafiók pufferelést használ VSync leállás nélkül, és 1 képkockára korlátozza az NVIDIA előre renderelt keretek sorban állását.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux munkamenet és kijelző</value>
+    <value>Featherstrap Linux munkamenet és kijelző</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Opcionális parancselőtag, például mangohud vagy gamemoderun, az Mocktail elé kerül indításkor.</value>
@@ -9768,7 +9768,7 @@ Telepítse most az SteamVR-t?</value>
     <value>Azonnali</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Az Voidstrap nem tudta befejezni a telepítést erre a helyre.{0}
+    <value>Az Featherstrap nem tudta befejezni a telepítést erre a helyre.{0}
 
 Válasszon egy másik mappát, és próbálja újra.</value>
   </data>
@@ -9857,16 +9857,16 @@ Válasszon egy másik mappát, és próbálja újra.</value>
     <value>Az Sober nem távolítható el</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Váltson asztali módba, hogy Roblox-et és Voidstrap-et hozzáadhasson Steam-könyvtárához. Az Steam-nek egy pillanatra be kell zárnia, amíg a könyvtár frissül.</value>
+    <value>Váltson asztali módba, hogy Roblox-et és Featherstrap-et hozzáadhasson Steam-könyvtárához. Az Steam-nek egy pillanatra be kell zárnia, amíg a könyvtár frissül.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Hozzáadja az Roblox-et és az Voidstrap-et az Steam-könyvtárhoz grafikával, így azok Game Mode-ból nyílnak meg SteamOS-en és Steam Deck-en.</value>
+    <value>Hozzáadja az Roblox-et és az Featherstrap-et az Steam-könyvtárhoz grafikával, így azok Game Mode-ból nyílnak meg SteamOS-en és Steam Deck-en.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Az akadálymentesítési hozzáférés készen áll. A Snap Tap csak akkor módosítja a párosított billentyűket, amikor az Roblox fókuszban van.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Engedélyezze az Voidstrap-et a Rendszerbeállítások, Adatvédelem és biztonság, Kisegítő lehetőségek menüpontban. Térjen vissza ide, és engedélyezze a Snap Tap funkciót a hozzáférés megadása után.</value>
+    <value>Engedélyezze az Featherstrap-et a Rendszerbeállítások, Adatvédelem és biztonság, Kisegítő lehetőségek menüpontban. Térjen vissza ide, és engedélyezze a Snap Tap funkciót a hozzáférés megadása után.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Adjon hozzáférést egyszer, hogy a Snap Tap átvehesse a billentyűzetet, miközben az Roblox fókuszban van.</value>
@@ -10311,7 +10311,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>Háttérkép kiválasztása</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Új Voidstrap telepítési hely kiválasztása</value>
+    <value>Új Featherstrap telepítési hely kiválasztása</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Modok betöltése innen: {0}</value>
@@ -10365,7 +10365,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>Áthelyezés</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Keresd meg a VoidstrapClient mappádat</value>
+    <value>Keresd meg a FeatherstrapClient mappádat</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Rojo projektmappa kiválasztása</value>
@@ -10373,8 +10373,8 @@ Bekapcsolod a RiShade-et?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Víz animációs képek kiválasztása</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Voidstrap indítása</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Featherstrap indítása</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Egyéni halálhang kiválasztása</value>
@@ -10545,7 +10545,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>A ReShade rákapcsolódik a Roblox Vulkan renderelési lépéseire, és a swapchain képek mellett a mélységpuffert is átveszi, így a mélységeffektusok a Roblox shadereinek módosítása nélkül működnek.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>A Voidstrap az első bekapcsoláskor letölti a hivatalos ReShade shadercsomagot. Válaszd ki lent az effektusokat, a Roblox következő indításakor lépnek életbe. Játékban a Home gombbal nyithatod meg a ReShade menüt, a Scroll Lockkal pedig ki-be kapcsolhatod az effekteket.</value>
+    <value>A Featherstrap az első bekapcsoláskor letölti a hivatalos ReShade shadercsomagot. Válaszd ki lent az effektusokat, a Roblox következő indításakor lépnek életbe. Játékban a Home gombbal nyithatod meg a ReShade menüt, a Scroll Lockkal pedig ki-be kapcsolhatod az effekteket.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Mélységrögzítés</value>
@@ -10668,10 +10668,10 @@ Bekapcsolod a RiShade-et?</value>
     <value>Teljes képernyő</value>
   </data>
   <data name="Ui.Home.Wrapped2026" xml:space="preserve">
-    <value>Voidstrap burkolt {0}</value>
+    <value>Featherstrap burkolt {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap becsomagolt {0}</value>
+    <value>Featherstrap becsomagolt {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Jelentkezzen be a Roblox fiókba, vagy írjon be egy felhasználónevet a {0} Wrapped létrehozásához.</value>
@@ -10713,7 +10713,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>ÜRESSZÍV BECSAKOLVA</value>
   </data>
   <data name="Ui.Wrapped.BrandWithYear" xml:space="preserve">
-    <value>VOIDSTRAP BURKOLÁS {0}</value>
+    <value>Featherstrap BURKOLÁS {0}</value>
   </data>
   <data name="Ui.Wrapped.ConnectTitle" xml:space="preserve">
     <value>Csatlakoztasson egy Roblox-fiókot</value>
@@ -11016,7 +11016,7 @@ Bekapcsolod a RiShade-et?</value>
     <value>AZ ÖN {0}</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>Az Ön {0} Voidstrap és Roblox pillanatképe.</value>
+    <value>Az Ön {0} Featherstrap és Roblox pillanatképe.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>CSOMAGOLT</value>
@@ -11040,10 +11040,10 @@ Bekapcsolod a RiShade-et?</value>
     <value>Fiókműveletek</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Távolítsa el a Voidstrapből</value>
+    <value>Távolítsa el a Featherstrapből</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Ezzel törli a mentett bejelentkezést a Voidstrap-ból. Roblox-fiókja nem változott.</value>
+    <value>Ezzel törli a mentett bejelentkezést a Featherstrap-ból. Roblox-fiókja nem változott.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Tranzakciók</value>

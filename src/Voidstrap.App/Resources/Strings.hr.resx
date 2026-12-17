@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap nije mogao ukloniti preostalo AssetWarp usmjeravanje iz Windows datoteke hosts. Roblox neće moći učitati teksture ni druge resurse dok se ono ne ukloni. Pokreni Voidstrap kao administrator da ga očistiš.</value>
+    <value>Featherstrap nije mogao ukloniti preostalo AssetWarp usmjeravanje iz Windows datoteke hosts. Roblox neće moći učitati teksture ni druge resurse dok se ono ne ukloni. Pokreni Featherstrap kao administrator da ga očistiš.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox je zakrpao Fleasion i AssetWarp pa oni više ne rade. Voidstrap sada uklanja sve što je AssetWarp ostavio na tvom sustavu, uključujući njegove konfiguracije, predmemoriju i sigurnosni certifikat.
+    <value>Roblox je zakrpao Fleasion i AssetWarp pa oni više ne rade. Featherstrap sada uklanja sve što je AssetWarp ostavio na tvom sustavu, uključujući njegove konfiguracije, predmemoriju i sigurnosni certifikat.
 
 Windows će te zatim zamoliti da potvrdiš brisanje certifikata. Klikni Yes da završiš čišćenje kako bi Roblox nastavio normalno raditi.</value>
   </data>
@@ -129,10 +129,10 @@ Windows će te zatim zamoliti da potvrdiš brisanje certifikata. Klikni Yes da z
     <value>Roblox je trenutno pokrenut, pokretanjem novog primera će ga ugasiti. Da li si siguran da želiš da nastaviš sa pokretanjem?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Vi morate prvo instalirati Voidstrap pre deinstaliranja.</value>
+    <value>Vi morate prvo instalirati Featherstrap pre deinstaliranja.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap nema dovoljno prostora na disku kako bi preuzeo i instalirao Roblox. Molimo, oslobodite nešto prostora pa zatim pokušajte ponovno.</value>
+    <value>Featherstrap nema dovoljno prostora na disku kako bi preuzeo i instalirao Roblox. Molimo, oslobodite nešto prostora pa zatim pokušajte ponovno.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
     <value>Primjenjivanje modifikacija Robloxa...</value>
@@ -319,10 +319,10 @@ Windows će te zatim zamoliti da potvrdiš brisanje certifikata. Klikni Yes da z
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap je uspješno deinstaliran</value>
+    <value>Featherstrap je uspješno deinstaliran</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox se trenutno pokreće, ali mora biti zatvoren prije nego što se Voidstrap deinstalira. Želite li ugasiti Roblox sada?</value>
+    <value>Roblox se trenutno pokreće, ali mora biti zatvoren prije nego što se Featherstrap deinstalira. Želite li ugasiti Roblox sada?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox zahteva upotrebu Windows Media Foundation komponenta. Izgleda da vam nedostaju, verovatno zato što koristite N ediciju Windows-a. Molimo, prvo ih instalirajte, a zatim pokrenite Roblox.</value>
@@ -464,7 +464,7 @@ Windows će te zatim zamoliti da potvrdiš brisanje certifikata. Klikni Yes da z
     <value>Nije moguće pridružiti se tom poslužitelju</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Prijavi se u Postavke &gt; Server Matchmaker kako bi Voidstrap mogao pronaći gdje se nalazi svaki poslužitelj</value>
+    <value>Prijavi se u Postavke &gt; Server Matchmaker kako bi Featherstrap mogao pronaći gdje se nalazi svaki poslužitelj</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Tvoju lokaciju nije moguće pronaći, pa se poslužitelji ne mogu poredati po pingu</value>
@@ -533,22 +533,22 @@ Windows će te zatim zamoliti da potvrdiš brisanje certifikata. Klikni Yes da z
     <value>Greška sa povezivanjem</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap se ne može povezati na {0}</value>
+    <value>Featherstrap se ne može povezati na {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Kopiranje aktivnosti</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Došlo je do izuzetka tokom pokretanja Voidstrap-a</value>
+    <value>Došlo je do izuzetka tokom pokretanja Featherstrap-a</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Prvo provjerite [Voidstrap Wiki]({0}) kako biste vidjeli je li ovaj problem već riješen.
+    <value>Prvo provjerite [Featherstrap Wiki]({0}) kako biste vidjeli je li ovaj problem već riješen.
 
 Ako nije, molimo prijavite ovu iznimku preko [GitHub issue]({1}) zajedno sa kopijom log datoteke koja je bila stvorena.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap Izuzetak</value>
+    <value>Featherstrap Izuzetak</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Prilagođeno</value>
@@ -563,10 +563,10 @@ Ako nije, molimo prijavite ovu iznimku preko [GitHub issue]({1}) zajedno sa kopi
     <value>Lažni Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Klasično)</value>
+    <value>Featherstrap (Klasično)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Stakleno)</value>
+    <value>Featherstrap (Stakleno)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Nasledje (2008-2011)</value>
@@ -647,10 +647,10 @@ Ako nije, molimo prijavite ovu iznimku preko [GitHub issue]({1}) zajedno sa kopi
     <value>Svjetlo</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap je nadograđen na novu verziju</value>
+    <value>Featherstrap je nadograđen na novu verziju</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Verzija Voidstrapa koju si pokrenuo razlikuje se od trenutno instalirane verzije.
+    <value>Verzija Featherstrapa koju si pokrenuo razlikuje se od trenutno instalirane verzije.
 Želiš li nadograditi trenutno instaliranu verziju?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -706,7 +706,7 @@ Ako nije, molimo prijavite ovu iznimku preko [GitHub issue]({1}) zajedno sa kopi
     <value>Imajte na umu da se neće sve vaše promjene primjeniti sve dok ne zatvorite sve trenutno otvorene Roblox Slučajeve.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap je već pokrenut</value>
+    <value>Featherstrap je već pokrenut</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Pokretač (Boostrapper)</value>
@@ -727,7 +727,7 @@ Ako nije, molimo prijavite ovu iznimku preko [GitHub issue]({1}) zajedno sa kopi
     <value>Naslov</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Konfigurirajte kako da Voidstrap izgleda.</value>
+    <value>Konfigurirajte kako da Featherstrap izgleda.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Globalna tema</value>
@@ -745,10 +745,10 @@ Ako nije, molimo prijavite ovu iznimku preko [GitHub issue]({1}) zajedno sa kopi
     <value>Izgled</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap će se automatski provjeriti i ažurirati kada se Roblox pokrene.</value>
+    <value>Featherstrap će se automatski provjeriti i ažurirati kada se Roblox pokrene.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Automatsko Ažuriranje Voidstrap-a</value>
+    <value>Automatsko Ažuriranje Featherstrap-a</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Spriječite zatvaranja svoje postojeće igre od slučajno pokretanja druge.</value>
@@ -757,7 +757,7 @@ Ako nije, molimo prijavite ovu iznimku preko [GitHub issue]({1}) zajedno sa kopi
     <value>Upit za potvrdu otvaranja novog Roblox primera</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Konfigurirajte što da Voidstrap napravi kada pokreće Roblox.</value>
+    <value>Konfigurirajte što da Featherstrap napravi kada pokreće Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Roblox će se reinstalirati nakon sljedećeg pokretanja.</value>
@@ -836,10 +836,10 @@ NE koristite ovo da biste uvozili velike 'liste zastavica' koje su napravili dru
     <value>Datoteke ikona</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap ne može biti instaliran ovdje. Molimo, odaberite drugu lokaciju, ili koristite zadanu lokaciju tako da kliknete gumb za resetiranje.</value>
+    <value>Featherstrap ne može biti instaliran ovdje. Molimo, odaberite drugu lokaciju, ili koristite zadanu lokaciju tako da kliknete gumb za resetiranje.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Mapa u koju želiš instalirati Voidstrap već postoji i NIJE prazna. Snažno se preporučuje da se Voidstrap instalira u vlastitu zasebnu mapu.
+    <value>Mapa u koju želiš instalirati Featherstrap već postoji i NIJE prazna. Snažno se preporučuje da se Featherstrap instalira u vlastitu zasebnu mapu.
 
 Predlaže se promjena na sljedeću lokaciju:
 {0}
@@ -852,7 +852,7 @@ Odabirom opcije 'Ne' zanemarit ćeš ovo upozorenje i nastaviti instalaciju.</va
     <value>Morate postaviti lokaciju instalacije</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap nema write pristup lokaciji koju ste odabrali. Molimo odaberite drugu lokaciju.</value>
+    <value>Featherstrap nema write pristup lokaciji koju ste odabrali. Molimo odaberite drugu lokaciju.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Praćenje aktivnosti</value>
@@ -903,7 +903,7 @@ Odabirom opcije 'Ne' zanemarit ćeš ovo upozorenje i nastaviti instalaciju.</va
     <value>Ne izlazite iz Desktop aplikacije</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Dopušta Voidstrapu da detektira koju Roblox igru igrate. Neki dodatci možda zahtjevaju ovo.</value>
+    <value>Dopušta Featherstrapu da detektira koju Roblox igru igrate. Neki dodatci možda zahtjevaju ovo.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Odobrite praćenje aktivnosti</value>
@@ -985,7 +985,7 @@ Odabirom opcije 'Ne' zanemarit ćeš ovo upozorenje i nastaviti instalaciju.</va
     <value>Podešavanja Sačuvana!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrap postavke</value>
+    <value>Featherstrap postavke</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Odaberi preferirani jezik</value>
@@ -1010,7 +1010,7 @@ Neki tekst možda nije preveden na odabrani jezik.</value>
     <value>Jezik automatskog prijevoda</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Prevedi cijelo sučelje Voidstrapa na bilo koji jezik. Najprije se koriste ugrađeni prijevodi, a preostali tekst prevodi se uživo.</value>
+    <value>Prevedi cijelo sučelje Featherstrapa na bilo koji jezik. Najprije se koriste ugrađeni prijevodi, a preostali tekst prevodi se uživo.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + Novi UI)</value>
@@ -1019,7 +1019,7 @@ Neki tekst možda nije preveden na odabrani jezik.</value>
     <value>Renderiranje i Grafika</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Dozvoli Voidstrap-u da upravlja s Fast Flags</value>
+    <value>Dozvoli Featherstrap-u da upravlja s Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Onemogućavanje će spriječiti da se bilo što ovdje konfigurirano primjeni na Roblox.</value>
@@ -1050,7 +1050,7 @@ Neki tekst možda nije preveden na odabrani jezik.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Log datoteka neće biti napisana za ovaj pokret jer Voidstrap ne može pisati u folderu na '{0}'</value>
+    <value>Log datoteka neće biti napisana za ovaj pokret jer Featherstrap ne može pisati u folderu na '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Zadano</value>
@@ -1062,7 +1062,7 @@ Neki tekst možda nije preveden na odabrani jezik.</value>
     <value>Sistemski zadano</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Instalator Voidstrapa</value>
+    <value>Instalator Featherstrapa</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Dobrodošli</value>
@@ -1081,9 +1081,9 @@ Neki tekst možda nije preveden na odabrani jezik.</value>
     <value>Dalje</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Hvala što si preuzeo Voidstrap.
+    <value>Hvala što si preuzeo Featherstrap.
 
-Instalacija će biti brza i jednostavna, a nakon nje možeš podesiti bilo koju postavku Voidstrapa.</value>
+Instalacija će biti brza i jednostavna, a nakon nje možeš podesiti bilo koju postavku Featherstrapa.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1105,16 +1105,16 @@ Instalacija će biti brza i jednostavna, a nakon nje možeš podesiti bilo koju 
     <value>Start Meni ikona</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Voidstrap se je uspješno instalirao.
+    <value>Featherstrap se je uspješno instalirao.
 
-Roblox još nije bio instaliran, to će se dogoditi kada ga pokrenete s Voidstrapom prvi put. Ali, prije nego li to napravite, možda biste htjeli prvo konfigurirati Voidstrap postavke.
+Roblox još nije bio instaliran, to će se dogoditi kada ga pokrenete s Featherstrapom prvi put. Ali, prije nego li to napravite, možda biste htjeli prvo konfigurirati Featherstrap postavke.
 
-Isto tako, izbjegnite koristiti "Roblox Player" prečac za pokretanje Roblox-a, jer se Voidstrap neće pokrenuti s Roblox-om. Ako ne vidite Voidstrap kako se pojavljuje kada pokrećete s web-stranice, samo pokrenite Roblox sa Voidstrapom jedan put s desktopa da biste to popravili.
+Isto tako, izbjegnite koristiti "Roblox Player" prečac za pokretanje Roblox-a, jer se Featherstrap neće pokrenuti s Roblox-om. Ako ne vidite Featherstrap kako se pojavljuje kada pokrećete s web-stranice, samo pokrenite Roblox sa Featherstrapom jedan put s desktopa da biste to popravili.
 
 Što biste htjeli napraviti?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Konfigurirajte Voidstrap postavke</value>
+    <value>Konfigurirajte Featherstrap postavke</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Igrajte se sa svim značajkama koje Vam nudi</value>
@@ -1126,10 +1126,10 @@ Isto tako, izbjegnite koristiti "Roblox Player" prečac za pokretanje Roblox-a, 
     <value>Prebacit će Vas u desktop aplikaciju kad je sve gotovo</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Deinstaliraj Voidstrap</value>
+    <value>Deinstaliraj Featherstrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Deinstalacija Voidstrapa uklonit će ga iz sustava i vratiti zadani Roblox pokretač ako je još instaliran.
+    <value>Deinstalacija Featherstrapa uklonit će ga iz sustava i vratiti zadani Roblox pokretač ako je još instaliran.
 
 Sve što je zaključano ili u upotrebi automatski će se očistiti čim se oslobodi.</value>
   </data>
@@ -1137,7 +1137,7 @@ Sve što je zaključano ili u upotrebi automatski će se očistiti čim se oslob
     <value>Zadrži moje postavke i modifikacije</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Biti će zadržani na mjestu gdje je Voidstrap bio instaliran, i bit će automatski vraćeni na reinstalaciji.</value>
+    <value>Biti će zadržani na mjestu gdje je Featherstrap bio instaliran, i bit će automatski vraćeni na reinstalaciji.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Deinstaliraj</value>
@@ -1146,16 +1146,16 @@ Sve što je zaključano ili u upotrebi automatski će se očistiti čim se oslob
     <value>Pokreni Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap nije mogao kreirati prečace za Desktop i Start Meni. Pokušajte ih kreirati kasnije preko postavki.</value>
+    <value>Featherstrap nije mogao kreirati prečace za Desktop i Start Meni. Pokušajte ih kreirati kasnije preko postavki.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Prvo pogledajte [Voidstrap Wiki]({0}) kako biste vidjeli je li ovaj problem već bio adresiran s popravkom.
+    <value>Prvo pogledajte [Featherstrap Wiki]({0}) kako biste vidjeli je li ovaj problem već bio adresiran s popravkom.
 
-Ako nije, onda molimo prijavite ovu iznimku održavateljima ovog fork-a. NEMOJTE ovo prijaviti na Voidstrapove GitHub probleme, jer ovo nije službena inačica.</value>
+Ako nije, onda molimo prijavite ovu iznimku održavateljima ovog fork-a. NEMOJTE ovo prijaviti na Featherstrapove GitHub probleme, jer ovo nije službena inačica.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Konfigurirajte kako Voidstrap može biti spremno pokrenut.</value>
+    <value>Konfigurirajte kako Featherstrap može biti spremno pokrenut.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Općenito</value>
@@ -1195,7 +1195,7 @@ Ako nije, onda molimo prijavite ovu iznimku održavateljima ovog fork-a. NEMOJTE
     <value>Prevoditelji</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Verzija Voidstrapa koju ste pokrenuli je starija od verzije koju trenutno imate instaliranu.
+    <value>Verzija Featherstrapa koju ste pokrenuli je starija od verzije koju trenutno imate instaliranu.
 Problemi se mogu pojaviti i postavke će se možda promijeniti. Reinstalacija je preporučena.
 Jeste li sigurni da želite nastaviti?</value>
   </data>
@@ -1224,9 +1224,9 @@ Jeste li sigurni da želite nastaviti?</value>
     <value>Molimo pokušajte ponovno kasnije.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap se je prije instalirao na ovu lokaciju i još dalje je prisutan, ali instalator ne može prebrisati staru izvršnu datoteku.
+    <value>Featherstrap se je prije instalirao na ovu lokaciju i još dalje je prisutan, ali instalator ne može prebrisati staru izvršnu datoteku.
 
-Molimo ručno izbrišite Voidstrap.exe iz lokacije instalacije ili pokušajte ponovno pokrenuti Vaš sustav, i onda ponovno probajte instalirati nakon.</value>
+Molimo ručno izbrišite Featherstrap.exe iz lokacije instalacije ili pokušajte ponovno pokrenuti Vaš sustav, i onda ponovno probajte instalirati nakon.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Nije dostupno</value>
@@ -1241,7 +1241,7 @@ Molimo ručno izbrišite Voidstrap.exe iz lokacije instalacije ili pokušajte po
     <value>Konfigurirajte parametre aplikacije kao što je ponašanje DPI skaliranja i [optimizacije cijelog zaslona]({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox još nije bio instaliran. Molimo pokrenite Roblox koristeći Voidstrap barem jednom prije pokušavanja korištenja ove opcije.</value>
+    <value>Roblox još nije bio instaliran. Molimo pokrenite Roblox koristeći Featherstrap barem jednom prije pokušavanja korištenja ove opcije.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Jeste li sigurni da želite prekinuti instalaciju?</value>
@@ -1259,10 +1259,10 @@ Molimo ručno izbrišite Voidstrap.exe iz lokacije instalacije ili pokušajte po
     <value>Izdvojite Roblox ikone u mapu</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Dopušta Vam da koristite Voidstrapov raspon Roblox ikona za Vaše prečace. [Pogledajte kako.]({0})</value>
+    <value>Dopušta Vam da koristite Featherstrapov raspon Roblox ikona za Vaše prečace. [Pogledajte kako.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap ne može pisati u Windows Registar. Antivirus se vjerojatno miješa i proizvodi poteškoće. Molimo provjerite postoji li išta što bi moglo ograničiti Voidstrapove operacije.</value>
+    <value>Featherstrap ne može pisati u Windows Registar. Antivirus se vjerojatno miješa i proizvodi poteškoće. Molimo provjerite postoji li išta što bi moglo ograničiti Featherstrapove operacije.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Resetira sve na zadane postavke</value>
@@ -1316,10 +1316,10 @@ Kada uključen, automatski će pokrenuti Roblox nakon zatvaranja postavki, i pon
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Izvezi</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Promijeni postavke uvođenja i instalacije za Roblox i Voidstrap.</value>
+    <value>Promijeni postavke uvođenja i instalacije za Roblox i Featherstrap.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Verzija</value>
@@ -1361,7 +1361,7 @@ Kada uključen, automatski će pokrenuti Roblox nakon zatvaranja postavki, i pon
     <value>Poruka</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Hvala što koristite Bloxshade s Voidstrap</value>
+    <value>Hvala što koristite Bloxshade s Featherstrap</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Podrška za Bloxshade je omogućena</value>
@@ -1379,16 +1379,16 @@ Kada uključen, automatski će pokrenuti Roblox nakon zatvaranja postavki, i pon
     <value>Kopiraj tekst</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Hardversko ubrzanje bit će onemogućeno pri sljedećem pokretanju Voidstrap-a.</value>
+    <value>Hardversko ubrzanje bit će onemogućeno pri sljedećem pokretanju Featherstrap-a.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Hardversko ubrzanje bit će ponovno omogućeno pri sljedećem pokretanju Voidstrap-a.</value>
+    <value>Hardversko ubrzanje bit će ponovno omogućeno pri sljedećem pokretanju Featherstrap-a.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Najnovija ažuriranja i obavijesti</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Konfiguriraj Linux okruženja s kojima Voidstrap pokreće Roblox. Sober pokreće player, a Vinegar pokreće Studio. Voidstrap mijenja samo opcije koje izričito nadjačaš.</value>
+    <value>Konfiguriraj Linux okruženja s kojima Featherstrap pokreće Roblox. Sober pokreće player, a Vinegar pokreće Studio. Featherstrap mijenja samo opcije koje izričito nadjačaš.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Koristi Sober zadano</value>
@@ -1514,7 +1514,7 @@ Kada uključen, automatski će pokrenuti Roblox nakon zatvaranja postavki, i pon
     <value>Jasan font</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Koristi oštrije iscrtavanje teksta nakon ponovnog pokretanja Voidstrapa.</value>
+    <value>Koristi oštrije iscrtavanje teksta nakon ponovnog pokretanja Featherstrapa.</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Prilagođena pozadina</value>
@@ -1541,7 +1541,7 @@ Kada uključen, automatski će pokrenuti Roblox nakon zatvaranja postavki, i pon
     <value>Pozadina prozora</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Odaberi materijal koji se prikazuje iza prozora Voidstrapa.</value>
+    <value>Odaberi materijal koji se prikazuje iza prozora Featherstrapa.</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Zumiranje stranice</value>
@@ -1557,7 +1557,7 @@ Kada uključen, automatski će pokrenuti Roblox nakon zatvaranja postavki, i pon
 
 Prva prijava u Roblox VNG premješta tvoj račun u VNG. Roblox navodi da taj račun više nećeš moći koristiti u globalnoj aplikaciji Roblox.
 
-Smatraj ovo premještanje računa trajnim. Voidstrap ga ne može poništiti. Deinstaliranje VNG-a ili isključivanje ove opcije ne vraća globalni pristup računu. Primjenjivat će se VNG ograničenja računa i regije.
+Smatraj ovo premještanje računa trajnim. Featherstrap ga ne može poništiti. Deinstaliranje VNG-a ili isključivanje ove opcije ne vraća globalni pristup računu. Primjenjivat će se VNG ograničenja računa i regije.
 
 Samo preuzimanje datoteka ne premješta tvoj račun. Prijava ili pokretanje s postojećim računom može taj račun izložiti premještanju.
 
@@ -1567,7 +1567,7 @@ Nastavi samo ako prihvaćaš gubitak pristupa globalnoj aplikaciji za svaki rač
     <value>Jesi li siguran?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Posljednje upozorenje: prijava u Roblox VNG može trajno premjestiti tvoj račun i ukloniti pristup globalnoj aplikaciji Roblox. Voidstrap to ne može poništiti.
+    <value>Posljednje upozorenje: prijava u Roblox VNG može trajno premjestiti tvoj račun i ukloniti pristup globalnoj aplikaciji Roblox. Featherstrap to ne može poništiti.
 
 Upiši točno frazu prikazanu ispod kako bi prihvatio ova ograničenja i nastavio.</value>
   </data>
@@ -1749,7 +1749,7 @@ Upiši točno frazu prikazanu ispod kako bi prihvatio ova ograničenja i nastavi
     <value>Nišan je konfiguriran, ali u ovom procesu nije pronađen ni prozor nišana ni aktivni nišan kompozitora.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Statistika je konfigurirana, ali u ovom procesu nije pronađen prozor statistike. To ne dokazuje neuspjeh stvaranja niti isključuje drugi proces Voidstrapa.</value>
+    <value>Statistika je konfigurirana, ali u ovom procesu nije pronađen prozor statistike. To ne dokazuje neuspjeh stvaranja niti isključuje drugi proces Featherstrapa.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Klijent bez obruba pokriva svoj monitor</value>
@@ -1794,7 +1794,7 @@ Upiši točno frazu prikazanu ispod kako bi prihvatio ova ograničenja i nastavi
     <value>Uzorak {0:HH:mm:ss.fff zzz}, osvježava se svake sekunde i pri promjenama prozora</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Ova očitanja opisuju ovaj proces Voidstrapa. Prozori drugog procesa možda neće biti navedeni.</value>
+    <value>Ova očitanja opisuju ovaj proces Featherstrapa. Prozori drugog procesa možda neće biti navedeni.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Preklapanje statistike</value>
@@ -2210,7 +2210,7 @@ Upiši točno frazu prikazanu ispod kako bi prihvatio ova ograničenja i nastavi
     <value>Ovaj privatni poslužitelj nije na popisu poslužitelja koji tvoj račun može vidjeti, pa se broj igrača ne može očitati.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox dijeli broj igrača na privatnim poslužiteljima samo s prijavljenim računom. Prijavi se u Roblox u Voidstrapu da ga vidiš.</value>
+    <value>Roblox dijeli broj igrača na privatnim poslužiteljima samo s prijavljenim računom. Prijavi se u Roblox u Featherstrapu da ga vidiš.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox ne navodi rezervirane poslužitelje koji se koriste za teleporte i grupe, pa se njihov broj igrača ne može očitati.</value>
@@ -2282,7 +2282,7 @@ Upiši točno frazu prikazanu ispod kako bi prihvatio ova ograničenja i nastavi
     <value>Naziv profila</value>
   </data>
   <data name="SettingsProfiles.NameHint" xml:space="preserve">
-    <value>Primjer: VoidstrapProfile</value>
+    <value>Primjer: FeatherstrapProfile</value>
   </data>
   <data name="SettingsProfiles.Save" xml:space="preserve">
     <value>Spremi profil</value>
@@ -2318,10 +2318,10 @@ Upiši točno frazu prikazanu ispod kako bi prihvatio ova ograničenja i nastavi
     <value>Spremljeno "{0}"</value>
   </data>
   <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve">
-    <value>Primijeniti "{0}"? Time se zamjenjuju tvoje trenutne postavke Voidstrapa i FastFlags, a zatim se ponovno otvaraju postavke Voidstrapa.</value>
+    <value>Primijeniti "{0}"? Time se zamjenjuju tvoje trenutne postavke Featherstrapa i FastFlags, a zatim se ponovno otvaraju postavke Featherstrapa.</value>
   </data>
   <data name="SettingsProfiles.RestartFailed" xml:space="preserve">
-    <value>Profil je primijenjen. Ponovno pokreni Voidstrap da osvježiš sve stranice postavki.</value>
+    <value>Profil je primijenjen. Ponovno pokreni Featherstrap da osvježiš sve stranice postavki.</value>
   </data>
   <data name="SettingsProfiles.Restart" xml:space="preserve">
     <value>Ponovno pokreni sada</value>
@@ -2414,15 +2414,15 @@ Upiši točno frazu prikazanu ispod kako bi prihvatio ova ograničenja i nastavi
     <value>Najnovije izdanje SwiftTunnela nema provjereni Windows instalacijski program za ovo računalo</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Odaberi gdje spremati podatke Voidstrapa</value>
+    <value>Odaberi gdje spremati podatke Featherstrapa</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap ovdje čuva svoje postavke i modove. Aplikacija ostaje na trenutnom mjestu. Roblox se instalira zasebno u Aplikacije.</value>
+    <value>Featherstrap ovdje čuva svoje postavke i modove. Aplikacija ostaje na trenutnom mjestu. Roblox se instalira zasebno u Aplikacije.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap je spreman.
+    <value>Featherstrap je spreman.
 
-Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke možeš prilagoditi prije pokretanja.
+Roblox će se preuzeti kada ga prvi put pokreneš putem Featherstrapa. Postavke možeš prilagoditi prije pokretanja.
 
 Što želiš učiniti?</value>
   </data>
@@ -2430,7 +2430,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Roblox za macOS</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>Voidstrap preuzima službenu aplikaciju Roblox u Aplikacije pri prvom kliku na Pokreni i zatim je održava ažurnom. Zasebna instalacija nije potrebna.</value>
+    <value>Featherstrap preuzima službenu aplikaciju Roblox u Aplikacije pri prvom kliku na Pokreni i zatim je održava ažurnom. Zasebna instalacija nije potrebna.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>Odabrana medijska datoteka nije pronađena.</value>
@@ -2478,10 +2478,10 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Odbaci</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Ponovno pokreni Voidstrap da bi se promjena primijenila.</value>
+    <value>Ponovno pokreni Featherstrap da bi se promjena primijenila.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap je spremio postavke i pokrenuo Roblox!</value>
+    <value>Featherstrap je spremio postavke i pokrenuo Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Promjene su spremljene.</value>
@@ -2502,7 +2502,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Nema novih obavijesti</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Ovdje se prikazuju rušenja, pogreške i važna ažuriranja Voidstrapa.</value>
+    <value>Ovdje se prikazuju rušenja, pogreške i važna ažuriranja Featherstrapa.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Naprijed</value>
@@ -2516,8 +2516,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Otvori mapu zapisa</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Zapisi Voidstrapa</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Zapisi Featherstrapa</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Zapisi Robloxa</value>
@@ -2528,11 +2528,11 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Podrška</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Podrži Voidstrap</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Podrži Featherstrap</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Ponovno pokreni Voidstrap</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Ponovno pokreni Featherstrap</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Osnovni tutorial</value>
@@ -2544,7 +2544,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Početna prikazuje istaknute i preporučene Roblox igre. Odaberite Igraj u igri da biste je pokrenuli.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Koristite bočnu traku za prebacivanje između glavnih stranica postavki. Deployment kontrolira kako se Roblox pokreće, a Appearance mijenja kako Voidstrap izgleda.</value>
+    <value>Koristite bočnu traku za prebacivanje između glavnih stranica postavki. Deployment kontrolira kako se Roblox pokreće, a Appearance mijenja kako Featherstrap izgleda.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Pomoću ovog gumba sažmite bočnu traku u ikone ili je proširite za prikaz naziva stranica.</value>
@@ -2553,7 +2553,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Knjižnica grupira vaše spremljene i nedavno igrane Roblox igre. Otvorite ga iz izbornika Stranice na gornjoj traci.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods vam omogućuje pregledavanje modova zajednice. Upotrijebite izbornik Stranice na gornjoj traci da se vratite ovamo.</value>
+    <value>Featherstrap Mods vam omogućuje pregledavanje modova zajednice. Upotrijebite izbornik Stranice na gornjoj traci da se vratite ovamo.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>U odjeljku „Modovi“ odaberi „Prilagodi“, a zatim otvori „Slojevi“ da prilagodiš ove stavke. Traka sesije, pozadina početne stranice, boje zaslona i alati u igri.</value>
@@ -2658,7 +2658,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Slika pozadine</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Uvezi sliku, video ili GIF kao pozadinu Voidstrapa.</value>
+    <value>Uvezi sliku, video ili GIF kao pozadinu Featherstrapa.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Postavlja se pri uvozu prema osvjetljenju slike. Možeš je kasnije promijeniti.</value>
@@ -2670,7 +2670,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Prikaži pozadinu posvuda</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Koristi pozadinu iza svakog prozora Voidstrapa, ne samo glavnog.</value>
+    <value>Koristi pozadinu iza svakog prozora Featherstrapa, ne samo glavnog.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Snijeg</value>
@@ -2688,7 +2688,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Kutovi prozora</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Koliko su zaobljeni kutovi svakog prozora Voidstrapa.</value>
+    <value>Koliko su zaobljeni kutovi svakog prozora Featherstrapa.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Zaobljenost kutova</value>
@@ -2712,13 +2712,13 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Pozadina prozora</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Odaberi materijal iza prozora Voidstrapa.</value>
+    <value>Odaberi materijal iza prozora Featherstrapa.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Font aplikacije</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Promijeni font koji se koristi u cijelom Voidstrapu.</value>
+    <value>Promijeni font koji se koristi u cijelom Featherstrapu.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Odaberi font...</value>
@@ -2960,8 +2960,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Upravitelj skyboxa</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Odaberi skybox jednom. Voidstrap ga preuzima i sigurno primjenjuje pri pokretanju Robloxa.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Odaberi skybox jednom. Featherstrap ga preuzima i sigurno primjenjuje pri pokretanju Robloxa.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Prilagođeni skybox</value>
@@ -3483,7 +3483,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>NVIDIA FFlags su samo za napredne korisnike</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Ove postavke mijenjaju profil NVIDIA upravljačkog programa s kojim Roblox radi. Pogrešna vrijednost može smanjiti FPS, dodati kašnjenje unosa, trzanje, grafičke greške ili rušenja, pa čak i spriječiti pokretanje Robloxa. Promjene se spremaju u NVIDIA upravljački program, pa ostaju i nakon zatvaranja ili deinstalacije Voidstrapa.</value>
+    <value>Ove postavke mijenjaju profil NVIDIA upravljačkog programa s kojim Roblox radi. Pogrešna vrijednost može smanjiti FPS, dodati kašnjenje unosa, trzanje, grafičke greške ili rušenja, pa čak i spriječiti pokretanje Robloxa. Promjene se spremaju u NVIDIA upravljački program, pa ostaju i nakon zatvaranja ili deinstalacije Featherstrapa.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Za poništavanje otvori napredni uređivač i upotrijebi Reset NIP, koji svaku NVIDIA postavku za Roblox vraća na zadanu vrijednost upravljačkog programa. Samo ako ih ovdje ne možeš resetirati, ažuriraj ili ponovno instaliraj NVIDIA upravljačke programe za vraćanje zadanih vrijednosti.</value>
@@ -3515,8 +3515,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Čišćenje</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap će uklanjati stare podatke radi uštede prostora</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>Featherstrap će uklanjati stare podatke radi uštede prostora</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Kada brisati datoteke</value>
@@ -3536,11 +3536,11 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>Stare datoteke zapisnika bit će izbrisane.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap zapisnici</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap zapisnici</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Voidstrap zapisnici bit će izbrisani.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Featherstrap zapisnici bit će izbrisani.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Očisti Roblox predmemoriju</value>
@@ -3566,8 +3566,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Smanji resurse kad Roblox nije u fokusu</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Featherstrap Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Uključi</value>
@@ -3578,8 +3578,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Čemu se pridružiti</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Kako Voidstrap bira između pronađenih poslužitelja</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Kako Featherstrap bira između pronađenih poslužitelja</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Pitaj prije promjene poslužitelja</value>
@@ -3596,8 +3596,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Željeni podatkovni centar</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap će uvijek prvo pokušati ovaj i mijenjati samo kad nema mjesta</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap će uvijek prvo pokušati ovaj i mijenjati samo kad nema mjesta</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Podatkovni centri</value>
@@ -3618,7 +3618,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Kad se pridružiš prijatelju, zadrži njegov poslužitelj umjesto premještanja na bliži</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Isključi jedan kako nikad ne bi bio smješten tamo. Ako te Roblox stavi u blokirani centar, Voidstrap te premjesti.</value>
+    <value>Isključi jedan kako nikad ne bi bio smješten tamo. Ako te Roblox stavi u blokirani centar, Featherstrap te premjesti.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Traži po gradu, regiji ili državi</value>
@@ -3635,8 +3635,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Preskočene igre</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Dodaj ih ovdje i Voidstrap će se pridružiti normalno i nikad te neće premjestiti.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Dodaj ih ovdje i Featherstrap će se pridružiti normalno i nikad te neće premjestiti.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Potraži igru po imenu ili zalijepi place id</value>
@@ -3644,14 +3644,14 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Preskoči</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Nikad ne dopusti Voidstrapu da bira poslužitelj za ovu igru</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Nikad ne dopusti Featherstrapu da bira poslužitelj za ovu igru</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>ID mjesta</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Ponovno dopusti Voidstrapu da bira poslužitelje za ovu igru</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Ponovno dopusti Featherstrapu da bira poslužitelje za ovu igru</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Napredno</value>
@@ -3668,14 +3668,14 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Ograničenje ponovnih spajanja</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap prestaje pokušavati nakon toliko ponovnih spajanja kako nikad ne bi ušao u petlju.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>Featherstrap prestaje pokušavati nakon toliko ponovnih spajanja kako nikad ne bi ušao u petlju.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Pridružite se API-ju</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Koju Roblox krajnju točku za pridruživanje Voidstrap pita za lokacije poslužitelja. Mijenjaj samo ako pridruživanje prestane raditi.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Koju Roblox krajnju točku za pridruživanje Featherstrap pita za lokacije poslužitelja. Mijenjaj samo ako pridruživanje prestane raditi.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Način cijelog zaslona</value>
@@ -3819,10 +3819,10 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Grupe odvoji zarezima, a tipke razmacima.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Na Linuxu Snap Tap preuzima tipkovnicu samo dok je Sober u fokusu i vraća je kad se prebaciš drugamo. Sober se pokreće na X11 dok je Snap Tap uključen kako bi Voidstrap znao kad je u fokusu.</value>
+    <value>Na Linuxu Snap Tap preuzima tipkovnicu samo dok je Sober u fokusu i vraća je kad se prebaciš drugamo. Sober se pokreće na X11 dok je Snap Tap uključen kako bi Featherstrap znao kad je u fokusu.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Na macOS u dopusti Voidstrapu pristup pristupačnosti. Snap Tap prati tvoj raspored tipkovnice, mijenja uparene tipke samo dok je Roblox u fokusu i vraća normalan unos kad se prebaciš ili ga isključiš.</value>
+    <value>Na macOS u dopusti Featherstrapu pristup pristupačnosti. Snap Tap prati tvoj raspored tipkovnice, mijenja uparene tipke samo dok je Roblox u fokusu i vraća normalan unos kad se prebaciš ili ga isključiš.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Pokretanje i traka sustava</value>
@@ -3881,8 +3881,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Lokacija instalacije</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Premješta mjesto instalacije Voidstrapa. Aplikacija se na kraju automatski ponovno pokreće.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Premješta mjesto instalacije Featherstrapa. Aplikacija se na kraju automatski ponovno pokreće.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Pregledaj...</value>
@@ -3893,11 +3893,11 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Ažurira na testne verzije čim se objave. Manje su testirane od običnih izdanja i mogu se pokvariti, pa ostavi isključeno osim ako želiš rane verzije.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Pokreni Roblox bez Voidstrapa</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Pokreni Roblox bez Featherstrapa</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Ulazak u igru iz preglednika otvara Roblox izravno, a pokretanje iz Voidstrapa ga zatvara čim se Roblox pokrene. Preklapanja i sve ostale Voidstrap značajke u igri prestaju raditi.</value>
+    <value>Ulazak u igru iz preglednika otvara Roblox izravno, a pokretanje iz Featherstrapa ga zatvara čim se Roblox pokrene. Preklapanja i sve ostale Featherstrap značajke u igri prestaju raditi.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Identificiraj</value>
@@ -3923,14 +3923,14 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Hardversko ubrzanje</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Koristi GPU za prikaz Voidstrapa. Isključi radi kompatibilnosti ili manje video memorije.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Koristi GPU za prikaz Featherstrapa. Isključi radi kompatibilnosti ili manje video memorije.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Prikazuje Voidstrapov Discord RPC.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Prikazuje Featherstrapov Discord RPC.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Vraćanje na tvorničke postavke</value>
@@ -4013,8 +4013,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Pozadinski sustav iscrtavanja</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Bira grafički sustav kojim Voidstrap iscrtava sebe. Automatski bira najbrži koji tvoj sustav podržava. Promjena vrijedi pri sljedećem pokretanju Voidstrapa.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Bira grafički sustav kojim Featherstrap iscrtava sebe. Automatski bira najbrži koji tvoj sustav podržava. Promjena vrijedi pri sljedećem pokretanju Featherstrapa.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Preklapanje</value>
@@ -4037,8 +4037,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Probna obavijest</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Ovako izgledaju Voidstrap obavijesti.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Ovako izgledaju Featherstrap obavijesti.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Pošalji probnu obavijest</value>
@@ -4106,8 +4106,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Brzina izlaza</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap zaglavlje</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Featherstrap zaglavlje</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Značke i podsjetnik na prečac prate Poslužitelj</value>
@@ -4541,8 +4541,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Pretraži kartice</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap sesija</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Featherstrap sesija</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Prijatelji na ovom poslužitelju</value>
@@ -4703,8 +4703,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Otvori u drugom uređivaču</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Spremanje tamo odmah ažurira Voidstrap.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Spremanje tamo odmah ažurira Featherstrap.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Mogućnosti pretrage</value>
@@ -4787,8 +4787,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Studio sesija</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Primijeni Voidstrap FastFlags</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Primijeni Featherstrap FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Zapisuje FastFlags iz uređivača u Vinegar Studio konfiguraciju.</value>
@@ -4872,7 +4872,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Dodaj ovu igru u knjižnicu</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Tvoja je knjižnica prazna. Igraj igru putem Voidstrapa ili je dodaj putem PlaceId a s bočne trake.</value>
+    <value>Tvoja je knjižnica prazna. Igraj igru putem Featherstrapa ili je dodaj putem PlaceId a s bočne trake.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Događaji</value>
@@ -5081,14 +5081,14 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Upravlja jačinom zaglađivanja sličica NVIDIA SILK.</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Pregledaj i upravljaj proširenjima za Voidstrap i njegovu zajednicu.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Pregledaj i upravljaj proširenjima za Featherstrap i njegovu zajednicu.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Pretraži proširenja</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap resursi</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Featherstrap resursi</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Natrag na proširenja</value>
@@ -5234,8 +5234,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, otvori u Proširenjima</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio dodatak, otvori u Proširenjima</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Featherstrap Studio dodatak, otvori u Proširenjima</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Promijeni lokaciju instalacije</value>
@@ -5249,8 +5249,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Glavni suradnici</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Ljudi koji su omogućili Voidstrap.</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Ljudi koji su omogućili Featherstrap.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Voli sve sa svrhom.</value>
@@ -5277,7 +5277,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Ovaj softver sadrži izvorni kod koji je dala NVIDIA Corporation. Generiranje sličica koristi FRUC biblioteku iz NVIDIA Optical Flow SDK na podržanim NVIDIA GPU ima.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Opcija klasične gornje trake ponovno stvara dva moda zajednice. Izgled i ponašanje gornje trake i izbornika igre iz 2014. do 2015. dolaze iz "2014 2015 Topbar and Menu (Improvised GUI)" autora HockuTM. Skrivanje moderne trake koristi "NoGuiRBX, Hide TopBar!" autora Einshine. Oba se koriste uz zahvalu prema njihovim uvjetima Creative Commons BY NC ND 4.0, njihove se datoteke preuzimaju izravno s GameBanane umjesto da se prilažu, a nijedan autor nije povezan s Voidstrapom.</value>
+    <value>Opcija klasične gornje trake ponovno stvara dva moda zajednice. Izgled i ponašanje gornje trake i izbornika igre iz 2014. do 2015. dolaze iz "2014 2015 Topbar and Menu (Improvised GUI)" autora HockuTM. Skrivanje moderne trake koristi "NoGuiRBX, Hide TopBar!" autora Einshine. Oba se koriste uz zahvalu prema njihovim uvjetima Creative Commons BY NC ND 4.0, njihove se datoteke preuzimaju izravno s GameBanane umjesto da se prilažu, a nijedan autor nije povezan s Featherstrapom.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>Gornja traka i izbornik iz 2014 2015, autor HockuTM</value>
@@ -5286,7 +5286,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Modovi zajednice</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Modovi zajednice prikazuju Roblox priloge s GameBanane i Kliko's Mods, koje održava TheKliko za Klikov modloader. Voidstrap nije povezan ni s jednim od njih niti ga oni podržavaju. Svi modovi, slike i opisi pripadaju svojim autorima, navedenima uz svaki unos. Voidstrap samo čita njihove javne podatke i nikad ništa ne prenosi u tvoje ime.</value>
+    <value>Modovi zajednice prikazuju Roblox priloge s GameBanane i Kliko's Mods, koje održava TheKliko za Klikov modloader. Featherstrap nije povezan ni s jednim od njih niti ga oni podržavaju. Svi modovi, slike i opisi pripadaju svojim autorima, navedenima uz svaki unos. Featherstrap samo čita njihove javne podatke i nikad ništa ne prenosi u tvoje ime.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5295,7 +5295,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Generator modova</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Generator modova za Voidstrap, napravio Meddsam i SquireDot.</value>
+    <value>Generator modova za Featherstrap, napravio Meddsam i SquireDot.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Ne vidiš preklapanja?</value>
@@ -5477,8 +5477,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Još nema vijesti</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Ovdje će se pojavljivati nova Voidstrap ažuriranja i objave</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Ovdje će se pojavljivati nova Featherstrap ažuriranja i objave</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Ranije</value>
@@ -5667,7 +5667,7 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
     <value>Učitavanje obavijesti</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Hvala svima koji pomažu da Voidstrap nastavi raditi.</value>
+    <value>Hvala svima koji pomažu da Featherstrap nastavi raditi.</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Posebni ljudi</value>
@@ -5717,8 +5717,8 @@ Roblox će se preuzeti kada ga prvi put pokreneš putem Voidstrapa. Postavke mo�
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Integracija s Linux radnom površinom</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap će se dodati u izbornik aplikacija i registrirati za Roblox poveznice. Možeš i stvoriti pokretač na radnoj površini.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap će se dodati u izbornik aplikacija i registrirati za Roblox poveznice. Možeš i stvoriti pokretač na radnoj površini.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Stvori pokretač na radnoj površini</value>
@@ -5909,7 +5909,7 @@ Pokušati uklanjanje ponovno?</value>
     <value>Čeka se da završi mod koji se već stvara</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Pozadina početne stranice treba pristup snimanju zaslona na macOS sustavu kako bi vidjela početni zaslon Robloxa. Dopusti Voidstrap u Postavkama sustava, Privatnost i sigurnost, Snimanje zaslona, a zatim ponovno pokreni Voidstrap. Samo čita prozor Robloxa i nikad ništa ne snima ni ne sprema.</value>
+    <value>Pozadina početne stranice treba pristup snimanju zaslona na macOS sustavu kako bi vidjela početni zaslon Robloxa. Dopusti Featherstrap u Postavkama sustava, Privatnost i sigurnost, Snimanje zaslona, a zatim ponovno pokreni Featherstrap. Samo čita prozor Robloxa i nikad ništa ne snima ni ne sprema.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Stranice modova</value>
@@ -5966,7 +5966,7 @@ Pogreška: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Prečac nije moguće stvoriti.
 
-Voidstrap nije mogao pisati u mapu radne površine.</value>
+Featherstrap nije mogao pisati u mapu radne površine.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Prečac je stvoren:
@@ -6574,8 +6574,8 @@ Pogreška: {0}</value>
   <data name="Enums.Theme.UltraGray" xml:space="preserve">
     <value>UltraGray</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
+    <value>Featherstrap</value>
   </data>
   <data name="Enums.FlagPresets.RenderingMode.OpenGL" xml:space="preserve">
     <value>OpenGL</value>
@@ -6836,7 +6836,7 @@ Pogreška: {0}</value>
     <value>Rosemary {0} je instaliran</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Još nije instaliran, Voidstrap instalira Rosemary pri pokretanju</value>
+    <value>Još nije instaliran, Featherstrap instalira Rosemary pri pokretanju</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>Roblox za macOS {0} je spreman</value>
@@ -6926,7 +6926,7 @@ Pogreška: {0}</value>
     <value>Prikaži Roblox favorite u biblioteci</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Dodaje igre koje si označio kao favorite na Robloxu u svoju Voidstrap biblioteku.</value>
+    <value>Dodaje igre koje si označio kao favorite na Robloxu u svoju Featherstrap biblioteku.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Obavijesti o ažuriranjima omiljenih igara</value>
@@ -6964,7 +6964,7 @@ Pošalji tu datoteku osobi koja ti pomaže. Osobni podaci poput korisničkog ime
     <value>Učitavanje tvojih privatnih poslužitelja</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Prijavi se u Roblox u Voidstrapu da vidiš svoje privatne poslužitelje.</value>
+    <value>Prijavi se u Roblox u Featherstrapu da vidiš svoje privatne poslužitelje.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox nije poslao tvoje privatne poslužitelje. Pokušaj ponovno za trenutak.</value>
@@ -7210,7 +7210,7 @@ Pošalji tu datoteku osobi koja ti pomaže. Osobni podaci poput korisničkog ime
     <value>Prijava u Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Prijavi se ili izradi račun. Voidstrap ga sprema čim se prijaviš.</value>
+    <value>Prijavi se ili izradi račun. Featherstrap ga sprema čim se prijaviš.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Prijava</value>
@@ -7357,7 +7357,7 @@ Pošalji tu datoteku osobi koja ti pomaže. Osobni podaci poput korisničkog ime
     <value>Roblox se nije mogao zatvoriti. Zatvori ga sam i pokušaj ponovno.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Ukloniti {0} iz Voidstrapa? Tvoj Roblox račun nije pogođen.</value>
+    <value>Ukloniti {0} iz Featherstrapa? Tvoj Roblox račun nije pogođen.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Odjavljen iz Robloxa</value>
@@ -7375,7 +7375,7 @@ Pošalji tu datoteku osobi koja ti pomaže. Osobni podaci poput korisničkog ime
     <value>Nema</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Prijavi se ili registriraj u prozoru Robloxa. Voidstrap sprema račun čim se prijaviš.</value>
+    <value>Prijavi se ili registriraj u prozoru Robloxa. Featherstrap sprema račun čim se prijaviš.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Pritisni tipku, Esc poništava</value>
@@ -7420,7 +7420,7 @@ Pošalji tu datoteku osobi koja ti pomaže. Osobni podaci poput korisničkog ime
     <value>Recenzije se trenutačno ne mogu učitati.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Prijavi se u Roblox u Voidstrapu da bi mogao lajkati, recenzirati i objavljivati dodatke.</value>
+    <value>Prijavi se u Roblox u Featherstrapu da bi mogao lajkati, recenzirati i objavljivati dodatke.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Tvoja recenzija je objavljena.</value>
@@ -7549,7 +7549,7 @@ Pošalji tu datoteku osobi koja ti pomaže. Osobni podaci poput korisničkog ime
     <value>Dopusti bilo kojoj AI aplikaciji koja podržava MCP da ovo čita i uređuje u stvarnom vremenu</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Odaberi koju AI aplikaciju povezati s Voidstrapom</value>
+    <value>Odaberi koju AI aplikaciju povezati s Featherstrapom</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Povezano</value>
@@ -7570,10 +7570,10 @@ Pošalji tu datoteku osobi koja ti pomaže. Osobni podaci poput korisničkog ime
     <value>Povezivanje...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Povezano s {0}. Ponovno pokreni {0} da učita Voidstrap.</value>
+    <value>Povezano s {0}. Ponovno pokreni {0} da učita Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Povezivanje s {0} nije uspjelo. Konfiguracijska datoteka možda je oštećena, pogledaj Voidstrap zapisnik.</value>
+    <value>Povezivanje s {0} nije uspjelo. Konfiguracijska datoteka možda je oštećena, pogledaj Featherstrap zapisnik.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Postavke su kopirane. Zalijepi ih u MCP postavke svoje AI aplikacije.</value>
@@ -7582,7 +7582,7 @@ Pošalji tu datoteku osobi koja ti pomaže. Osobni podaci poput korisničkog ime
     <value>Kopiranje u međuspremnik nije uspjelo, pokušaj ponovno.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} koristi Voidstrap</value>
+    <value>{0} koristi Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Čita: {0}</value>
@@ -7612,7 +7612,7 @@ Pošalji tu datoteku osobi koja ti pomaže. Osobni podaci poput korisničkog ime
     <value>Poništava zadnju promjenu</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>trenutno stanje Voidstrapa</value>
+    <value>trenutno stanje Featherstrapa</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>postavke</value>
@@ -7633,10 +7633,10 @@ Pošalji tu datoteku osobi koja ti pomaže. Osobni podaci poput korisničkog ime
     <value>spremljene račune</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>probleme Voidstrapa</value>
+    <value>probleme Featherstrapa</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>izgled Voidstrapa</value>
+    <value>izgled Featherstrapa</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>zapisnike</value>
@@ -7738,345 +7738,345 @@ Pošalji tu datoteku osobi koja ti pomaže. Osobni podaci poput korisničkog ime
     <value>Nije moguće uvesti ikonu: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Uključiti Voidstrap mod „{0}”?
+    <value>Uključiti Featherstrap mod „{0}”?
 
 {1}
 
-Voidstrap modovi mogu promijeniti način rada aplikacije Voidstrap i njezine postavke. Uključuj samo modove kojima vjeruješ.</value>
+Featherstrap modovi mogu promijeniti način rada aplikacije Featherstrap i njezine postavke. Uključuj samo modove kojima vjeruješ.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap modovi</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Featherstrap modovi</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Nijedan Voidstrap mod još nije otvorio okno. Stavi modove u mapu s modovima i automatski će se učitati.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Nijedan Featherstrap mod još nije otvorio okno. Stavi modove u mapu s modovima i automatski će se učitati.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Otvori mapu s modovima</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Ponovno učitaj modove</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Instalirani modovi</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Nedavni problemi</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Novi mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Stvori Voidstrap mod</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Stvori Featherstrap mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Odaberite predložak, unesite naziv i odmah počnite prilagođavati Voidstrap.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Odaberite predložak, unesite naziv i odmah počnite prilagođavati Featherstrap.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Početni predložak</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Interaktivna nadzorna ploča</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Prilagođena stranica bočne trake</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Potpuna prilagodba teme i sučelja aplikacije</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Upravitelj rasporeda i ikona bočne trake</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>Upravljač za FastFlag i postavke</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Kuka sesije igre i pokretanja</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Prazan mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Naziv mape moda</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>mala slova i znamenke</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Stvori i uredi</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Uredi</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Pokreni testove</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Izbrisati Voidstrap mod &quot;{0}&quot; i sve njegove datoteke?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Izbrisati Featherstrap mod &quot;{0}&quot; i sve njegove datoteke?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Uređivač modova: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Spremi i ponovno učitaj</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Nova datoteka</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>kuke/helper.ts ili pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Izbriši datoteku</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>Spremljeno {0}/{1} i modovi su ponovno učitani.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Aktivne ploče modova</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Učitano</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Isključeno</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Unesite naziv moda koristeći mala slova i znamenke.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>Mod pod nazivom &quot;{0}&quot; već postoji.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Uvezi</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Instaliraj mod iz .vsmod ili .zip datoteke. Datoteku možeš i ispustiti na ovu stranicu.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Izvezi ovaj mod kao .vsmod datoteku da ga podijeliš</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Promijeni ikonu</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Ikona</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>Odaberi .ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Datoteke ikona (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap modovi (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Featherstrap modovi (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Ta datoteka nije valjana .ico ikona.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>{0} nije moguće uvesti:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>Mod pod nazivom &quot;{0}&quot; već je instaliran. Zamijeniti ga uvezenim?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>Mod nije moguće izvesti:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Jedna prazna ploča za početak od nule.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Ploča s brojačem i gumbima za brzu navigaciju.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Dodaje vlastitu stranicu u bočnu traku Voidstrapa.</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Dodaje vlastitu stranicu u bočnu traku Featherstrapa.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Uživo mijenja boje cijele aplikacije, zum i bannere.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Preimenuje, skriva i mijenja ikone stavki bočne trake.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Uređuje FastFlags i postavke Voidstrapa s ploče.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Uređuje FastFlags i postavke Featherstrapa s ploče.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Reagira na ulazak u Roblox igre i pokreće mjesta.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Izradi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Knjižnica</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Osvježi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Otvori na GitHubu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Učitavanje knjižnice</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>Knjižnicu nije moguće učitati: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Nijedan mod ne odgovara pretrazi.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Instaliraj</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Ažuriraj</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Instalirano</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Naziv je zauzet</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Kontaktira: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Radi izvanmrežno</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Instalirati &quot;{0}&quot; {1} autora @{2}?
 
 {3}
 
-Voidstrap prije instalacije provjerava svaku datoteku prema knjižnici i pita prije uključivanja moda.</value>
+Featherstrap prije instalacije provjerava svaku datoteku prema knjižnici i pita prije uključivanja moda.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>&quot;{0}&quot; nije moguće instalirati:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Prijava putem GitHuba</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Odjava</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Upravo ćeš se odjaviti iz Voidstrapa (@{0}). Jesi li siguran da želiš nastaviti?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Upravo ćeš se odjaviti iz Featherstrapa (@{0}). Jesi li siguran da želiš nastaviti?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Prijavi se putem GitHuba da objaviš vlastite modove. Za instalaciju modova ne treba račun.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>Objavljivanje još nije postavljeno u ovoj verziji. Modove iz knjižnice i dalje možeš instalirati.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Prijava putem GitHuba</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Otvori GitHub, unesi ovaj kod i odobri Voidstrap. Voidstrap traži pristup samo tvojim javnim repozitorijima kako bi umjesto tebe otvarao pull requestove.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Otvori GitHub, unesi ovaj kod i odobri Featherstrap. Featherstrap traži pristup samo tvojim javnim repozitorijima kako bi umjesto tebe otvarao pull requestove.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Kopiraj kod</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>Otvori GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Čeka se tvoje odobrenje na GitHubu</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>Prijava nije uspjela: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Objavi ovaj mod u knjižnici modova Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Objavi ovaj mod u knjižnici modova Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>Objavi {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap prenosi ovaj mod s tvog GitHub računa @{0} i otvara pull request. Održavatelj ga pregledava prije nego što ga itko može instalirati, a kasnije ga može ažurirati samo tvoj račun.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap prenosi ovaj mod s tvog GitHub računa @{0} i otvara pull request. Održavatelj ga pregledava prije nego što ga itko može instalirati, a kasnije ga može ažurirati samo tvoj račun.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Provjera moda</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Objavljivanje</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Novi mod, verzija {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Ažuriranje s {0} na {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Datoteke za prijenos ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Ispravi ovo prije objave</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>Recenzent će pažljivo pogledati</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Što se promijenilo (neobavezno)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Pošalji na pregled</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>Tvoj mod poslan je na pregled. Možeš ga pratiti u pull requestu.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Otvori pull request</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>Objavljivanje nije uspjelo: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Istaknuto</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Pretraži ili isprobaj tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Prvo istaknuti</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Najbolje podudaranje</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>Najnoviji</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Nedavno ažurirani</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Naziv</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Ovi Voidstrap modovi uklonjeni su iz knjižnice i isključeni su:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Ovi Featherstrap modovi uklonjeni su iz knjižnice i isključeni su:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Provjereno</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>Održavatelj je osobno provjerio upravo ovu verziju</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Pouzdan autor</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Od autora kojem održavatelj vjeruje</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Nije provjereno</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Ovaj mod prošao je samo automatske provjere. Instaliraj ga samo ako vjeruješ autoru.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>&quot;{0}&quot; {1} autora @{2} nije provjeren.
 
 NE instaliraj ga osim ako vjeruješ korisniku @{2}. Ovaj mod prošao je samo automatske provjere i nitko nije osobno potvrdio da je siguran.
@@ -8085,25 +8085,25 @@ NE instaliraj ga osim ako vjeruješ korisniku @{2}. Ovaj mod prošao je samo aut
 
 Ipak instalirati?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Natrag u knjižnicu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Web-mjesta koja kontaktira</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Uključi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Isključi</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Deinstaliraj</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Ovaj mod traži pristup tvom Roblox računu. Voidstrap umjesto njega šalje zahtjeve Robloxu, pa mod nikad ne vidi tvoj kolačić za prijavu i ne može ga nikamo poslati. Može samo čitati podatke, ne kupovati, mijenjati predmete ni postavke. Dopusti to samo ako vjeruješ modu.</value>
+    <value>Ovaj mod traži pristup tvom Roblox računu. Featherstrap umjesto njega šalje zahtjeve Robloxu, pa mod nikad ne vidi tvoj kolačić za prijavu i ne može ga nikamo poslati. Može samo čitati podatke, ne kupovati, mijenjati predmete ni postavke. Dopusti to samo ako vjeruješ modu.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Koristi tvoj Roblox račun (samo čitanje, nikad ne vidi tvoju prijavu)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -8114,25 +8114,25 @@ Ipak instalirati?</value>
 
 {0}
 
-Preklapanje modova moze uciniti da Roblox izgleda ili se ponasa neobicno, ali to ne moze srusiti Voidstrap. Iskljucite jednog od njih ako nesto djeluje pogresno.</value>
+Preklapanje modova moze uciniti da Roblox izgleda ili se ponasa neobicno, ali to ne moze srusiti Featherstrap. Iskljucite jednog od njih ako nesto djeluje pogresno.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Postavke moda</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Treba popravak</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Očisti probleme</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Kod Voidstrap modova</value>
+    <value>Kod Featherstrap modova</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Kod modova</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Pregledaj i uredi kod svojih Voidstrap modova</value>
+    <value>Pregledaj i uredi kod svojih Featherstrap modova</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Datoteka</value>
@@ -8222,13 +8222,13 @@ Preklapanje modova moze uciniti da Roblox izgleda ili se ponasa neobicno, ali to
     <value>Slike|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Ovaj mod traži dodatna dopuštenja. Može pokretati vlastiti kod u Voidstrapu, čuvati datoteke u vlastitoj mapi ili otvarati web prozore.
+    <value>Ovaj mod traži dodatna dopuštenja. Može pokretati vlastiti kod u Featherstrapu, čuvati datoteke u vlastitoj mapi ili otvarati web prozore.
 
-Voidstrap blokira programe, druge mape i tvoju Roblox prijavu, ali nijedna zaštita nije savršena. Nastavi samo ako potpuno vjeruješ autoru ovog moda. Pitat ćemo te ponovno pri svakoj promjeni moda.
+Featherstrap blokira programe, druge mape i tvoju Roblox prijavu, ali nijedna zaštita nije savršena. Nastavi samo ako potpuno vjeruješ autoru ovog moda. Pitat ćemo te ponovno pri svakoj promjeni moda.
 
 Dopustiti?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Moćan mod</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8413,7 +8413,7 @@ Dopustiti?</value>
     <value>Red</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit je alfa proširenje za Voidstrap i na njemu se još uvijek radi.</value>
+    <value>Void Edit je alfa proširenje za Featherstrap i na njemu se još uvijek radi.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Otvori snimke u Void Editu</value>
@@ -8665,7 +8665,7 @@ Dopustiti?</value>
     <value>Ne sviđa mi se</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Prijavi se na svoj Roblox račun u Voidstrapu za glasanje</value>
+    <value>Prijavi se na svoj Roblox račun u Featherstrapu za glasanje</value>
   </data>
   <data name="Library.Vote.PlayFirst" xml:space="preserve">
     <value>Igraj ovu igru prije nego što je ocijeniš</value>
@@ -8773,10 +8773,10 @@ Dopustiti?</value>
     <value>Odaberi {0} postavke</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Uvezeno je {0} postavki i {1} FastFlags iz {2}. {3} postavki nije imalo odgovarajuću Voidstrap postavku.</value>
+    <value>Uvezeno je {0} postavki i {1} FastFlags iz {2}. {3} postavki nije imalo odgovarajuću Featherstrap postavku.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Ove postavke primijenit će se kada instaliraš Voidstrap.</value>
+    <value>Ove postavke primijenit će se kada instaliraš Featherstrap.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Postavke nije moguće uvesti: {0}</value>
@@ -8805,7 +8805,7 @@ Igrači: {2}</value>
     <value>Saznaj više</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Prati Voidstrap, potraži pomoć i podrži projekt.</value>
+    <value>Prati Featherstrap, potraži pomoć i podrži projekt.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Prijatelji</value>
@@ -8883,7 +8883,7 @@ Igrači: {2}</value>
     <value>Nema prijatelja za pokazati</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Prijavite se na Roblox u Voidstrap da vidite svoje prijatelje</value>
+    <value>Prijavite se na Roblox u Featherstrap da vidite svoje prijatelje</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox nije odgovorio, pokušajte ponovno za trenutak</value>
@@ -9026,22 +9026,22 @@ Igrači: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Nije moguće učitati međuspremnik snimke</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Tvoj glas nije moguće potvrditi. Glasovi s VPN, proxy ili hosting mreža ne prihvaćaju se.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Trenutačno ima previše glasova, pokušaj ponovno za nekoliko minuta.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Popis promjena</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Informacije o modu</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Povjerenje</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>autor {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -9051,7 +9051,7 @@ Igrači: {2}</value>
     <value>Koristi ikonu igre pri pridruživanju</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Prikaži ikonu igre kojoj se pridružuješ u prozoru za pokretanje umjesto ikone Voidstrap.</value>
+    <value>Prikaži ikonu igre kojoj se pridružuješ u prozoru za pokretanje umjesto ikone Featherstrap.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Sakrij naslovnu traku na cijelom zaslonu</value>
@@ -9075,14 +9075,14 @@ Igrači: {2}</value>
     <value>Vaš FastFlags čini da Roblox preferira Vulkan, ali Roblox VR radi samo s DirectX 11. Svejedno pokrenuti u VR-u?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap instalira SteamVR do Steam i pokreće Roblox u vašim slušalicama, ali neke značajke Voidstrap ne mogu doprijeti do SteamVR:
+    <value>Featherstrap instalira SteamVR do Steam i pokreće Roblox u vašim slušalicama, ali neke značajke Featherstrap ne mogu doprijeti do SteamVR:
 
 • Prekrivači kao što su FPS brojač, nišan, pritisci tipki i informacije o poslužitelju ne prikazuju se unutar slušalica
 • RiShade i drugi shaderi ne primjenjuju se u VR
 • Duplo kretanje, Snap Tap i virtualni kontroler ne rade s VR kontrolerima
 • Zaštita naslovne trake, podešavanja prozora i opcije cijelog zaslona utječu samo na ogledalo radne površine
 • Otključavanje FPS se ne primjenjuje, vaše slušalice postavljaju broj sličica u sekundi
-• SteamVR postavkama, ažuriranjima i vlastitim slojevima upravlja Steam, a ne Voidstrap
+• SteamVR postavkama, ažuriranjima i vlastitim slojevima upravlja Steam, a ne Featherstrap
 
 Instalirati SteamVR sada?</value>
   </data>
@@ -9330,13 +9330,13 @@ Instalirati SteamVR sada?</value>
     <value>Prisiljavanje razine kvalitete FRM može uzrokovati vizualne probleme u nekim igrama. Koristi ga s oprezom.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Ponašanje prozora Voidstrap</value>
+    <value>Ponašanje prozora Featherstrap</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Ostavi Voidstrap otvoren nakon pokretanja Robloxa</value>
+    <value>Ostavi Featherstrap otvoren nakon pokretanja Robloxa</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Ponovno otvori Voidstrap nakon zatvaranja Roblox</value>
+    <value>Ponovno otvori Featherstrap nakon zatvaranja Roblox</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU GPL licenca 3.0</value>
@@ -9474,7 +9474,7 @@ Instalirati SteamVR sada?</value>
     <value>Omogući Roblox taktilnu povratnu informaciju</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Roblox i Voidstrap mogu prebrisati međusobne povratne informacije kontrolera kada su oba omogućena.</value>
+    <value>Roblox i Featherstrap mogu prebrisati međusobne povratne informacije kontrolera kada su oba omogućena.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Konfigurirajte vibraciju upravljača i prilagodljive okidače.</value>
@@ -9492,7 +9492,7 @@ Instalirati SteamVR sada?</value>
     <value>Učitavanje može potrajati</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Ostavi Voidstrap otvorenim kada se Roblox pokrene, ponovno ga otvori na početnoj stranici kada se Roblox zatvori ili učini oboje.</value>
+    <value>Ostavi Featherstrap otvorenim kada se Roblox pokrene, ponovno ga otvori na početnoj stranici kada se Roblox zatvori ili učini oboje.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>General</value>
@@ -9711,7 +9711,7 @@ Instalirati SteamVR sada?</value>
     <value>Neograničen</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap motor visokih performansi (nula gubitka kvalitete)</value>
+    <value>Featherstrap motor visokih performansi (nula gubitka kvalitete)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Omogući motor visokih performansi</value>
@@ -9738,7 +9738,7 @@ Instalirati SteamVR sada?</value>
     <value>Koristi trostruki međuspremnik poštanskog sandučića bez zastoja VSync i ograničava NVIDIA unaprijed renderirane okvire u redu čekanja na 1 okvir.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux Sesija i prikaz</value>
+    <value>Featherstrap Linux Sesija i prikaz</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Neobavezni prefiks naredbe kao što je mangohud ili gamemoderun postavljen ispred Mocktail prilikom pokretanja.</value>
@@ -9768,7 +9768,7 @@ Instalirati SteamVR sada?</value>
     <value>Odmah</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap nije mogao dovršiti instalaciju na ovu lokaciju.{0}
+    <value>Featherstrap nije mogao dovršiti instalaciju na ovu lokaciju.{0}
 
 Odaberite drugu mapu i pokušajte ponovno.</value>
   </data>
@@ -9857,16 +9857,16 @@ Odaberite drugu mapu i pokušajte ponovno.</value>
     <value>Sober se nije mogao ukloniti</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Prebacite se na radnu površinu za dodavanje Roblox i Voidstrap u svoju biblioteku Steam, Steam se mora zatvoriti na trenutak dok se njegova biblioteka ažurira.</value>
+    <value>Prebacite se na radnu površinu za dodavanje Roblox i Featherstrap u svoju biblioteku Steam, Steam se mora zatvoriti na trenutak dok se njegova biblioteka ažurira.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Dodaje Roblox i Voidstrap u vašu biblioteku Steam s umjetničkim djelima, tako da se otvaraju iz načina igre na SteamOS i Steam Deck.</value>
+    <value>Dodaje Roblox i Featherstrap u vašu biblioteku Steam s umjetničkim djelima, tako da se otvaraju iz načina igre na SteamOS i Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Pristup pristupačnosti je spreman. Snap Tap mijenja samo uparene tipke dok je Roblox fokusiran.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Omogućite Voidstrap u Postavkama sustava, Privatnosti i sigurnosti, Pristupačnosti. Vratite se ovdje i omogućite Snap Tap nakon odobravanja pristupa.</value>
+    <value>Omogućite Featherstrap u Postavkama sustava, Privatnosti i sigurnosti, Pristupačnosti. Vratite se ovdje i omogućite Snap Tap nakon odobravanja pristupa.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Odobrite pristup jednom kako bi Snap Tap mogao preuzeti tipkovnicu dok je Roblox fokusiran.</value>
@@ -10311,7 +10311,7 @@ Omogućiti RiShade?</value>
     <value>Odaberi sliku pozadine</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Odaberi novo mjesto instalacije Voidstrapa</value>
+    <value>Odaberi novo mjesto instalacije Featherstrapa</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Učitavanje modova iz {0}</value>
@@ -10365,7 +10365,7 @@ Omogućiti RiShade?</value>
     <value>Premještanje</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Pronađi svoju mapu VoidstrapClient</value>
+    <value>Pronađi svoju mapu FeatherstrapClient</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Odaberi mapu Rojo projekta</value>
@@ -10373,8 +10373,8 @@ Omogućiti RiShade?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Odaberi slike animacije vode</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Pokretanje Voidstrapa</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Pokretanje Featherstrapa</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Odaberi prilagođeni zvuk smrti</value>
@@ -10545,7 +10545,7 @@ Omogućiti RiShade?</value>
     <value>ReShade se kači na Roblox Vulkan prolaze iscrtavanja i uzima međuspremnik dubine zajedno sa swapchain slikama, pa efekti dubine rade bez diranja Roblox sjenčača.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Voidstrap preuzima službeni ReShade paket sjenčača kad ga prvi put uključite. Odaberite efekte ispod, primijenit će se pri sljedećem pokretanju Robloxa. U igri pritisnite Home za otvaranje ReShade izbornika i Scroll Lock za uključivanje ili isključivanje efekata.</value>
+    <value>Featherstrap preuzima službeni ReShade paket sjenčača kad ga prvi put uključite. Odaberite efekte ispod, primijenit će se pri sljedećem pokretanju Robloxa. U igri pritisnite Home za otvaranje ReShade izbornika i Scroll Lock za uključivanje ili isključivanje efekata.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Hvatanje dubine</value>
@@ -10668,10 +10668,10 @@ Omogućiti RiShade?</value>
     <value>Cijeli zaslon</value>
   </data>
   <data name="Ui.Home.Wrapped2026" xml:space="preserve">
-    <value>Voidstrap omotan {0}</value>
+    <value>Featherstrap omotan {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap omotan {0}</value>
+    <value>Featherstrap omotan {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Prijavite se na Roblox ili unesite korisničko ime da biste generirali svoj {0} Wrapped.</value>
@@ -10710,10 +10710,10 @@ Omogućiti RiShade?</value>
     <value>Ponovi</value>
   </data>
   <data name="Ui.Wrapped.Brand" xml:space="preserve">
-    <value>VOIDSTRAP OMOTAN</value>
+    <value>Featherstrap OMOTAN</value>
   </data>
   <data name="Ui.Wrapped.BrandWithYear" xml:space="preserve">
-    <value>VOIDSTRAP OMOTAN {0}</value>
+    <value>Featherstrap OMOTAN {0}</value>
   </data>
   <data name="Ui.Wrapped.ConnectTitle" xml:space="preserve">
     <value>Povežite Roblox račun</value>
@@ -11016,7 +11016,7 @@ Omogućiti RiShade?</value>
     <value>VAŠ {0}</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>Vaš {0} Voidstrap i Roblox snimak.</value>
+    <value>Vaš {0} Featherstrap i Roblox snimak.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>ZAMOTANO</value>
@@ -11040,10 +11040,10 @@ Omogućiti RiShade?</value>
     <value>Radnje na računu</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Ukloni iz Voidstrapa</value>
+    <value>Ukloni iz Featherstrapa</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Ovo briše spremljenu prijavu iz Voidstrapa. Vaš Roblox račun nije promijenjen.</value>
+    <value>Ovo briše spremljenu prijavu iz Featherstrapa. Vaš Roblox račun nije promijenjen.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Transakcije</value>

@@ -18,6 +18,8 @@ using System.Windows.Input;
 using System.Windows.Markup;
 using System.Windows.Navigation;
 using System.Windows.Threading;
+using Voidstrap.Enums.FlagPresets;
+using Voidstrap.Utility;
 using Voidstrap.UI.ViewModels.Settings;
 using Wpf.Ui.Controls;
 using Wpf.Ui.Mvvm.Contracts;
@@ -448,44 +450,43 @@ public partial class FastFlagsPage : UiPage
 
     private void ApplyRecommendedFlags()
     {
-        string profile = (RecommendedProfileBox.SelectedItem as ComboBoxItem)?.Tag?.ToString() ?? "Balanced";
-        Dictionary<string, Dictionary<string, string>> profiles = new Dictionary<string, Dictionary<string, string>>(StringComparer.Ordinal)
+        string tag = (RecommendedProfileBox.SelectedItem as ComboBoxItem)?.Tag?.ToString() ?? "Auto";
+        HardwareSnapshot hw = HardwareSnapshot.Capture();
+
+        ProfileMode selectedMode = tag switch
         {
-            ["Performance"] = new Dictionary<string, string>
-            {
-                ["DFFlagTextureQualityOverrideEnabled"] = "True",
-                ["DFIntTextureQualityOverride"] = "0",
-                ["FIntDebugForceMSAASamples"] = "1",
-            },
-            ["Balanced"] = new Dictionary<string, string>
-            {
-                ["DFFlagTextureQualityOverrideEnabled"] = "True",
-                ["DFIntTextureQualityOverride"] = "2",
-                ["FIntDebugForceMSAASamples"] = "2",
-            },
-            ["Quality"] = new Dictionary<string, string>
-            {
-                ["DFFlagTextureQualityOverrideEnabled"] = "True",
-                ["DFIntTextureQualityOverride"] = "3",
-                ["FIntDebugForceMSAASamples"] = "4",
-            },
+            "Performance" => ProfileMode.Performance,
+            "Balanced" => ProfileMode.Balanced,
+            "Quality" => ProfileMode.Quality,
+            _ => FastFlagManager.RecommendProfile(hw)
         };
 
-        if (!profiles.TryGetValue(profile, out Dictionary<string, string>? flags))
+        if (RobloxFastFlagAllowlist.Flags.Count > 0)
         {
-            Frontend.ShowMessageBox("Choose a recommended profile first.", MessageBoxImage.Warning);
-            return;
+            string[] profileFlags =
+            [
+                "DFFlagTextureQualityOverrideEnabled",
+                "DFIntTextureQualityOverride",
+                "FIntDebugForceMSAASamples",
+                "DFIntCSGLevelOfDetailSwitchingDistance",
+                "DFIntCSGLevelOfDetailSwitchingDistanceL12",
+                "DFIntCSGLevelOfDetailSwitchingDistanceL23",
+                "DFIntCSGLevelOfDetailSwitchingDistanceL34"
+            ];
+            foreach (string flag in profileFlags)
+            {
+                if (!RobloxFastFlagAllowlist.IsAllowed(flag))
+                    throw new InvalidOperationException(flag + " is not on Roblox's FastFlag allowlist.");
+            }
         }
 
-        foreach (KeyValuePair<string, string> flag in flags)
-        {
-            if (!RobloxFastFlagAllowlist.IsAllowed(flag.Key))
-                throw new InvalidOperationException(flag.Key + " is not on Roblox's FastFlag allowlist.");
-            App.FastFlags.SetValue(flag.Key, flag.Value);
-        }
+        App.FastFlags.ApplyProfile(selectedMode, hw);
         App.FastFlags.Save();
+        SetupViewModel();
+
+        string hwSummary = $"{hw.CpuName} ({hw.PhysicalCores}C/{hw.LogicalCores}T), {hw.TotalRamGb:0.#} GB RAM, {hw.PrimaryGpuName} ({hw.PrimaryGpuVramGb:0.#} GB VRAM)";
         Frontend.ShowMessageBox(
-            profile + " profile applied. " + flags.Count + " Roblox allowlisted flags were updated.\nYour other flags were left unchanged.",
+            $"Featherstrap {selectedMode} profile applied.\n\nDetected hardware:\n{hwSummary}\n\nOnly Roblox allowlisted FastFlags were updated.",
             MessageBoxImage.Asterisk
         );
     }

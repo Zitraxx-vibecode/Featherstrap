@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Diagnostics;
 using System.IO;
 using System.Linq;
@@ -15,7 +15,7 @@ namespace Voidstrap.Utility;
 
 internal static class SwiftTunnel
 {
-    public const string Icon = "pack://application:,,,/Voidstrap;component/Resources/AppImages/ext-swifttunnel.png";
+    public const string Icon = "pack://application:,,,/Featherstrap;component/Resources/AppImages/ext-swifttunnel.png";
 
     public static string Text(string key) => Strings.ResourceManager.GetString("SwiftTunnel." + key, Strings.Culture) ?? string.Empty;
 

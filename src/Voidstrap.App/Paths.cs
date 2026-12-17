@@ -18,7 +18,7 @@ internal static class Paths
         ? StringComparer.OrdinalIgnoreCase
         : StringComparer.Ordinal;
 
-    public static string Temp => Path.Combine(Path.GetTempPath(), "Voidstrap");
+    public static string Temp => Path.Combine(Path.GetTempPath(), "Featherstrap");
 
     public static string UserProfile => Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
 
@@ -43,8 +43,8 @@ internal static class Paths
     {
         if (!OperatingSystem.IsWindows())
             return null;
-        string? launcher = Environment.GetEnvironmentVariable("VOIDSTRAP_LAUNCHER");
-        Environment.SetEnvironmentVariable("VOIDSTRAP_LAUNCHER", null);
+        string? launcher = Environment.GetEnvironmentVariable("FEATHERSTRAP_LAUNCHER");
+        Environment.SetEnvironmentVariable("FEATHERSTRAP_LAUNCHER", null);
         if (string.IsNullOrWhiteSpace(launcher))
             return null;
         try
@@ -74,13 +74,13 @@ internal static class Paths
         get
         {
             string documents = Environment.GetFolderPath(Environment.SpecialFolder.Personal);
-            return string.IsNullOrWhiteSpace(documents) ? Path.Combine(UserData, "Account") : Path.Combine(documents, "Voidstrap");
+            return string.IsNullOrWhiteSpace(documents) ? Path.Combine(UserData, "Account") : Path.Combine(documents, "Featherstrap");
         }
     }
 
     private static string ResolveUserData()
     {
-        string preferred = Path.Combine(LocalAppData, "Voidstrap");
+        string preferred = Path.Combine(LocalAppData, "Featherstrap");
         try
         {
             Directory.CreateDirectory(preferred);
@@ -108,7 +108,7 @@ internal static class Paths
             string documents = Environment.GetFolderPath(Environment.SpecialFolder.Personal);
             if (string.IsNullOrWhiteSpace(documents))
                 return;
-            string legacy = Path.Combine(documents, "Voidstrap");
+            string legacy = Path.Combine(documents, "Featherstrap");
             if (string.Equals(Path.TrimEndingDirectorySeparator(legacy), Path.TrimEndingDirectorySeparator(target), PathComparison))
                 return;
             if (!Directory.Exists(legacy))
@@ -192,7 +192,7 @@ internal static class Paths
     public static string Application { get; private set; } = "";
 
     public static string RobloxBase { get; set; } =
-        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Voidstrap");
+        Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData), "Featherstrap");
 
     public static string Config { get; private set; } = "";
 
@@ -332,9 +332,9 @@ internal static class Paths
         }
         Base = baseDirectory;
         CloudSynced = Voidstrap.Installer.IsCloudSyncedPath(baseDirectory);
-        string offloadRoot = (robloxBaseDirectory ?? (CloudSynced ? Path.Combine(LocalAppData, "Voidstrap") : baseDirectory));
+        string offloadRoot = (robloxBaseDirectory ?? (CloudSynced ? Path.Combine(LocalAppData, "Featherstrap") : baseDirectory));
         RobloxBase = offloadRoot;
-        Application = Path.Combine(Base, Voidstrap.Utility.Platform.IsWindows ? "Voidstrap.exe" : "Voidstrap");
+        Application = Path.Combine(Base, Voidstrap.Utility.Platform.IsWindows ? "Featherstrap.exe" : "Featherstrap");
         Config = Path.Combine(Base, "Config");
         Data = Path.Combine(Base, "Data");
         Cache = Path.Combine(offloadRoot, "Cache");
@@ -347,9 +347,9 @@ internal static class Paths
         Integrations = Path.Combine(Base, "Integrations");
         Roblox = Path.Combine(Base, "Roblox");
         Versions = Path.Combine(RobloxBase, "RblxVersions");
-        Mods = Path.Combine(Base, "VoidstrapMods");
-        Plugins = Path.Combine(Base, "AppMods");
-        WebViewData = Path.Combine(LocalAppData, "Voidstrap", "WebView2");
+        Mods = Path.Combine(Base, "FeatherstrapMods");
+        Plugins = Path.Combine(Base, "FeatherstrapAppMods");
+        WebViewData = Path.Combine(LocalAppData, "Featherstrap", "WebView2");
         RobloxLogs = Path.Combine(LocalAppData, "Roblox", "logs");
         InitializeDerivedPaths();
     }
@@ -382,8 +382,8 @@ internal static class Paths
         Integrations = Path.Combine(Data, "Integrations");
         Roblox = Path.Combine(Data, "Roblox");
         Versions = Path.Combine(RobloxBase, "RblxVersions");
-        Mods = Path.Combine(Data, "VoidstrapMods");
-        Plugins = Path.Combine(Data, "AppMods");
+        Mods = Path.Combine(Data, "FeatherstrapMods");
+        Plugins = Path.Combine(Data, "FeatherstrapAppMods");
         WebViewData = Path.Combine(Cache, "WebView");
         string home = Environment.GetFolderPath(Environment.SpecialFolder.UserProfile);
         RobloxLogs =
@@ -715,7 +715,7 @@ internal static class Paths
         string userData;
         try
         {
-            userData = Path.GetFullPath(Path.Combine(LocalAppData, "Voidstrap"))
+            userData = Path.GetFullPath(Path.Combine(LocalAppData, "Featherstrap"))
                 .TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
         }
         catch
@@ -753,7 +753,7 @@ internal static class Paths
             }
 
             string documentsRoot = Path.GetFullPath(documents).TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
-            string legacy = Path.GetFullPath(Path.Combine(documentsRoot, "Voidstrap"))
+            string legacy = Path.GetFullPath(Path.Combine(documentsRoot, "Featherstrap"))
                 .TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
 
             if (!string.Equals(Path.GetDirectoryName(legacy), documentsRoot, PathComparison) || !Directory.Exists(legacy))
@@ -861,7 +861,7 @@ internal static class Paths
         string? baseRoot = Path.GetPathRoot(basePath)?.TrimEnd(Path.DirectorySeparatorChar, Path.AltDirectorySeparatorChar);
         if (string.IsNullOrWhiteSpace(basePath) || string.Equals(basePath, baseRoot, PathComparison))
         {
-            throw new InvalidOperationException("The Voidstrap data location is unsafe to reset");
+            throw new InvalidOperationException("The Featherstrap data location is unsafe to reset");
         }
 
         string[] directories =
@@ -932,7 +932,7 @@ internal static class Paths
         if (
             string.Equals(
                 Path.GetFileName(Path.TrimEndingDirectorySeparator(DocumentsData)),
-                "voidstrap",
+                "featherstrap",
                 StringComparison.OrdinalIgnoreCase
             )
         )
@@ -1003,10 +1003,10 @@ internal static class Paths
             string.IsNullOrWhiteSpace(fullPath)
             || string.Equals(fullPath, pathRoot, PathComparison)
             || string.Equals(fullPath, profileRoot, PathComparison)
-            || !string.Equals(name, "voidstrap", StringComparison.OrdinalIgnoreCase)
+            || !string.Equals(name, "featherstrap", StringComparison.OrdinalIgnoreCase)
         )
         {
-            throw new InvalidOperationException("The Linux Voidstrap data location is unsafe to reset");
+            throw new InvalidOperationException("The Linux Featherstrap data location is unsafe to reset");
         }
 
         string running = Path.GetFullPath(Process);
@@ -1047,7 +1047,7 @@ internal static class Paths
             && !string.Equals(fullPath, tempPath, PathComparison)
         )
         {
-            App.Logger?.WriteLine("Paths::DeleteOwnedDirectory", "Leaving a data location outside the Voidstrap folder untouched: " + fullPath);
+            App.Logger?.WriteLine("Paths::DeleteOwnedDirectory", "Leaving a data location outside the Featherstrap folder untouched: " + fullPath);
             return;
         }
 
@@ -1081,7 +1081,7 @@ internal static class Paths
             }
         }
 
-        throw new IOException("Voidstrap data could not be removed from " + fullPath + ": " + failure?.Message, failure);
+        throw new IOException("Featherstrap data could not be removed from " + fullPath + ": " + failure?.Message, failure);
     }
 
     private static void ClearReadOnly(string path)

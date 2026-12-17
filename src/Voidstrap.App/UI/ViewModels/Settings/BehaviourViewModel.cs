@@ -1040,8 +1040,8 @@ public class BehaviourViewModel : NotifyPropertyChangedViewModel
 
     public bool RenameClientToEurotrucks2
     {
-        get { return App.Settings.Prop.RenameClientToEuroTrucks2; }
-        set { App.Settings.Prop.RenameClientToEuroTrucks2 = value; }
+        get => false;
+        set => App.Settings.Prop.RenameClientToEuroTrucks2 = false;
     }
 
     public CleanerOptions SelectedCleanUpMode

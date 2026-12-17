@@ -5,6 +5,7 @@ using System.Linq;
 using System.Windows;
 using Voidstrap.Enums.FlagPresets;
 using Voidstrap.UI;
+using Voidstrap.Utility;
 
 namespace Voidstrap;
 
@@ -87,8 +88,9 @@ public class FastFlagManager : JsonManager<Dictionary<string, object>>
         new Dictionary<ProfileMode, string>
         {
             { ProfileMode.Default, "None" },
-            { ProfileMode.Voidstrap, "Voidstraps Official" },
-            { ProfileMode.Stoof, "Stoofs" },
+            { ProfileMode.Performance, "Featherstrap Performance" },
+            { ProfileMode.Balanced, "Featherstrap Balanced" },
+            { ProfileMode.Quality, "Featherstrap Quality" },
         };
 
     public static IReadOnlyDictionary<MSAAMode, string?> MSAAModes { get; } =
@@ -227,10 +229,65 @@ public class FastFlagManager : JsonManager<Dictionary<string, object>>
         return mapping.First().Key;
     }
 
+    public static ProfileMode RecommendProfile(HardwareSnapshot hw)
+    {
+        if (hw.IsVirtualMachine || !hw.IsDiscreteGpu || hw.TotalRamGb< 8.0 || hw.PhysicalCores< 4)
+            return ProfileMode.Performance;
+        if (hw.PrimaryGpuVramGb >= 6.0 && hw.TotalRamGb >= 16.0 && hw.PhysicalCores >= 6)
+            return ProfileMode.Quality;
+        return ProfileMode.Balanced;
+    }
+
+    public void ApplyProfile(ProfileMode mode, HardwareSnapshot? hw = null)
+    {
+        if (mode == ProfileMode.Default)
+            mode = RecommendProfile(hw ?? HardwareSnapshot.Capture());
+
+        switch (mode)
+        {
+            case ProfileMode.Performance:
+                SetPreset("Rendering.MSAA1", "1");
+                SetPreset("Rendering.TextureQuality.OverrideEnabled", "True");
+                SetPreset("Rendering.TextureQuality.Level", "1");
+                SetPreset("Geometry.MeshLOD.L0", "1");
+                SetPreset("Geometry.MeshLOD.L12", "0");
+                SetPreset("Geometry.MeshLOD.L23", "0");
+                SetPreset("Geometry.MeshLOD.L34", "0");
+                break;
+
+            case ProfileMode.Balanced:
+                SetPreset("Rendering.MSAA1", "2");
+                SetPreset("Rendering.TextureQuality.OverrideEnabled", "True");
+                SetPreset("Rendering.TextureQuality.Level", "2");
+                SetPreset("Geometry.MeshLOD.L0", "2");
+                SetPreset("Geometry.MeshLOD.L12", "1");
+                SetPreset("Geometry.MeshLOD.L23", "0");
+                SetPreset("Geometry.MeshLOD.L34", "0");
+                break;
+
+            case ProfileMode.Quality:
+                SetPreset("Rendering.MSAA1", "4");
+                SetPreset("Rendering.TextureQuality.OverrideEnabled", null);
+                SetPreset("Rendering.TextureQuality.Level", null);
+                SetPreset("Geometry.MeshLOD.L0", "3");
+                SetPreset("Geometry.MeshLOD.L12", "2");
+                SetPreset("Geometry.MeshLOD.L23", "1");
+                SetPreset("Geometry.MeshLOD.L34", "0");
+                break;
+        }
+    }
+
     public override void Save()
     {
+        bool enforceAllowlist = RobloxFastFlagAllowlist.Flags.Count > 0;
         foreach (string key in base.Prop.Keys.ToList())
         {
+            if (enforceAllowlist && !RobloxFastFlagAllowlist.IsAllowed(key))
+            {
+                base.Prop.Remove(key);
+                App.Logger.WriteLine("FastFlagManager::Save", $"Removed disallowed FastFlag '{key}'");
+                                continue;
+            }
             base.Prop[key] = base.Prop[key]?.ToString() ?? string.Empty;
         }
         base.Save();

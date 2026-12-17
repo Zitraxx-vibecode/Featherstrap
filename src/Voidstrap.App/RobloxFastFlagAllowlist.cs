@@ -28,7 +28,7 @@ public static class RobloxFastFlagAllowlist
 
     public static bool IsOnline => _remote != null;
 
-    public static bool IsAllowed(string name) => Flags.Count == 0 || Flags.ContainsKey(name);
+    public static bool IsAllowed(string name) => Flags.ContainsKey(name);
 
     public static async Task<IReadOnlyDictionary<string, string>> RefreshAsync(bool force = false, CancellationToken token = default)
     {

@@ -33,7 +33,7 @@ namespace Voidstrap;
 
 public partial class App : Application
 {
-    public const string ProjectName = "Voidstrap";
+    public const string ProjectName = "Featherstrap";
 
     public static readonly int WrappedYear = Math.Max(2026, DateTime.Now.Month >= 11 ? DateTime.Now.Year : DateTime.Now.Year - 1);
 
@@ -51,7 +51,7 @@ public partial class App : Application
 
     public const int MacVirtualDisplayMaxRefreshRate = 480;
 
-    public const string ProjectOwner = "Voidstrap";
+    public const string ProjectOwner = "Featherstrap Contributors";
 
     public const string ProjectRepository = "/KloBraticc/Voidstrap/";
 
@@ -131,9 +131,9 @@ public partial class App : Application
         "sky512_up.tex",
     ];
 
-    public const string UninstallKey = "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Voidstrap";
+    public const string UninstallKey = "Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Featherstrap";
 
-    public const string ApisKey = "Software\\Voidstrap";
+    public const string ApisKey = "Software\\Featherstrap";
 
     public static readonly string RobloxCookiesFilePath = Path.Combine(
         Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
@@ -896,7 +896,7 @@ public partial class App : Application
         {
             string root = System.IO.Path.Combine(
                 Environment.GetFolderPath(Environment.SpecialFolder.LocalApplicationData),
-                "Voidstrap",
+                "Featherstrap",
                 "JitProfile"
             );
             System.IO.Directory.CreateDirectory(root);
@@ -1274,7 +1274,6 @@ public partial class App : Application
             LinuxUiPerformance.Duration("Installed copy upgrade", upgradeStarted);
         }
         TryStartup("API registration", WindowsRegistry.RegisterApis);
-        TryStartup("Mod install link registration", () => WindowsRegistry.RegisterProtocol(Voidstrap.Utility.ModInstallLink.Scheme, "Voidstrap", Paths.Application));
         _macOSStartupReady.TrySetResult(true);
         LinuxUiPerformance.Mark("Launch dispatch");
         if (!LaunchSettings.UninstallFlag.Active)
@@ -1560,16 +1559,15 @@ public partial class App : Application
 
         LaunchInstaller();
     }
-
     private static void ResetGeneratedShortcuts()
     {
         string[] shortcuts =
         [
-            Path.Combine(Paths.Desktop, "Voidstrap.lnk"),
+            Path.Combine(Paths.Desktop, "Featherstrap.lnk"),
             Path.Combine(Paths.Desktop, Strings.LaunchMenu_LaunchRoblox + ".lnk"),
             Path.Combine(Paths.Desktop, Strings.LaunchMenu_LaunchRobloxStudio + ".lnk"),
             Path.Combine(Paths.Desktop, Strings.Menu_Title + ".lnk"),
-            Path.Combine(Paths.WindowsStartMenu, "Voidstrap.lnk"),
+            Path.Combine(Paths.WindowsStartMenu, "Featherstrap.lnk"),
         ];
 
         foreach (string shortcut in shortcuts.Distinct(StringComparer.OrdinalIgnoreCase))
@@ -1580,6 +1578,7 @@ public partial class App : Application
             }
         }
     }
+
 
     private static bool EnsureInstalledExecutable()
     {

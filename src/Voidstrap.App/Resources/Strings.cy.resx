@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Ni allaiVoidstrap ddileu llwybro AssetWarp dros ben o'r ffeil gwesteiwr Windows . Ni fydd Roblox yn gallu llwytho gweadau nac asedau eraill nes iddo gael ei ddileu. RhedegVoidstrap fel gweinyddwr i'w glirio.</value>
+    <value>Ni allaiFeatherstrap ddileu llwybro AssetWarp dros ben o'r ffeil gwesteiwr Windows . Ni fydd Roblox yn gallu llwytho gweadau nac asedau eraill nes iddo gael ei ddileu. RhedegFeatherstrap fel gweinyddwr i'w glirio.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>MaeRoblox wedi clytio Flesion ac AssetWarp, felly nid ydynt yn gweithio mwyach. Mae Voidstrap bellach yn dileu popeth AssetWarp sydd ar ôl ar eich system, gan gynnwys ei gyfluniadau, storfa a thystysgrif diogelwch.
+    <value>MaeRoblox wedi clytio Flesion ac AssetWarp, felly nid ydynt yn gweithio mwyach. Mae Featherstrap bellach yn dileu popeth AssetWarp sydd ar ôl ar eich system, gan gynnwys ei gyfluniadau, storfa a thystysgrif diogelwch.
 
 ByddWindows yn gofyn ichi gadarnhau dileu'r dystysgrif nesaf. Cliciwch Ydw i orffen y glanhau fel bodRoblox yn rhedeg fel arfer.</value>
   </data>
@@ -129,13 +129,13 @@ ByddWindows yn gofyn ichi gadarnhau dileu'r dystysgrif nesaf. Cliciwch Ydw i orf
     <value>MaeRoblox yn rhedeg ar hyn o bryd, a bydd lansio enghraifft arall yn ei gau. Ydych chi'n siŵr eich bod am barhau i lansio?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Rhaid i chi osod Voidstrap yn gyntaf cyn dadosod.</value>
+    <value>Rhaid i chi osod Featherstrap yn gyntaf cyn dadosod.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Nid oes ganVoidstrap ddigon o le ar y ddisg i lawrlwytho a gosod Roblox. Rhyddhewch ychydig o le ar y ddisg a cheisiwch eto.</value>
+    <value>Nid oes ganFeatherstrap ddigon o le ar y ddisg i lawrlwytho a gosod Roblox. Rhyddhewch ychydig o le ar y ddisg a cheisiwch eto.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Wrthi'n cymhwyso addasiadau Voidstrap ...</value>
+    <value>Wrthi'n cymhwyso addasiadau Featherstrap ...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>Wrthi'n ffurfweddu {product}...</value>
@@ -328,10 +328,10 @@ ByddWindows yn gofyn ichi gadarnhau dileu'r dystysgrif nesaf. Cliciwch Ydw i orf
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>MaeVoidstrap wedi dadosod yn llwyddiannus</value>
+    <value>MaeFeatherstrap wedi dadosod yn llwyddiannus</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>MaeRoblox yn rhedeg ar hyn o bryd, ond rhaid ei gau cyn dadosod Voidstrap. Hoffech chi gauRoblox nawr?</value>
+    <value>MaeRoblox yn rhedeg ar hyn o bryd, ond rhaid ei gau cyn dadosod Featherstrap. Hoffech chi gauRoblox nawr?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>MaeRoblox yn gofyn am ddefnyddio cydrannau Windows Media Foundation. Mae'n ymddangos eich bod yn eu colli, mae'n debyg oherwydd eich bod yn defnyddio rhifyn N o Windows . Gosodwch nhw yn gyntaf, ac yna lansiwchRoblox .</value>
@@ -479,7 +479,7 @@ ByddWindows yn gofyn ichi gadarnhau dileu'r dystysgrif nesaf. Cliciwch Ydw i orf
     <value>Methu ymuno â'r gweinydd hwnnw</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Mewngofnodwch trwy Gosodiadau&gt; Server Matchmaker fel y gall Voidstrap ddarganfod ble mae pob gweinydd</value>
+    <value>Mewngofnodwch trwy Gosodiadau&gt; Server Matchmaker fel y gall Featherstrap ddarganfod ble mae pob gweinydd</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Nid oedd modd dod o hyd i'ch lleoliad, felly ni all gweinyddwyr gael eu rhestru yn ôl ping</value>
@@ -548,22 +548,22 @@ ByddWindows yn gofyn ichi gadarnhau dileu'r dystysgrif nesaf. Cliciwch Ydw i orf
     <value>Gwall cysylltedd</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Nid ywVoidstrap yn gallu cysylltu â {0}</value>
+    <value>Nid ywFeatherstrap yn gallu cysylltu â {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Copïo cynnwys y log</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Digwyddodd eithriad wrth redeg Corestrap/Voidstrap</value>
+    <value>Digwyddodd eithriad wrth redeg Corestrap/Featherstrap</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Gwiriwch y [Voidstrap Wiki ]({0}) yn gyntaf i weld a yw'r broblem hon eisoes wedi cael sylw gyda thrwsiad.
+    <value>Gwiriwch y [Featherstrap Wiki ]({0}) yn gyntaf i weld a yw'r broblem hon eisoes wedi cael sylw gyda thrwsiad.
 
 Os na, yna rhowch wybod am yr eithriad hwn trwy [ rhifynGitHub ] ({1}) ynghyd â chopi o'r ffeil log a grëwyd.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Eithriad Voidstrap</value>
+    <value>Eithriad Featherstrap</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Custom</value>
@@ -578,10 +578,10 @@ Os na, yna rhowch wybod am yr eithriad hwn trwy [ rhifynGitHub ] ({1}) ynghyd â
     <value>Fake Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (Clasurol)</value>
+    <value>Featherstrap (Clasurol)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (Gwydr)</value>
+    <value>Featherstrap (Gwydr)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Etifeddiaeth (2008 - 2011)</value>
@@ -700,14 +700,14 @@ Os na, yna rhowch wybod am yr eithriad hwn trwy [ rhifynGitHub ] ({1}) ynghyd â
   <data name="Enums.Theme.Blue" xml:space="preserve">
     <value>Glas</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
+    <value>Featherstrap</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>MaeVoidstrap wedi'i uwchraddio i fersiwn newydd</value>
+    <value>MaeFeatherstrap wedi'i uwchraddio i fersiwn newydd</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Mae'r fersiwn o Voidstrap rydych chi wedi'i lansio yn wahanol i'r fersiwn rydych chi wedi'i osod ar hyn o bryd.
+    <value>Mae'r fersiwn o Featherstrap rydych chi wedi'i lansio yn wahanol i'r fersiwn rydych chi wedi'i osod ar hyn o bryd.
 Hoffech chi uwchraddio eich fersiwn sydd wedi'i gosod ar hyn o bryd?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -763,7 +763,7 @@ Hoffech chi uwchraddio eich fersiwn sydd wedi'i gosod ar hyn o bryd?</value>
     <value>Sylwch na fydd eich holl newidiadau yn berthnasol ar unwaith nes i chi gau pob achos Roblox sydd ar agor ar hyn o bryd.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>MaeVoidstrap eisoes yn rhedeg</value>
+    <value>MaeFeatherstrap eisoes yn rhedeg</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -784,7 +784,7 @@ Hoffech chi uwchraddio eich fersiwn sydd wedi'i gosod ar hyn o bryd?</value>
     <value>Teitl</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Ffurfweddwch sut y dylai Voidstrap edrych.</value>
+    <value>Ffurfweddwch sut y dylai Featherstrap edrych.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Thema Fyd-eang</value>
@@ -802,10 +802,10 @@ Hoffech chi uwchraddio eich fersiwn sydd wedi'i gosod ar hyn o bryd?</value>
     <value>Ymddangosiad</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>ByddVoidstrap yn gwirio ac yn diweddaru ei hun yn awtomatig wrth lansio Roblox.</value>
+    <value>ByddFeatherstrap yn gwirio ac yn diweddaru ei hun yn awtomatig wrth lansio Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Diweddaru Voidstrapyn awtomatig</value>
+    <value>Diweddaru Featherstrapyn awtomatig</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Atal rhag cau eich gêm bresennol rhag lansio un arall yn ddamweiniol.</value>
@@ -814,7 +814,7 @@ Hoffech chi uwchraddio eich fersiwn sydd wedi'i gosod ar hyn o bryd?</value>
     <value>Anogwch i gadarnhau wrth lansio enghraifft Roblox arall</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Ffurfweddwch beth ddylai Voidstrap ei wneud wrth lansio Roblox.</value>
+    <value>Ffurfweddwch beth ddylai Featherstrap ei wneud wrth lansio Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>ByddRoblox yn cael ei osod yn ffres ar y lansiad nesaf.</value>
@@ -893,10 +893,10 @@ PEIDIWCH â defnyddio hwn i fewnforio "rhestrau baner" mawr a wneir gan bobl era
     <value>Ffeiliau eicon</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Ni ellir gosodVoidstrap yma. Dewiswch leoliad gwahanol, neu trowch at ddefnyddio'r lleoliad rhagosodedig trwy glicio ar y botwm ailosod.</value>
+    <value>Ni ellir gosodFeatherstrap yma. Dewiswch leoliad gwahanol, neu trowch at ddefnyddio'r lleoliad rhagosodedig trwy glicio ar y botwm ailosod.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Mae'r ffolder rydych chi wedi dewis gosod Voidstrap iddo eisoes yn bodoli ac NID yw'n wag. Argymhellir yn gryf bod Voidstrap yn cael ei osod yn ei ffolder annibynnol ei hun.
+    <value>Mae'r ffolder rydych chi wedi dewis gosod Featherstrap iddo eisoes yn bodoli ac NID yw'n wag. Argymhellir yn gryf bod Featherstrap yn cael ei osod yn ei ffolder annibynnol ei hun.
 
 Awgrymir newid i'r lleoliad canlynol:
 {0}
@@ -909,7 +909,7 @@ Bydd dewis 'Na' yn anwybyddu'r rhybudd hwn ac yn parhau â'r gosodiad.</value>
     <value>Rhaid i chi osod lleoliad gosod</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Nid oes ganVoidstrap fynediad ysgrifennu i'r lleoliad gosod rydych chi wedi'i ddewis. Dewiswch leoliad arall.</value>
+    <value>Nid oes ganFeatherstrap fynediad ysgrifennu i'r lleoliad gosod rydych chi wedi'i ddewis. Dewiswch leoliad arall.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Olrhain gweithgaredd</value>
@@ -960,7 +960,7 @@ Bydd dewis 'Na' yn anwybyddu'r rhybudd hwn ac yn parhau â'r gosodiad.</value>
     <value>Peidiwch â gadael i ap bwrdd gwaith</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Yn caniatáu i Voidstrap ganfod pa gêm Roblox rydych chi'n ei chwarae. Efallai y bydd angen hyn ar rai nodweddion.</value>
+    <value>Yn caniatáu i Featherstrap ganfod pa gêm Roblox rydych chi'n ei chwarae. Efallai y bydd angen hyn ar rai nodweddion.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Galluogi olrhain gweithgaredd</value>
@@ -1039,10 +1039,10 @@ Bydd dewis 'Na' yn anwybyddu'r rhybudd hwn ac yn parhau â'r gosodiad.</value>
     <value>Daw newidiadau i rym y tro nesaf y byddwch yn lansio Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>GosodiadauVoidstrap wedi'u Cadw!</value>
+    <value>GosodiadauFeatherstrap wedi'u Cadw!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>GosodiadauVoidstrap</value>
+    <value>GosodiadauFeatherstrap</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Dewiswch iaith ddewisol</value>
@@ -1067,7 +1067,7 @@ Efallai na fydd rhai testun yn cael ei gyfieithu i'r iaith a ffafrir.</value>
     <value>Cyfieithu Iaith yn Awtomatig</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Cyfieithwch y rhyngwyneb Voidstrap cyfan i unrhyw iaith. Defnyddir cyfieithiadau brodorol yn gyntaf, a chyfieithir y testun sy'n weddill yn fyw.</value>
+    <value>Cyfieithwch y rhyngwyneb Featherstrap cyfan i unrhyw iaith. Defnyddir cyfieithiadau brodorol yn gyntaf, a chyfieithir y testun sy'n weddill yn fyw.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + UI Newydd)</value>
@@ -1076,7 +1076,7 @@ Efallai na fydd rhai testun yn cael ei gyfieithu i'r iaith a ffafrir.</value>
     <value>Rendro a Graffeg</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Caniatáu i Voidstrap reoli Fast Flags</value>
+    <value>Caniatáu i Featherstrap reoli Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Bydd analluogi hyn yn atal unrhyw beth sydd wedi'i ffurfweddu yma rhag cael ei gymhwyso i Roblox.</value>
@@ -1107,7 +1107,7 @@ Efallai na fydd rhai testun yn cael ei gyfieithu i'r iaith a ffafrir.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Ni fydd ffeil log yn cael ei ysgrifennu ar gyfer y lansiad hwn oherwydd nid yw Voidstrap yn gallu ysgrifennu i'r ffolder yn '{0}'</value>
+    <value>Ni fydd ffeil log yn cael ei ysgrifennu ar gyfer y lansiad hwn oherwydd nid yw Featherstrap yn gallu ysgrifennu i'r ffolder yn '{0}'</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Diofyn</value>
@@ -1119,7 +1119,7 @@ Efallai na fydd rhai testun yn cael ei gyfieithu i'r iaith a ffafrir.</value>
     <value>System ddiofyn</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>GosodwrVoidstrap</value>
+    <value>GosodwrFeatherstrap</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Croeso</value>
@@ -1138,9 +1138,9 @@ Efallai na fydd rhai testun yn cael ei gyfieithu i'r iaith a ffafrir.</value>
     <value>Nesaf</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Diolch am lawrlwytho Voidstrap.
+    <value>Diolch am lawrlwytho Featherstrap.
 
-Bydd y broses osod hon yn gyflym ac yn syml, a byddwch yn gallu ffurfweddu unrhyw un o osodiadau Voidstrapar ôl ei osod.</value>
+Bydd y broses osod hon yn gyflym ac yn syml, a byddwch yn gallu ffurfweddu unrhyw un o osodiadau Featherstrapar ôl ei osod.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1162,16 +1162,16 @@ Bydd y broses osod hon yn gyflym ac yn syml, a byddwch yn gallu ffurfweddu unrhy
     <value>Eicon Dewislen Cychwyn</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>MaeVoidstrap wedi'i osod! Bydd 
+    <value>MaeFeatherstrap wedi'i osod! Bydd 
  
-Roblox yn gosod pan fyddwch chi'n ei lansio gydaVoidstrap am y tro cyntaf. Cyn hynny, efallai y byddwch am addasu gosodiadauVoidstrap . 
+Roblox yn gosod pan fyddwch chi'n ei lansio gydaFeatherstrap am y tro cyntaf. Cyn hynny, efallai y byddwch am addasu gosodiadauFeatherstrap . 
  
-Peidiwch â defnyddio'r llwybr byr "Roblox Player" Ni fyddVoidstrap yn rhedeg ag ef. Os nad ywVoidstrap yn ymddangos wrth lansio o'r wefan, agorwchRoblox gydaVoidstrap unwaith o'r bwrdd gwaith i'w drwsio. 
+Peidiwch â defnyddio'r llwybr byr "Roblox Player" Ni fyddFeatherstrap yn rhedeg ag ef. Os nad ywFeatherstrap yn ymddangos wrth lansio o'r wefan, agorwchRoblox gydaFeatherstrap unwaith o'r bwrdd gwaith i'w drwsio. 
  
 Beth hoffech chi ei wneud?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Ffurfweddu gosodiadau Voidstrap</value>
+    <value>Ffurfweddu gosodiadau Featherstrap</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Tweak gyda'r holl nodweddion sydd ganddo i'w cynnig</value>
@@ -1183,10 +1183,10 @@ Beth hoffech chi ei wneud?</value>
     <value>Bydd yn eich gollwng i'r app bwrdd gwaith unwaith y bydd popeth wedi'i wneud</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Dadosod Voidstrap</value>
+    <value>Dadosod Featherstrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Bydd dadosod Voidstrap yn ei dynnu o'ch system ac yn adfer y lansiwr Roblox rhagosodedig os yw'n dal i gael ei osod. 
+    <value>Bydd dadosod Featherstrap yn ei dynnu o'ch system ac yn adfer y lansiwr Roblox rhagosodedig os yw'n dal i gael ei osod. 
  
 Bydd unrhyw beth sy'n cael ei gloi neu sy'n cael ei ddefnyddio yn cael ei lanhau'n awtomatig unwaith y caiff ei ryddhau.</value>
   </data>
@@ -1194,7 +1194,7 @@ Bydd unrhyw beth sy'n cael ei gloi neu sy'n cael ei ddefnyddio yn cael ei lanhau
     <value>Cadwch fy gosodiadau a mods</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Byddant yn cael eu cadw lle gosodwyd Voidstrap , a byddant yn cael eu hadfer yn awtomatig wrth ailosod.</value>
+    <value>Byddant yn cael eu cadw lle gosodwyd Featherstrap , a byddant yn cael eu hadfer yn awtomatig wrth ailosod.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Dadosod</value>
@@ -1203,16 +1203,16 @@ Bydd unrhyw beth sy'n cael ei gloi neu sy'n cael ei ddefnyddio yn cael ei lanhau
     <value>Lansio Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Nid oeddVoidstrap yn gallu creu llwybrau byr ar gyfer y ddewislen Penbwrdd a Chychwyn. Ceisiwch eu creu yn nes ymlaen trwy'r gosodiadau.</value>
+    <value>Nid oeddFeatherstrap yn gallu creu llwybrau byr ar gyfer y ddewislen Penbwrdd a Chychwyn. Ceisiwch eu creu yn nes ymlaen trwy'r gosodiadau.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Gwiriwch y [Voidstrap Wiki ]({0}) yn gyntaf i weld a yw'r broblem hon eisoes wedi cael sylw gyda thrwsiad.
+    <value>Gwiriwch y [Featherstrap Wiki ]({0}) yn gyntaf i weld a yw'r broblem hon eisoes wedi cael sylw gyda thrwsiad.
 
-Os na, rhowch wybod am yr eithriad hwn i gynhalwyr y fforc hwn. PEIDIWCH â rhoi gwybod i faterion GitHub Voidstrap am hyn, gan mai adeilad answyddogol yw hwn.</value>
+Os na, rhowch wybod am yr eithriad hwn i gynhalwyr y fforc hwn. PEIDIWCH â rhoi gwybod i faterion GitHub Featherstrap am hyn, gan mai adeilad answyddogol yw hwn.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Ffurfweddu sut y gellir lansio Voidstrap yn rhwydd.</value>
+    <value>Ffurfweddu sut y gellir lansio Featherstrap yn rhwydd.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Cyffredinol</value>
@@ -1252,7 +1252,7 @@ Os na, rhowch wybod am yr eithriad hwn i gynhalwyr y fforc hwn. PEIDIWCH â rhoi
     <value>Cyfieithwyr</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Mae'r fersiwn o Voidstrap rydych chi wedi'i lansio yn hŷn na'r fersiwn rydych chi wedi'i osod ar hyn o bryd.
+    <value>Mae'r fersiwn o Featherstrap rydych chi wedi'i lansio yn hŷn na'r fersiwn rydych chi wedi'i osod ar hyn o bryd.
 Gall problemau godi ac efallai y bydd eich gosodiadau'n cael eu newid. Argymhellir ailosod.
 Ydych chi'n siŵr eich bod am barhau?</value>
   </data>
@@ -1281,9 +1281,9 @@ Ydych chi'n siŵr eich bod am barhau?</value>
     <value>Ceisiwch eto yn nes ymlaen.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>MaeVoidstrap wedi'i osod yn y lleoliad hwn o'r blaen ac mae'n dal i fod yn bresennol, fodd bynnag ni all y gosodwr drosysgrifo'r hen weithredadwy. 
+    <value>MaeFeatherstrap wedi'i osod yn y lleoliad hwn o'r blaen ac mae'n dal i fod yn bresennol, fodd bynnag ni all y gosodwr drosysgrifo'r hen weithredadwy. 
  
-Dilëwch Voidstrap.exe â llaw o'r lleoliad gosod neu ceisiwch ailgychwyn eich system, ac yna ceisiwch ei osod eto wedyn.</value>
+Dilëwch Featherstrap.exe â llaw o'r lleoliad gosod neu ceisiwch ailgychwyn eich system, ac yna ceisiwch ei osod eto wedyn.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Ddim ar gael</value>
@@ -1298,7 +1298,7 @@ Dilëwch Voidstrap.exe â llaw o'r lleoliad gosod neu ceisiwch ailgychwyn eich s
     <value>Ffurfweddu paramedrau cymhwysiad fel ymddygiad graddio DPI ac [optimeiddio sgrin lawn] ({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Nid ywRoblox wedi'i osod eto. LansiwchRoblox gan ddefnyddio Voidstrap o leiaf unwaith cyn ceisio defnyddio'r opsiwn hwn.</value>
+    <value>Nid ywRoblox wedi'i osod eto. LansiwchRoblox gan ddefnyddio Featherstrap o leiaf unwaith cyn ceisio defnyddio'r opsiwn hwn.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Ydych chi'n siŵr eich bod am ganslo'r gosodiad?</value>
@@ -1316,10 +1316,10 @@ Dilëwch Voidstrap.exe â llaw o'r lleoliad gosod neu ceisiwch ailgychwyn eich s
     <value>Echdynnu eiconau Roblox i ffolder</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Yn eich galluogi i ddefnyddio ystod Voidstrapo eiconau Roblox ar gyfer eich llwybrau byr. [Gweler sut.]({0})</value>
+    <value>Yn eich galluogi i ddefnyddio ystod Featherstrapo eiconau Roblox ar gyfer eich llwybrau byr. [Gweler sut.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Nid ywVoidstrap yn gallu ysgrifennu at y Gofrestrfa Windows . Mae gwrthfeirws yn debygol o ymyrryd ac achosi problemau. Gwiriwch i wneud yn siŵr nad oes unrhyw beth a fyddai'n cyfyngu ar weithrediadVoidstrap .</value>
+    <value>Nid ywFeatherstrap yn gallu ysgrifennu at y Gofrestrfa Windows . Mae gwrthfeirws yn debygol o ymyrryd ac achosi problemau. Gwiriwch i wneud yn siŵr nad oes unrhyw beth a fyddai'n cyfyngu ar weithrediadFeatherstrap .</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Ailosod popeth i ragosodiadau</value>
@@ -1379,10 +1379,10 @@ Hoffech chi alluogi modd prawf?</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Allforio</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Newid gosodiadau lleoli a gosod ar gyfer Roblox &amp; Voidstrap.</value>
+    <value>Newid gosodiadau lleoli a gosod ar gyfer Roblox &amp; Featherstrap.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Fersiwn</value>
@@ -1433,7 +1433,7 @@ Hoffech chi alluogi modd prawf?</value>
     <value>Neges</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Diolch am ddefnyddio Bloxshade gyda Voidstrap</value>
+    <value>Diolch am ddefnyddio Bloxshade gyda Featherstrap</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Mae cymorth Bloxshade wedi'i alluogi</value>
@@ -1451,10 +1451,10 @@ Hoffech chi alluogi modd prawf?</value>
     <value>Copïo testun</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Bydd cyflymiad caledwedd yn cael ei analluogi y tro nesaf y bydd Voidstrap yn dechrau.</value>
+    <value>Bydd cyflymiad caledwedd yn cael ei analluogi y tro nesaf y bydd Featherstrap yn dechrau.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Bydd cyflymiad caledwedd yn cael ei ail-alluogi y tro nesaf y bydd Voidstrap yn dechrau.</value>
+    <value>Bydd cyflymiad caledwedd yn cael ei ail-alluogi y tro nesaf y bydd Featherstrap yn dechrau.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Diweddariadau a chyhoeddiadau diweddaraf</value>
@@ -1463,7 +1463,7 @@ Hoffech chi alluogi modd prawf?</value>
     <value>Sobr</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Ffurfweddu'r Linux runtimes Voidstrap yn lansio Roblox gyda. Mae Sober yn rhedeg y chwaraewr, mae Vinegar yn rhedeg Stiwdio. Mae Voidstrap yn newid opsiynau rydych chi'n eu diystyru'n benodol yn unig.</value>
+    <value>Ffurfweddu'r Linux runtimes Featherstrap yn lansio Roblox gyda. Mae Sober yn rhedeg y chwaraewr, mae Vinegar yn rhedeg Stiwdio. Mae Featherstrap yn newid opsiynau rydych chi'n eu diystyru'n benodol yn unig.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Defnyddiwch Sober rhagosodedig</value>
@@ -1589,7 +1589,7 @@ Hoffech chi alluogi modd prawf?</value>
     <value>Clirio'r ffont</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Yn defnyddio rendrad testun cliriach ar ôl ailgychwyn Voidstrap .</value>
+    <value>Yn defnyddio rendrad testun cliriach ar ôl ailgychwyn Featherstrap .</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Cefndir personol</value>
@@ -1616,7 +1616,7 @@ Hoffech chi alluogi modd prawf?</value>
     <value>Cefndir ffenestr</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Dewiswch y deunydd a ddangosir y tu ôl i ffenestri Voidstrap .</value>
+    <value>Dewiswch y deunydd a ddangosir y tu ôl i ffenestri Featherstrap .</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Chwyddo tudalen</value>
@@ -1632,7 +1632,7 @@ Hoffech chi alluogi modd prawf?</value>
 
 Mewngofnodi i Roblox Mae VNG am y tro cyntaf yn mudo'ch cyfrif i VNG . Mae Roblox yn nodi na fyddwch bellach yn gallu defnyddio'r cyfrif hwnnw yn yr app Roblox byd-eang.
 
-Trin y mudo cyfrif hwn fel un parhaol. Ni all Voidstrap ei wrthdroi. Nid yw dadosod VNG neu analluogi'r opsiwn hwn yn adfer mynediad cyfrif byd-eang. Bydd cyfyngiadau cyfrif a rhanbarthol VNG yn berthnasol.
+Trin y mudo cyfrif hwn fel un parhaol. Ni all Featherstrap ei wrthdroi. Nid yw dadosod VNG neu analluogi'r opsiwn hwn yn adfer mynediad cyfrif byd-eang. Bydd cyfyngiadau cyfrif a rhanbarthol VNG yn berthnasol.
 
 Nid yw lawrlwytho'r ffeiliau yn unig yn mudo'ch cyfrif. Gall mewngofnodi neu lansio gyda chyfrif sy'n bodoli olygu bod y cyfrif hwnnw'n agored i fudo.
 
@@ -1642,7 +1642,7 @@ Parhewch dim ond os ydych yn derbyn colli mynediad ap byd-eang ar gyfer unrhyw g
     <value>Ydych chi'n siŵr?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Rhybudd terfynol: gall arwyddo i mewn i Roblox VNG fudo'ch cyfrif yn barhaol a dileu mynediad i'r app Roblox byd-eang. Ni all Voidstrap wrthdroi hyn.
+    <value>Rhybudd terfynol: gall arwyddo i mewn i Roblox VNG fudo'ch cyfrif yn barhaol a dileu mynediad i'r app Roblox byd-eang. Ni all Featherstrap wrthdroi hyn.
 
 Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharhau.</value>
   </data>
@@ -1830,7 +1830,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Mae Crosshair wedi'i ffurfweddu, ond ni ddaethpwyd o hyd i ffenestr croeswallt na chroeswallt cyfansawdd gweithredol yn y broses hon.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Mae ystadegau wedi'u ffurfweddu, ond ni chanfuwyd ffenestr ystadegau yn y broses hon. Nid yw hyn yn sefydlu methiant creu nac yn diystyru proses Voidstrap arall.</value>
+    <value>Mae ystadegau wedi'u ffurfweddu, ond ni chanfuwyd ffenestr ystadegau yn y broses hon. Nid yw hyn yn sefydlu methiant creu nac yn diystyru proses Featherstrap arall.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Mae cleient heb ffiniau yn cwmpasu ei fonitor</value>
@@ -1875,7 +1875,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Wedi samplu {0:HH:mm:ss.fff zzz}, yn cael ei adnewyddu bob eiliad ac ar newidiadau ffenestr</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Mae'r darlleniadau hyn yn disgrifio'r broses Voidstrap hon. Mae'n bosibl na fydd Windows sy'n eiddo i broses arall wedi'i restru.</value>
+    <value>Mae'r darlleniadau hyn yn disgrifio'r broses Featherstrap hon. Mae'n bosibl na fydd Windows sy'n eiddo i broses arall wedi'i restru.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Troshaen ystadegau</value>
@@ -2117,7 +2117,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
     <value>Nid yw'r gweinydd preifat hwn yn y rhestr gweinyddwyr y gall eich cyfrif ei gweld, felly nid oes modd darllen ei gyfrif chwaraewyr.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Dim ond gyda chyfrif wedi'i lofnodi i mewn y maeRoblox yn rhannu cyfrif chwaraewr gweinydd preifat. Mewngofnodwch iRoblox yn Voidstrap i'w weld.</value>
+    <value>Dim ond gyda chyfrif wedi'i lofnodi i mewn y maeRoblox yn rhannu cyfrif chwaraewr gweinydd preifat. Mewngofnodwch iRoblox yn Featherstrap i'w weld.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Nid ywRoblox yn rhestru gweinyddwyr neilltuedig, a ddefnyddir ar gyfer teleports a phartïon, felly ni ellir darllen eu cyfrif chwaraewyr.</value>
@@ -2150,7 +2150,7 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Gweinyddion Preifat</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Proffiliau gosodiadau</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Enw proffil</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Enghraifft: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Enghraifft: FeatherstrapProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Cadw proffil</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Proffiliau wedi'u cadw</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Cymhwyso proffil</value></data>
@@ -2162,8 +2162,8 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Nid oedd modd cymhwyso'r proffil ac nid oedd modd adfer y gosodiadau blaenorol.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Disodli'r proffil "{0}" a gadwyd gyda'ch gosodiadau cyfredol?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Cadwyd "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Gwneud cais "{0}" ? Mae hyn yn disodli eich gosodiadau Voidstrap cyfredol a FastFlags, yna'n ailagor gosodiadau Voidstrap .</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Cymhwyswyd y proffil. Ailgychwyn Voidstrap i adnewyddu pob tudalen gosodiadau.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Gwneud cais "{0}" ? Mae hyn yn disodli eich gosodiadau Featherstrap cyfredol a FastFlags, yna'n ailagor gosodiadau Featherstrap .</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Cymhwyswyd y proffil. Ailgychwyn Featherstrap i adnewyddu pob tudalen gosodiadau.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Ailgychwyn nawr</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Dileu'r proffil "{0}" sydd wedi'i gadw? Bydd eich gosodiadau presennol yn aros fel y maent.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Wedi dileu "{0}" .</value></data>
@@ -2195,15 +2195,15 @@ Teipiwch yr union ymadrodd a ddangosir isod i dderbyn y cyfyngiadau hyn a pharha
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>MaeSwiftTunnel wedi'i gofrestru ond mae ei ffeiliau app ar goll. Dadosodwch a'i osod eto i'w atgyweirio</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Nid oes gan y datganiad SwiftTunnel diweddaraf osodwr Windows wedi'i ddilysu ar gyfer y cyfrifiadur hwn</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Dewiswch ble i storio data Voidstrap</value>
+    <value>Dewiswch ble i storio data Featherstrap</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>MaeVoidstrap yn cadw ei osodiadau a'i mods yma. Mae'r cais yn aros yn ei leoliad presennol. Mae Roblox wedi'i osod ar wahân mewn Cymwysiadau.</value>
+    <value>MaeFeatherstrap yn cadw ei osodiadau a'i mods yma. Mae'r cais yn aros yn ei leoliad presennol. Mae Roblox wedi'i osod ar wahân mewn Cymwysiadau.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>MaeVoidstrap yn barod.
+    <value>MaeFeatherstrap yn barod.
 
-ByddRoblox yn cael ei lawrlwytho pan fyddwch chi'n ei lansio trwyVoidstrap am y tro cyntaf. Gallwch chi addasu'ch gosodiadau cyn lansio.
+ByddRoblox yn cael ei lawrlwytho pan fyddwch chi'n ei lansio trwyFeatherstrap am y tro cyntaf. Gallwch chi addasu'ch gosodiadau cyn lansio.
 
 Beth hoffech chi ei wneud?</value>
   </data>
@@ -2211,7 +2211,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Roblox ar gyfer macOS</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>MaeVoidstrap yn lawrlwytho'r app Roblox swyddogol i mewn i Geisiadau y tro cyntaf i chi glicio Lansio, a'i gadw'n gyfredol ar ôl hynny. Nid oes angen gosodiad ar wahân.</value>
+    <value>MaeFeatherstrap yn lawrlwytho'r app Roblox swyddogol i mewn i Geisiadau y tro cyntaf i chi glicio Lansio, a'i gadw'n gyfredol ar ôl hynny. Nid oes angen gosodiad ar wahân.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>Nid oedd modd dod o hyd i'r ffeil cyfrwng a ddewiswyd.</value>
@@ -2259,10 +2259,10 @@ Beth hoffech chi ei wneud?</value>
     <value>Diystyru</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Ailgychwyn Voidstrap i gymhwyso'r newid hwn.</value>
+    <value>Ailgychwyn Featherstrap i gymhwyso'r newid hwn.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap Wedi'i Gadw A'i Lansio Roblox!</value>
+    <value>Featherstrap Wedi'i Gadw A'i Lansio Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Mae newidiadau wedi'u cadw.</value>
@@ -2283,7 +2283,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Rydych chi i gyd wedi'ch dal i fyny</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Mae damweiniau, gwallau a diweddariadau pwysig o Voidstrap yn ymddangos yma.</value>
+    <value>Mae damweiniau, gwallau a diweddariadau pwysig o Featherstrap yn ymddangos yma.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Ymlaen</value>
@@ -2297,8 +2297,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Agor Ffolder Logiau</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>LogiauVoidstrap</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>LogiauFeatherstrap</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>LogiauRoblox</value>
@@ -2309,11 +2309,11 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Cefnogaeth</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Cefnogi Voidstrap</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Cefnogi Featherstrap</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Ailgychwyn Voidstrap</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Ailgychwyn Featherstrap</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Tiwtorial sylfaenol</value>
@@ -2325,7 +2325,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Roedd sioeau cartref yn cynnwys ac yn argymell gemau Roblox. Dewiswch Chwarae ar gêm i'w lansio.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Defnyddiwch y bar ochr i newid rhwng y prif dudalennau gosodiadau. Mae lleoli yn rheoli sut mae Roblox yn lansio, ac mae Appearance yn newid sut mae Voidstrap yn edrych.</value>
+    <value>Defnyddiwch y bar ochr i newid rhwng y prif dudalennau gosodiadau. Mae lleoli yn rheoli sut mae Roblox yn lansio, ac mae Appearance yn newid sut mae Featherstrap yn edrych.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Defnyddiwch y botwm hwn i gwympo'r bar ochr i eiconau neu ei ehangu i ddangos enwau tudalennau.</value>
@@ -2334,7 +2334,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Mae'r llyfrgell yn grwpio'ch gemau Roblox sydd wedi'u cadw ac a chwaraewyd yn ddiweddar. Agorwch ef o'r ddewislen Tudalennau yn y bar uchaf.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Mae Voidstrap Mods yn gadael ichi bori trwy mods cymunedol. Defnyddiwch y ddewislen Tudalennau yn y bar uchaf i ddod yn ôl yma.</value>
+    <value>Mae Featherstrap Mods yn gadael ichi bori trwy mods cymunedol. Defnyddiwch y ddewislen Tudalennau yn y bar uchaf i ddod yn ôl yma.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Yn «Mods», dewiswch «Addasu», yna agorwch «Troshaenau» i addasu’r elfennau hyn. Doc sesiwn, cefndir tudalen gartref, lliw sgrin ac mewn offer gêm.</value>
@@ -2439,7 +2439,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Delwedd gefndir</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Mewnforio delwedd, fideo neu GIF fel cefndir Voidstrap .</value>
+    <value>Mewnforio delwedd, fideo neu GIF fel cefndir Featherstrap .</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Wedi'i osod o'r ddelwedd goleuo wrth fewnforio. Gallwch ei newid wedyn.</value>
@@ -2451,7 +2451,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Dangos cefndir ym mhobman</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Yn defnyddio'r cefndir y tu ôl i bob ffenestr Voidstrap , nid yn unig y prif un.</value>
+    <value>Yn defnyddio'r cefndir y tu ôl i bob ffenestr Featherstrap , nid yn unig y prif un.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Eira</value>
@@ -2469,7 +2469,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Corneli ffenestri</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Pa mor rownd corneli pob ffenestr Voidstrap .</value>
+    <value>Pa mor rownd corneli pob ffenestr Featherstrap .</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Crwnder cornel</value>
@@ -2493,13 +2493,13 @@ Beth hoffech chi ei wneud?</value>
     <value>Cefndir Ffenestr</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Dewiswch y deunydd y tu ôl i ffenestri Voidstrap .</value>
+    <value>Dewiswch y deunydd y tu ôl i ffenestri Featherstrap .</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Ffont Cais</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Newidiwch y ffont a ddefnyddir ar draws yr holl Voidstrap.</value>
+    <value>Newidiwch y ffont a ddefnyddir ar draws yr holl Featherstrap.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Dewiswch Ffont...</value>
@@ -2741,8 +2741,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Rheolwr Skybox</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Dewiswch blwch awyr unwaith. Mae Voidstrap yn ei lawrlwytho a'i gymhwyso'n ddiogel pan fydd Roblox yn dechrau.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Dewiswch blwch awyr unwaith. Mae Featherstrap yn ei lawrlwytho a'i gymhwyso'n ddiogel pan fydd Roblox yn dechrau.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Blwch awyr personol</value>
@@ -3264,7 +3264,7 @@ Beth hoffech chi ei wneud?</value>
     <value>MaeNVIDIA FFlags ar gyfer defnyddwyr uwch yn unig</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Mae'r gosodiadau hyn yn newid y proffil gyrrwr NVIDIA y mae Roblox yn rhedeg ag ef. Gall gwerth anghywir ostwng eich FPS, ychwanegu oedi mewn mewnbwn, achosi tagwyr, diffygion gweledol neu ddamweiniau, a gall hyd yn oed atal Roblox rhag cychwyn. Mae'r newidiadau yn cael eu cadw yn eich gyrrwr NVIDIA , felly maen nhw'n aros ar ôl i chi gau neu ddadosod Voidstrap.</value>
+    <value>Mae'r gosodiadau hyn yn newid y proffil gyrrwr NVIDIA y mae Roblox yn rhedeg ag ef. Gall gwerth anghywir ostwng eich FPS, ychwanegu oedi mewn mewnbwn, achosi tagwyr, diffygion gweledol neu ddamweiniau, a gall hyd yn oed atal Roblox rhag cychwyn. Mae'r newidiadau yn cael eu cadw yn eich gyrrwr NVIDIA , felly maen nhw'n aros ar ôl i chi gau neu ddadosod Featherstrap.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>I'w dadwneud, agorwch y Golygydd Uwch a defnyddiwch Ailosod NIP, sy'n rhoi pob gosodiad NVIDIA ar gyfer Roblox yn ôl i'r rhagosodiad gyrrwr. Dim ond os na allwch eu hailosod yma, diweddarwch neu ailosodwch eich gyrwyr NVIDIA i adfer y rhagosodiadau.</value>
@@ -3296,8 +3296,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Glanhawr</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>ByddVoidstrap yn dileu hen ddata i arbed lle</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>ByddFeatherstrap yn dileu hen ddata i arbed lle</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Pryd ddylai'r ffeiliau gael eu dileu</value>
@@ -3317,11 +3317,11 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>Bydd hen ffeiliau log yn cael eu dileu.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>LogiauVoidstrap</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>LogiauFeatherstrap</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Bydd logiauVoidstrap yn cael eu dileu.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Bydd logiauFeatherstrap yn cael eu dileu.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Glanhau storfa Roblox</value>
@@ -3347,8 +3347,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Lleihau adnoddau pan nad yw Roblox yn canolbwyntio</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>MatchmakerVoidstrap</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>MatchmakerFeatherstrap</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Galluogi</value>
@@ -3359,8 +3359,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Beth i ymuno</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Sut mae Voidstrap yn dewis rhwng y gweinyddwyr y mae'n dod o hyd iddynt</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Sut mae Featherstrap yn dewis rhwng y gweinyddwyr y mae'n dod o hyd iddynt</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Gofynnwch cyn symud gweinyddwyr</value>
@@ -3377,8 +3377,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Canolfan ddata a ffefrir</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>ByddVoidstrap bob amser yn rhoi cynnig ar yr un hwn yn gyntaf a dim ond yn cwympo'n ôl pan nad oes ganddo le</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>ByddFeatherstrap bob amser yn rhoi cynnig ar yr un hwn yn gyntaf a dim ond yn cwympo'n ôl pan nad oes ganddo le</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Canolfannau data</value>
@@ -3399,7 +3399,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Pan fyddwch yn ymuno â ffrind, cadw ei weinydd yn lle eich symud i un agosach</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Trowch un i ffwrdd i beidio byth â chael ei osod yno. Os yw Roblox yn eich rhoi mewn canolfan ddata wedi'i blocio, mae Voidstrap yn eich symud allan.</value>
+    <value>Trowch un i ffwrdd i beidio byth â chael ei osod yno. Os yw Roblox yn eich rhoi mewn canolfan ddata wedi'i blocio, mae Featherstrap yn eich symud allan.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Chwiliwch yn ôl dinas, rhanbarth neu wlad</value>
@@ -3416,8 +3416,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Gemau wedi'u hepgor</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Ychwanegwch y rheini yma ac mae Voidstrap yn ymuno fel arfer a byth yn eich symud.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Ychwanegwch y rheini yma ac mae Featherstrap yn ymuno fel arfer a byth yn eich symud.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Chwiliwch am gêm yn ôl enw, neu gludwch id lle</value>
@@ -3425,14 +3425,14 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Sgipio</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Peidiwch byth â gadael i Voidstrap ddewis gweinydd ar gyfer y gêm hon</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Peidiwch byth â gadael i Featherstrap ddewis gweinydd ar gyfer y gêm hon</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Lle id</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Gadewch i Voidstrap ddewis gweinyddwyr ar gyfer y gêm hon eto</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Gadewch i Featherstrap ddewis gweinyddwyr ar gyfer y gêm hon eto</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Uwch</value>
@@ -3449,14 +3449,14 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Ailgysylltu terfyn</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>MaeVoidstrap yn rhoi'r gorau i geisio ar ôl i hyn lawer o ailgysylltu felly ni all byth dolen.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>MaeFeatherstrap yn rhoi'r gorau i geisio ar ôl i hyn lawer o ailgysylltu felly ni all byth dolen.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Ymunwch â API</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Pa Roblox ymuno endpoint Voidstrap yn gofyn am leoliadau gweinydd. Newidiwch dim ond os bydd ymuno yn rhoi'r gorau i weithio.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Pa Roblox ymuno endpoint Featherstrap yn gofyn am leoliadau gweinydd. Newidiwch dim ond os bydd ymuno yn rhoi'r gorau i weithio.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Modd sgrin lawn</value>
@@ -3600,10 +3600,10 @@ Beth hoffech chi ei wneud?</value>
     <value>Gwahanwch grwpiau gydag atalnodau ac allweddi gyda bylchau.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Ar Linux, mae Snap Tap yn cymryd drosodd y bysellfwrdd dim ond tra bod Sober yn canolbwyntio ac yn ei roi yn ôl pan fyddwch chi'n newid i ffwrdd. Mae Sober yn dechrau ar X11 tra bod Snap Tap ymlaen felly gall Voidstrap ddweud pryd mae'n canolbwyntio.</value>
+    <value>Ar Linux, mae Snap Tap yn cymryd drosodd y bysellfwrdd dim ond tra bod Sober yn canolbwyntio ac yn ei roi yn ôl pan fyddwch chi'n newid i ffwrdd. Mae Sober yn dechrau ar X11 tra bod Snap Tap ymlaen felly gall Featherstrap ddweud pryd mae'n canolbwyntio.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Ar macOS, caniatewch fynediad Hygyrchedd ar gyfer Voidstrap. Mae Snap Tap yn dilyn cynllun eich bysellfwrdd, yn newid allweddi pâr yn unig tra bod Roblox yn canolbwyntio, ac yn adfer mewnbwn arferol pan fyddwch chi'n diffodd neu'n ei ddiffodd.</value>
+    <value>Ar macOS, caniatewch fynediad Hygyrchedd ar gyfer Featherstrap. Mae Snap Tap yn dilyn cynllun eich bysellfwrdd, yn newid allweddi pâr yn unig tra bod Roblox yn canolbwyntio, ac yn adfer mewnbwn arferol pan fyddwch chi'n diffodd neu'n ei ddiffodd.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Cychwyn a hambwrdd</value>
@@ -3662,8 +3662,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Gosod Lleoliad</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Symudwch lle mae Voidstrap wedi'i osod. Mae'r app yn ailgychwyn yn awtomatig pan gaiff ei wneud.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Symudwch lle mae Featherstrap wedi'i osod. Mae'r app yn ailgychwyn yn awtomatig pan gaiff ei wneud.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Pori...</value>
@@ -3674,11 +3674,11 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Diweddariadau i adeiladau prawf cyn gynted ag y cânt eu cyhoeddi. Nid yw'r rhain wedi'u profi cymaint na datganiadau arferol a gallant dorri, felly gadewch hwn i ffwrdd oni bai eich bod am gael adeiladau cynnar.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Lansio Roblox heb Voidstrap</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Lansio Roblox heb Featherstrap</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Mae ymuno â gêm o'ch porwr yn agor Roblox yn uniongyrchol, ac mae lansio o Voidstrap yn ei chau unwaith y bydd Roblox yn dechrau. Mae troshaenau a phob un arall yn nodwedd gêm Voidstrap yn rhoi'r gorau i weithio.</value>
+    <value>Mae ymuno â gêm o'ch porwr yn agor Roblox yn uniongyrchol, ac mae lansio o Featherstrap yn ei chau unwaith y bydd Roblox yn dechrau. Mae troshaenau a phob un arall yn nodwedd gêm Featherstrap yn rhoi'r gorau i weithio.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Adnabod</value>
@@ -3704,14 +3704,14 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Cyflymiad caledwedd</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Yn defnyddio'r GPU i rendro Voidstrap. Trowch hwn i ffwrdd ar gyfer cydnawsedd neu leihau defnydd cof fideo.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Yn defnyddio'r GPU i rendro Featherstrap. Trowch hwn i ffwrdd ar gyfer cydnawsedd neu leihau defnydd cof fideo.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Yn arddangos RPC anghytgord Voidstraps.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Yn arddangos RPC anghytgord Featherstraps.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Ailosod ffatri</value>
@@ -3794,8 +3794,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Ôl rendr</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Yn dewis yr backend graffeg Voidstrap yn tynnu ei hun gyda. Mae awtomatig yn dewis yr un cyflymaf y mae eich system yn ei gefnogi. Mae newid hyn yn dod i rym y tro nesaf y bydd Voidstrap yn dechrau.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Yn dewis yr backend graffeg Featherstrap yn tynnu ei hun gyda. Mae awtomatig yn dewis yr un cyflymaf y mae eich system yn ei gefnogi. Mae newid hyn yn dod i rym y tro nesaf y bydd Featherstrap yn dechrau.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Troshaen</value>
@@ -3818,8 +3818,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Hysbysiad prawf</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Dyma sut mae hysbysiadau Voidstrap yn edrych.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Dyma sut mae hysbysiadau Featherstrap yn edrych.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Anfon hysbysiad prawf</value>
@@ -3887,8 +3887,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Cyflymder ymadael</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>PennawdVoidstrap</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>PennawdFeatherstrap</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Mae bathodynnau a'r nodyn atgoffa llwybr byr yn dilyn Gweinydd</value>
@@ -4322,8 +4322,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Chwilio tabiau</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>SesiwnVoidstrap</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>SesiwnFeatherstrap</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Ffrindiau yn y gweinydd hwn</value>
@@ -4532,8 +4532,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Agor mewn golygydd arall</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Mae arbed yno yn diweddaru Voidstrap ar unwaith.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Mae arbed yno yn diweddaru Featherstrap ar unwaith.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Dewisiadau chwilio</value>
@@ -4616,8 +4616,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Sesiwn stiwdio</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Gwnewch gais Voidstrap FastFlags</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Gwnewch gais Featherstrap FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Yn ysgrifennu'r FastFlags o'r golygydd i ffurfwedd Vinegar Studio.</value>
@@ -4701,7 +4701,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Ychwanegwch y gêm hon i'ch llyfrgell</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Mae eich llyfrgell yn wag. Chwaraewch gêm trwy Voidstrap neu ychwanegwch un gan PlaceId o'r bar ochr.</value>
+    <value>Mae eich llyfrgell yn wag. Chwaraewch gêm trwy Featherstrap neu ychwanegwch un gan PlaceId o'r bar ochr.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Digwyddiadau</value>
@@ -4910,14 +4910,14 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Yn rheoli dwyster llyfnu ffrâm SILK NVIDIA .</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Pori a rheoli estyniadau ar gyfer Voidstrap a'i gymuned.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Pori a rheoli estyniadau ar gyfer Featherstrap a'i gymuned.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Chwilio estyniadau</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>AsedauVoidstrap</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>AsedauFeatherstrap</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Yn ôl i estyniadau</value>
@@ -5063,8 +5063,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, yn agored mewn Estyniadau</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Ategyn StiwdioVoidstrap , ar agor mewn Estyniadau</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Ategyn StiwdioFeatherstrap , ar agor mewn Estyniadau</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Newid lleoliad gosod</value>
@@ -5078,8 +5078,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Prif Gyfranwyr</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Y bobl a wnaeth Voidstrap yn bosibl.</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Y bobl a wnaeth Featherstrap yn bosibl.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Caru Pawb Gyda Phwrpas.</value>
@@ -5106,7 +5106,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Mae'r feddalwedd hon yn cynnwys cod ffynhonnell a ddarperir gan NVIDIA Corporation. Mae cynhyrchu ffrâm yn defnyddio llyfrgell Llif Optegol SDK FRUC NVIDIA ar GPUs NVIDIA a gefnogir.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Mae'r opsiwn topbar clasurol yn ailadeiladu dau fodd cymunedol. Daw'r topbar 2014 i 2015 a gwaith celf bwydlen gêm ac ymddygiad o "2014 2015 Topbar a Dewislen (GUI Byrfyfyr)" gan HockuTM. Mae cuddio'r bar uchaf modern yn defnyddio "NoGuiRBX, Hide TopBar!" gan Einshine. Defnyddir y ddau gyda diolch o dan eu telerau Creative Commons BY NC ND 4.0, mae eu ffeiliau'n cael eu llwytho i lawr yn syth o GameBanana yn hytrach na'u bwndelu, ac nid yw'r naill awdur na'r llall yn gysylltiedig â Voidstrap.</value>
+    <value>Mae'r opsiwn topbar clasurol yn ailadeiladu dau fodd cymunedol. Daw'r topbar 2014 i 2015 a gwaith celf bwydlen gêm ac ymddygiad o "2014 2015 Topbar a Dewislen (GUI Byrfyfyr)" gan HockuTM. Mae cuddio'r bar uchaf modern yn defnyddio "NoGuiRBX, Hide TopBar!" gan Einshine. Defnyddir y ddau gyda diolch o dan eu telerau Creative Commons BY NC ND 4.0, mae eu ffeiliau'n cael eu llwytho i lawr yn syth o GameBanana yn hytrach na'u bwndelu, ac nid yw'r naill awdur na'r llall yn gysylltiedig â Featherstrap.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 Topbar a Dewislen gan HockuTM</value>
@@ -5115,7 +5115,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Mods Cymunedol</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Mae Community Mods yn rhestru cyflwyniadau Roblox o GameBanana a Mods Kliko, a gynhelir gan TheKliko ar gyfer modloader Kliko. Nid yw Voidstrap yn gysylltiedig nac yn cael ei gymeradwyo gan y naill na'r llall. Mae pob mod, delwedd a disgrifiad yn perthyn i'w hawduron, sy'n cael eu credydu ar bob rhestriad. Dim ond eu data cyhoeddus y mae Voidstrap yn eu darllen ac nid yw byth yn uwchlwytho unrhyw beth ar eich rhan.</value>
+    <value>Mae Community Mods yn rhestru cyflwyniadau Roblox o GameBanana a Mods Kliko, a gynhelir gan TheKliko ar gyfer modloader Kliko. Nid yw Featherstrap yn gysylltiedig nac yn cael ei gymeradwyo gan y naill na'r llall. Mae pob mod, delwedd a disgrifiad yn perthyn i'w hawduron, sy'n cael eu credydu ar bob rhestriad. Dim ond eu data cyhoeddus y mae Featherstrap yn eu darllen ac nid yw byth yn uwchlwytho unrhyw beth ar eich rhan.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5124,7 +5124,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Mod Generadur</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Generadur mod ar gyfer Voidstrap wedi'i greu gan Meddsam a SquireDot.</value>
+    <value>Generadur mod ar gyfer Featherstrap wedi'i greu gan Meddsam a SquireDot.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Methu Gweld Troshaenau?</value>
@@ -5306,8 +5306,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Dim newyddion eto</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Bydd diweddariadau a chyhoeddiadau Voidstrap newydd yn ymddangos yma</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Bydd diweddariadau a chyhoeddiadau Featherstrap newydd yn ymddangos yma</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Yn gynharach</value>
@@ -5496,7 +5496,7 @@ Beth hoffech chi ei wneud?</value>
     <value>Wrthi'n llwytho hysbysiadau</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Diolch i bawb sy'n helpu i gadw Voidstrap i fynd.</value>
+    <value>Diolch i bawb sy'n helpu i gadw Featherstrap i fynd.</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Pobl Arbennig</value>
@@ -5546,8 +5546,8 @@ Beth hoffech chi ei wneud?</value>
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Integreiddio bwrdd gwaithLinux</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>ByddVoidstrap yn cael ei ychwanegu at ddewislen y cais a'i gofrestru ar gyfer dolenni Roblox . Gallwch hefyd greu lansiwr ar y bwrdd gwaith.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>ByddFeatherstrap yn cael ei ychwanegu at ddewislen y cais a'i gofrestru ar gyfer dolenni Roblox . Gallwch hefyd greu lansiwr ar y bwrdd gwaith.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Creu lansiwr bwrdd gwaith</value>
@@ -5738,7 +5738,7 @@ Ceisiwch dynnu eto?</value>
     <value>Aros am y mod sydd eisoes yn cael ei gynhyrchu i orffen</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Mae angen mynediad Recordio Sgrin ar gefndir y dudalen gartref ar macOS i weld sgrin gartref Roblox . Caniatáu Voidstrap mewn Gosodiadau System, Preifatrwydd a Diogelwch, Recordio Sgrin, yna ailgychwyn Voidstrap . Dim ond y ffenestr Roblox y mae'n ei darllen ac nid yw byth yn cofnodi nac yn arbed unrhyw beth.</value>
+    <value>Mae angen mynediad Recordio Sgrin ar gefndir y dudalen gartref ar macOS i weld sgrin gartref Roblox . Caniatáu Featherstrap mewn Gosodiadau System, Preifatrwydd a Diogelwch, Recordio Sgrin, yna ailgychwyn Featherstrap . Dim ond y ffenestr Roblox y mae'n ei darllen ac nid yw byth yn cofnodi nac yn arbed unrhyw beth.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Tudalennau Mod</value>
@@ -5795,7 +5795,7 @@ Ceisiwch dynnu eto?</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Wedi methu â chreu llwybr byr.
 
-Ni allaiVoidstrap ysgrifennu i'r ffolder bwrdd gwaith.</value>
+Ni allaiFeatherstrap ysgrifennu i'r ffolder bwrdd gwaith.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Llwybr byr wedi'i greu:
@@ -6530,7 +6530,7 @@ Ni allaiVoidstrap ysgrifennu i'r ffolder bwrdd gwaith.</value>
     <value>Rosemary {0} wedi'i osod</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Heb ei osod eto, mae Voidstrap yn gosod Rosemary pan fyddwch chi'n lansio</value>
+    <value>Heb ei osod eto, mae Featherstrap yn gosod Rosemary pan fyddwch chi'n lansio</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>MaemacOS Roblox {0} yn barod</value>
@@ -6620,7 +6620,7 @@ Ni allaiVoidstrap ysgrifennu i'r ffolder bwrdd gwaith.</value>
     <value>Dangos ffefrynnau Roblox yn y Llyfrgell</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Yn ychwanegu'r gemau roeddech chi'n eu ffafrio ar Roblox i'ch Llyfrgell Voidstrap .</value>
+    <value>Yn ychwanegu'r gemau roeddech chi'n eu ffafrio ar Roblox i'ch Llyfrgell Featherstrap .</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Hoff rybuddion diweddaru gêm</value>
@@ -6658,7 +6658,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Wrthi'n llwytho eich gweinyddion preifat</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Mewngofnodwch i Roblox yn Voidstrap i weld eich gweinyddwyr preifat.</value>
+    <value>Mewngofnodwch i Roblox yn Featherstrap i weld eich gweinyddwyr preifat.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Ni anfonoddRoblox eich gweinyddwyr preifat. Ceisiwch eto mewn eiliad.</value>
@@ -6904,7 +6904,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Mewngofnodwch i Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Mewngofnodi neu greu cyfrif. Mae Voidstrap yn ei arbed cyn gynted ag y byddwch wedi mewngofnodi.</value>
+    <value>Mewngofnodi neu greu cyfrif. Mae Featherstrap yn ei arbed cyn gynted ag y byddwch wedi mewngofnodi.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Mewngofnodi</value>
@@ -7051,7 +7051,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Ni ellid cauRoblox . Caewch ef eich hun a rhowch gynnig arall arni.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Tynnu {0} o Voidstrap? Nid yw eich cyfrif Roblox yn cael ei effeithio.</value>
+    <value>Tynnu {0} o Featherstrap? Nid yw eich cyfrif Roblox yn cael ei effeithio.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Wedi'i lofnodi allan o Roblox</value>
@@ -7069,7 +7069,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Dim</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Mewngofnodwch neu cofrestrwch yn y ffenestr Roblox . Mae Voidstrap yn cadw'r cyfrif cyn gynted ag y byddwch wedi mewngofnodi.</value>
+    <value>Mewngofnodwch neu cofrestrwch yn y ffenestr Roblox . Mae Featherstrap yn cadw'r cyfrif cyn gynted ag y byddwch wedi mewngofnodi.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Pwyswch allwedd, mae Esc yn canslo</value>
@@ -7114,7 +7114,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Nid oedd modd llwytho adolygiadau ar hyn o bryd.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Mewngofnodwch i Roblox yn Voidstrap i hoffi, adolygu a chyhoeddi ategion.</value>
+    <value>Mewngofnodwch i Roblox yn Featherstrap i hoffi, adolygu a chyhoeddi ategion.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Cafodd eich adolygiad ei bostio.</value>
@@ -7243,7 +7243,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Gadewch i unrhyw app AI sy'n cefnogi MCP ddarllen a golygu hwn mewn amser real</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Dewiswch pa ap AI i gysylltu â Voidstrap</value>
+    <value>Dewiswch pa ap AI i gysylltu â Featherstrap</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Wedi'i gysylltu</value>
@@ -7264,10 +7264,10 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Wrthi'n cysylltu...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Wedi'i gysylltu â {0}. Ailgychwyn {0}fel ei fod yn llwytho Voidstrap.</value>
+    <value>Wedi'i gysylltu â {0}. Ailgychwyn {0}fel ei fod yn llwytho Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Methu cysylltu i {0}. Gall ei ffeil ffurfweddu gael ei niweidio, gweler y log Voidstrap .</value>
+    <value>Methu cysylltu i {0}. Gall ei ffeil ffurfweddu gael ei niweidio, gweler y log Featherstrap .</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Copïo'r gosodiad. Gludwch ef i mewn i osodiadau MCP eich app AI.</value>
@@ -7276,7 +7276,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Methu â chopïo i'r clipfwrdd, ceisiwch eto.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>Mae{0} yn defnyddio Voidstrap</value>
+    <value>Mae{0} yn defnyddio Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Darllen {0}</value>
@@ -7306,7 +7306,7 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Dadwneud ei newid olaf</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Cyflwr presennolVoidstrap</value>
+    <value>Cyflwr presennolFeatherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>gosodiadau</value>
@@ -7327,10 +7327,10 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>cyfrifon wedi'u cadw</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>ProblemauVoidstrap</value>
+    <value>ProblemauFeatherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>yr olwg Voidstrap</value>
+    <value>yr olwg Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>y boncyffion</value>
@@ -7432,345 +7432,345 @@ Anfonwch y ffeil honno at bwy bynnag sy'n eich helpu. Cafodd manylion personol f
     <value>Methu mewnforio'r eicon: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Trowch y mod Voidstrap "{0}" ymlaen? Gall mods
+    <value>Trowch y mod Featherstrap "{0}" ymlaen? Gall mods
 
 {1}
 
- Voidstrap newid sut mae Voidstrap yn gweithio a newid ei osodiadau. Trowch mods rydych chi'n ymddiried ynddynt yn unig.</value>
+ Featherstrap newid sut mae Featherstrap yn gweithio a newid ei osodiadau. Trowch mods rydych chi'n ymddiried ynddynt yn unig.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>mods Voidstrap</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>mods Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Nid oes unrhyw mod Voidstrap wedi agor cwarel eto. Rhowch mods yn y ffolder mods ac maen nhw'n llwytho'n awtomatig.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Nid oes unrhyw mod Featherstrap wedi agor cwarel eto. Rhowch mods yn y ffolder mods ac maen nhw'n llwytho'n awtomatig.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Agorwch y ffolder mods</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Ail-lwytho mods</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>mods wedi'u gosod</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Problemau diweddar</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Mod newydd</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Creu mod Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Creu mod Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Dewiswch dempled, rhowch enw a dechreuwch addasu Voidstrap ar unwaith.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Dewiswch dempled, rhowch enw a dechreuwch addasu Featherstrap ar unwaith.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Templed cychwynnol</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Cwarel dangosfwrdd rhyngweithiol</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Tudalen bar ochr personol</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Thema app llawn ac addasydd UI</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Cynllun bar ochr a rheolwr eicon</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>FastFlag a rheolydd gosodiadau</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Sesiwn gêm a bachyn lansio</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Mod gwag</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Enw ffolder Mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>llythrennau bach a digidau</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Creu a golygu</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Golygu</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Rhedeg profion</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Dileu'r mod Voidstrap "{0}" a'i holl ffeiliau?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Dileu'r mod Featherstrap "{0}" a'i holl ffeiliau?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Golygydd y mod: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Cadw ac ail-lwytho</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Ffeil newydd</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>bachau/helper.ts neu pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Dileu ffeil</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>Wedi cadw {0}/{1} a mods wedi'u hail-lwytho.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Paenau mod gweithredol</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Wedi'i lwytho</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>I ffwrdd</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Rhowch enw mod gan ddefnyddio llythrennau bach a digidau.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>Mae mod o'r enw "{0}" eisoes yn bodoli.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Mewnforio</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Gosod mod o ffeil .vsmod neu .zip. Gallwch hefyd ollwng y ffeil ar y dudalen hon.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Allforio mod hwn fel ffeil .vsmod i'w rannu</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Newid eicon</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Eicon</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>Dewiswch .ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Ffeiliau eicon (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>ModsVoidstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>ModsFeatherstrap (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Nid yw'r ffeil honno'n eicon .ico dilys.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>Ni ellid mewnforio{0} :
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>Mae mod o'r enw "{0}" eisoes wedi ei osod. Ei ddisodli gyda'r un a fewnforiwyd?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>Ni allai'r mod yn cael ei allforio:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Un cwarel gwag i ddechrau o'r dechrau.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Cwarel gyda rhifydd a botymau llywio cyflym.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Yn ychwanegu ei dudalen ei hun at y bar ochr Voidstrap .</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Yn ychwanegu ei dudalen ei hun at y bar ochr Featherstrap .</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Yn ail-liwio'r ap cyfan ac yn newid chwyddo a baneri yn fyw.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Yn ailenwi, cuddio a newid eiconau eitemau bar ochr.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Yn golygu gosodiadau FastFlags a Voidstrap o cwarel.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Yn golygu gosodiadau FastFlags a Featherstrap o cwarel.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Yn ymateb i gêm Roblox yn ymuno ac yn lansio lleoedd.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Creu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Llyfrgell</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Adnewyddu</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Agor ar GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Llwytho'r llyfrgell</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>Nid oedd modd llwytho'r llyfrgell: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Nid oes unrhyw mods yn cyfateb i'ch chwiliad.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Gosod</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Diweddariad</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Wedi'i osod</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Enw yn cael ei ddefnyddio</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Cysylltiadau: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Yn gweithio all-lein</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Gosod "{0}" {1} gan @{2}? Mae
 
 {3}
 
-Voidstrap yn gwirio pob ffeil yn erbyn y llyfrgell cyn ei gosod, ac yn gofyn cyn troi'r mod ymlaen.</value>
+Featherstrap yn gwirio pob ffeil yn erbyn y llyfrgell cyn ei gosod, ac yn gofyn cyn troi'r mod ymlaen.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>Ni fu modd gosod "{0}" :
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Mewngofnodwch gyda GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Arwyddo allan</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Rydych ar fin allgofnodi o Voidstrap ( @{0}). Ydych chi'n siŵr eich bod am barhau?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Rydych ar fin allgofnodi o Featherstrap ( @{0}). Ydych chi'n siŵr eich bod am barhau?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Mewngofnodwch gyda GitHub i gyhoeddi eich mods eich hun. Nid oes angen cyfrif wrth osod mods.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>Nid yw cyhoeddi wedi'i sefydlu yn yr adeilad hwn eto. Gallwch chi osod mods o'r llyfrgell o hyd.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Mewngofnodwch gyda GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Agor GitHub, teipiwch y cod hwn a chymeradwywch Voidstrap. Mae Voidstrapond yn gofyn am fynediad i'ch cadwrfeydd cyhoeddus, felly gall agor ceisiadau tynnu i chi.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Agor GitHub, teipiwch y cod hwn a chymeradwywch Featherstrap. Mae Featherstrapond yn gofyn am fynediad i'ch cadwrfeydd cyhoeddus, felly gall agor ceisiadau tynnu i chi.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Copïo cod</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>Agor GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Aros i chi gymeradwyo ar GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>Ni weithiodd y mewngofnodi: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Cyhoeddwch y mod hwn i lyfrgell mods Voidstrap</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Cyhoeddwch y mod hwn i lyfrgell mods Featherstrap</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>Cyhoeddi {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>MaeVoidstrap yn uwchlwytho'r mod hwn o'ch cyfrif GitHub @{0} ac yn agor cais tynnu. Mae'r cynhaliwr yn ei adolygu cyn y gall unrhyw un ei osod, a dim ond eich cyfrif all ei ddiweddaru'n ddiweddarach.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>MaeFeatherstrap yn uwchlwytho'r mod hwn o'ch cyfrif GitHub @{0} ac yn agor cais tynnu. Mae'r cynhaliwr yn ei adolygu cyn y gall unrhyw un ei osod, a dim ond eich cyfrif all ei ddiweddaru'n ddiweddarach.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Gwirio'r mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Cyhoeddi</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Mod newydd, fersiwn {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Diweddariad o {0} i {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Ffeiliau i'w huwchlwytho ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Trwsiwch y rhain cyn eu cyhoeddi</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>Bydd yr adolygydd yn edrych yn fanwl ar</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Beth newidiodd (dewisol)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Cyhoeddi ar gyfer adolygiad</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>Anfonwyd eich mod i'w adolygu. Gallwch ei ddilyn ar y cais tynnu.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Cais tynnu agored</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>Ni weithiodd cyhoeddi: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Sylw</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Chwiliwch, neu rhowch gynnig ar tag:mae'r thema wedi'i:wirio gan:enw</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Sylw gyntaf</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Gêm orau</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>mwyaf newydd</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Wedi'i ddiweddaru'n ddiweddar</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Enw</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Tynnwyd y mods Voidstrap hyn i lawr o'r llyfrgell ac maent wedi'u diffodd:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Tynnwyd y mods Featherstrap hyn i lawr o'r llyfrgell ac maent wedi'u diffodd:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Wedi'i wirio</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>Gwiriodd y cynhaliwr yr union fersiwn hon yn bersonol</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Awdur y gellir ymddiried ynddo</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Wedi'i wneud gan awdur y mae'r cynhaliwr yn ymddiried ynddo</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Heb ei wirio</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Dim ond gwiriadau awtomataidd a edrychodd ar y mod hwn. Gosodwch ef dim ond os ydych chi'n ymddiried yn yr awdur.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>"{0}" Nid yw {1} gan @{2} wedi'i wirio.
 
 PEIDIWCH â'i osod oni bai eich bod yn ymddiried yn @{2} . Dim ond gwiriadau awtomataidd a edrychodd ar y mod hwn, nid oes neb wedi cadarnhau'n bersonol ei fod yn ddiogel.
@@ -7779,25 +7779,25 @@ PEIDIWCH â'i osod oni bai eich bod yn ymddiried yn @{2} . Dim ond gwiriadau awt
 
 Gosod beth bynnag?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Yn ôl i'r llyfrgell</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Gwefannau y mae'n cysylltu â nhw</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Trowch ymlaen</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Trowch i ffwrdd</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Dadosod</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Mae'r mod hwn yn gofyn am ddefnyddio'ch cyfrif Roblox . Mae Voidstrap yn anfon ei geisiadau i Roblox amdano, felly nid yw'r mod byth yn gweld eich cwci mewngofnodi ac ni all ei anfon i unrhyw le. Gall ddarllen gwybodaeth yn unig, nid prynu, masnachu neu newid gosodiadau. Dim ond os ydych chi'n ymddiried yn y mod y dylech ganiatáu hyn.</value>
+    <value>Mae'r mod hwn yn gofyn am ddefnyddio'ch cyfrif Roblox . Mae Featherstrap yn anfon ei geisiadau i Roblox amdano, felly nid yw'r mod byth yn gweld eich cwci mewngofnodi ac ni all ei anfon i unrhyw le. Gall ddarllen gwybodaeth yn unig, nid prynu, masnachu neu newid gosodiadau. Dim ond os ydych chi'n ymddiried yn y mod y dylech ganiatáu hyn.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Yn defnyddio'ch cyfrif Roblox (darllen yn unig, byth yn gweld eich mewngofnodi)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -7808,25 +7808,25 @@ Gosod beth bynnag?</value>
 
 {0}
 
-wneud i Roblox edrych neu ymddwyn yn rhyfedd, ond ni all hyn ddamwain Voidstrap. Trowch un ohonyn nhw i ffwrdd os yw rhywbeth yn edrych o'i le.</value>
+wneud i Roblox edrych neu ymddwyn yn rhyfedd, ond ni all hyn ddamwain Featherstrap. Trowch un ohonyn nhw i ffwrdd os yw rhywbeth yn edrych o'i le.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Gosodiadau Mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Angen trwsio</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Problemau clir</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Cod ModVoidstrap</value>
+    <value>Cod ModFeatherstrap</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Cod Mod</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Pori a golygu cod eich mods Voidstrap</value>
+    <value>Pori a golygu cod eich mods Featherstrap</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Ffeil</value>
@@ -7916,13 +7916,13 @@ wneud i Roblox edrych neu ymddwyn yn rhyfedd, ond ni all hyn ddamwain Voidstrap.
     <value>Delweddau|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Mae'r mod hwn yn gofyn am bŵer ychwanegol. Gall redeg ei god ei hun y tu mewn i Voidstrap, cadw ffeiliau yn ei ffolder ei hun neu agor ffenestri gwe. Mae
+    <value>Mae'r mod hwn yn gofyn am bŵer ychwanegol. Gall redeg ei god ei hun y tu mewn i Featherstrap, cadw ffeiliau yn ei ffolder ei hun neu agor ffenestri gwe. Mae
 
- Voidstrapyn blocio rhaglenni, ffolderi eraill a'ch mewngofnodi Roblox , ond nid oes unrhyw amddiffyniad yn berffaith. Parhewch dim ond os ydych chi'n ymddiried yn llwyr pwy wnaeth y mod hwn. Gofynnir i chi eto pryd bynnag y bydd y mod yn newid.
+ Featherstrapyn blocio rhaglenni, ffolderi eraill a'ch mewngofnodi Roblox , ond nid oes unrhyw amddiffyniad yn berffaith. Parhewch dim ond os ydych chi'n ymddiried yn llwyr pwy wnaeth y mod hwn. Gofynnir i chi eto pryd bynnag y bydd y mod yn newid.
 
 Caniatáu iddo?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Mod pwerus</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8106,7 +8106,7 @@ Caniatáu iddo?</value>
     <value>Ciw</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Mae Void Edit yn estyniad alffa ar gyfer Voidstrap ac mae gwaith yn dal i fynd rhagddo arno.</value>
+    <value>Mae Void Edit yn estyniad alffa ar gyfer Featherstrap ac mae gwaith yn dal i fynd rhagddo arno.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Agor recordiadau yn Void Edit</value>
@@ -8328,7 +8328,7 @@ Caniatáu iddo?</value>
     <value>Chwaraewch y gêm hon cyn ei graddio</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Mewngofnodwch i'ch cyfrif Roblox yn Voidstrap i bleidleisio</value>
+    <value>Mewngofnodwch i'ch cyfrif Roblox yn Featherstrap i bleidleisio</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Symud i'r gwaelod</value>
@@ -8466,10 +8466,10 @@ Caniatáu iddo?</value>
     <value>Dewiswch osodiadau {0}</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>Mewnforiwyd {0} gosodiad a {1} FastFlags o {2}. Nid oedd gan {3} gosodiad osodiad Voidstrap cyfatebol.</value>
+    <value>Mewnforiwyd {0} gosodiad a {1} FastFlags o {2}. Nid oedd gan {3} gosodiad osodiad Featherstrap cyfatebol.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Bydd y gosodiadau hyn yn cael eu rhoi ar waith pan fyddwch yn gosod Voidstrap.</value>
+    <value>Bydd y gosodiadau hyn yn cael eu rhoi ar waith pan fyddwch yn gosod Featherstrap.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Nid oedd modd mewnforio’r gosodiadau: {0}</value>
@@ -8498,7 +8498,7 @@ Chwaraewyr: {2}</value>
     <value>Dysgu mwy</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Dilynwch Voidstrap, cewch help a chefnogwch y prosiect.</value>
+    <value>Dilynwch Featherstrap, cewch help a chefnogwch y prosiect.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Ffrindiau</value>
@@ -8576,7 +8576,7 @@ Chwaraewyr: {2}</value>
     <value>Dim ffrindiau i ddangos</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Mewngofnodwch i Roblox yn Voidstrap i weld eich ffrindiau</value>
+    <value>Mewngofnodwch i Roblox yn Featherstrap i weld eich ffrindiau</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Ni wnaeth Roblox ymateb, ceisiwch eto mewn eiliad</value>
@@ -8719,22 +8719,22 @@ Chwaraewyr: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Methu llwytho’r byffer ailchwarae</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Nid oedd modd gwirio eich pleidlais. Nid yw pleidleisiau o rwydweithiau VPN, dirprwy na lletya yn cael eu derbyn.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Gormod o bleidleisiau ar hyn o bryd, rhowch gynnig arall arni ymhen ychydig funudau.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Log newidiadau</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Gwybodaeth y mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Ymddiriedaeth</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>gan {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -8744,7 +8744,7 @@ Chwaraewyr: {2}</value>
     <value>Defnyddio eicon y gêm wrth ymuno</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Dangos eicon y gêm rydych chi'n ymuno â hi yn y ffenestr lansio yn lle eicon Voidstrap.</value>
+    <value>Dangos eicon y gêm rydych chi'n ymuno â hi yn y ffenestr lansio yn lle eicon Featherstrap.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Cuddio'r bar teitl sgrin lawn</value>
@@ -8768,14 +8768,14 @@ Chwaraewyr: {2}</value>
     <value>Mae eich FastFlags yn golygu bod yn well gan Roblox Vulkan, ond dim ond gyda DirectX 11 y mae Roblox VR yn gweithio. Lansio yn VR beth bynnag?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Mae Voidstrap yn gosod SteamVR trwy Steam ac yn lansio Roblox yn eich clustffonau, ond ni all rhai nodweddion Voidstrap gyrraedd SteamVR:
+    <value>Mae Featherstrap yn gosod SteamVR trwy Steam ac yn lansio Roblox yn eich clustffonau, ond ni all rhai nodweddion Featherstrap gyrraedd SteamVR:
 
 • Nid yw troshaenau fel cownter FPS, croeswallt, trawiadau bysell a gwybodaeth gweinydd yn dangos y tu mewn i'r clustffonau
 • Nid yw RiShade ac arlliwwyr eraill yn berthnasol yn VR
 • Nid yw symudiad dwbl, Snap Tap a'r rheolydd rhithwir yn gweithio gyda rheolwyr VR
 • Mae'r gard bar teitl, tweaks ffenestr ac opsiynau sgrin lawn yn effeithio ar y drych bwrdd gwaith yn unig
 • Nid yw'r datgloi FPS yn berthnasol, mae eich headset yn gosod y gyfradd ffrâm
-• Rheolir gosodiadau SteamVR, diweddariadau a'i droshaenau ei hun gan Steam, nid Voidstrap
+• Rheolir gosodiadau SteamVR, diweddariadau a'i droshaenau ei hun gan Steam, nid Featherstrap
 
 Gosod SteamVR nawr?</value>
   </data>
@@ -9023,13 +9023,13 @@ Gosod SteamVR nawr?</value>
     <value>Gall gorfodi lefel ansawdd FRM achosi problemau gweledol mewn rhai gemau. Defnyddia fe'n ofalus.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Ymddygiad ffenestr Voidstrap</value>
+    <value>Ymddygiad ffenestr Featherstrap</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Cadw Voidstrap ar agor ar ôl lansio Roblox</value>
+    <value>Cadw Featherstrap ar agor ar ôl lansio Roblox</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Ailagor Voidstrap ar ôl i Roblox gau</value>
+    <value>Ailagor Featherstrap ar ôl i Roblox gau</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>Trwydded GNU GPL 3.0</value>
@@ -9167,7 +9167,7 @@ Gosod SteamVR nawr?</value>
     <value>Galluogi adborth haptig Roblox</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Gall Roblox a Voidstrap drosysgrifo adborth rheolwyr ei gilydd pan fydd y ddau wedi&#x27;u galluogi.</value>
+    <value>Gall Roblox a Featherstrap drosysgrifo adborth rheolwyr ei gilydd pan fydd y ddau wedi&#x27;u galluogi.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Ffurfweddu dirgryniad rheolydd a sbardunau addasol.</value>
@@ -9185,7 +9185,7 @@ Gosod SteamVR nawr?</value>
     <value>Gall hyn gymryd amser hir i’w lwytho</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Cadwch Voidstrap ar agor pan fydd Roblox yn lansio, ei ailagor ar yr Hafan pan fydd Roblox yn cau, neu gwnewch y ddau.</value>
+    <value>Cadwch Featherstrap ar agor pan fydd Roblox yn lansio, ei ailagor ar yr Hafan pan fydd Roblox yn cau, neu gwnewch y ddau.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Cyffredinol</value>
@@ -9404,7 +9404,7 @@ Gosod SteamVR nawr?</value>
     <value>Diderfyn</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Peiriant Perfformiad Uchel Voidstrap (Dim Colli Ansawdd)</value>
+    <value>Peiriant Perfformiad Uchel Featherstrap (Dim Colli Ansawdd)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Galluogi Peiriant Perfformiad Uchel</value>
@@ -9431,7 +9431,7 @@ Gosod SteamVR nawr?</value>
     <value>Yn defnyddio byffro triphlyg Blwch Post heb stondin VSync ac yn cyfyngu ar giwio ffrâm NVIDIA wedi'i rendro ymlaen llaw i 1 ffrâm.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux Sesiwn ac Arddangos</value>
+    <value>Featherstrap Linux Sesiwn ac Arddangos</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Rhagddodiad gorchymyn dewisol fel mangohud neu gamemoderun wedi'i osod o flaen Mocktail wrth lansio.</value>
@@ -9461,7 +9461,7 @@ Gosod SteamVR nawr?</value>
     <value>Ar unwaith</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Ni allai Voidstrap orffen gosod i'r lleoliad hwn.{0}
+    <value>Ni allai Featherstrap orffen gosod i'r lleoliad hwn.{0}
 
 Dewiswch ffolder gwahanol a rhowch gynnig arall arni.</value>
   </data>
@@ -9550,16 +9550,16 @@ Dewiswch ffolder gwahanol a rhowch gynnig arall arni.</value>
     <value>Nid oedd modd tynnu Sober</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Newidiwch i'r Modd Penbwrdd i ychwanegu Roblox ac Voidstrap i'ch llyfrgell Steam, mae'n rhaid i Steam gau am eiliad tra bod ei lyfrgell yn cael ei diweddaru.</value>
+    <value>Newidiwch i'r Modd Penbwrdd i ychwanegu Roblox ac Featherstrap i'ch llyfrgell Steam, mae'n rhaid i Steam gau am eiliad tra bod ei lyfrgell yn cael ei diweddaru.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Yn ychwanegu Roblox ac Voidstrap i'ch llyfrgell Steam gyda gwaith celf, fel eu bod yn agor o Game Mode ar SteamOS a'r Steam Deck.</value>
+    <value>Yn ychwanegu Roblox ac Featherstrap i'ch llyfrgell Steam gyda gwaith celf, fel eu bod yn agor o Game Mode ar SteamOS a'r Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Mae mynediad hygyrchedd yn barod. Mae Snap Tap ond yn newid allweddi pâr tra bod Roblox yn canolbwyntio.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Galluogi Voidstrap mewn Gosodiadau System, Preifatrwydd a Diogelwch, Hygyrchedd. Dychwelwch yma a galluogi Snap Tap ar ôl caniatáu mynediad.</value>
+    <value>Galluogi Featherstrap mewn Gosodiadau System, Preifatrwydd a Diogelwch, Hygyrchedd. Dychwelwch yma a galluogi Snap Tap ar ôl caniatáu mynediad.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Caniatáu mynediad unwaith fel y gall Snap Tap gymryd drosodd y bysellfwrdd tra bod Roblox yn canolbwyntio.</value>
@@ -10004,7 +10004,7 @@ Galluogi RiShade?</value>
     <value>Dewiswch lun cefndir</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Dewiswch leoliad gosod Voidstrap newydd</value>
+    <value>Dewiswch leoliad gosod Featherstrap newydd</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Yn llwytho mods o {0}</value>
@@ -10058,7 +10058,7 @@ Galluogi RiShade?</value>
     <value>Yn symud</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Dewch o hyd i'ch ffolder VoidstrapClient</value>
+    <value>Dewch o hyd i'ch ffolder FeatherstrapClient</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Dewiswch ffolder prosiect Rojo</value>
@@ -10066,8 +10066,8 @@ Galluogi RiShade?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Dewiswch luniau animeiddiad dŵr</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Yn cychwyn Voidstrap</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Yn cychwyn Featherstrap</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Dewiswch sain marwolaeth addasedig</value>
@@ -10238,7 +10238,7 @@ Galluogi RiShade?</value>
     <value>Mae ReShade yn bachu i basiau rendro Vulkan Roblox ac yn cymryd y byffer dyfnder gyda delweddau'r swapchain, felly mae effeithiau dyfnder yn gweithio heb newid arlliwwyr Roblox.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Mae Voidstrap yn lawrlwytho pecyn arlliwwyr swyddogol ReShade y tro cyntaf i chi ei droi ymlaen. Dewiswch effeithiau isod, maen nhw'n berthnasol y tro nesaf y bydd Roblox yn cychwyn. Yn y gêm, pwyswch Home i agor dewislen ReShade a Scroll Lock i droi'r effeithiau ymlaen neu i ffwrdd.</value>
+    <value>Mae Featherstrap yn lawrlwytho pecyn arlliwwyr swyddogol ReShade y tro cyntaf i chi ei droi ymlaen. Dewiswch effeithiau isod, maen nhw'n berthnasol y tro nesaf y bydd Roblox yn cychwyn. Yn y gêm, pwyswch Home i agor dewislen ReShade a Scroll Lock i droi'r effeithiau ymlaen neu i ffwrdd.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Dal dyfnder</value>
@@ -10361,10 +10361,10 @@ Galluogi RiShade?</value>
     <value>Sgrin lawn</value>
   </data>
   <data name="Ui.Home.Wrapped2026" xml:space="preserve">
-    <value>Voidstrap Lapio {0}</value>
+    <value>Featherstrap Lapio {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap Lapio {0}</value>
+    <value>Featherstrap Lapio {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Mewngofnodwch i Roblox neu rhowch enw defnyddiwr i gynhyrchu eich {0} Wrapped.</value>
@@ -10709,7 +10709,7 @@ Galluogi RiShade?</value>
     <value>EICH {0}</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>Eich {0} Voidstrap a Roblox ciplun.</value>
+    <value>Eich {0} Featherstrap a Roblox ciplun.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>WEDI EI WRTHIO</value>
@@ -10733,10 +10733,10 @@ Galluogi RiShade?</value>
     <value>Gweithredoedd cyfrif</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Tynnwch o Voidstrap</value>
+    <value>Tynnwch o Featherstrap</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Mae hyn yn dileu'r mewngofnodi sydd wedi'i gadw o Voidstrap. Nid yw eich cyfrif Roblox wedi'i newid.</value>
+    <value>Mae hyn yn dileu'r mewngofnodi sydd wedi'i gadw o Featherstrap. Nid yw eich cyfrif Roblox wedi'i newid.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Trafodion</value>

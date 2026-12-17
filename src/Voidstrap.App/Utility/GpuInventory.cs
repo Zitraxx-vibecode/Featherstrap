@@ -6,11 +6,12 @@ namespace Voidstrap.Utility;
 
 public sealed class GpuAdapterInfo
 {
-    public GpuAdapterInfo(string name, uint vendorId, string source)
+    public GpuAdapterInfo(string name, uint vendorId, string source, ulong dedicatedVideoMemoryBytes = 0)
     {
         Name = name ?? string.Empty;
         VendorId = vendorId;
         Source = source ?? string.Empty;
+        DedicatedVideoMemoryBytes = dedicatedVideoMemoryBytes;
     }
 
     public string Name { get; }
@@ -18,6 +19,10 @@ public sealed class GpuAdapterInfo
     public uint VendorId { get; }
 
     public string Source { get; }
+
+    public ulong DedicatedVideoMemoryBytes { get; }
+
+    public double DedicatedVideoMemoryGb => Math.Round(DedicatedVideoMemoryBytes / (1024.0 * 1024.0 * 1024.0), 1);
 
     public bool IsNvidia => VendorId == GpuInventory.VendorNvidia;
 
@@ -110,7 +115,7 @@ public static class GpuInventory
                     try
                     {
                         Vortice.DXGI.AdapterDescription1 description = adapter.Description1;
-                        Add(found, description.Description, (uint)description.VendorId, "DXGI");
+                        Add(found, description.Description, (uint)description.VendorId, "DXGI", (ulong)description.DedicatedVideoMemory);
                     }
                     finally
                     {
@@ -209,7 +214,7 @@ public static class GpuInventory
         return 0u;
     }
 
-    private static void Add(List<GpuAdapterInfo> found, string name, uint vendorId, string source)
+    private static void Add(List<GpuAdapterInfo> found, string name, uint vendorId, string source, ulong vramBytes = 0)
     {
         string clean = (name ?? string.Empty).Trim();
         if (clean.Length == 0)
@@ -227,7 +232,7 @@ public static class GpuInventory
             if (existing.VendorId == vendorId && string.Equals(existing.Name, clean, StringComparison.OrdinalIgnoreCase))
                 return;
         }
-        found.Add(new GpuAdapterInfo(clean, vendorId, source));
+        found.Add(new GpuAdapterInfo(clean, vendorId, source, vramBytes));
     }
 
     private static void LogResult(List<GpuAdapterInfo> found)

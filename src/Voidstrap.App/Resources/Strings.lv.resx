@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <root>
   <!-- 
     Microsoft ResX Schema 
@@ -118,10 +118,10 @@
     <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
   </resheader>
   <data name="Bootstrapper.AssetWarpRoutingLeftover" xml:space="preserve">
-    <value>Voidstrap nevarēja noņemt atlikušo AssetWarp maršrutēšanu no Windows saimniekdatora faila. Roblox nevarēs ielādēt tekstūras vai citus līdzekļus, kamēr tas netiks noņemts. Palaidiet Voidstrap kā administratoru, lai to notīrītu.</value>
+    <value>Featherstrap nevarēja noņemt atlikušo AssetWarp maršrutēšanu no Windows saimniekdatora faila. Roblox nevarēs ielādēt tekstūras vai citus līdzekļus, kamēr tas netiks noņemts. Palaidiet Featherstrap kā administratoru, lai to notīrītu.</value>
   </data>
   <data name="Bootstrapper.AssetWarpCertificateRemoval" xml:space="preserve">
-    <value>Roblox ir izlabojis Fleasion un AssetWarp, tāpēc tie vairs nedarbojas. Voidstrap tagad noņem visu jūsu sistēmā atstāto AssetWarp saturu, tostarp tās konfigurācijas, kešatmiņu un drošības sertifikātu.
+    <value>Roblox ir izlabojis Fleasion un AssetWarp, tāpēc tie vairs nedarbojas. Featherstrap tagad noņem visu jūsu sistēmā atstāto AssetWarp saturu, tostarp tās konfigurācijas, kešatmiņu un drošības sertifikātu.
 
 Windows lūgs jums apstiprināt sertifikāta dzēšanu. Noklikšķiniet uz Jā, lai pabeigtu tīrīšanu, lai Roblox turpinātu darboties kā parasti.</value>
   </data>
@@ -129,13 +129,13 @@ Windows lūgs jums apstiprināt sertifikāta dzēšanu. Noklikšķiniet uz Jā, 
     <value>Roblox pašlaik darbojas, un, palaižot citu gadījumu, tas tiks aizvērts. Vai tiešām vēlaties turpināt palaišanu?</value>
   </data>
   <data name="Bootstrapper.FirstRunUninstall" xml:space="preserve">
-    <value>Pirms atinstalēšanas vispirms jāinstalē Voidstrap.</value>
+    <value>Pirms atinstalēšanas vispirms jāinstalē Featherstrap.</value>
   </data>
   <data name="Bootstrapper.NotEnoughSpace" xml:space="preserve">
-    <value>Voidstrap nav pietiekami daudz vietas diskā, lai lejupielādētu un instalētu Roblox. Lūdzu, atbrīvojiet vietu diskā un mēģiniet vēlreiz.</value>
+    <value>Featherstrap nav pietiekami daudz vietas diskā, lai lejupielādētu un instalētu Roblox. Lūdzu, atbrīvojiet vietu diskā un mēģiniet vēlreiz.</value>
   </data>
   <data name="Bootstrapper.Status.ApplyingModifications" xml:space="preserve">
-    <value>Notiek Voidstrap modifikāciju lietošana...</value>
+    <value>Notiek Featherstrap modifikāciju lietošana...</value>
   </data>
   <data name="Bootstrapper.Status.Configuring" xml:space="preserve">
     <value>{product}konfigurēšana...</value>
@@ -328,10 +328,10 @@ Windows lūgs jums apstiprināt sertifikāta dzēšanu. Noklikšķiniet uz Jā, 
     <comment>Text for style previews that use text button that says "Cancel"</comment>
   </data>
   <data name="Bootstrapper.SuccessfullyUninstalled" xml:space="preserve">
-    <value>Voidstrap ir veiksmīgi atinstalēts</value>
+    <value>Featherstrap ir veiksmīgi atinstalēts</value>
   </data>
   <data name="Bootstrapper.Uninstall.RobloxRunning" xml:space="preserve">
-    <value>Roblox pašlaik darbojas, taču pirms Voidstrap atinstalēšanas tas ir jāaizver. Vai vēlaties aizvērt Roblox tagad?</value>
+    <value>Roblox pašlaik darbojas, taču pirms Featherstrap atinstalēšanas tas ir jāaizver. Vai vēlaties aizvērt Roblox tagad?</value>
   </data>
   <data name="Bootstrapper.WMFNotFound" xml:space="preserve">
     <value>Roblox ir nepieciešams izmantot Windows Media Foundation komponentus. Šķiet, ka jums tās trūkst, iespējams, tāpēc, ka izmantojat Windows N izdevumu. Lūdzu, vispirms instalējiet tos un pēc tam palaidiet Roblox.</value>
@@ -479,7 +479,7 @@ Windows lūgs jums apstiprināt sertifikāta dzēšanu. Noklikšķiniet uz Jā, 
     <value>Nevarēja pievienoties šim serverim</value>
   </data>
   <data name="ContextMenu.ServerBrowser.SignedOut" xml:space="preserve">
-    <value>Pierakstieties, izmantojot Iestatījumi &gt; Serveru saskaņotājs, lai Voidstrap varētu atrast katra servera atrašanās vietu</value>
+    <value>Pierakstieties, izmantojot Iestatījumi &gt; Serveru saskaņotājs, lai Featherstrap varētu atrast katra servera atrašanās vietu</value>
   </data>
   <data name="ContextMenu.ServerBrowser.NoLocation" xml:space="preserve">
     <value>Nevarēja atrast jūsu atrašanās vietu, tāpēc serverus nevar ranžēt, izmantojot ping</value>
@@ -548,22 +548,22 @@ Windows lūgs jums apstiprināt sertifikāta dzēšanu. Noklikšķiniet uz Jā, 
     <value>Savienojuma kļūda</value>
   </data>
   <data name="Dialog.Connectivity.UnableToConnect" xml:space="preserve">
-    <value>Voidstrap nevar izveidot savienojumu ar {0}</value>
+    <value>Featherstrap nevar izveidot savienojumu ar {0}</value>
     <comment>{0} is the name of a service (i.e. Roblox, GitHub)</comment>
   </data>
   <data name="Dialog.Exception.CopyLogContents" xml:space="preserve">
     <value>Kopējiet žurnāla saturu</value>
   </data>
   <data name="Dialog.Exception.Info.1" xml:space="preserve">
-    <value>Palaižot Corestrap/Voidstrap, radās izņēmums</value>
+    <value>Palaižot Corestrap/Featherstrap, radās izņēmums</value>
   </data>
   <data name="Dialog.Exception.Info.2" xml:space="preserve">
-    <value>Vispirms pārbaudiet [Voidstrap Wiki]({0}), lai redzētu, vai šī problēma jau ir novērsta ar labojumu.
+    <value>Vispirms pārbaudiet [Featherstrap Wiki]({0}), lai redzētu, vai šī problēma jau ir novērsta ar labojumu.
 
 Ja nē, lūdzu, ziņojiet par šo izņēmumu, izmantojot [GitHub problēmu]({1}), pievienojot izveidotā žurnālfaila kopiju.</value>
   </data>
   <data name="Dialog.Exception.Title" xml:space="preserve">
-    <value>Voidstrap izņēmums</value>
+    <value>Featherstrap izņēmums</value>
   </data>
   <data name="Common.Custom" xml:space="preserve">
     <value>Pielāgots</value>
@@ -578,10 +578,10 @@ Ja nē, lūdzu, ziņojiet par šo izņēmumu, izmantojot [GitHub problēmu]({1})
     <value>Fake Byfron (2023)</value>
   </data>
   <data name="Enums.BootstrapperStyle.ClassicFluentDialog" xml:space="preserve">
-    <value>Voidstrap (klasiskais)</value>
+    <value>Featherstrap (klasiskais)</value>
   </data>
   <data name="Enums.BootstrapperStyle.FluentAeroDialog" xml:space="preserve">
-    <value>Voidstrap (stikls)</value>
+    <value>Featherstrap (stikls)</value>
   </data>
   <data name="Enums.BootstrapperStyle.LegacyDialog2008" xml:space="preserve">
     <value>Mantojums (2008–2011)</value>
@@ -700,14 +700,14 @@ Ja nē, lūdzu, ziņojiet par šo izņēmumu, izmantojot [GitHub problēmu]({1})
   <data name="Enums.Theme.Blue" xml:space="preserve">
     <value>Zils</value>
   </data>
-  <data name="Enums.Theme.Voidstrap" xml:space="preserve">
-    <value>Voidstrap</value>
+  <data name="Enums.Theme.Featherstrap" xml:space="preserve">
+    <value>Featherstrap</value>
   </data>
   <data name="InstallChecker.Updated" xml:space="preserve">
-    <value>Voidstrap ir jaunināts uz jaunu versiju</value>
+    <value>Featherstrap ir jaunināts uz jaunu versiju</value>
   </data>
   <data name="InstallChecker.VersionDifferentThanInstalled" xml:space="preserve">
-    <value>Jūsu palaistā Voidstrap versija atšķiras no pašlaik instalētās versijas.
+    <value>Jūsu palaistā Featherstrap versija atšķiras no pašlaik instalētās versijas.
 Vai vēlaties jaunināt savu pašlaik instalēto versiju?</value>
   </data>
   <data name="Menu.About.Contributors" xml:space="preserve">
@@ -763,7 +763,7 @@ Vai vēlaties jaunināt savu pašlaik instalēto versiju?</value>
     <value>Lūdzu, ņemiet vērā, ka ne visas jūsu izmaiņas tiks piemērotas uzreiz, kamēr neaizverat visas pašlaik atvērtās Roblox instances.</value>
   </data>
   <data name="Menu.AlreadyRunning.Title" xml:space="preserve">
-    <value>Voidstrap jau darbojas</value>
+    <value>Featherstrap jau darbojas</value>
   </data>
   <data name="Menu.Appearance.Bootstrapper.Title" xml:space="preserve">
     <value>Bootstrapper</value>
@@ -784,7 +784,7 @@ Vai vēlaties jaunināt savu pašlaik instalēto versiju?</value>
     <value>Nosaukums</value>
   </data>
   <data name="Menu.Appearance.Description" xml:space="preserve">
-    <value>Konfigurējiet, kā Voidstrap vajadzētu izskatīties.</value>
+    <value>Konfigurējiet, kā Featherstrap vajadzētu izskatīties.</value>
   </data>
   <data name="Menu.Appearance.Global.Theme.Title" xml:space="preserve">
     <value>Globālā tēma</value>
@@ -802,10 +802,10 @@ Vai vēlaties jaunināt savu pašlaik instalēto versiju?</value>
     <value>Izskats</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Description" xml:space="preserve">
-    <value>Voidstrap automātiski pārbaudīs un atjauninās sevi, palaižot Roblox.</value>
+    <value>Featherstrap automātiski pārbaudīs un atjauninās sevi, palaižot Roblox.</value>
   </data>
   <data name="Menu.Behaviour.AutoUpdate.Title" xml:space="preserve">
-    <value>Automātiski atjaunināt Voidstrap</value>
+    <value>Automātiski atjaunināt Featherstrap</value>
   </data>
   <data name="Menu.Behaviour.ConfirmLaunches.Description" xml:space="preserve">
     <value>Nepieļaujiet esošās spēles slēgšanu no nejaušas citas spēles palaišanas.</value>
@@ -814,7 +814,7 @@ Vai vēlaties jaunināt savu pašlaik instalēto versiju?</value>
     <value>Palaižot citu Roblox gadījumu, tiek prasīts apstiprināt</value>
   </data>
   <data name="Menu.Behaviour.Description" xml:space="preserve">
-    <value>Konfigurējiet, kas Voidstrap jādara, palaižot Roblox.</value>
+    <value>Konfigurējiet, kas Featherstrap jādara, palaižot Roblox.</value>
   </data>
   <data name="Menu.Behaviour.ForceRobloxReinstall.Description" xml:space="preserve">
     <value>Nākamajā palaišanas reizē Roblox tiks instalēts no jauna.</value>
@@ -893,10 +893,10 @@ NELIETOJIET šo, lai importētu lielus citu personu izveidotus “karogu sarakst
     <value>Ikonu faili</value>
   </data>
   <data name="Menu.InstallLocation.CantInstall" xml:space="preserve">
-    <value>Voidstrap šeit nevar instalēt. Lūdzu, izvēlieties citu atrašanās vietu vai izmantojiet noklusējuma atrašanās vietu, noklikšķinot uz atiestatīšanas pogas.</value>
+    <value>Featherstrap šeit nevar instalēt. Lūdzu, izvēlieties citu atrašanās vietu vai izmantojiet noklusējuma atrašanās vietu, noklikšķinot uz atiestatīšanas pogas.</value>
   </data>
   <data name="Menu.InstallLocation.NotEmpty" xml:space="preserve">
-    <value>Mape, kurā izvēlējāties instalēt Voidstrap, jau pastāv, un tā NAV tukša. Ir ļoti ieteicams Voidstrap instalēt savā neatkarīgajā mapē.
+    <value>Mape, kurā izvēlējāties instalēt Featherstrap, jau pastāv, un tā NAV tukša. Ir ļoti ieteicams Featherstrap instalēt savā neatkarīgajā mapē.
 
 Ieteicams mainīt uz šādu atrašanās vietu:
 {0}
@@ -909,7 +909,7 @@ Izvēloties “Nē”, šis brīdinājums tiks ignorēts un tiks turpināta inst
     <value>Jums jāiestata instalēšanas vieta</value>
   </data>
   <data name="Menu.InstallLocation.NoWritePerms" xml:space="preserve">
-    <value>Voidstrap nav rakstīšanas piekļuves jūsu atlasītajai instalēšanas vietai. Lūdzu, izvēlieties citu atrašanās vietu.</value>
+    <value>Featherstrap nav rakstīšanas piekļuves jūsu atlasītajai instalēšanas vietai. Lūdzu, izvēlieties citu atrašanās vietu.</value>
   </data>
   <data name="Menu.Integrations.ActivityTracking" xml:space="preserve">
     <value>Darbības izsekošana</value>
@@ -960,7 +960,7 @@ Izvēloties “Nē”, šis brīdinājums tiks ignorēts un tiks turpināta inst
     <value>Neiziet no darbvirsmas lietotnes</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Description" xml:space="preserve">
-    <value>Ļauj Voidstrap noteikt, kuru Roblox spēli jūs spēlējat. Dažām funkcijām tas var būt nepieciešams.</value>
+    <value>Ļauj Featherstrap noteikt, kuru Roblox spēli jūs spēlējat. Dažām funkcijām tas var būt nepieciešams.</value>
   </data>
   <data name="Menu.Integrations.EnableActivityTracking.Title" xml:space="preserve">
     <value>Aktivitāšu izsekošanas iespējošana</value>
@@ -1039,10 +1039,10 @@ Izvēloties “Nē”, šis brīdinājums tiks ignorēts un tiks turpināta inst
     <value>Izmaiņas stāsies spēkā nākamajā reizē, kad palaižat Roblox.</value>
   </data>
   <data name="Menu.SettingsSaved.Title" xml:space="preserve">
-    <value>Voidstrap iestatījumi saglabāti!</value>
+    <value>Featherstrap iestatījumi saglabāti!</value>
   </data>
   <data name="Menu.Title" xml:space="preserve">
-    <value>Voidstrap iestatījumi</value>
+    <value>Featherstrap iestatījumi</value>
   </data>
   <data name="Dialog.LanguageSelector.Header" xml:space="preserve">
     <value>Izvēlieties vēlamo valodu</value>
@@ -1067,7 +1067,7 @@ Daži teksti var netikt tulkoti vēlamajā valodā.</value>
     <value>Automātiskā tulkošanas valoda</value>
   </data>
   <data name="Menu.Appearance.Language.AutoTranslateLanguage.Description" xml:space="preserve">
-    <value>Tulkojiet visu Voidstrap interfeisu jebkurā valodā. Vispirms tiek izmantoti vietējie tulkojumi, bet pārējais teksts tiek tulkots tiešsaistē.</value>
+    <value>Tulkojiet visu Featherstrap interfeisu jebkurā valodā. Vispirms tiek izmantoti vietējie tulkojumi, bet pārējais teksts tiek tulkots tiešsaistē.</value>
   </data>
   <data name="Enums.FlagPresets.InGameMenuVersion.V4Chrome" xml:space="preserve">
     <value>2023 (V4 + jauna lietotāja saskarne)</value>
@@ -1076,7 +1076,7 @@ Daži teksti var netikt tulkoti vēlamajā valodā.</value>
     <value>Renderēšana un grafika</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Title" xml:space="preserve">
-    <value>Atļaut Voidstrap pārvaldīt Fast Flags</value>
+    <value>Atļaut Featherstrap pārvaldīt Fast Flags</value>
   </data>
   <data name="Menu.FastFlags.ManagerEnabled.Description" xml:space="preserve">
     <value>Atspējojot to, nekas šeit konfigurētais netiks lietots Roblox.</value>
@@ -1107,7 +1107,7 @@ Daži teksti var netikt tulkoti vēlamajā valodā.</value>
     <comment>Allows selection of JSON, TXT, and Markdown files (*.json;*.txt;*.md)</comment>
   </data>
   <data name="Logger.NoWriteMode" xml:space="preserve">
-    <value>Šai palaišanai žurnāla fails netiks ierakstīts, jo Voidstrap nevar rakstīt mapē, kas atrodas{0}</value>
+    <value>Šai palaišanai žurnāla fails netiks ierakstīts, jo Featherstrap nevar rakstīt mapē, kas atrodas{0}</value>
   </data>
   <data name="Common.Default" xml:space="preserve">
     <value>Noklusējums</value>
@@ -1119,7 +1119,7 @@ Daži teksti var netikt tulkoti vēlamajā valodā.</value>
     <value>Sistēmas noklusējums</value>
   </data>
   <data name="Installer.Title" xml:space="preserve">
-    <value>Voidstrap uzstādītājs</value>
+    <value>Featherstrap uzstādītājs</value>
   </data>
   <data name="Installer.Welcome.Title" xml:space="preserve">
     <value>Laipni lūdzam</value>
@@ -1138,9 +1138,9 @@ Daži teksti var netikt tulkoti vēlamajā valodā.</value>
     <value>Tālāk</value>
   </data>
   <data name="Installer.Welcome.MainText" xml:space="preserve">
-    <value>Paldies, ka lejupielādējāt Voidstrap.
+    <value>Paldies, ka lejupielādējāt Featherstrap.
 
-Šis instalēšanas process būs ātrs un vienkāršs, un pēc instalēšanas varēsiet konfigurēt jebkuru no Voidstrap iestatījumiem.</value>
+Šis instalēšanas process būs ātrs un vienkāršs, un pēc instalēšanas varēsiet konfigurēt jebkuru no Featherstrap iestatījumiem.</value>
     <comment>{0} and {1} are URLs</comment>
   </data>
   <data name="Installer.Install.Location.Title" xml:space="preserve">
@@ -1162,16 +1162,16 @@ Daži teksti var netikt tulkoti vēlamajā valodā.</value>
     <value>Sākt izvēlnes ikona</value>
   </data>
   <data name="Installer.Completion.Text" xml:space="preserve">
-    <value>Voidstrap ir instalēts! 
+    <value>Featherstrap ir instalēts! 
  
-Roblox tiks instalēts, kad pirmo reizi palaižat to ar Voidstrap. Pirms tam, iespējams, vēlēsities pielāgot Voidstrap iestatījumus. 
+Roblox tiks instalēts, kad pirmo reizi palaižat to ar Featherstrap. Pirms tam, iespējams, vēlēsities pielāgot Featherstrap iestatījumus. 
  
-Neizmantojiet "Roblox Player" saīsni Voidstrap ar to nedarbosies. Ja Voidstrap neparādās, palaižot no vietnes, atveriet Roblox ar Voidstrap vienreiz no darbvirsmas, lai to labotu. 
+Neizmantojiet "Roblox Player" saīsni Featherstrap ar to nedarbosies. Ja Featherstrap neparādās, palaižot no vietnes, atveriet Roblox ar Featherstrap vienreiz no darbvirsmas, lai to labotu. 
  
 Ko jūs vēlētos darīt?</value>
   </data>
   <data name="Installer.Completion.Settings.Title" xml:space="preserve">
-    <value>Konfigurējiet Voidstrap iestatījumus</value>
+    <value>Konfigurējiet Featherstrap iestatījumus</value>
   </data>
   <data name="Installer.Completion.Settings.Description" xml:space="preserve">
     <value>Pielāgojiet visām tā piedāvātajām funkcijām</value>
@@ -1183,10 +1183,10 @@ Ko jūs vēlētos darīt?</value>
     <value>Tiklīdz viss būs izdarīts, tiksiet atvērts darbvirsmas lietotnē</value>
   </data>
   <data name="Uninstaller.Title" xml:space="preserve">
-    <value>Atinstalējiet Voidstrap</value>
+    <value>Atinstalējiet Featherstrap</value>
   </data>
   <data name="Uninstaller.Text" xml:space="preserve">
-    <value>Atinstalējot Voidstrap, tas tiks noņemts no jūsu sistēmas un tiks atjaunots noklusējuma Roblox palaidējs, ja tas joprojām ir instalēts. 
+    <value>Atinstalējot Featherstrap, tas tiks noņemts no jūsu sistēmas un tiks atjaunots noklusējuma Roblox palaidējs, ja tas joprojām ir instalēts. 
  
 Viss, kas ir bloķēts vai tiek lietots, tiks automātiski iztīrīts, tiklīdz tas tiks atbrīvots.</value>
   </data>
@@ -1194,7 +1194,7 @@ Viss, kas ir bloķēts vai tiek lietots, tiks automātiski iztīrīts, tiklīdz 
     <value>Saglabāt manus iestatījumus un modifikācijas</value>
   </data>
   <data name="Uninstaller.KeepData.Description" xml:space="preserve">
-    <value>Tie tiks saglabāti vietā, kur tika instalēts Voidstrap, un pēc atkārtotas instalēšanas tie tiks automātiski atjaunoti.</value>
+    <value>Tie tiks saglabāti vietā, kur tika instalēts Featherstrap, un pēc atkārtotas instalēšanas tie tiks automātiski atjaunoti.</value>
   </data>
   <data name="Uninstaller.Uninstall" xml:space="preserve">
     <value>Atinstalēt</value>
@@ -1203,16 +1203,16 @@ Viss, kas ir bloķēts vai tiek lietots, tiks automātiski iztīrīts, tiklīdz 
     <value>Palaidiet Roblox</value>
   </data>
   <data name="Dialog.CannotCreateShortcuts" xml:space="preserve">
-    <value>Voidstrap nevarēja izveidot saīsnes darbvirsmai un izvēlnei Sākt. Mēģiniet tos izveidot vēlāk, izmantojot iestatījumus.</value>
+    <value>Featherstrap nevarēja izveidot saīsnes darbvirsmai un izvēlnei Sākt. Mēģiniet tos izveidot vēlāk, izmantojot iestatījumus.</value>
   </data>
   <data name="Dialog.Exception.Info.2.Alt" xml:space="preserve">
-    <value>Vispirms pārbaudiet [Voidstrap Wiki]({0}), lai redzētu, vai šī problēma jau ir novērsta ar labojumu.
+    <value>Vispirms pārbaudiet [Featherstrap Wiki]({0}), lai redzētu, vai šī problēma jau ir novērsta ar labojumu.
 
-Ja nē, lūdzu, ziņojiet par šo izņēmumu šīs dakšas uzturētājiem. NEziņojiet par to Voidstrap GitHub problēmām, jo šī ir neoficiāla versija.</value>
+Ja nē, lūdzu, ziņojiet par šo izņēmumu šīs dakšas uzturētājiem. NEziņojiet par to Featherstrap GitHub problēmām, jo šī ir neoficiāla versija.</value>
     <comment>"fork" in general means "a variation of" or "a different version of". You can alternatively write the first sentence as "...to the maintainers of this version."</comment>
   </data>
   <data name="Menu.Shortcuts.Description" xml:space="preserve">
-    <value>Konfigurējiet, kā Voidstrap var viegli palaist.</value>
+    <value>Konfigurējiet, kā Featherstrap var viegli palaist.</value>
   </data>
   <data name="Menu.Shortcuts.General.Title" xml:space="preserve">
     <value>Ģenerālis</value>
@@ -1252,7 +1252,7 @@ Ja nē, lūdzu, ziņojiet par šo izņēmumu šīs dakšas uzturētājiem. NEzi�
     <value>Tulkotāji</value>
   </data>
   <data name="InstallChecker.VersionLessThanInstalled" xml:space="preserve">
-    <value>Jūsu palaistā Voidstrap versija ir vecāka par pašlaik instalēto versiju.
+    <value>Jūsu palaistā Featherstrap versija ir vecāka par pašlaik instalēto versiju.
 var rasties problēmas, un jūsu iestatījumi var tikt mainīti. Ieteicama atkārtota instalēšana.
 Vai tiešām vēlaties turpināt?</value>
   </data>
@@ -1281,9 +1281,9 @@ Vai tiešām vēlaties turpināt?</value>
     <value>Lūdzu, vēlāk mēģiniet vēlreiz.</value>
   </data>
   <data name="Installer.Install.CannotOverwrite" xml:space="preserve">
-    <value>Voidstrap šajā vietā ir instalēts iepriekš un joprojām atrodas, taču instalētājs nevar pārrakstīt veco izpildāmo failu. 
+    <value>Featherstrap šajā vietā ir instalēts iepriekš un joprojām atrodas, taču instalētājs nevar pārrakstīt veco izpildāmo failu. 
  
-Lūdzu, manuāli izdzēsiet Voidstrap.exe no instalēšanas vietas vai mēģiniet restartēt sistēmu un pēc tam mēģiniet instalēt vēlreiz.</value>
+Lūdzu, manuāli izdzēsiet Featherstrap.exe no instalēšanas vietas vai mēģiniet restartēt sistēmu un pēc tam mēģiniet instalēt vēlreiz.</value>
   </data>
   <data name="Common.NotAvailable" xml:space="preserve">
     <value>Nav pieejams</value>
@@ -1298,7 +1298,7 @@ Lūdzu, manuāli izdzēsiet Voidstrap.exe no instalēšanas vietas vai mēģinie
     <value>Konfigurējiet lietojumprogrammas parametrus, piemēram, DPI mērogošanas darbību un [pilnekrāna optimizācijas] ({0}).</value>
   </data>
   <data name="Common.RobloxNotInstalled" xml:space="preserve">
-    <value>Roblox vēl nav instalēts. Pirms mēģināt izmantot šo opciju, lūdzu, vismaz vienu reizi palaidiet Roblox, izmantojot Voidstrap.</value>
+    <value>Roblox vēl nav instalēts. Pirms mēģināt izmantot šo opciju, lūdzu, vismaz vienu reizi palaidiet Roblox, izmantojot Featherstrap.</value>
   </data>
   <data name="Installer.ShouldCancel" xml:space="preserve">
     <value>Vai tiešām vēlaties atcelt instalēšanu?</value>
@@ -1316,10 +1316,10 @@ Lūdzu, manuāli izdzēsiet Voidstrap.exe no instalēšanas vietas vai mēģinie
     <value>Izvelciet Roblox ikonas mapē</value>
   </data>
   <data name="Menu.Shortcuts.ExtractIcons.Description" xml:space="preserve">
-    <value>Ļauj īsinājumtaustiņiem izmantot Voidstrap Roblox ikonu klāstu. [Skatiet, kā.]({0})</value>
+    <value>Ļauj īsinājumtaustiņiem izmantot Featherstrap Roblox ikonu klāstu. [Skatiet, kā.]({0})</value>
   </data>
   <data name="Dialog.RegistryWriteError" xml:space="preserve">
-    <value>Voidstrap nevar rakstīt Windows reģistrā. Iespējams, ka pretvīruss traucē un rada problēmas. Lūdzu, pārbaudiet, vai nav nekā, kas ierobežotu Voidstrap darbību.</value>
+    <value>Featherstrap nevar rakstīt Windows reģistrā. Iespējams, ka pretvīruss traucē un rada problēmas. Lūdzu, pārbaudiet, vai nav nekā, kas ierobežotu Featherstrap darbību.</value>
   </data>
   <data name="Menu.FastFlags.Reset.Title" xml:space="preserve">
     <value>Atiestatiet visu uz noklusējuma iestatījumiem</value>
@@ -1379,10 +1379,10 @@ Vai vēlaties iespējot testa režīmu?</value>
   </data>
   <data name="Common.Export" xml:space="preserve">
     <value>Eksportēt</value>
-    <comment>Currently used under the "Voidstrap" settings tab for the button to export diagnostic data</comment>
+    <comment>Currently used under the "Featherstrap" settings tab for the button to export diagnostic data</comment>
   </data>
   <data name="Menu.Channel.Description" xml:space="preserve">
-    <value>Mainiet Roblox un Voidstrap izvietošanas un instalēšanas iestatījumus.</value>
+    <value>Mainiet Roblox un Featherstrap izvietošanas un instalēšanas iestatījumus.</value>
   </data>
   <data name="Common.Version" xml:space="preserve">
     <value>Versija</value>
@@ -1433,7 +1433,7 @@ Vai vēlaties iespējot testa režīmu?</value>
     <value>Ziņa</value>
   </data>
   <data name="Dialog.Bloxshade.ThankYou" xml:space="preserve">
-    <value>Paldies, ka izmantojāt Bloxshade ar Voidstrap</value>
+    <value>Paldies, ka izmantojāt Bloxshade ar Featherstrap</value>
   </data>
   <data name="Dialog.Bloxshade.Setting" xml:space="preserve">
     <value>Bloxshade atbalsts ir iespējots</value>
@@ -1451,10 +1451,10 @@ Vai vēlaties iespējot testa režīmu?</value>
     <value>Kopēt tekstu</value>
   </data>
   <data name="Menu.Channel.HWAccel.DisableRestart" xml:space="preserve">
-    <value>Nākamreiz startējot Voidstrap, aparatūras paātrinājums tiks atspējots.</value>
+    <value>Nākamreiz startējot Featherstrap, aparatūras paātrinājums tiks atspējots.</value>
   </data>
   <data name="Menu.Channel.HWAccel.EnableRestart" xml:space="preserve">
-    <value>Aparatūras paātrinājums tiks atkārtoti iespējots nākamreiz, kad startēs Voidstrap.</value>
+    <value>Aparatūras paātrinājums tiks atkārtoti iespējots nākamreiz, kad startēs Featherstrap.</value>
   </data>
   <data name="Menu.News.LatestUpdates" xml:space="preserve">
     <value>Jaunākie atjauninājumi un paziņojumi</value>
@@ -1463,7 +1463,7 @@ Vai vēlaties iespējot testa režīmu?</value>
     <value>Prātīgs</value>
   </data>
   <data name="Menu.Sober.Description" xml:space="preserve">
-    <value>Linux izpildlaika konfigurēšana Voidstrap palaiž Roblox ar. Sober vada atskaņotāju, Vinegar vada Studio. Voidstrap maina tikai tās opcijas, kuras jūs nepārprotami ignorējat.</value>
+    <value>Linux izpildlaika konfigurēšana Featherstrap palaiž Roblox ar. Sober vada atskaņotāju, Vinegar vada Studio. Featherstrap maina tikai tās opcijas, kuras jūs nepārprotami ignorējat.</value>
   </data>
   <data name="Menu.Sober.Default" xml:space="preserve">
     <value>Izmantojiet Sober noklusējuma iestatījumu</value>
@@ -1589,7 +1589,7 @@ Vai vēlaties iespējot testa režīmu?</value>
     <value>Notīrīt fontu</value>
   </data>
   <data name="Installer.Appearance.ClearFont.Description" xml:space="preserve">
-    <value>Pēc Voidstrap restartēšanas izmanto asāku teksta renderēšanu.</value>
+    <value>Pēc Featherstrap restartēšanas izmanto asāku teksta renderēšanu.</value>
   </data>
   <data name="Installer.Appearance.Background.Title" xml:space="preserve">
     <value>Pielāgots fons</value>
@@ -1616,7 +1616,7 @@ Vai vēlaties iespējot testa režīmu?</value>
     <value>Logu fons</value>
   </data>
   <data name="Installer.Appearance.Backdrop.Description" xml:space="preserve">
-    <value>Izvēlieties materiālu, kas parādīts aiz Voidstrap logiem.</value>
+    <value>Izvēlieties materiālu, kas parādīts aiz Featherstrap logiem.</value>
   </data>
   <data name="Installer.Appearance.PageZoom.Title" xml:space="preserve">
     <value>Lapas tālummaiņa</value>
@@ -1632,7 +1632,7 @@ Vai vēlaties iespējot testa režīmu?</value>
 
 Piesakoties Roblox VNG pirmo reizi, jūsu konts tiek migrēts uz VNG. Roblox norāda, ka jūs vairs nevarēsit izmantot šo kontu globālajā Roblox lietotnē.
 
-Uztvert šo konta migrāciju kā pastāvīgu. Voidstrap nevar to mainīt. VNG atinstalēšana vai šīs opcijas atspējošana neatjauno globālo konta piekļuvi. Tiks piemēroti VNG konta un reģionālie ierobežojumi.
+Uztvert šo konta migrāciju kā pastāvīgu. Featherstrap nevar to mainīt. VNG atinstalēšana vai šīs opcijas atspējošana neatjauno globālo konta piekļuvi. Tiks piemēroti VNG konta un reģionālie ierobežojumi.
 
 Failu lejupielāde vien nemigrē jūsu kontu. Pierakstoties vai palaižot esošu kontu, šis konts var tikt migrēts.
 
@@ -1642,7 +1642,7 @@ Turpiniet tikai tad, ja piekrītat globālās lietotņu piekļuves zaudēšanai 
     <value>Vai esat pārliecināts?</value>
   </data>
   <data name="Vng.Agreement" xml:space="preserve">
-    <value>Pēdējais brīdinājums: pierakstoties Roblox VNG var neatgriezeniski migrēt jūsu kontu un noņemt piekļuvi globālajai Roblox lietotnei. Voidstrap nevar to mainīt.
+    <value>Pēdējais brīdinājums: pierakstoties Roblox VNG var neatgriezeniski migrēt jūsu kontu un noņemt piekļuvi globālajai Roblox lietotnei. Featherstrap nevar to mainīt.
 
 Ierakstiet precīzu tālāk redzamo frāzi, lai pieņemtu šos ierobežojumus un turpinātu.</value>
   </data>
@@ -1830,7 +1830,7 @@ Ierakstiet precīzu tālāk redzamo frāzi, lai pieņemtu šos ierobežojumus un
     <value>Crosshair ir konfigurēts, taču šajā procesā netika atrasts nedz krustiņa logs, nedz aktīvs kompozīcijas šķērsgriezums.</value>
   </data>
   <data name="OverlayDiagnostics.MissingStats" xml:space="preserve">
-    <value>Statistika ir konfigurēta, taču šajā procesā netika atrasts neviens statistikas logs. Tas nenosaka izveides kļūmi vai neizslēdz citu Voidstrap procesu.</value>
+    <value>Statistika ir konfigurēta, taču šajā procesā netika atrasts neviens statistikas logs. Tas nenosaka izveides kļūmi vai neizslēdz citu Featherstrap procesu.</value>
   </data>
   <data name="OverlayDiagnostics.MonitorCoverage" xml:space="preserve">
     <value>Bezrobežu klients pārklāj savu monitoru</value>
@@ -1875,7 +1875,7 @@ Ierakstiet precīzu tālāk redzamo frāzi, lai pieņemtu šos ierobežojumus un
     <value>Izlasīts {0:HH:mm:ss.fff zzz}, atsvaidzināts katru sekundi un logu maiņas laikā</value>
   </data>
   <data name="OverlayDiagnostics.Scope" xml:space="preserve">
-    <value>Šie rādījumi apraksta šo Voidstrap procesu. Windows, kas pieder citam procesam, var nebūt sarakstā.</value>
+    <value>Šie rādījumi apraksta šo Featherstrap procesu. Windows, kas pieder citam procesam, var nebūt sarakstā.</value>
   </data>
   <data name="OverlayDiagnostics.Stats" xml:space="preserve">
     <value>Statistikas pārklājums</value>
@@ -2117,7 +2117,7 @@ Ierakstiet precīzu tālāk redzamo frāzi, lai pieņemtu šos ierobežojumus un
     <value>Šis privātais serveris nav serveru sarakstā, ko var redzēt jūsu konts, tāpēc tā spēlētāju skaitu nevar nolasīt.</value>
   </data>
   <data name="ServerInfo.Hint.PrivateSignedOut" xml:space="preserve">
-    <value>Roblox koplieto privāto servera spēlētāju skaitu tikai ar pierakstītu kontu. Lai to skatītu, pierakstieties Roblox pakalpojumā Voidstrap.</value>
+    <value>Roblox koplieto privāto servera spēlētāju skaitu tikai ar pierakstītu kontu. Lai to skatītu, pierakstieties Roblox pakalpojumā Featherstrap.</value>
   </data>
   <data name="ServerInfo.Hint.Reserved" xml:space="preserve">
     <value>Roblox neuzskaita rezervētos serverus, kas tiek izmantoti teleportēšanai un ballītēm, tāpēc to spēlētāju skaitu nevar nolasīt.</value>
@@ -2150,7 +2150,7 @@ Ierakstiet precīzu tālāk redzamo frāzi, lai pieņemtu šos ierobežojumus un
   <data name="Library.PrivateServersTab" xml:space="preserve"><value>Privātie serveri</value></data>
   <data name="SettingsProfiles.Title" xml:space="preserve"><value>Iestatījumu profili</value></data>
   <data name="SettingsProfiles.Name" xml:space="preserve"><value>Profila nosaukums</value></data>
-  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Piemērs: VoidstrapProfile</value></data>
+  <data name="SettingsProfiles.NameHint" xml:space="preserve"><value>Piemērs: FeatherstrapProfile</value></data>
   <data name="SettingsProfiles.Save" xml:space="preserve"><value>Saglabāt profilu</value></data>
   <data name="SettingsProfiles.Saved" xml:space="preserve"><value>Saglabātie profili</value></data>
   <data name="SettingsProfiles.Apply" xml:space="preserve"><value>Lietot profilu</value></data>
@@ -2162,8 +2162,8 @@ Ierakstiet precīzu tālāk redzamo frāzi, lai pieņemtu šos ierobežojumus un
   <data name="SettingsProfiles.RestoreFailed" xml:space="preserve"><value>Profilu nevarēja lietot, un iepriekšējos iestatījumus nevarēja atjaunot.</value></data>
   <data name="SettingsProfiles.Overwrite" xml:space="preserve"><value>Vai aizstāt saglabāto profilu "{0}" ar pašreizējiem iestatījumiem?</value></data>
   <data name="SettingsProfiles.SavedStatus" xml:space="preserve"><value>Saglabāts "{0}"</value></data>
-  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Vai lietot "{0}"? Tas aizstāj jūsu pašreizējos Voidstrap iestatījumus un FastFlags, pēc tam atkārtoti atver Voidstrap iestatījumus.</value></data>
-  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Profils tika lietots. Restartējiet Voidstrap, lai atsvaidzinātu visas iestatījumu lapas.</value></data>
+  <data name="SettingsProfiles.ApplyConfirm" xml:space="preserve"><value>Vai lietot "{0}"? Tas aizstāj jūsu pašreizējos Featherstrap iestatījumus un FastFlags, pēc tam atkārtoti atver Featherstrap iestatījumus.</value></data>
+  <data name="SettingsProfiles.RestartFailed" xml:space="preserve"><value>Profils tika lietots. Restartējiet Featherstrap, lai atsvaidzinātu visas iestatījumu lapas.</value></data>
   <data name="SettingsProfiles.Restart" xml:space="preserve"><value>Restartējiet tūlīt</value></data>
   <data name="SettingsProfiles.DeleteConfirm" xml:space="preserve"><value>Vai dzēst saglabāto profilu "{0}"? Jūsu pašreizējie iestatījumi paliks tādi, kādi tie ir.</value></data>
   <data name="SettingsProfiles.Deleted" xml:space="preserve"><value>Izdzēsts "{0}".</value></data>
@@ -2195,15 +2195,15 @@ Ierakstiet precīzu tālāk redzamo frāzi, lai pieņemtu šos ierobežojumus un
   <data name="SwiftTunnel.Missing" xml:space="preserve"><value>SwiftTunnel ir reģistrēts, taču trūkst tā lietotņu failu. Atinstalējiet un instalējiet vēlreiz, lai to labotu</value></data>
   <data name="SwiftTunnel.NoInstaller" xml:space="preserve"><value>Jaunākajā SwiftTunnel laidienā šim datoram nav pārbaudīta Windows instalēšanas programma</value></data>
   <data name="Installer.MacOS.DataLocation.Title" xml:space="preserve">
-    <value>Izvēlieties, kur saglabāt Voidstrap datus</value>
+    <value>Izvēlieties, kur saglabāt Featherstrap datus</value>
   </data>
   <data name="Installer.MacOS.DataLocation.Text" xml:space="preserve">
-    <value>Voidstrap šeit saglabā savus iestatījumus un modifikācijas. Lietojumprogramma paliek pašreizējā atrašanās vietā. Roblox tiek instalēts atsevišķi programmā Programmas.</value>
+    <value>Featherstrap šeit saglabā savus iestatījumus un modifikācijas. Lietojumprogramma paliek pašreizējā atrašanās vietā. Roblox tiek instalēts atsevišķi programmā Programmas.</value>
   </data>
   <data name="Installer.MacOS.Completion.Text" xml:space="preserve">
-    <value>Voidstrap ir gatavs.
+    <value>Featherstrap ir gatavs.
 
-Roblox tiks lejupielādēts, kad pirmo reizi palaižat to caur Voidstrap. Pirms palaišanas varat pielāgot iestatījumus.
+Roblox tiks lejupielādēts, kad pirmo reizi palaižat to caur Featherstrap. Pirms palaišanas varat pielāgot iestatījumus.
 
 Ko jūs vēlētos darīt?</value>
   </data>
@@ -2211,7 +2211,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Roblox priekš macOS</value>
   </data>
   <data name="Installer.MacOS.Roblox.Text" xml:space="preserve">
-    <value>Voidstrap lejupielādē oficiālo Roblox lietotni programmā Programmas, kad pirmo reizi noklikšķināt uz Palaist, un pēc tam to atjaunina. Atsevišķa uzstādīšana nav nepieciešama.</value>
+    <value>Featherstrap lejupielādē oficiālo Roblox lietotni programmā Programmas, kad pirmo reizi noklikšķināt uz Palaist, un pēc tam to atjaunina. Atsevišķa uzstādīšana nav nepieciešama.</value>
   </data>
   <data name="HomepageMedia.Preview.FileMissing" xml:space="preserve">
     <value>Atlasīto multivides failu nevarēja atrast.</value>
@@ -2259,10 +2259,10 @@ Ko jūs vēlētos darīt?</value>
     <value>Atlaist</value>
   </data>
   <data name="Ui.Main.RestartToApply" xml:space="preserve">
-    <value>Restartējiet Voidstrap, lai lietotu šīs izmaiņas.</value>
+    <value>Restartējiet Featherstrap, lai lietotu šīs izmaiņas.</value>
   </data>
   <data name="Ui.Main.SavedAndLaunched" xml:space="preserve">
-    <value>Voidstrap saglabāts un palaists Roblox!</value>
+    <value>Featherstrap saglabāts un palaists Roblox!</value>
   </data>
   <data name="Ui.Main.ChangesSaved" xml:space="preserve">
     <value>Izmaiņas ir saglabātas.</value>
@@ -2283,7 +2283,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Jūs visi esat nokļuvuši</value>
   </data>
   <data name="Ui.Main.NotificationsEmpty" xml:space="preserve">
-    <value>Šeit tiek rādītas avārijas, kļūdas un svarīgi Voidstrap atjauninājumi.</value>
+    <value>Šeit tiek rādītas avārijas, kļūdas un svarīgi Featherstrap atjauninājumi.</value>
   </data>
   <data name="Ui.Main.Forward" xml:space="preserve">
     <value>Uz priekšu</value>
@@ -2297,8 +2297,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Main.OpenLogsFolder" xml:space="preserve">
     <value>Atveriet žurnālu mapi</value>
   </data>
-  <data name="Ui.Main.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap Baļķi</value>
+  <data name="Ui.Main.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap Baļķi</value>
   </data>
   <data name="Ui.Main.RobloxLogs" xml:space="preserve">
     <value>Roblox Baļķi</value>
@@ -2309,11 +2309,11 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Main.Support" xml:space="preserve">
     <value>Atbalsts</value>
   </data>
-  <data name="Ui.Main.SupportVoidstrap" xml:space="preserve">
-    <value>Atbalstiet Voidstrap</value>
+  <data name="Ui.Main.SupportFeatherstrap" xml:space="preserve">
+    <value>Atbalstiet Featherstrap</value>
   </data>
-  <data name="Ui.Main.RestartVoidstrap" xml:space="preserve">
-    <value>Restartējiet Voidstrap</value>
+  <data name="Ui.Main.RestartFeatherstrap" xml:space="preserve">
+    <value>Restartējiet Featherstrap</value>
   </data>
   <data name="Tutorial.Title" xml:space="preserve">
     <value>Pamata apmācība</value>
@@ -2325,7 +2325,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Mājas pārraides piedāvāja un ieteica Roblox spēles. Atlasiet Spēlēt spēlē, lai to palaistu.</value>
   </data>
   <data name="Tutorial.Sidebar" xml:space="preserve">
-    <value>Izmantojiet sānjoslu, lai pārslēgtos starp galvenajām iestatījumu lapām. Izvietošana kontrolē Roblox palaišanu, un izskats maina Voidstrap izskatu.</value>
+    <value>Izmantojiet sānjoslu, lai pārslēgtos starp galvenajām iestatījumu lapām. Izvietošana kontrolē Roblox palaišanu, un izskats maina Featherstrap izskatu.</value>
   </data>
   <data name="Tutorial.SidebarToggle" xml:space="preserve">
     <value>Izmantojiet šo pogu, lai sakļautu sānjoslu līdz ikonām vai izvērstu to, lai parādītu lapu nosaukumus.</value>
@@ -2334,7 +2334,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Bibliotēka sagrupē jūsu saglabātās un nesen spēlētās Roblox spēles. Atveriet to augšējā joslā izvēlnē Lapas.</value>
   </data>
   <data name="Tutorial.Mods" xml:space="preserve">
-    <value>Voidstrap Mods ļauj pārlūkot kopienas modifikācijas. Izmantojiet izvēlni Lapas augšējā joslā, lai atgrieztos šeit.</value>
+    <value>Featherstrap Mods ļauj pārlūkot kopienas modifikācijas. Izmantojiet izvēlni Lapas augšējā joslā, lai atgrieztos šeit.</value>
   </data>
   <data name="Tutorial.Overlays" xml:space="preserve">
     <value>Sadaļā “Mods” izvēlieties “Pielāgot”, pēc tam atveriet “Pārklājumi”, lai pielāgotu šos elementus. Sesijas doks, mājas lapas fons, ekrāna krāsa un spēļu rīki.</value>
@@ -2439,7 +2439,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Fona attēls</value>
   </data>
   <data name="Ui.Appearance.BackgroundImageDescription" xml:space="preserve">
-    <value>Importējiet attēlu, video vai GIF kā Voidstrap fonu.</value>
+    <value>Importējiet attēlu, video vai GIF kā Featherstrap fonu.</value>
   </data>
   <data name="Ui.Appearance.GradientOpacityDescription" xml:space="preserve">
     <value>Iestatīt no attēla apgaismojuma importēšanas laikā. Pēc tam varat to mainīt.</value>
@@ -2451,7 +2451,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Rādīt fonu visur</value>
   </data>
   <data name="Ui.Appearance.BackgroundEverywhereDescription" xml:space="preserve">
-    <value>Izmanto fonu aiz katra Voidstrap loga, ne tikai galveno.</value>
+    <value>Izmanto fonu aiz katra Featherstrap loga, ne tikai galveno.</value>
   </data>
   <data name="Ui.Appearance.Snow" xml:space="preserve">
     <value>Sniegs</value>
@@ -2469,7 +2469,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Logu stūri</value>
   </data>
   <data name="Ui.Appearance.WindowCornersDescription" xml:space="preserve">
-    <value>Cik apaļi ir katra Voidstrap loga stūri.</value>
+    <value>Cik apaļi ir katra Featherstrap loga stūri.</value>
   </data>
   <data name="Ui.Appearance.CornerRoundness" xml:space="preserve">
     <value>Stūra apaļums</value>
@@ -2493,13 +2493,13 @@ Ko jūs vēlētos darīt?</value>
     <value>Logu fons</value>
   </data>
   <data name="Ui.Appearance.WindowBackdropDescription" xml:space="preserve">
-    <value>Izvēlieties materiālu aiz Voidstrap logiem.</value>
+    <value>Izvēlieties materiālu aiz Featherstrap logiem.</value>
   </data>
   <data name="Ui.Appearance.AppFont" xml:space="preserve">
     <value>Lietojumprogrammas fonts</value>
   </data>
   <data name="Ui.Appearance.AppFontDescription" xml:space="preserve">
-    <value>Mainiet visā Voidstrap izmantoto fontu.</value>
+    <value>Mainiet visā Featherstrap izmantoto fontu.</value>
   </data>
   <data name="Ui.Appearance.ChooseFont" xml:space="preserve">
     <value>Izvēlieties fontu...</value>
@@ -2741,8 +2741,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Mods.SkyboxManager" xml:space="preserve">
     <value>Skybox pārvaldnieks</value>
   </data>
-  <data name="Ui.Mods.ChooseASkyboxOnceVoidstrapDownloads" xml:space="preserve">
-    <value>Vienreiz izvēlieties skybox. Voidstrap lejupielādē un droši lieto, kad Roblox startē.</value>
+  <data name="Ui.Mods.ChooseASkyboxOnceFeatherstrapDownloads" xml:space="preserve">
+    <value>Vienreiz izvēlieties skybox. Featherstrap lejupielādē un droši lieto, kad Roblox startē.</value>
   </data>
   <data name="Ui.Mods.CustomSkybox" xml:space="preserve">
     <value>Pielāgota skybox</value>
@@ -3264,7 +3264,7 @@ Ko jūs vēlētos darīt?</value>
     <value>NVIDIA FFlag ir paredzēti tikai pieredzējušiem lietotājiem</value>
   </data>
   <data name="Ui.FastFlags.TheseSettingsChangeTheNVIDIADriver" xml:space="preserve">
-    <value>Šie iestatījumi maina NVIDIA draivera profilu, ar kuru Roblox darbojas. Nepareiza vērtība var pazemināt FPS, pievienot ievades aizkavi, izraisīt stostīšanos, vizuālus traucējumus vai avārijas un pat apturēt Roblox palaišanu. Izmaiņas tiek saglabātas jūsu NVIDIA draiverī, tāpēc tās paliek pēc Voidstrap aizvēršanas vai atinstalēšanas.</value>
+    <value>Šie iestatījumi maina NVIDIA draivera profilu, ar kuru Roblox darbojas. Nepareiza vērtība var pazemināt FPS, pievienot ievades aizkavi, izraisīt stostīšanos, vizuālus traucējumus vai avārijas un pat apturēt Roblox palaišanu. Izmaiņas tiek saglabātas jūsu NVIDIA draiverī, tāpēc tās paliek pēc Featherstrap aizvēršanas vai atinstalēšanas.</value>
   </data>
   <data name="Ui.FastFlags.ToUndoThemOpenTheAdvanced" xml:space="preserve">
     <value>Lai tos atsauktu, atveriet uzlaboto redaktoru un izmantojiet Reset NIP, kas katram NVIDIA iestatījumam Roblox atgriež draivera noklusējuma iestatījumus. Tikai tad, ja nevarat tos atiestatīt šeit, atjauniniet vai atkārtoti instalējiet savus NVIDIA draiverus, lai atjaunotu noklusējuma iestatījumus.</value>
@@ -3296,8 +3296,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Bootstrapper.Cleaner" xml:space="preserve">
     <value>Apkopēja</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillRemoveOldDataTo" xml:space="preserve">
-    <value>Voidstrap noņems vecos datus, lai ietaupītu vietu</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillRemoveOldDataTo" xml:space="preserve">
+    <value>Featherstrap noņems vecos datus, lai ietaupītu vietu</value>
   </data>
   <data name="Ui.Bootstrapper.WhenShouldTheFilesGetDeleted" xml:space="preserve">
     <value>Kad faili ir jādzēš</value>
@@ -3317,11 +3317,11 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Bootstrapper.OldLogFilesWillBeDeleted" xml:space="preserve">
     <value>Vecie žurnālfaili tiks dzēsti.</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogs" xml:space="preserve">
-    <value>Voidstrap baļķi</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogs" xml:space="preserve">
+    <value>Featherstrap baļķi</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapLogsWillBeDeleted" xml:space="preserve">
-    <value>Voidstrap žurnāli tiks dzēsti.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapLogsWillBeDeleted" xml:space="preserve">
+    <value>Featherstrap žurnāli tiks dzēsti.</value>
   </data>
   <data name="Ui.Bootstrapper.CleanRobloxCache" xml:space="preserve">
     <value>Notīriet Roblox kešatmiņu</value>
@@ -3347,8 +3347,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Bootstrapper.ReduceResourcesWhenRobloxIsUnfocused" xml:space="preserve">
     <value>Samaziniet resursus, kad Roblox ir nefokusēts</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapMatchmaker" xml:space="preserve">
-    <value>Voidstrap Matchmaker</value>
+  <data name="Ui.Bootstrapper.FeatherstrapMatchmaker" xml:space="preserve">
+    <value>Featherstrap Matchmaker</value>
   </data>
   <data name="Ui.Bootstrapper.Enable" xml:space="preserve">
     <value>Iespējot</value>
@@ -3359,8 +3359,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Bootstrapper.WhatToJoin" xml:space="preserve">
     <value>Kam pievienoties</value>
   </data>
-  <data name="Ui.Bootstrapper.HowVoidstrapChoosesBetweenTheServers" xml:space="preserve">
-    <value>Kā Voidstrap izvēlas atrastos serverus</value>
+  <data name="Ui.Bootstrapper.HowFeatherstrapChoosesBetweenTheServers" xml:space="preserve">
+    <value>Kā Featherstrap izvēlas atrastos serverus</value>
   </data>
   <data name="Ui.Bootstrapper.AskBeforeMovingServers" xml:space="preserve">
     <value>Pirms serveru pārvietošanas jautājiet</value>
@@ -3377,8 +3377,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Bootstrapper.PreferredDatacenter" xml:space="preserve">
     <value>Vēlamais datu centrs</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapWillAlwaysTryThisOne" xml:space="preserve">
-    <value>Voidstrap vienmēr vispirms izmēģinās šo un atkāpsies tikai tad, kad tam nebūs vietas</value>
+  <data name="Ui.Bootstrapper.FeatherstrapWillAlwaysTryThisOne" xml:space="preserve">
+    <value>Featherstrap vienmēr vispirms izmēģinās šo un atkāpsies tikai tad, kad tam nebūs vietas</value>
   </data>
   <data name="Ui.Bootstrapper.Datacenters" xml:space="preserve">
     <value>Datu centri</value>
@@ -3399,7 +3399,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Kad pievienojaties draugam, paliekat viņa serverī, nevis tiekat pārvietots uz tuvāku</value>
   </data>
   <data name="Ui.Bootstrapper.TurnOneOffToNeverBe" xml:space="preserve">
-    <value>Izslēdziet vienu, lai nekad netiktu tur ievietots. Ja Roblox ievieto jūs bloķētā datu centrā, Voidstrap jūs pārvieto.</value>
+    <value>Izslēdziet vienu, lai nekad netiktu tur ievietots. Ja Roblox ievieto jūs bloķētā datu centrā, Featherstrap jūs pārvieto.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchByCityRegionOrCountry" xml:space="preserve">
     <value>Meklējiet pēc pilsētas, reģiona vai valsts</value>
@@ -3416,8 +3416,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Bootstrapper.SkippedGames" xml:space="preserve">
     <value>Izlaistas spēles</value>
   </data>
-  <data name="Ui.Bootstrapper.AddThoseHereAndVoidstrapJoins" xml:space="preserve">
-    <value>Pievienojiet tos šeit, un Voidstrap pievienosies normāli un nekad jūs nepārvieto.</value>
+  <data name="Ui.Bootstrapper.AddThoseHereAndFeatherstrapJoins" xml:space="preserve">
+    <value>Pievienojiet tos šeit, un Featherstrap pievienosies normāli un nekad jūs nepārvieto.</value>
   </data>
   <data name="Ui.Bootstrapper.SearchForAGameByName" xml:space="preserve">
     <value>Meklējiet spēli pēc nosaukuma vai ielīmējiet vietas ID</value>
@@ -3425,14 +3425,14 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Bootstrapper.Skip" xml:space="preserve">
     <value>Izlaist</value>
   </data>
-  <data name="Ui.Bootstrapper.NeverLetVoidstrapPickAServer" xml:space="preserve">
-    <value>Nekad neļaujiet Voidstrap izvēlēties serveri šai spēlei</value>
+  <data name="Ui.Bootstrapper.NeverLetFeatherstrapPickAServer" xml:space="preserve">
+    <value>Nekad neļaujiet Featherstrap izvēlēties serveri šai spēlei</value>
   </data>
   <data name="Ui.Bootstrapper.PlaceId" xml:space="preserve">
     <value>Vietas id</value>
   </data>
-  <data name="Ui.Bootstrapper.LetVoidstrapPickServersForThis" xml:space="preserve">
-    <value>Ļaujiet Voidstrap atkal izvēlēties serverus šai spēlei</value>
+  <data name="Ui.Bootstrapper.LetFeatherstrapPickServersForThis" xml:space="preserve">
+    <value>Ļaujiet Featherstrap atkal izvēlēties serverus šai spēlei</value>
   </data>
   <data name="Ui.Bootstrapper.Advanced" xml:space="preserve">
     <value>Papildu</value>
@@ -3449,14 +3449,14 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Bootstrapper.ReconnectLimit" xml:space="preserve">
     <value>Atkārtota savienojuma ierobežojums</value>
   </data>
-  <data name="Ui.Bootstrapper.VoidstrapStopsTryingAfterThisMany" xml:space="preserve">
-    <value>Voidstrap pārtrauc mēģinājumus pēc tik daudzām atkārtotām savienošanām, tāpēc tas nekad nevar izveidot cilpu.</value>
+  <data name="Ui.Bootstrapper.FeatherstrapStopsTryingAfterThisMany" xml:space="preserve">
+    <value>Featherstrap pārtrauc mēģinājumus pēc tik daudzām atkārtotām savienošanām, tāpēc tas nekad nevar izveidot cilpu.</value>
   </data>
   <data name="Ui.Bootstrapper.JoinAPI" xml:space="preserve">
     <value>Pievienojieties API</value>
   </data>
-  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointVoidstrapAsks" xml:space="preserve">
-    <value>Kurš Roblox pievienošanās galapunktam Voidstrap pieprasa servera atrašanās vietas. Mainiet tikai tad, ja savienojumi pārstāj darboties.</value>
+  <data name="Ui.Bootstrapper.WhichRobloxJoinEndpointFeatherstrapAsks" xml:space="preserve">
+    <value>Kurš Roblox pievienošanās galapunktam Featherstrap pieprasa servera atrašanās vietas. Mainiet tikai tad, ja savienojumi pārstāj darboties.</value>
   </data>
   <data name="Ui.Bootstrapper.FullscreenMode" xml:space="preserve">
     <value>Pilnekrāna režīms</value>
@@ -3600,10 +3600,10 @@ Ko jūs vēlētos darīt?</value>
     <value>Atdaliet grupas ar komatiem un taustiņus ar atstarpēm.</value>
   </data>
   <data name="Ui.Integrations.OnLinuxSnapTapTakesOver" xml:space="preserve">
-    <value>Ierīcē LinuxSnap Tap pārņem tastatūru tikai tad, kad Sober ir fokusēts, un atdod to atpakaļ, kad pārslēdzaties. Sober sākas ar X11, kamēr ir ieslēgts Snap Tap, lai Voidstrap varētu noteikt, kad tas ir fokusēts.</value>
+    <value>Ierīcē LinuxSnap Tap pārņem tastatūru tikai tad, kad Sober ir fokusēts, un atdod to atpakaļ, kad pārslēdzaties. Sober sākas ar X11, kamēr ir ieslēgts Snap Tap, lai Featherstrap varētu noteikt, kad tas ir fokusēts.</value>
   </data>
   <data name="Ui.Integrations.OnMacOSAllowAccessibilityAccessFor" xml:space="preserve">
-    <value>Ierīcē macOS atļaujiet Voidstrappiekļuvi pieejamībai. Snap Tap seko jūsu tastatūras izkārtojumam, maina pārī savienotos taustiņus tikai tad, kad Roblox ir fokusēts, un atjauno normālu ievadi, kad to izslēdzat vai izslēdzat.</value>
+    <value>Ierīcē macOS atļaujiet Featherstrappiekļuvi pieejamībai. Snap Tap seko jūsu tastatūras izkārtojumam, maina pārī savienotos taustiņus tikai tad, kad Roblox ir fokusēts, un atjauno normālu ievadi, kad to izslēdzat vai izslēdzat.</value>
   </data>
   <data name="Ui.Integrations.StartupAndTray" xml:space="preserve">
     <value>Iedarbināšana un paplāte</value>
@@ -3662,8 +3662,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Channel.InstallLocation" xml:space="preserve">
     <value>Instalēšanas vieta</value>
   </data>
-  <data name="Ui.Channel.MoveWhereVoidstrapIsInstalledThe" xml:space="preserve">
-    <value>Pārvietojieties uz vietu, kur ir instalēts Voidstrap. Lietotne tiek automātiski restartēta, kad tā ir pabeigta.</value>
+  <data name="Ui.Channel.MoveWhereFeatherstrapIsInstalledThe" xml:space="preserve">
+    <value>Pārvietojieties uz vietu, kur ir instalēts Featherstrap. Lietotne tiek automātiski restartēta, kad tā ir pabeigta.</value>
   </data>
   <data name="Ui.Channel.Browse" xml:space="preserve">
     <value>Pārlūkot...</value>
@@ -3674,11 +3674,11 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Channel.UpdatesToTestBuildsAsSoon" xml:space="preserve">
     <value>Testa būvējumu atjauninājumi, tiklīdz tie tiek publicēti. Tie ir mazāk pārbaudīti nekā parastie laidieni un var sabojāties, tāpēc atstājiet šo opciju, ja vien nevēlaties agrīnas versijas.</value>
   </data>
-  <data name="Ui.Channel.LaunchRobloxWithoutVoidstrap" xml:space="preserve">
-    <value>Palaidiet Roblox bez Voidstrap</value>
+  <data name="Ui.Channel.LaunchRobloxWithoutFeatherstrap" xml:space="preserve">
+    <value>Palaidiet Roblox bez Featherstrap</value>
   </data>
   <data name="Ui.Channel.JoiningAGameFromYourBrowser" xml:space="preserve">
-    <value>Pievienojoties spēlei no pārlūkprogrammas, Roblox tiek atvērts tieši, un, palaižot spēli no Voidstrap, tas tiek aizvērts, tiklīdz Roblox tiek palaists. Pārklājumi un visas citas spēles Voidstrap funkcijas pārstāj darboties.</value>
+    <value>Pievienojoties spēlei no pārlūkprogrammas, Roblox tiek atvērts tieši, un, palaižot spēli no Featherstrap, tas tiek aizvērts, tiklīdz Roblox tiek palaists. Pārklājumi un visas citas spēles Featherstrap funkcijas pārstāj darboties.</value>
   </data>
   <data name="Ui.Channel.Identify" xml:space="preserve">
     <value>Identificēt</value>
@@ -3704,14 +3704,14 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Channel.HardwareAcceleration" xml:space="preserve">
     <value>Aparatūras paātrinājums</value>
   </data>
-  <data name="Ui.Channel.UsesTheGPUToRenderVoidstrap" xml:space="preserve">
-    <value>Izmanto GPU, lai renderētu Voidstrap. Izslēdziet to, lai nodrošinātu saderību vai samazinātu video atmiņas lietojumu.</value>
+  <data name="Ui.Channel.UsesTheGPUToRenderFeatherstrap" xml:space="preserve">
+    <value>Izmanto GPU, lai renderētu Featherstrap. Izslēdziet to, lai nodrošinātu saderību vai samazinātu video atmiņas lietojumu.</value>
   </data>
-  <data name="Ui.Channel.DisplaysVoidstrapsDiscordRPC" xml:space="preserve">
-    <value>Parāda Voidstraps discord RPC.</value>
+  <data name="Ui.Channel.DisplaysFeatherstrapsDiscordRPC" xml:space="preserve">
+    <value>Parāda Featherstraps discord RPC.</value>
   </data>
-  <data name="Ui.Channel.VoidstrapRPC" xml:space="preserve">
-    <value>Voidstrap RPC</value>
+  <data name="Ui.Channel.FeatherstrapRPC" xml:space="preserve">
+    <value>Featherstrap RPC</value>
   </data>
   <data name="Ui.Channel.FactoryReset" xml:space="preserve">
     <value>Rūpnīcas atiestatīšana</value>
@@ -3794,8 +3794,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Channel.RendererBackend" xml:space="preserve">
     <value>Renderētāja aizmugursistēma</value>
   </data>
-  <data name="Ui.Channel.ChoosesTheGraphicsBackendVoidstrapDraws" xml:space="preserve">
-    <value>Izvēlas grafikas aizmugursistēmu, ar kuru Voidstrap zīmē sevi. Automātiski izvēlas ātrāko, ko atbalsta jūsu sistēma. Šīs izmaiņas stājas spēkā nākamajā Voidstrap startēšanas reizē.</value>
+  <data name="Ui.Channel.ChoosesTheGraphicsBackendFeatherstrapDraws" xml:space="preserve">
+    <value>Izvēlas grafikas aizmugursistēmu, ar kuru Featherstrap zīmē sevi. Automātiski izvēlas ātrāko, ko atbalsta jūsu sistēma. Šīs izmaiņas stājas spēkā nākamajā Featherstrap startēšanas reizē.</value>
   </data>
   <data name="Ui.SessionNotify.Overlay" xml:space="preserve">
     <value>Pārklājums</value>
@@ -3818,8 +3818,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.SessionNotify.TestNotification" xml:space="preserve">
     <value>Testa paziņojums</value>
   </data>
-  <data name="Ui.SessionNotify.ThisIsHowVoidstrapNotificationsLook" xml:space="preserve">
-    <value>Šādi izskatās Voidstrap paziņojumi.</value>
+  <data name="Ui.SessionNotify.ThisIsHowFeatherstrapNotificationsLook" xml:space="preserve">
+    <value>Šādi izskatās Featherstrap paziņojumi.</value>
   </data>
   <data name="Ui.SessionNotify.SendATestNotification" xml:space="preserve">
     <value>Nosūtiet testa paziņojumu</value>
@@ -3887,8 +3887,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.SessionNotify.ExitSpeed" xml:space="preserve">
     <value>Izejas ātrums</value>
   </data>
-  <data name="Ui.SessionNotify.VoidstrapHeader" xml:space="preserve">
-    <value>Voidstrap galvene</value>
+  <data name="Ui.SessionNotify.FeatherstrapHeader" xml:space="preserve">
+    <value>Featherstrap galvene</value>
   </data>
   <data name="Ui.SessionNotify.BadgesAndTheShortcutReminderFollow" xml:space="preserve">
     <value>Pēc servera nozīmītes un atgādinājums par īsceļiem</value>
@@ -4322,8 +4322,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Session.SearchTabs" xml:space="preserve">
     <value>Meklēšanas cilnes</value>
   </data>
-  <data name="Ui.Session.VoidstrapSession" xml:space="preserve">
-    <value>Voidstrap sesija</value>
+  <data name="Ui.Session.FeatherstrapSession" xml:space="preserve">
+    <value>Featherstrap sesija</value>
   </data>
   <data name="Ui.Session.FriendsInThisServer" xml:space="preserve">
     <value>Draugi šajā serverī</value>
@@ -4532,8 +4532,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Misc.OpenInAnotherEditor" xml:space="preserve">
     <value>Atvērt citā redaktorā</value>
   </data>
-  <data name="Ui.Misc.SavingThereUpdatesVoidstrapRightAway" xml:space="preserve">
-    <value>Saglabājot tur, Voidstrap tiek atjaunināts uzreiz.</value>
+  <data name="Ui.Misc.SavingThereUpdatesFeatherstrapRightAway" xml:space="preserve">
+    <value>Saglabājot tur, Featherstrap tiek atjaunināts uzreiz.</value>
   </data>
   <data name="Ui.Misc.SearchOptions" xml:space="preserve">
     <value>Meklēšanas iespējas</value>
@@ -4616,8 +4616,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Misc.StudioSession" xml:space="preserve">
     <value>Studijas sesija</value>
   </data>
-  <data name="Ui.Misc.ApplyVoidstrapFastFlags" xml:space="preserve">
-    <value>Uzklājiet Voidstrap FastFlags</value>
+  <data name="Ui.Misc.ApplyFeatherstrapFastFlags" xml:space="preserve">
+    <value>Uzklājiet Featherstrap FastFlags</value>
   </data>
   <data name="Ui.Misc.WritesTheFastFlagsFromTheEditor" xml:space="preserve">
     <value>Ieraksta FastFlags no redaktora Vinegar Studio konfigurācijā.</value>
@@ -4701,7 +4701,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Pievienojiet šo spēli savai bibliotēkai</value>
   </data>
   <data name="Ui.Pages.YourLibraryIsEmptyPlayA" xml:space="preserve">
-    <value>Jūsu bibliotēka ir tukša. Spēlējiet spēli, izmantojot Voidstrap, vai pievienojiet to, izmantojot PlaceId no sānjoslas.</value>
+    <value>Jūsu bibliotēka ir tukša. Spēlējiet spēli, izmantojot Featherstrap, vai pievienojiet to, izmantojot PlaceId no sānjoslas.</value>
   </data>
   <data name="Ui.Pages.Events" xml:space="preserve">
     <value>Pasākumi</value>
@@ -4910,14 +4910,14 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Pages.ControlsNVIDIASILKFrameSmoothingIntensity" xml:space="preserve">
     <value>Kontrolē NVIDIA SILK rāmja izlīdzināšanas intensitāti.</value>
   </data>
-  <data name="Ui.Pages.BrowseAndManageExtensionsForVoidstrap" xml:space="preserve">
-    <value>Pārlūkojiet un pārvaldiet Voidstrap un tā kopienas paplašinājumus.</value>
+  <data name="Ui.Pages.BrowseAndManageExtensionsForFeatherstrap" xml:space="preserve">
+    <value>Pārlūkojiet un pārvaldiet Featherstrap un tā kopienas paplašinājumus.</value>
   </data>
   <data name="Ui.Pages.SearchExtensions" xml:space="preserve">
     <value>Meklēšanas paplašinājumi</value>
   </data>
-  <data name="Ui.Pages.VoidstrapAssets" xml:space="preserve">
-    <value>Voidstrap aktīvi</value>
+  <data name="Ui.Pages.FeatherstrapAssets" xml:space="preserve">
+    <value>Featherstrap aktīvi</value>
   </data>
   <data name="Ui.Pages.BackToExtensions" xml:space="preserve">
     <value>Atgriezties pie paplašinājumiem</value>
@@ -5063,8 +5063,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Pages.RojoOpenInExtensions" xml:space="preserve">
     <value>Rojo, atveriet paplašinājumos</value>
   </data>
-  <data name="Ui.Pages.VoidstrapStudioPluginOpenInExtensions" xml:space="preserve">
-    <value>Voidstrap Studio spraudnis, atveriet paplašinājumos</value>
+  <data name="Ui.Pages.FeatherstrapStudioPluginOpenInExtensions" xml:space="preserve">
+    <value>Featherstrap Studio spraudnis, atveriet paplašinājumos</value>
   </data>
   <data name="Ui.Pages.ChangeInstallLocation" xml:space="preserve">
     <value>Mainiet instalēšanas vietu</value>
@@ -5078,8 +5078,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Misc2.MainContributors" xml:space="preserve">
     <value>Galvenie līdzstrādnieki</value>
   </data>
-  <data name="Ui.Misc2.ThePeopleWhoMadeVoidstrapPossible" xml:space="preserve">
-    <value>Cilvēki, kas padarīja Voidstrap iespējamu.</value>
+  <data name="Ui.Misc2.ThePeopleWhoMadeFeatherstrapPossible" xml:space="preserve">
+    <value>Cilvēki, kas padarīja Featherstrap iespējamu.</value>
   </data>
   <data name="Ui.Misc2.LoveEveryoneWithAPurpose" xml:space="preserve">
     <value>Mīli visus ar mērķi.</value>
@@ -5106,7 +5106,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Šī programmatūra satur pirmkodu, ko nodrošina NVIDIA Corporation. Kadru ģenerēšanai tiek izmantota NVIDIA Optical Flow SDK FRUC bibliotēka atbalstītajos NVIDIA GPU.</value>
   </data>
   <data name="Ui.Misc2.TheClassicTopbarOptionRebuildsTwo" xml:space="preserve">
-    <value>Klasiskā augšējās joslas opcija atjauno divus kopienas modifikācijas. 2014.–2015. gada augšējās joslas un spēļu izvēlnes mākslas darbi un uzvedība nāk no HockuTM “2014 2015 Topbar and Menu (Improvized GUI)”. Mūsdienu augšējās joslas slēpšana izmanto "NoGuiRBX, Hide TopBar!" autors Einshine. Abi tiek izmantoti ar pateicību saskaņā ar Creative Commons BY NC ND 4.0 noteikumiem, to faili tiek lejupielādēti tieši no GameBanana, nevis komplektēti, un neviens autors nav saistīts ar Voidstrap.</value>
+    <value>Klasiskā augšējās joslas opcija atjauno divus kopienas modifikācijas. 2014.–2015. gada augšējās joslas un spēļu izvēlnes mākslas darbi un uzvedība nāk no HockuTM “2014 2015 Topbar and Menu (Improvized GUI)”. Mūsdienu augšējās joslas slēpšana izmanto "NoGuiRBX, Hide TopBar!" autors Einshine. Abi tiek izmantoti ar pateicību saskaņā ar Creative Commons BY NC ND 4.0 noteikumiem, to faili tiek lejupielādēti tieši no GameBanana, nevis komplektēti, un neviens autors nav saistīts ar Featherstrap.</value>
   </data>
   <data name="Ui.Misc2.20142015TopbarAndMenuBy" xml:space="preserve">
     <value>2014 2015 augšējā josla un izvēlne, autors HockuTM</value>
@@ -5115,7 +5115,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Kopienas modifikācijas</value>
   </data>
   <data name="Ui.Misc2.CommunityModsListsRobloxSubmissionsFrom" xml:space="preserve">
-    <value>Kopienas moduļos ir uzskaitīti Roblox iesniegumi no GameBanana un Kliko's Mods, ko uztur TheKliko Kliko modloader. Voidstrap nav saistīts ne ar vienu, ne ar vienu. Visas modifikācijas, attēli un apraksti pieder to autoriem, kuri ir norādīti katrā ierakstā. Voidstrap lasa tikai savus publiskos datus un nekad neko neaugšupielādē jūsu vārdā.</value>
+    <value>Kopienas moduļos ir uzskaitīti Roblox iesniegumi no GameBanana un Kliko's Mods, ko uztur TheKliko Kliko modloader. Featherstrap nav saistīts ne ar vienu, ne ar vienu. Visas modifikācijas, attēli un apraksti pieder to autoriem, kuri ir norādīti katrā ierakstā. Featherstrap lasa tikai savus publiskos datus un nekad neko neaugšupielādē jūsu vārdā.</value>
   </data>
   <data name="Ui.Misc2.GithubComKlikosModloaderMarketplace" xml:space="preserve">
     <value>github.com/klikos modloader/marketplace</value>
@@ -5124,7 +5124,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Mod ģenerators</value>
   </data>
   <data name="Ui.Misc2.ModGeneratorDescription" xml:space="preserve">
-    <value>Mod ģenerators Voidstrap, ko izveidoja Meddsam un SquireDot.</value>
+    <value>Mod ģenerators Featherstrap, ko izveidoja Meddsam un SquireDot.</value>
   </data>
   <data name="Ui.Misc2.CanTSeeOverlays" xml:space="preserve">
     <value>Vai neredzat pārklājumus?</value>
@@ -5306,8 +5306,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Misc2.NoNewsYet" xml:space="preserve">
     <value>Vēl nav ziņu</value>
   </data>
-  <data name="Ui.Misc2.NewVoidstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
-    <value>Šeit tiks parādīti jauni Voidstrap atjauninājumi un paziņojumi</value>
+  <data name="Ui.Misc2.NewFeatherstrapUpdatesAndAnnouncementsWill" xml:space="preserve">
+    <value>Šeit tiks parādīti jauni Featherstrap atjauninājumi un paziņojumi</value>
   </data>
   <data name="Ui.Misc2.Earlier" xml:space="preserve">
     <value>Agrāk</value>
@@ -5496,7 +5496,7 @@ Ko jūs vēlētos darīt?</value>
     <value>Paziņojumi par ielādi</value>
   </data>
   <data name="Ui.Misc3.ThankYouToEveryoneWhoHelps" xml:space="preserve">
-    <value>Paldies visiem, kas palīdz uzturēt Voidstrap darbību.</value>
+    <value>Paldies visiem, kas palīdz uzturēt Featherstrap darbību.</value>
   </data>
   <data name="Ui.Misc3.SpecialPeople" xml:space="preserve">
     <value>Īpaši cilvēki</value>
@@ -5546,8 +5546,8 @@ Ko jūs vēlētos darīt?</value>
   <data name="Ui.Misc3.LinuxDesktopIntegration" xml:space="preserve">
     <value>Linux darbvirsmas integrācija</value>
   </data>
-  <data name="Ui.Misc3.VoidstrapWillBeAddedToThe" xml:space="preserve">
-    <value>Voidstrap tiks pievienots lietojumprogrammas izvēlnei un reģistrēts Roblox saitēm. Varat arī izveidot palaišanas programmu darbvirsmā.</value>
+  <data name="Ui.Misc3.FeatherstrapWillBeAddedToThe" xml:space="preserve">
+    <value>Featherstrap tiks pievienots lietojumprogrammas izvēlnei un reģistrēts Roblox saitēm. Varat arī izveidot palaišanas programmu darbvirsmā.</value>
   </data>
   <data name="Ui.Misc3.CreateADesktopLauncher" xml:space="preserve">
     <value>Izveidojiet darbvirsmas palaišanas programmu</value>
@@ -5738,7 +5738,7 @@ Vai mēģināt noņemt vēlreiz?</value>
     <value>Gaida, līdz beigsies modifikācija, kas jau tiek ģenerēta</value>
   </data>
   <data name="Ui.Mods.HomepageScreenRecording" xml:space="preserve">
-    <value>Lai redzētu Roblox sākuma ekrānu, sākumlapas fonam ir nepieciešama ekrāna ierakstīšanas piekļuve ierīcē macOS. Atļaujiet Voidstrap sadaļā Sistēmas iestatījumi, Privātums un drošība, Ekrāna ierakstīšana, pēc tam restartējiet Voidstrap. Tas nolasa tikai Roblox logu un nekad neko neieraksta un nesaglabā.</value>
+    <value>Lai redzētu Roblox sākuma ekrānu, sākumlapas fonam ir nepieciešama ekrāna ierakstīšanas piekļuve ierīcē macOS. Atļaujiet Featherstrap sadaļā Sistēmas iestatījumi, Privātums un drošība, Ekrāna ierakstīšana, pēc tam restartējiet Featherstrap. Tas nolasa tikai Roblox logu un nekad neko neieraksta un nesaglabā.</value>
   </data>
   <data name="Ui.Main.ModPages" xml:space="preserve">
     <value>Mod lapas</value>
@@ -5795,7 +5795,7 @@ Kļūda: {0}</value>
   <data name="Ui.Shortcuts.DesktopWriteFailed" xml:space="preserve">
     <value>Neizdevās izveidot saīsni.
 
-Voidstrap nevarēja rakstīt darbvirsmas mapē.</value>
+Featherstrap nevarēja rakstīt darbvirsmas mapē.</value>
   </data>
   <data name="Ui.Shortcuts.ShortcutCreated" xml:space="preserve">
     <value>Izveidots saīsne:
@@ -6530,7 +6530,7 @@ Kļūda: {0}</value>
     <value>Rosemary {0} ir instalēts</value>
   </data>
   <data name="Menu.Rosemary.NotInstalled" xml:space="preserve">
-    <value>Vēl nav instalēts, Voidstrap instalē Rosemary, kad palaižat</value>
+    <value>Vēl nav instalēts, Featherstrap instalē Rosemary, kad palaižat</value>
   </data>
   <data name="Menu.Rosemary.RobloxInstalled" xml:space="preserve">
     <value>macOS Roblox {0} ir gatavs</value>
@@ -6620,7 +6620,7 @@ Kļūda: {0}</value>
     <value>Rādīt Roblox izlasi bibliotēkā</value>
   </data>
   <data name="Ui.Integrations.LibraryFavorites.Description" xml:space="preserve">
-    <value>Pievieno Roblox iecienītās spēles jūsu Voidstrap bibliotēkai.</value>
+    <value>Pievieno Roblox iecienītās spēles jūsu Featherstrap bibliotēkai.</value>
   </data>
   <data name="Ui.Integrations.FavoriteUpdateAlerts.Title" xml:space="preserve">
     <value>Brīdinājumi par iecienītāko spēļu atjauninājumiem</value>
@@ -6658,7 +6658,7 @@ Nosūtiet šo failu ikvienam, kas jums palīdz. No tā tika noņemta personas in
     <value>Notiek jūsu privāto serveru ielāde</value>
   </data>
   <data name="PrivateServers.SignIn" xml:space="preserve">
-    <value>Pierakstieties Roblox pakalpojumā Voidstrap, lai skatītu savus privātos serverus.</value>
+    <value>Pierakstieties Roblox pakalpojumā Featherstrap, lai skatītu savus privātos serverus.</value>
   </data>
   <data name="PrivateServers.Failed" xml:space="preserve">
     <value>Roblox nenosūtīja jūsu privātos serverus. Pēc brīža mēģiniet vēlreiz.</value>
@@ -6904,7 +6904,7 @@ Nosūtiet šo failu ikvienam, kas jums palīdz. No tā tika noņemta personas in
     <value>Pierakstieties Roblox</value>
   </data>
   <data name="Accounts.SignIn.Hint" xml:space="preserve">
-    <value>Piesakieties vai izveidojiet kontu. Voidstrap to saglabā, tiklīdz esat pierakstījies.</value>
+    <value>Piesakieties vai izveidojiet kontu. Featherstrap to saglabā, tiklīdz esat pierakstījies.</value>
   </data>
   <data name="Accounts.SignIn.LogIn" xml:space="preserve">
     <value>Piesakieties</value>
@@ -7051,7 +7051,7 @@ Nosūtiet šo failu ikvienam, kas jums palīdz. No tā tika noņemta personas in
     <value>Roblox nevarēja aizvērt. Aizveriet to pats un mēģiniet vēlreiz.</value>
   </data>
   <data name="Accounts.RemoveConfirm" xml:space="preserve">
-    <value>Vai noņemt {0} no Voidstrap? Jūsu Roblox konts netiek ietekmēts.</value>
+    <value>Vai noņemt {0} no Featherstrap? Jūsu Roblox konts netiek ietekmēts.</value>
   </data>
   <data name="Accounts.Status.SignedOut" xml:space="preserve">
     <value>Izrakstījies no Roblox</value>
@@ -7069,7 +7069,7 @@ Nosūtiet šo failu ikvienam, kas jums palīdz. No tā tika noņemta personas in
     <value>Nav</value>
   </data>
   <data name="Accounts.SignIn.RobloxApp" xml:space="preserve">
-    <value>Pierakstieties vai reģistrējieties Roblox logā. Voidstrap saglabā kontu, tiklīdz esat pierakstījies.</value>
+    <value>Pierakstieties vai reģistrējieties Roblox logā. Featherstrap saglabā kontu, tiklīdz esat pierakstījies.</value>
   </data>
   <data name="Ui.RiShade.OverlayKey.Press" xml:space="preserve">
     <value>Nospiediet taustiņu, Esc atceļ</value>
@@ -7114,7 +7114,7 @@ Nosūtiet šo failu ikvienam, kas jums palīdz. No tā tika noņemta personas in
     <value>Atsauksmes pašlaik nevarēja ielādēt.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.SignIn" xml:space="preserve">
-    <value>Pierakstieties Roblox pakalpojumā Voidstrap, lai atzīmētu spraudņus ar Patīk, pārskatītu un publicētu tos.</value>
+    <value>Pierakstieties Roblox pakalpojumā Featherstrap, lai atzīmētu spraudņus ar Patīk, pārskatītu un publicētu tos.</value>
   </data>
   <data name="Ui.Mods.StudioPlugins.ReviewPosted" xml:space="preserve">
     <value>Jūsu atsauksme tika publicēta.</value>
@@ -7243,7 +7243,7 @@ Nosūtiet šo failu ikvienam, kas jums palīdz. No tā tika noņemta personas in
     <value>Ļaujiet jebkurai AI lietotnei, kas atbalsta MCP, to lasīt un rediģēt reāllaikā</value>
   </data>
   <data name="Ui.Mcp.ChooseClient" xml:space="preserve">
-    <value>Izvēlieties, kuru AI lietotni izveidot savienojumu ar Voidstrap</value>
+    <value>Izvēlieties, kuru AI lietotni izveidot savienojumu ar Featherstrap</value>
   </data>
   <data name="Ui.Mcp.StatusConnected" xml:space="preserve">
     <value>Savienots</value>
@@ -7264,10 +7264,10 @@ Nosūtiet šo failu ikvienam, kas jums palīdz. No tā tika noņemta personas in
     <value>Notiek savienojuma izveide...</value>
   </data>
   <data name="Ui.Mcp.ConnectedRestart" xml:space="preserve">
-    <value>Savienots ar {0}. Restartējiet {0}, lai tas ielādētu Voidstrap.</value>
+    <value>Savienots ar {0}. Restartējiet {0}, lai tas ielādētu Featherstrap.</value>
   </data>
   <data name="Ui.Mcp.ConnectFailed" xml:space="preserve">
-    <value>Nevarēja izveidot savienojumu ar {0}. Tā konfigurācijas fails var būt bojāts, skatiet Voidstrap žurnālu.</value>
+    <value>Nevarēja izveidot savienojumu ar {0}. Tā konfigurācijas fails var būt bojāts, skatiet Featherstrap žurnālu.</value>
   </data>
   <data name="Ui.Mcp.ConfigCopied" xml:space="preserve">
     <value>Iestatījums ir nokopēts. Ielīmējiet to savas AI lietotnes MCP iestatījumos.</value>
@@ -7276,7 +7276,7 @@ Nosūtiet šo failu ikvienam, kas jums palīdz. No tā tika noņemta personas in
     <value>Nevarēja kopēt starpliktuvē, mēģiniet vēlreiz.</value>
   </data>
   <data name="Ui.Mcp.Activity.Title" xml:space="preserve">
-    <value>{0} izmanto Voidstrap</value>
+    <value>{0} izmanto Featherstrap</value>
   </data>
   <data name="Ui.Mcp.Activity.Reading" xml:space="preserve">
     <value>Lasot {0}</value>
@@ -7306,7 +7306,7 @@ Nosūtiet šo failu ikvienam, kas jums palīdz. No tā tika noņemta personas in
     <value>Tiek atsaukta pēdējā izmaiņa</value>
   </data>
   <data name="Ui.Mcp.Activity.Overview" xml:space="preserve">
-    <value>Voidstrap pašreizējais stāvoklis</value>
+    <value>Featherstrap pašreizējais stāvoklis</value>
   </data>
   <data name="Ui.Mcp.Activity.Settings" xml:space="preserve">
     <value>iestatījumus</value>
@@ -7327,10 +7327,10 @@ Nosūtiet šo failu ikvienam, kas jums palīdz. No tā tika noņemta personas in
     <value>saglabātie konti</value>
   </data>
   <data name="Ui.Mcp.Activity.Problems" xml:space="preserve">
-    <value>Voidstrap problēmas</value>
+    <value>Featherstrap problēmas</value>
   </data>
   <data name="Ui.Mcp.Activity.AppTheme" xml:space="preserve">
-    <value>Voidstrap izskats</value>
+    <value>Featherstrap izskats</value>
   </data>
   <data name="Ui.Mcp.Activity.Logs" xml:space="preserve">
     <value>baļķi</value>
@@ -7432,345 +7432,345 @@ Nosūtiet šo failu ikvienam, kas jums palīdz. No tā tika noņemta personas in
     <value>Nevarēja importēt ikonu: {0}</value>
   </data>
   <data name="Plugins.TurnOnPrompt" xml:space="preserve">
-    <value>Vai ieslēgt Voidstrap mod "{0}"?
+    <value>Vai ieslēgt Featherstrap mod "{0}"?
 
 {1}
 
- Voidstrap modifikācijas var mainīt Voidstrap darbību un mainīt tā iestatījumus. Ieslēdziet tikai tādus modeļus, kuriem uzticaties.</value>
+ Featherstrap modifikācijas var mainīt Featherstrap darbību un mainīt tā iestatījumus. Ieslēdziet tikai tādus modeļus, kuriem uzticaties.</value>
   </data>
-  <data name="Ui.Nav.VoidstrapMods" xml:space="preserve">
-    <value>Voidstrap modifikācijas</value>
+  <data name="Ui.Nav.FeatherstrapMods" xml:space="preserve">
+    <value>Featherstrap modifikācijas</value>
   </data>
-  <data name="Ui.VoidstrapMods.Empty" xml:space="preserve">
-    <value>Neviens Voidstrap mod vēl nav atvēris rūti. Ievietojiet modifikācijas moduļu mapē, un tās tiek ielādētas automātiski.</value>
+  <data name="Ui.FeatherstrapMods.Empty" xml:space="preserve">
+    <value>Neviens Featherstrap mod vēl nav atvēris rūti. Ievietojiet modifikācijas moduļu mapē, un tās tiek ielādētas automātiski.</value>
   </data>
-  <data name="Ui.VoidstrapMods.OpenFolder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.OpenFolder" xml:space="preserve">
     <value>Atveriet moduļu mapi</value>
   </data>
-  <data name="Ui.VoidstrapMods.Reload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Reload" xml:space="preserve">
     <value>Pārlādēt modifikācijas</value>
   </data>
-  <data name="Ui.VoidstrapMods.Installed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Installed" xml:space="preserve">
     <value>Uzstādīti modi</value>
   </data>
-  <data name="Ui.VoidstrapMods.RecentProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.RecentProblems" xml:space="preserve">
     <value>Pēdējās problēmas</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewMod" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewMod" xml:space="preserve">
     <value>Jauns mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTitle" xml:space="preserve">
-    <value>Izveidojiet Voidstrap mod</value>
+  <data name="Ui.FeatherstrapMods.CreateTitle" xml:space="preserve">
+    <value>Izveidojiet Featherstrap mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateSubtitle" xml:space="preserve">
-    <value>Izvēlieties veidni, ievadiet nosaukumu un nekavējoties sāciet pielāgot Voidstrap.</value>
+  <data name="Ui.FeatherstrapMods.CreateSubtitle" xml:space="preserve">
+    <value>Izvēlieties veidni, ievadiet nosaukumu un nekavējoties sāciet pielāgot Featherstrap.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateLabel" xml:space="preserve">
     <value>Startera veidne</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboard" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboard" xml:space="preserve">
     <value>Interaktīvā informācijas paneļa rūts</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPage" xml:space="preserve">
     <value>Pielāgota sānjoslas lapa</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizer" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizer" xml:space="preserve">
     <value>Pilna lietotnes tēma un lietotāja interfeisa pielāgotājs</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManager" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManager" xml:space="preserve">
     <value>Sānjoslas izkārtojums un ikonu pārvaldnieks</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlags" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateFastFlags" xml:space="preserve">
     <value>FastFlag un iestatījumu kontrolieris</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooks" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooks" xml:space="preserve">
     <value>Spēles sesija un palaišanas āķis</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlank" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlank" xml:space="preserve">
     <value>Tukšs mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNameLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNameLabel" xml:space="preserve">
     <value>Mod mapes nosaukums</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModNamePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModNamePlaceholder" xml:space="preserve">
     <value>mazie burti un cipari</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateButton" xml:space="preserve">
     <value>Izveidot un rediģēt</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditButton" xml:space="preserve">
     <value>Rediģēt</value>
   </data>
-  <data name="Ui.VoidstrapMods.TestButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TestButton" xml:space="preserve">
     <value>Palaist testus</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteModPrompt" xml:space="preserve">
-    <value>Vai dzēst Voidstrap mod "{0}" un visus tā failus?</value>
+  <data name="Ui.FeatherstrapMods.DeleteModPrompt" xml:space="preserve">
+    <value>Vai dzēst Featherstrap mod "{0}" un visus tā failus?</value>
   </data>
-  <data name="Ui.VoidstrapMods.EditorTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.EditorTitle" xml:space="preserve">
     <value>Modifikācijas redaktors: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SaveAndReload" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SaveAndReload" xml:space="preserve">
     <value>Saglabājiet un ielādējiet atkārtoti</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFileButton" xml:space="preserve">
     <value>Jauns fails</value>
   </data>
-  <data name="Ui.VoidstrapMods.NewFilePlaceholder" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.NewFilePlaceholder" xml:space="preserve">
     <value>hooks/helper.ts vai pane.test.tsx</value>
   </data>
-  <data name="Ui.VoidstrapMods.DeleteFileButton" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DeleteFileButton" xml:space="preserve">
     <value>Dzēst failu</value>
   </data>
-  <data name="Ui.VoidstrapMods.SavedMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SavedMessage" xml:space="preserve">
     <value>Saglabāti {0}/{1} un atkārtoti ielādēti modifikācijas.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ActivePanes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ActivePanes" xml:space="preserve">
     <value>Aktīvās mod rūtis</value>
   </data>
-  <data name="Ui.VoidstrapMods.LoadedBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LoadedBadge" xml:space="preserve">
     <value>Ielādēts</value>
   </data>
-  <data name="Ui.VoidstrapMods.DisabledBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.DisabledBadge" xml:space="preserve">
     <value>Izslēgts</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidNameMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidNameMessage" xml:space="preserve">
     <value>Ievadiet mod nosaukumu, izmantojot mazos burtus un ciparus.</value>
   </data>
-  <data name="Ui.VoidstrapMods.AlreadyExistsMessage" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.AlreadyExistsMessage" xml:space="preserve">
     <value>Mods ar nosaukumu "{0}" jau pastāv.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Import" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Import" xml:space="preserve">
     <value>Importēt</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportTooltip" xml:space="preserve">
     <value>Instalējiet mod no .vsmod vai .zip faila. Varat arī nomest failu šajā lapā.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportTooltip" xml:space="preserve">
     <value>Eksportējiet šo modi kā .vsmod failu, lai to kopīgotu</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChangeIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChangeIcon" xml:space="preserve">
     <value>Mainīt ikonu</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconLabel" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconLabel" xml:space="preserve">
     <value>Ikona</value>
   </data>
-  <data name="Ui.VoidstrapMods.ChooseIcon" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ChooseIcon" xml:space="preserve">
     <value>Izvēlieties .ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFilter" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFilter" xml:space="preserve">
     <value>Ikonu faili (*.ico)|*.ico</value>
   </data>
-  <data name="Ui.VoidstrapMods.PackageFilter" xml:space="preserve">
-    <value>Voidstrap modifikācijas (*.vsmod, *.zip)|*.vsmod;*.zip</value>
+  <data name="Ui.FeatherstrapMods.PackageFilter" xml:space="preserve">
+    <value>Featherstrap modifikācijas (*.vsmod, *.zip)|*.vsmod;*.zip</value>
   </data>
-  <data name="Ui.VoidstrapMods.IconFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.IconFailed" xml:space="preserve">
     <value>Šis fails nav derīga .ico ikona.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportFailed" xml:space="preserve">
     <value>{0} nevarēja importēt:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.ImportReplacePrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ImportReplacePrompt" xml:space="preserve">
     <value>Mods ar nosaukumu "{0}" jau ir instalēts. Vai aizstāt to ar importēto?</value>
   </data>
-  <data name="Ui.VoidstrapMods.ExportFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ExportFailed" xml:space="preserve">
     <value>Modi nevarēja eksportēt:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateBlankDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateBlankDescription" xml:space="preserve">
     <value>Viena tukša rūts, lai sāktu no nulles.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateDashboardDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateDashboardDescription" xml:space="preserve">
     <value>Rūts ar skaitītāju un ātrās navigācijas pogām.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
-    <value>Pievieno savu lapu Voidstrap sānjoslai.</value>
+  <data name="Ui.FeatherstrapMods.TemplateSidebarPageDescription" xml:space="preserve">
+    <value>Pievieno savu lapu Featherstrap sānjoslai.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateThemeCustomizerDescription" xml:space="preserve">
     <value>Pārkrāso visu lietotni un maina tālummaiņu un reklāmkarogus.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateSidebarManagerDescription" xml:space="preserve">
     <value>Pārdēvē, paslēpj un maina sānjoslas vienumu ikonas.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
-    <value>Rediģē FastFlags un Voidstrap iestatījumus no rūts.</value>
+  <data name="Ui.FeatherstrapMods.TemplateFastFlagsDescription" xml:space="preserve">
+    <value>Rediģē FastFlags un Featherstrap iestatījumus no rūts.</value>
   </data>
-  <data name="Ui.VoidstrapMods.TemplateGameHooksDescription" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.TemplateGameHooksDescription" xml:space="preserve">
     <value>Reaģē uz Roblox spēļu pievienošanās un palaišanas vietām.</value>
   </data>
-  <data name="Ui.VoidstrapMods.CreateTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.CreateTab" xml:space="preserve">
     <value>Izveidot</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTab" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTab" xml:space="preserve">
     <value>Bibliotēka</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRefresh" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRefresh" xml:space="preserve">
     <value>Atsvaidzināt</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryOpenGitHub" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryOpenGitHub" xml:space="preserve">
     <value>Atvērts GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryLoading" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryLoading" xml:space="preserve">
     <value>Notiek bibliotēkas ielāde</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFailed" xml:space="preserve">
     <value>Bibliotēku nevarēja ielādēt: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEmpty" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEmpty" xml:space="preserve">
     <value>Neviena modifikācija neatbilst jūsu meklēšanas vaicājumam.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstall" xml:space="preserve">
     <value>Instalējiet</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUpdate" xml:space="preserve">
     <value>Atjaunināt</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstalled" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstalled" xml:space="preserve">
     <value>Uzstādīts</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNameTaken" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNameTaken" xml:space="preserve">
     <value>Nosaukums lietošanā</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNetwork" xml:space="preserve">
     <value>Kontakti: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryNoNetwork" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryNoNetwork" xml:space="preserve">
     <value>Darbojas bezsaistē</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallPrompt" xml:space="preserve">
     <value>Vai instalēt{0} {1} no @{2}?
 
 {3}
 
-Voidstrap pirms instalēšanas pārbauda katru failu atbilstību bibliotēkā un jautā pirms modifikācijas ieslēgšanas.</value>
+Featherstrap pirms instalēšanas pārbauda katru failu atbilstību bibliotēkā un jautā pirms modifikācijas ieslēgšanas.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryInstallFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryInstallFailed" xml:space="preserve">
     <value>"{0}" nevarēja instalēt:
 {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignIn" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignIn" xml:space="preserve">
     <value>Pierakstieties ar GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOut" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignOut" xml:space="preserve">
     <value>Izrakstīties</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignOutPrompt" xml:space="preserve">
-    <value>Jūs gatavojaties izrakstīties no Voidstrap (@{0}). Vai tiešām vēlaties turpināt?</value>
+  <data name="Ui.FeatherstrapMods.SignOutPrompt" xml:space="preserve">
+    <value>Jūs gatavojaties izrakstīties no Featherstrap (@{0}). Vai tiešām vēlaties turpināt?</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInHint" xml:space="preserve">
     <value>Pierakstieties ar GitHub, lai publicētu savus modifikācijas. Moduļu instalēšanai nav nepieciešams konts.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishingNotSetUp" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishingNotSetUp" xml:space="preserve">
     <value>Šajā būvniecībā publicēšana vēl nav iestatīta. Jūs joprojām varat instalēt modifikācijas no bibliotēkas.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInTitle" xml:space="preserve">
     <value>Pierakstieties ar GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInSteps" xml:space="preserve">
-    <value>Atveriet GitHub, ievadiet šo kodu un apstipriniet Voidstrap. Voidstrap pieprasa tikai piekļuvi jūsu publiskajām krātuvēm, lai tas varētu atvērt jūsu vietā izvilkšanas pieprasījumus.</value>
+  <data name="Ui.FeatherstrapMods.SignInSteps" xml:space="preserve">
+    <value>Atveriet GitHub, ievadiet šo kodu un apstipriniet Featherstrap. Featherstrap pieprasa tikai piekļuvi jūsu publiskajām krātuvēm, lai tas varētu atvērt jūsu vietā izvilkšanas pieprasījumus.</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInCopy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInCopy" xml:space="preserve">
     <value>Kopēt kodu</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInOpen" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInOpen" xml:space="preserve">
     <value>Atveriet GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInWaiting" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInWaiting" xml:space="preserve">
     <value>Gaida jūsu apstiprinājumu GitHub</value>
   </data>
-  <data name="Ui.VoidstrapMods.SignInFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.SignInFailed" xml:space="preserve">
     <value>Pierakstīšanās nedarbojās: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTooltip" xml:space="preserve">
-    <value>Publicējiet šo modifikāciju Voidstrap modifikāciju bibliotēkā</value>
+  <data name="Ui.FeatherstrapMods.PublishTooltip" xml:space="preserve">
+    <value>Publicējiet šo modifikāciju Featherstrap modifikāciju bibliotēkā</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishTitle" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishTitle" xml:space="preserve">
     <value>Publicēt {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishInfo" xml:space="preserve">
-    <value>Voidstrap augšupielādē šo modi no jūsu GitHub konta @{0} un atver izvilkšanas pieprasījumu. Uzturētājs to pārskata, pirms kāds to var instalēt, un tikai jūsu konts to var atjaunināt vēlāk.</value>
+  <data name="Ui.FeatherstrapMods.PublishInfo" xml:space="preserve">
+    <value>Featherstrap augšupielādē šo modi no jūsu GitHub konta @{0} un atver izvilkšanas pieprasījumu. Uzturētājs to pārskata, pirms kāds to var instalēt, un tikai jūsu konts to var atjaunināt vēlāk.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishChecking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishChecking" xml:space="preserve">
     <value>Pārbauda mod</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWorking" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWorking" xml:space="preserve">
     <value>Izdevniecība</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryNew" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryNew" xml:space="preserve">
     <value>Jauns mod, versija {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishSummaryUpdate" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishSummaryUpdate" xml:space="preserve">
     <value>Atjaunināt no {0} uz {1}</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFiles" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFiles" xml:space="preserve">
     <value>Augšupielādējamie faili ({0})</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishProblems" xml:space="preserve">
     <value>Izlabojiet šīs problēmas pirms publicēšanas</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishWarnings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishWarnings" xml:space="preserve">
     <value>Recenzents rūpīgi izskatīs</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishNotes" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishNotes" xml:space="preserve">
     <value>Kas mainījies (neobligāti)</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishConfirm" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishConfirm" xml:space="preserve">
     <value>Publicēt pārskatīšanai</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishDone" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishDone" xml:space="preserve">
     <value>Jūsu mods tika nosūtīts pārskatīšanai. Varat sekot tam, izmantojot vilkšanas pieprasījumu.</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishOpenPr" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishOpenPr" xml:space="preserve">
     <value>Atvērt izvilkšanas pieprasījumu</value>
   </data>
-  <data name="Ui.VoidstrapMods.PublishFailed" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PublishFailed" xml:space="preserve">
     <value>Neizdevās publicēt: {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryFeatured" xml:space="preserve">
     <value>Piedāvātie</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySearchHint" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySearchHint" xml:space="preserve">
     <value>Meklējiet vai izmēģiniet tag:theme is:verified by:name</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortFeatured" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortFeatured" xml:space="preserve">
     <value>Piedāvātais pirmais</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortRelevance" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortRelevance" xml:space="preserve">
     <value>Labākā spēle</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortNewest" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortNewest" xml:space="preserve">
     <value>Jaunākās</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortUpdated" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortUpdated" xml:space="preserve">
     <value>Nesen atjaunināts</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibrarySortName" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibrarySortName" xml:space="preserve">
     <value>Vārds</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTakenDown" xml:space="preserve">
-    <value>Šīs Voidstrap modifikācijas tika izņemtas no bibliotēkas un ir izslēgtas:
+  <data name="Ui.FeatherstrapMods.LibraryTakenDown" xml:space="preserve">
+    <value>Šīs Featherstrap modifikācijas tika izņemtas no bibliotēkas un ir izslēgtas:
 {0}</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerified" xml:space="preserve">
     <value>Pārbaudīts</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryVerifiedTooltip" xml:space="preserve">
     <value>Uzturētājs personīgi pārbaudīja tieši šo versiju</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrusted" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrusted" xml:space="preserve">
     <value>Uzticams autors</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryTrustedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryTrustedTooltip" xml:space="preserve">
     <value>Izstrādājis autors, kuram uzturētājs uzticas</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverified" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverified" xml:space="preserve">
     <value>Nav pārbaudīts</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedTooltip" xml:space="preserve">
     <value>Šo modi aplūkoja tikai automātiskās pārbaudes. Instalējiet to tikai tad, ja uzticaties autoram.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUnverifiedPrompt" xml:space="preserve">
     <value>{0} {1} by @{2} nav pārbaudīts.
 
 NEinstalējiet to, ja neuzticaties @{2}. Šo modi aplūkoja tikai automātiskās pārbaudes, neviens personīgi nav apstiprinājis, ka tas ir drošs.
@@ -7779,25 +7779,25 @@ NEinstalējiet to, ja neuzticaties @{2}. Šo modi aplūkoja tikai automātiskās
 
 Vai tomēr instalēt?</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryBack" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryBack" xml:space="preserve">
     <value>Atpakaļ uz bibliotēku</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryWebsites" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryWebsites" xml:space="preserve">
     <value>Vietnes, ar kurām tā sazinās</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryEnable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryEnable" xml:space="preserve">
     <value>Ieslēdziet</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryDisable" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryDisable" xml:space="preserve">
     <value>Izslēdziet</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryUninstall" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryUninstall" xml:space="preserve">
     <value>Atinstalēt</value>
   </data>
   <data name="Plugins.RobloxAccountWarning" xml:space="preserve">
-    <value>Šī moda prasa izmantot jūsu Roblox kontu. Voidstrap nosūta savus pieprasījumus Roblox, tāpēc mod nekad neredz jūsu pieteikšanās sīkfailu un nevar to nekur nosūtīt. Tas var tikai lasīt informāciju, nevis pirkt, tirgot vai mainīt iestatījumus. Atļaujiet to tikai tad, ja uzticaties mod.</value>
+    <value>Šī moda prasa izmantot jūsu Roblox kontu. Featherstrap nosūta savus pieprasījumus Roblox, tāpēc mod nekad neredz jūsu pieteikšanās sīkfailu un nevar to nekur nosūtīt. Tas var tikai lasīt informāciju, nevis pirkt, tirgot vai mainīt iestatījumus. Atļaujiet to tikai tad, ja uzticaties mod.</value>
   </data>
-  <data name="Ui.VoidstrapMods.LibraryRobloxAccess" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.LibraryRobloxAccess" xml:space="preserve">
     <value>Izmanto jūsu Roblox kontu (tikai lasāms, nekad neredz jūsu pieteikumvārdu)</value>
   </data>
   <data name="Ui.AppCode.Search" xml:space="preserve">
@@ -7808,25 +7808,25 @@ Vai tomēr instalēt?</value>
 
 {0}
 
-Modifikāciju pārklāšanās var likt Roblox izskatīties vai izturēties dīvaini, taču tas nevar izraisīt Voidstrap avāriju. Izslēdziet vienu no tiem, ja šķiet, ka kaut kas nav kārtībā.</value>
+Modifikāciju pārklāšanās var likt Roblox izskatīties vai izturēties dīvaini, taču tas nevar izraisīt Featherstrap avāriju. Izslēdziet vienu no tiem, ja šķiet, ka kaut kas nav kārtībā.</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModSettings" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModSettings" xml:space="preserve">
     <value>Mod iestatījumi</value>
   </data>
-  <data name="Ui.VoidstrapMods.InvalidBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.InvalidBadge" xml:space="preserve">
     <value>Nepieciešama labošana</value>
   </data>
-  <data name="Ui.VoidstrapMods.ClearProblems" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ClearProblems" xml:space="preserve">
     <value>Skaidras problēmas</value>
   </data>
   <data name="Ui.ModCode.Title" xml:space="preserve">
-    <value>Voidstrap modifikācijas kods</value>
+    <value>Featherstrap modifikācijas kods</value>
   </data>
   <data name="Ui.ModCode.OpenButton" xml:space="preserve">
     <value>Moda kods</value>
   </data>
   <data name="Ui.ModCode.OpenButtonTooltip" xml:space="preserve">
-    <value>Pārlūkojiet un rediģējiet savu Voidstrap moduļu kodu</value>
+    <value>Pārlūkojiet un rediģējiet savu Featherstrap moduļu kodu</value>
   </data>
   <data name="Ui.VsEditor.File" xml:space="preserve">
     <value>Fails</value>
@@ -7916,13 +7916,13 @@ Modifikāciju pārklāšanās var likt Roblox izskatīties vai izturēties dīva
     <value>Attēli|*.png;*.jpg;*.jpeg;*.bmp</value>
   </data>
   <data name="Plugins.PowerfulModWarning" xml:space="preserve">
-    <value>Šim modelim ir nepieciešama papildu jauda. Tas var palaist savu kodu Voidstrap, saglabāt failus savā mapē vai atvērt tīmekļa logus.
+    <value>Šim modelim ir nepieciešama papildu jauda. Tas var palaist savu kodu Featherstrap, saglabāt failus savā mapē vai atvērt tīmekļa logus.
 
- Voidstrap bloķē programmas, citas mapes un jūsu Roblox pieteikšanos, taču neviena aizsardzība nav perfekta. Turpiniet tikai tad, ja pilnībā uzticaties šī modifikācijas autoram. Jums tiks jautāts vēlreiz, kad modifikācija mainīsies.
+ Featherstrap bloķē programmas, citas mapes un jūsu Roblox pieteikšanos, taču neviena aizsardzība nav perfekta. Turpiniet tikai tad, ja pilnībā uzticaties šī modifikācijas autoram. Jums tiks jautāts vēlreiz, kad modifikācija mainīsies.
 
 Vai atļaut?</value>
   </data>
-  <data name="Ui.VoidstrapMods.PowerfulBadge" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.PowerfulBadge" xml:space="preserve">
     <value>Spēcīgs mod</value>
   </data>
   <data name="Ui.Keystrokes.Editor.Examples" xml:space="preserve">
@@ -8107,7 +8107,7 @@ Vai atļaut?</value>
     <value>Rinda</value>
   </data>
   <data name="Ui.VoidEdit.AlphaNotice" xml:space="preserve">
-    <value>Void Edit ir Voidstrap alfa paplašinājums, un pie tā joprojām tiek strādāts.</value>
+    <value>Void Edit ir Featherstrap alfa paplašinājums, un pie tā joprojām tiek strādāts.</value>
   </data>
   <data name="Ui.VoidEdit.AskRecordings.Title" xml:space="preserve">
     <value>Atvērt ierakstus Void Edit</value>
@@ -8329,7 +8329,7 @@ Vai atļaut?</value>
     <value>Pirms vērtēšanas izspēlējiet šo spēli</value>
   </data>
   <data name="Library.Vote.SignIn" xml:space="preserve">
-    <value>Lai balsotu, pierakstieties savā Roblox kontā Voidstrap</value>
+    <value>Lai balsotu, pierakstieties savā Roblox kontā Featherstrap</value>
   </data>
   <data name="Ui.Home.MoveSectionBottomTooltip" xml:space="preserve">
     <value>Pārvietot uz leju</value>
@@ -8467,10 +8467,10 @@ Vai atļaut?</value>
     <value>Izvēlies {0} iestatījumus</value>
   </data>
   <data name="Menu.Import.Done" xml:space="preserve">
-    <value>No {2} importēti {0} iestatījumi un {1} FastFlags. {3} iestatījumiem nebija atbilstoša Voidstrap iestatījuma.</value>
+    <value>No {2} importēti {0} iestatījumi un {1} FastFlags. {3} iestatījumiem nebija atbilstoša Featherstrap iestatījuma.</value>
   </data>
   <data name="Menu.Import.Staged" xml:space="preserve">
-    <value>Šie iestatījumi tiks lietoti, kad instalēsi Voidstrap.</value>
+    <value>Šie iestatījumi tiks lietoti, kad instalēsi Featherstrap.</value>
   </data>
   <data name="Menu.Import.Failed" xml:space="preserve">
     <value>Iestatījumus neizdevās importēt: {0}</value>
@@ -8499,7 +8499,7 @@ Spēlētāji: {2}</value>
     <value>Uzzināt vairāk</value>
   </data>
   <data name="Ui.Home.LearnMore.Description" xml:space="preserve">
-    <value>Seko Voidstrap, saņem palīdzību un atbalsti projektu.</value>
+    <value>Seko Featherstrap, saņem palīdzību un atbalsti projektu.</value>
   </data>
   <data name="Ui.Friends.Title" xml:space="preserve">
     <value>Draugi</value>
@@ -8577,7 +8577,7 @@ Spēlētāji: {2}</value>
     <value>Nav draugu, ko parādīt</value>
   </data>
   <data name="Ui.Friends.SignIn" xml:space="preserve">
-    <value>Pierakstieties Roblox pakalpojumā Voidstrap, lai redzētu savus draugus</value>
+    <value>Pierakstieties Roblox pakalpojumā Featherstrap, lai redzētu savus draugus</value>
   </data>
   <data name="Ui.Friends.Failed" xml:space="preserve">
     <value>Roblox neatbildēja, pēc brīža mēģiniet vēlreiz</value>
@@ -8720,22 +8720,22 @@ Spēlētāji: {2}</value>
   <data name="Ui.Clipper.RewindFailed" xml:space="preserve">
     <value>Neizdevās ielādēt atkārtojuma buferi</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBlocked" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBlocked" xml:space="preserve">
     <value>Jūsu balsi neizdevās pārbaudīt. Balsis no VPN, starpniekserveru vai mitināšanas tīkliem netiek pieņemtas.</value>
   </data>
-  <data name="Ui.VoidstrapMods.VoteBusy" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.VoteBusy" xml:space="preserve">
     <value>Pašlaik ir pārāk daudz balsu, mēģiniet vēlreiz pēc dažām minūtēm.</value>
   </data>
-  <data name="Ui.VoidstrapMods.Changelog" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Changelog" xml:space="preserve">
     <value>Izmaiņu žurnāls</value>
   </data>
-  <data name="Ui.VoidstrapMods.ModInformation" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ModInformation" xml:space="preserve">
     <value>Moda informācija</value>
   </data>
-  <data name="Ui.VoidstrapMods.Trust" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.Trust" xml:space="preserve">
     <value>Uzticamība</value>
   </data>
-  <data name="Ui.VoidstrapMods.ByAuthor" xml:space="preserve">
+  <data name="Ui.FeatherstrapMods.ByAuthor" xml:space="preserve">
     <value>autors {0}</value>
   </data>
   <data name="Bootstrapper.Status.JoiningGame" xml:space="preserve">
@@ -8745,7 +8745,7 @@ Spēlētāji: {2}</value>
     <value>Pievienojoties izmantot spēles ikonu</value>
   </data>
   <data name="Menu.Appearance.LaunchGameIcon.Description" xml:space="preserve">
-    <value>Palaišanas logā Voidstrap ikonas vietā rādīt tās spēles ikonu, kurai pievienojaties.</value>
+    <value>Palaišanas logā Featherstrap ikonas vietā rādīt tās spēles ikonu, kurai pievienojaties.</value>
   </data>
   <data name="Ui.Bootstrapper.HideFullscreenTitleBar" xml:space="preserve">
     <value>Paslēpt pilnekrāna virsrakstjoslu</value>
@@ -8769,14 +8769,14 @@ Spēlētāji: {2}</value>
     <value>Jūsu FastFlags padara Roblox priekšroku Vulkan, bet Roblox VR darbojas tikai ar DirectX 11. Vai tomēr palaist virtuālajā realitātē?</value>
   </data>
   <data name="Vr.InstallWarning" xml:space="preserve">
-    <value>Voidstrap instalē SteamVR līdz Steam un palaiž Roblox jūsu austiņās, taču dažas Voidstrap funkcijas nevar sasniegt SteamVR:
+    <value>Featherstrap instalē SteamVR līdz Steam un palaiž Roblox jūsu austiņās, taču dažas Featherstrap funkcijas nevar sasniegt SteamVR:
 
 • Austiņu iekšpusē netiek rādīti pārklājumi, piemēram, FPS skaitītājs, krustojums, taustiņsitieni un servera informācija.
 • RiShade un citi ēnotāji nav lietojami VR
 • Dubultā kustība, Snap Tap un virtuālais kontrolieris nedarbojas ar VR kontrolleriem
 • Virsraksta joslas aizsargs, logu pielāgojumi un pilnekrāna opcijas ietekmē tikai darbvirsmas spoguli
 • FPS atbloķēšana netiek piemērota, jūsu austiņas iestata kadru ātrumu
-• SteamVR iestatījumus, atjauninājumus un savus pārklājumus pārvalda Steam, nevis Voidstrap
+• SteamVR iestatījumus, atjauninājumus un savus pārklājumus pārvalda Steam, nevis Featherstrap
 
 Vai instalēt SteamVR tūlīt?</value>
   </data>
@@ -9024,13 +9024,13 @@ Vai instalēt SteamVR tūlīt?</value>
     <value>FRM kvalitātes līmeņa uzspiešana dažās spēlēs var radīt vizuālas problēmas. Izmanto to piesardzīgi.</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior" xml:space="preserve">
-    <value>Voidstrap loga darbība</value>
+    <value>Featherstrap loga darbība</value>
   </data>
   <data name="Ui.Channel.KeepOpenAfterRobloxLaunch" xml:space="preserve">
-    <value>Pēc Roblox palaišanas atstāt Voidstrap atvērtu</value>
+    <value>Pēc Roblox palaišanas atstāt Featherstrap atvērtu</value>
   </data>
   <data name="Ui.Channel.ReopenAfterRobloxCloses" xml:space="preserve">
-    <value>Atkārtoti atvērt Voidstrap pēc Roblox aizvēršanas</value>
+    <value>Atkārtoti atvērt Featherstrap pēc Roblox aizvēršanas</value>
   </data>
   <data name="Menu.About.Licenses.GPL3" xml:space="preserve">
     <value>GNU GPL licence 3.0</value>
@@ -9168,7 +9168,7 @@ Vai instalēt SteamVR tūlīt?</value>
     <value>Iespējot Roblox haptiskās atsauksmes</value>
   </data>
   <data name="Ui.Controller.HapticsConflictWarning" xml:space="preserve">
-    <value>Ja abi ir iespējoti, Roblox un Voidstrap var pārrakstīt viena otras kontroliera atsauksmes.</value>
+    <value>Ja abi ir iespējoti, Roblox un Featherstrap var pārrakstīt viena otras kontroliera atsauksmes.</value>
   </data>
   <data name="Ui.Controller.Description" xml:space="preserve">
     <value>Konfigurējiet kontroliera vibrāciju un adaptīvos trigerus.</value>
@@ -9186,7 +9186,7 @@ Vai instalēt SteamVR tūlīt?</value>
     <value>Ielāde var aizņemt ilgāku laiku</value>
   </data>
   <data name="Ui.Channel.RobloxWindowBehavior.Description" xml:space="preserve">
-    <value>Turiet Voidstrap atvērtu, kad Roblox tiek palaists, atkārtoti atveriet to sākumlapā, kad Roblox tiek aizvērts, vai dariet abus.</value>
+    <value>Turiet Featherstrap atvērtu, kad Roblox tiek palaists, atkārtoti atveriet to sākumlapā, kad Roblox tiek aizvērts, vai dariet abus.</value>
   </data>
   <data name="Menu.Mocktail.Group.General" xml:space="preserve">
     <value>Ģenerālis</value>
@@ -9405,7 +9405,7 @@ Vai instalēt SteamVR tūlīt?</value>
     <value>Neierobežots</value>
   </data>
   <data name="Menu.Mocktail.Group.HighPerformance" xml:space="preserve">
-    <value>Voidstrap augstas veiktspējas dzinējs (nulles kvalitātes zudums)</value>
+    <value>Featherstrap augstas veiktspējas dzinējs (nulles kvalitātes zudums)</value>
   </data>
   <data name="Menu.Mocktail.HighPerformance.Title" xml:space="preserve">
     <value>Iespējot augstas veiktspējas dzinēju</value>
@@ -9432,7 +9432,7 @@ Vai instalēt SteamVR tūlīt?</value>
     <value>Izmanto pastkastes trīskāršo buferizāciju bez VSync apstāšanās un ierobežo NVIDIA iepriekš renderētu kadru rindu līdz 1 kadram.</value>
   </data>
   <data name="Menu.Mocktail.Group.LinuxSession" xml:space="preserve">
-    <value>Voidstrap Linux sesija un displejs</value>
+    <value>Featherstrap Linux sesija un displejs</value>
   </data>
   <data name="Menu.Mocktail.Launcher.Description" xml:space="preserve">
     <value>Izvēles komandas prefikss, piemēram, mangohud vai gamemoderun, kas tiek ievietots Mocktail priekšā, palaižot.</value>
@@ -9462,7 +9462,7 @@ Vai instalēt SteamVR tūlīt?</value>
     <value>Tūlītēja</value>
   </data>
   <data name="Installer.Install.LocationFailed" xml:space="preserve">
-    <value>Voidstrap nevarēja pabeigt instalēšanu šajā vietā.{0}
+    <value>Featherstrap nevarēja pabeigt instalēšanu šajā vietā.{0}
 
 Izvēlieties citu mapi un mēģiniet vēlreiz.</value>
   </data>
@@ -9551,16 +9551,16 @@ Izvēlieties citu mapi un mēģiniet vēlreiz.</value>
     <value>Sober nevarēja noņemt</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.GameModeDescription" xml:space="preserve">
-    <value>Pārslēdzieties uz darbvirsmas režīmu, lai Roblox un Voidstrap pievienotu savai Steam bibliotēkai, Steam uz brīdi ir jāaizver, kamēr tā bibliotēka tiek atjaunināta.</value>
+    <value>Pārslēdzieties uz darbvirsmas režīmu, lai Roblox un Featherstrap pievienotu savai Steam bibliotēkai, Steam uz brīdi ir jāaizver, kamēr tā bibliotēka tiek atjaunināta.</value>
   </data>
   <data name="Ui.Integrations.SteamShortcut.DesktopDescription" xml:space="preserve">
-    <value>Pievieno Roblox un Voidstrap jūsu Steam bibliotēkai ar mākslas darbiem, lai tie tiktu atvērti no spēles režīma SteamOS un Steam Deck.</value>
+    <value>Pievieno Roblox un Featherstrap jūsu Steam bibliotēkai ar mākslas darbiem, lai tie tiktu atvērti no spēles režīma SteamOS un Steam Deck.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacGranted" xml:space="preserve">
     <value>Pieejamības piekļuve ir gatava. Snap Tap maina tikai pārī savienotos taustiņus, kamēr Roblox ir fokusēts.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.MacDenied" xml:space="preserve">
-    <value>Iespējojiet Voidstrap sadaļā Sistēmas iestatījumi, Privātums un drošība, Pieejamība. Atgriezieties šeit un iespējojiet Snap Tap pēc piekļuves piešķiršanas.</value>
+    <value>Iespējojiet Featherstrap sadaļā Sistēmas iestatījumi, Privātums un drošība, Pieejamība. Atgriezieties šeit un iespējojiet Snap Tap pēc piekļuves piešķiršanas.</value>
   </data>
   <data name="Ui.Integrations.SnapTapAccess.LinuxHint" xml:space="preserve">
     <value>{0}. Piešķiriet piekļuvi vienreiz, lai Snap Tap varētu pārņemt tastatūru, kamēr Roblox ir fokusēts.</value>
@@ -10005,7 +10005,7 @@ Iespējot RiShade?</value>
     <value>Izvēlieties fona attēlu</value>
   </data>
   <data name="Ui.ChooseInstallLocation" xml:space="preserve">
-    <value>Izvēlieties jaunu Voidstrap instalēšanas vietu</value>
+    <value>Izvēlieties jaunu Featherstrap instalēšanas vietu</value>
   </data>
   <data name="Ui.LoadingModsFrom" xml:space="preserve">
     <value>Ielādē modifikācijas no {0}</value>
@@ -10059,7 +10059,7 @@ Iespējot RiShade?</value>
     <value>Pārvieto</value>
   </data>
   <data name="Ui.LocateClientFolder" xml:space="preserve">
-    <value>Atrodiet savu VoidstrapClient mapi</value>
+    <value>Atrodiet savu FeatherstrapClient mapi</value>
   </data>
   <data name="Ui.ChooseRojoFolder" xml:space="preserve">
     <value>Izvēlieties Rojo projekta mapi</value>
@@ -10067,8 +10067,8 @@ Iespējot RiShade?</value>
   <data name="Ui.ChooseWaterImages" xml:space="preserve">
     <value>Izvēlieties ūdens animācijas attēlus</value>
   </data>
-  <data name="Ui.StartingVoidstrap" xml:space="preserve">
-    <value>Palaiž Voidstrap</value>
+  <data name="Ui.StartingFeatherstrap" xml:space="preserve">
+    <value>Palaiž Featherstrap</value>
   </data>
   <data name="Ui.SelectDeathSound" xml:space="preserve">
     <value>Izvēlieties pielāgotu nāves skaņu</value>
@@ -10239,7 +10239,7 @@ Iespējot RiShade?</value>
     <value>ReShade pieslēdzas Roblox Vulkan renderēšanas posmiem un paņem dziļuma buferi kopā ar swapchain attēliem, tāpēc dziļuma efekti darbojas, nemainot Roblox ēnotājus.</value>
   </data>
   <data name="Ui.ReShade.Linux.Usage" xml:space="preserve">
-    <value>Pirmo reizi ieslēdzot, Voidstrap lejupielādē oficiālo ReShade ēnotāju pakotni. Izvēlieties efektus zemāk, tie tiks lietoti nākamajā Roblox palaišanā. Spēlē nospiediet Home, lai atvērtu ReShade izvēlni, un Scroll Lock, lai ieslēgtu vai izslēgtu efektus.</value>
+    <value>Pirmo reizi ieslēdzot, Featherstrap lejupielādē oficiālo ReShade ēnotāju pakotni. Izvēlieties efektus zemāk, tie tiks lietoti nākamajā Roblox palaišanā. Spēlē nospiediet Home, lai atvērtu ReShade izvēlni, un Scroll Lock, lai ieslēgtu vai izslēgtu efektus.</value>
   </data>
   <data name="Ui.ReShade.Linux.Depth.Title" xml:space="preserve">
     <value>Dziļuma uztveršana</value>
@@ -10362,10 +10362,10 @@ Iespējot RiShade?</value>
     <value>Pilnekrāna režīms</value>
   </data>
   <data name="Ui.Home.Wrapped2026" xml:space="preserve">
-    <value>Voidstrap ietīts {0}</value>
+    <value>Featherstrap ietīts {0}</value>
   </data>
   <data name="Ui.Wrapped.Title" xml:space="preserve">
-    <value>Voidstrap ietīts {0}</value>
+    <value>Featherstrap ietīts {0}</value>
   </data>
   <data name="Ui.Wrapped.NoAccountMessage" xml:space="preserve">
     <value>Pierakstieties Roblox vai ievadiet lietotājvārdu, lai izveidotu savu {0} Wrapped.</value>
@@ -10710,7 +10710,7 @@ Iespējot RiShade?</value>
     <value>JŪSU {0}</value>
   </data>
   <data name="Ui.Wrapped.HeroFallbackSub" xml:space="preserve">
-    <value>Jūsu {0} Voidstrap un Roblox momentuzņēmums.</value>
+    <value>Jūsu {0} Featherstrap un Roblox momentuzņēmums.</value>
   </data>
   <data name="Ui.Wrapped.HeroWrappedTag" xml:space="preserve">
     <value>IETĪTS</value>
@@ -10734,10 +10734,10 @@ Iespējot RiShade?</value>
     <value>Konta darbības</value>
   </data>
   <data name="Accounts.RemoveSection.Title" xml:space="preserve">
-    <value>Noņemt no Voidstrap</value>
+    <value>Noņemt no Featherstrap</value>
   </data>
   <data name="Accounts.RemoveSection.Description" xml:space="preserve">
-    <value>Tas izdzēš saglabāto pieteikšanos no Voidstrap. Jūsu Roblox konts nav mainīts.</value>
+    <value>Tas izdzēš saglabāto pieteikšanos no Featherstrap. Jūsu Roblox konts nav mainīts.</value>
   </data>
   <data name="Accounts.Transactions.Title" xml:space="preserve">
     <value>Darījumi</value>

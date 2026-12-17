@@ -6,8 +6,10 @@ public enum ProfileMode
 {
     [EnumName(FromTranslation = "Common.Automatic")]
     Default,
-    [EnumName(StaticName = "Voidstraps Official")]
-    Voidstrap,
-    [EnumName(StaticName = "Stoofs")]
-    Stoof
+    [EnumName(StaticName = "Featherstrap Performance")]
+    Performance,
+    [EnumName(StaticName = "Featherstrap Balanced")]
+    Balanced,
+    [EnumName(StaticName = "Featherstrap Quality")]
+    Quality
 }
