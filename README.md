@@ -11,8 +11,7 @@
 ## Установка
 
 1. Перейдите в раздел [Releases](https://github.com/Zitraxx-vibecode/Featherstrap/releases) и скачайте последнюю версию `Featherstrap.exe`.
-2. Убедитесь, что установлен [.NET 10 Desktop Runtime (x64)](https://microsoft.com).
-3. Запустите `Featherstrap.exe` и завершите установку.
+2. Запустите `Featherstrap.exe` и завершите установку.
 
 ## Сборка из исходного кода (Windows)
 

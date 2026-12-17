@@ -1,4 +1,4 @@
-# Featherstrap — состояние проекта
+﻿# Featherstrap — состояние проекта
 
 Этап: базовый аудит и подготовка форка
 Выполнено:
@@ -94,7 +94,7 @@ Windows Release-сборка успешна; протоколы Roblox не ре
    - Пути (`Paths.cs`, `WindowsPlatformHost.cs`, `InstallRecord.cs`), реестр (`WindowsRegistry.cs`), установщик и ярлыки (`Installer.cs`, `InstallLocationResolver.cs`, `App.xaml.cs`), мьютекс (`Bootstrapper.cs`) переведены на `Featherstrap`.
    - Отключена регистрация/сброс URL-протоколов Roblox (`roblox-player`, `roblox-studio`, `voidstrap`), чтобы не затрагивать установленный Voidstrap.
    - Исправлены ссылки на сборку `/Featherstrap;component/` в XAML и ресурсах, обновлены иконки, `Branding.DefaultName = "Featherstrap"` и локализация (`Resources\Strings*.resx`) с сохранением лицензий и авторства оригинала.
-   - Автообновление временно отключено (`GithubUpdater.UpdatesEnabled = false`) до создания собственного репозитория.
+   - Автообновление включено (GithubUpdater.UpdatesEnabled = true) и привязано к Zitraxx-vibecode/Featherstrap.
 
 2. **HardwareSnapshot и безопасные FastFlags**:
    - Добавлен `HardwareSnapshot` (CPU и физические/логические ядра через `Win32_Processor`, ОЗУ через `GlobalMemoryStatusEx`, основной GPU и VRAM через DXGI).

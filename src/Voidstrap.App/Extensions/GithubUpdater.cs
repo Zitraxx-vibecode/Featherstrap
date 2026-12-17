@@ -1,4 +1,4 @@
-using System;
+﻿using System;
 using System.Collections.Generic;
 using System.IO;
 using System.Linq;
@@ -15,7 +15,7 @@ namespace Voidstrap.Extensions;
 
 public static class GithubUpdater
 {
-    private const bool UpdatesEnabled = false;
+    private const bool UpdatesEnabled = true;
 
     private const long MaxUpdateBytes = 536870912L;
 
