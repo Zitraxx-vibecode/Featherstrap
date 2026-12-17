@@ -19,9 +19,9 @@
 Требуется [.NET 10 SDK](https://microsoft.com) (версии `10.0.403` или новее).
 
 ```powershell
-git clone --recurse-submodules https://github.com
+git clone --recurse-submodules -b featherstrap https://github.com
 cd Featherstrap
-dotnet build src\Voidstrap.App\Voidstrap.csproj -c Release -p:VoidstrapAllowMissingPacer=true
+dotnet build src\Voidstrap.App\Voidstrap.csproj -c Release
 ```
 
 Если репозиторий уже склонирован без подмодулей, выполните:

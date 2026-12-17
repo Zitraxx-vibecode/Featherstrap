@@ -79,20 +79,23 @@
 		<CsWinRTExcludes>Windows.Foundation.Diagnostics;Windows.Storage.Streams.IRandomAccessStreamReferenceStatics;Windows.Storage.Streams.IRandomAccessStreamStatics;Windows.Storage.Streams.IBufferStatics;Windows.Storage.Streams.IBufferFactory</CsWinRTExcludes>
 		<CsWinRTWindowsMetadata>10.0.26100.0</CsWinRTWindowsMetadata>
 		<WindowsProjectionMetadataVersion>10.0.26100.57</WindowsProjectionMetadataVersion>
-	</PropertyGroup>
+	  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 	<ItemGroup>
 		<RuntimeHostConfigurationOption Include="System.GC.ConserveMemory" Value="7" />
 	</ItemGroup>
 
 	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|AnyCPU'">
 	  <WarningLevel>4</WarningLevel>
-	</PropertyGroup>
+	  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 
 	<PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|AnyCPU'">
 	  <WarningLevel>4</WarningLevel>
 	  <DebugType>none</DebugType>
 	  <DebugSymbols>false</DebugSymbols>
-	</PropertyGroup>
+	  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 	
 
 	<ItemGroup>
@@ -289,14 +292,16 @@
 		<PropertyGroup>
 			<CsWin32InputMetadataPaths>@(ProjectionMetadataWinmd->'%(FullPath)','|')</CsWin32InputMetadataPaths>
 			<CsWin32InputDocPaths>@(ProjectionDocs->'%(FullPath)','|')</CsWin32InputDocPaths>
-		</PropertyGroup>
+		  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 	</Target>
 
 	<Target Name="ResolveWindowsProjectionMetadata" BeforeTargets="CsWinRTGenerateProjection" Condition="'$(CsWinRTEnabled)' == 'true' And '$(CsWinRTWindowsMetadata)' == '10.0.26100.0'">
 		<PropertyGroup>
 			<WindowsProjectionMetadataDirectory>$(NuGetPackageRoot)microsoft.windows.sdk.net.ref\$(WindowsProjectionMetadataVersion)\winmd</WindowsProjectionMetadataDirectory>
 			<CsWinRTWindowsMetadata>&quot;$(WindowsProjectionMetadataDirectory)&quot;</CsWinRTWindowsMetadata>
-		</PropertyGroup>
+		  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 		<Error Condition="!Exists('$(WindowsProjectionMetadataDirectory)\Windows.Foundation.FoundationContract.winmd')" Text="Windows projection metadata is missing. Run dotnet restore before building." />
 	</Target>
 
@@ -354,7 +359,8 @@
 		<VoidImageDll>$(VoidImageTargetDir)/x86_64-pc-windows-msvc/release/voidimage.dll</VoidImageDll>
 		<VoidImageCargo Condition="Exists('$(USERPROFILE)/.cargo/bin/cargo.exe')">$(USERPROFILE)/.cargo/bin/cargo.exe</VoidImageCargo>
 		<VoidImageCargo Condition="'$(VoidImageCargo)' == ''">cargo</VoidImageCargo>
-	</PropertyGroup>
+	  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 
 	<Target Name="BuildVoidImage" BeforeTargets="AssignTargetPaths" Condition="'$(DesignTimeBuild)' != 'true' And '$(OS)' == 'Windows_NT' And Exists('$(VoidImageCrate)/Cargo.toml')" Inputs="$(VoidImageCrate)/Cargo.toml;$(VoidImageCrate)/Cargo.lock;@(VoidImageSources)" Outputs="$(VoidImageDll)">
 		<Exec Command="&quot;$(VoidImageCargo)&quot; build --release --locked --quiet --target x86_64-pc-windows-msvc --manifest-path &quot;$(VoidImageCrate)/Cargo.toml&quot; --target-dir &quot;$(VoidImageTargetDir)&quot;" IgnoreExitCode="true" IgnoreStandardErrorWarningFormat="true" StandardOutputImportance="low" StandardErrorImportance="low" />
@@ -374,7 +380,8 @@
 		<VoidPacerCrate>$(MSBuildThisFileDirectory)../../native/framepacer</VoidPacerCrate>
 		<VoidPacerTargetDir>$(MSBuildThisFileDirectory)obj/framepacer</VoidPacerTargetDir>
 		<VoidPacerDll>$(VoidPacerTargetDir)/x86_64-pc-windows-msvc/release/voidpacer.dll</VoidPacerDll>
-	</PropertyGroup>
+	  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 
 	<ItemGroup>
 		<VoidPacerSources Include="$(MSBuildThisFileDirectory)../../native/framepacer/src/**/*.rs" />
@@ -398,7 +405,8 @@
 		<VoidClipCrate>$(MSBuildThisFileDirectory)../../native/voidclip</VoidClipCrate>
 		<VoidClipTargetDir>$(MSBuildThisFileDirectory)obj/voidclip</VoidClipTargetDir>
 		<VoidClipDll>$(VoidClipTargetDir)/x86_64-pc-windows-msvc/release/voidclip.dll</VoidClipDll>
-	</PropertyGroup>
+	  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 
 	<ItemGroup>
 		<VoidClipSources Include="$(MSBuildThisFileDirectory)../../native/voidclip/src/**/*.rs" />
@@ -418,7 +426,8 @@
 		<VoidPkgCrate>$(MSBuildThisFileDirectory)../../native/voidpkg</VoidPkgCrate>
 		<VoidPkgTargetDir>$(MSBuildThisFileDirectory)obj/voidpkg</VoidPkgTargetDir>
 		<VoidPkgDll>$(VoidPkgTargetDir)/x86_64-pc-windows-msvc/release/voidpkg.dll</VoidPkgDll>
-	</PropertyGroup>
+	  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 
 	<ItemGroup>
 		<VoidPkgSources Include="$(MSBuildThisFileDirectory)../../native/voidpkg/src/**/*.rs" />
@@ -439,7 +448,8 @@
 		<VoidRpcCrate>$(MSBuildThisFileDirectory)../../native/voidrpc</VoidRpcCrate>
 		<VoidRpcTargetDir>$(MSBuildThisFileDirectory)obj/voidrpc</VoidRpcTargetDir>
 		<VoidRpcDll>$(VoidRpcTargetDir)/x86_64-pc-windows-msvc/release/voidrpc.dll</VoidRpcDll>
-	</PropertyGroup>
+	  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 
 	<ItemGroup>
 		<VoidRpcSources Include="$(MSBuildThisFileDirectory)../../native/voidrpc/src/**/*.rs" />
@@ -459,7 +469,8 @@
 		<VoidLogCrate>$(MSBuildThisFileDirectory)../../native/voidlog</VoidLogCrate>
 		<VoidLogTargetDir>$(MSBuildThisFileDirectory)obj/voidlog</VoidLogTargetDir>
 		<VoidLogDll>$(VoidLogTargetDir)/x86_64-pc-windows-msvc/release/voidlog.dll</VoidLogDll>
-	</PropertyGroup>
+	  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 
 	<ItemGroup>
 		<VoidLogSources Include="$(MSBuildThisFileDirectory)../../native/voidlog/src/**/*.rs" />
@@ -479,7 +490,8 @@
 		<VoidStateCrate>$(MSBuildThisFileDirectory)../../native/voidstate</VoidStateCrate>
 		<VoidStateTargetDir>$(MSBuildThisFileDirectory)obj/voidstate</VoidStateTargetDir>
 		<VoidStateDll>$(VoidStateTargetDir)/x86_64-pc-windows-msvc/release/voidstate.dll</VoidStateDll>
-	</PropertyGroup>
+	  <VoidstrapAllowMissingPacer>true</VoidstrapAllowMissingPacer>
+  </PropertyGroup>
 
 	<ItemGroup>
 		<VoidStateSources Include="$(MSBuildThisFileDirectory)../../native/voidstate/src/**/*.rs" />
