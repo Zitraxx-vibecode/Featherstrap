@@ -21,7 +21,7 @@
 ```powershell
 git clone --recurse-submodules -b featherstrap https://github.com
 cd Featherstrap
-dotnet build src\Voidstrap.App\Voidstrap.csproj -c Release
+dotnet build Featherstrap.slnx -c Release
 ```
 
 Если репозиторий уже склонирован без подмодулей, выполните:
